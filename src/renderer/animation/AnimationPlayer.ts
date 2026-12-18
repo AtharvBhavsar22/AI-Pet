@@ -22,6 +22,9 @@ export class AnimationPlayer {
   private transition: AnimationTransition;
   private preparedClips = new Map<string, THREE.AnimationClip>();
   private finishedListeners = new Set<() => void>();
+  private hasPlayedOnce = false;
+
+  private _worldPos = new THREE.Vector3();
 
   constructor(model: THREE.Object3D, registry: AnimationRegistry) {
     this.mixer = new THREE.AnimationMixer(model);
@@ -72,6 +75,27 @@ export class AnimationPlayer {
 
     this.transition.transitionTo(action, fadeDuration);
 
+    if (!this.hasPlayedOnce) {
+      // First ever play — evaluate frame 0 before render, ground feet,
+      // and reveal the model so there's no T-pose flash at startup.
+      this.mixer.update(0);
+      this.groundFeet();
+
+      const root = this.mixer.getRoot();
+      if (root instanceof THREE.Object3D) {
+        root.visible = true;
+      }
+
+      this.hasPlayedOnce = true;
+    }
+    // For subsequent plays: do NOT force mixer.update(0) — the crossfade
+    // will blend smoothly from the previous pose into the new one.
+
+    const root = this.mixer.getRoot();
+    if (root instanceof THREE.Object3D) {
+      root.visible = true;
+    }
+
     console.log(
       `[AnimationPlayer] Playing: ${name} (loop=${loop}, inPlace=${options.inPlace ?? false}, frames=${options.startFrame ?? 0}-${options.endFrame ?? "end"}).`,
     );
@@ -101,6 +125,7 @@ export class AnimationPlayer {
 
   update(delta: number): void {
     this.mixer.update(delta);
+    this.groundFeet();
   }
 
   getCurrentAction(): THREE.AnimationAction | null {
@@ -116,6 +141,37 @@ export class AnimationPlayer {
     return () => {
       this.finishedListeners.delete(listener);
     };
+  }
+
+  /**
+   * Keep the lowest foot/toe bone on y = 0 every frame.
+   * Works regardless of hips height in the clip, so he stands
+   * properly on the blue floor line.
+   */
+  private groundFeet(): void {
+    const root = this.mixer.getRoot();
+    if (!(root instanceof THREE.Object3D)) return;
+
+    root.updateMatrixWorld(true);
+
+    let minFootY = Infinity;
+
+    root.traverse((obj) => {
+      const bone = obj as THREE.Bone;
+      if (bone.isBone && /foot|toe/i.test(bone.name)) {
+        bone.getWorldPosition(this._worldPos);
+        if (this._worldPos.y < minFootY) {
+          minFootY = this._worldPos.y;
+        }
+      }
+    });
+
+    if (!Number.isFinite(minFootY)) return;
+
+    if (Math.abs(minFootY) > 0.0001) {
+      root.position.y -= minFootY;
+      root.updateMatrixWorld(true);
+    }
   }
 
   private prepareClip(
@@ -194,22 +250,9 @@ function isRootPositionTrack(name: string): boolean {
 function lockRootPosition(clip: THREE.AnimationClip): THREE.AnimationClip {
   const locked = clip.clone();
 
-  locked.tracks = locked.tracks.map((track) => {
-    if (!isRootPositionTrack(track.name) || track.values.length < 3) {
-      return track;
-    }
-
-    const next = track.clone();
-    const originX = next.values[0] ?? 0;
-    const originZ = next.values[2] ?? 0;
-
-    for (let index = 0; index < next.values.length; index += 3) {
-      next.values[index] = originX;
-      next.values[index + 2] = originZ;
-    }
-
-    return next;
-  });
+  locked.tracks = locked.tracks.filter(
+    (track) => !isRootPositionTrack(track.name),
+  );
 
   return locked;
 }

@@ -24,7 +24,8 @@ export interface AnimateStep {
 
 export interface MoveStep {
   type: "move";
-  to: Vector3JSON;
+  to?: Vector3JSON;
+  relative?: { dx: number; dz: number };
   movement?: "walking" | "running";
   speed?: number;
   waypoints?: Vector3JSON[];
@@ -42,6 +43,21 @@ export interface WaitStep {
   duration: number;
 }
 
+export interface TeleportStep {
+  type: "teleport";
+  to: Vector3JSON;
+}
+
+export interface ExitStep {
+  type: "exit";
+  /** Walking or running gait. Default "walking". */
+  movement?: "walking" | "running";
+  /** Optional speed override. */
+  speed?: number;
+  /** How far off-screen to go. Default 19. */
+  distance?: number;
+}
+
 export interface ParallelStep {
   type: "parallel";
   steps: BehaviourStep[];
@@ -52,6 +68,8 @@ export type BehaviourStep =
   | MoveStep
   | RotateStep
   | WaitStep
+  | TeleportStep
+  | ExitStep
   | ParallelStep;
 
 export interface BehaviourDefinition {

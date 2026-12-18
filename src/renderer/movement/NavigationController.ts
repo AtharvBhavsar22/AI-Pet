@@ -50,11 +50,16 @@ export class NavigationController {
     }
 
     const currentPosition = this.positionManager.getPosition();
-    const direction = target.clone().sub(currentPosition);
-    const distance = direction.length();
+
+    // Distance in XZ only — Y is owned by AnimationPlayer.groundFeet().
+    const dx = target.x - currentPosition.x;
+    const dz = target.z - currentPosition.z;
+    const distance = Math.sqrt(dx * dx + dz * dz);
 
     if (distance <= MOVEMENT_CONFIG.positionTolerance) {
-      this.positionManager.setPosition(target);
+      this.positionManager.setPosition(
+        new THREE.Vector3(target.x, currentPosition.y, target.z),
+      );
       this.currentWaypoint++;
       if (this.currentWaypoint >= this.path.length) {
         console.log("[NavigationController] Destination reached.");
@@ -64,12 +69,16 @@ export class NavigationController {
       return true;
     }
 
-    direction.normalize();
+    const dirX = dx / distance;
+    const dirZ = dz / distance;
+
     const movementDistance = Math.min(this.speed * delta, distance);
-    const nextPosition = currentPosition.addScaledVector(
-      direction,
-      movementDistance,
+    const nextPosition = new THREE.Vector3(
+      currentPosition.x + dirX * movementDistance,
+      currentPosition.y,
+      currentPosition.z + dirZ * movementDistance,
     );
+
     const boundedPosition = this.boundaryManager.clampPosition(nextPosition);
 
     if (this.collisionManager.hasCollision(boundedPosition)) {

@@ -1,0 +1,6965 @@
+{
+  "defaultBehaviour": "entry_running_jogging_left_to_-13",
+  "behaviours": [
+    {
+      "id": "entry_running_jogging_left_to_-13",
+      "name": "Jogging — left → -13",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Jogging",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -13,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 6
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_jogging_left_to_-10",
+      "name": "Jogging — left → -10",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Jogging",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -10,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 6
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_jogging_left_to_-5",
+      "name": "Jogging — left → -5",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Jogging",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -5,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 6
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_jogging_left_to_0",
+      "name": "Jogging — left → 0",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Jogging",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 6
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_jogging_right_to_13",
+      "name": "Jogging — right → 13",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Jogging",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 13,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 6
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_jogging_right_to_10",
+      "name": "Jogging — right → 10",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Jogging",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 10,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 6
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_jogging_right_to_5",
+      "name": "Jogging — right → 5",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Jogging",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 5,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 6
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_jogging_right_to_0",
+      "name": "Jogging — right → 0",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Jogging",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 6
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_1_left_to_-13",
+      "name": "Running 1 — left → -13",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_1",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -13,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_1_left_to_-10",
+      "name": "Running 1 — left → -10",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_1",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -10,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_1_left_to_-5",
+      "name": "Running 1 — left → -5",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_1",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -5,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_1_left_to_0",
+      "name": "Running 1 — left → 0",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_1",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_1_right_to_13",
+      "name": "Running 1 — right → 13",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_1",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 13,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_1_right_to_10",
+      "name": "Running 1 — right → 10",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_1",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 10,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_1_right_to_5",
+      "name": "Running 1 — right → 5",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_1",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 5,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_1_right_to_0",
+      "name": "Running 1 — right → 0",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_1",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_2_left_to_-13",
+      "name": "Running 2 — left → -13",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_2",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -13,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_2_left_to_-10",
+      "name": "Running 2 — left → -10",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_2",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -10,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_2_left_to_-5",
+      "name": "Running 2 — left → -5",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_2",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -5,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_2_left_to_0",
+      "name": "Running 2 — left → 0",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_2",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_2_right_to_13",
+      "name": "Running 2 — right → 13",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_2",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 13,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_2_right_to_10",
+      "name": "Running 2 — right → 10",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_2",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 10,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_2_right_to_5",
+      "name": "Running 2 — right → 5",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_2",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 5,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_2_right_to_0",
+      "name": "Running 2 — right → 0",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_2",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_fast_left_to_-13",
+      "name": "Running Fast — left → -13",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Fast",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -13,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 12
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_fast_left_to_-10",
+      "name": "Running Fast — left → -10",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Fast",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -10,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 12
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_fast_left_to_-5",
+      "name": "Running Fast — left → -5",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Fast",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -5,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 12
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_fast_left_to_0",
+      "name": "Running Fast — left → 0",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Fast",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 12
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_fast_right_to_13",
+      "name": "Running Fast — right → 13",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Fast",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 13,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 12
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_fast_right_to_10",
+      "name": "Running Fast — right → 10",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Fast",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 10,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 12
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_fast_right_to_5",
+      "name": "Running Fast — right → 5",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Fast",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 5,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 12
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_fast_right_to_0",
+      "name": "Running Fast — right → 0",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Fast",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 12
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_forward_in_a_hurry_left_to_-13",
+      "name": "Running Forward In A Hurry — left → -13",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Forward_In_A_Hurry",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -13,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 12
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_forward_in_a_hurry_left_to_-10",
+      "name": "Running Forward In A Hurry — left → -10",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Forward_In_A_Hurry",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -10,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 12
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_forward_in_a_hurry_left_to_-5",
+      "name": "Running Forward In A Hurry — left → -5",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Forward_In_A_Hurry",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -5,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 12
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_forward_in_a_hurry_left_to_0",
+      "name": "Running Forward In A Hurry — left → 0",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Forward_In_A_Hurry",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 12
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_forward_in_a_hurry_right_to_13",
+      "name": "Running Forward In A Hurry — right → 13",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Forward_In_A_Hurry",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 13,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 12
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_forward_in_a_hurry_right_to_10",
+      "name": "Running Forward In A Hurry — right → 10",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Forward_In_A_Hurry",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 10,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 12
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_forward_in_a_hurry_right_to_5",
+      "name": "Running Forward In A Hurry — right → 5",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Forward_In_A_Hurry",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 5,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 12
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_forward_in_a_hurry_right_to_0",
+      "name": "Running Forward In A Hurry — right → 0",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Forward_In_A_Hurry",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 12
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_forward_playfully_left_to_-13",
+      "name": "Running Forward Playfully — left → -13",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Forward_Playfully",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -13,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 10
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_forward_playfully_left_to_-10",
+      "name": "Running Forward Playfully — left → -10",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Forward_Playfully",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -10,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 10
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_forward_playfully_left_to_-5",
+      "name": "Running Forward Playfully — left → -5",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Forward_Playfully",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -5,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 10
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_forward_playfully_left_to_0",
+      "name": "Running Forward Playfully — left → 0",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Forward_Playfully",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 10
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_forward_playfully_right_to_13",
+      "name": "Running Forward Playfully — right → 13",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Forward_Playfully",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 13,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 10
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_forward_playfully_right_to_10",
+      "name": "Running Forward Playfully — right → 10",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Forward_Playfully",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 10,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 10
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_forward_playfully_right_to_5",
+      "name": "Running Forward Playfully — right → 5",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Forward_Playfully",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 5,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 10
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_forward_playfully_right_to_0",
+      "name": "Running Forward Playfully — right → 0",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Forward_Playfully",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 10
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_forward_while_aiming_gun_left_to_-13",
+      "name": "Running Forward While Aiming Gun — left → -13",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Forward_While_Aiming_Gun",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -13,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 8
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_forward_while_aiming_gun_left_to_-10",
+      "name": "Running Forward While Aiming Gun — left → -10",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Forward_While_Aiming_Gun",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -10,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 8
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_forward_while_aiming_gun_left_to_-5",
+      "name": "Running Forward While Aiming Gun — left → -5",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Forward_While_Aiming_Gun",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -5,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 8
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_forward_while_aiming_gun_left_to_0",
+      "name": "Running Forward While Aiming Gun — left → 0",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Forward_While_Aiming_Gun",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 8
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_forward_while_aiming_gun_right_to_13",
+      "name": "Running Forward While Aiming Gun — right → 13",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Forward_While_Aiming_Gun",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 13,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 8
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_forward_while_aiming_gun_right_to_10",
+      "name": "Running Forward While Aiming Gun — right → 10",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Forward_While_Aiming_Gun",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 10,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 8
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_forward_while_aiming_gun_right_to_5",
+      "name": "Running Forward While Aiming Gun — right → 5",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Forward_While_Aiming_Gun",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 5,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 8
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_forward_while_aiming_gun_right_to_0",
+      "name": "Running Forward While Aiming Gun — right → 0",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Forward_While_Aiming_Gun",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 8
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_forward_while_holding_slippers_left_to_-13",
+      "name": "Running Forward While Holding Slippers — left → -13",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Forward_While_Holding_Slippers",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -13,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_forward_while_holding_slippers_left_to_-10",
+      "name": "Running Forward While Holding Slippers — left → -10",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Forward_While_Holding_Slippers",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -10,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_forward_while_holding_slippers_left_to_-5",
+      "name": "Running Forward While Holding Slippers — left → -5",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Forward_While_Holding_Slippers",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -5,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_forward_while_holding_slippers_left_to_0",
+      "name": "Running Forward While Holding Slippers — left → 0",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Forward_While_Holding_Slippers",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_forward_while_holding_slippers_right_to_13",
+      "name": "Running Forward While Holding Slippers — right → 13",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Forward_While_Holding_Slippers",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 13,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_forward_while_holding_slippers_right_to_10",
+      "name": "Running Forward While Holding Slippers — right → 10",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Forward_While_Holding_Slippers",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 10,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_forward_while_holding_slippers_right_to_5",
+      "name": "Running Forward While Holding Slippers — right → 5",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Forward_While_Holding_Slippers",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 5,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_forward_while_holding_slippers_right_to_0",
+      "name": "Running Forward While Holding Slippers — right → 0",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Forward_While_Holding_Slippers",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_leaning_forward_with_arms_extended_backward_left_to_-13",
+      "name": "Running Leaning Forward With Arms Extended Backward — left → -13",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Leaning_Forward_With_Arms_Extended_Backward",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -13,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 11
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_leaning_forward_with_arms_extended_backward_left_to_-10",
+      "name": "Running Leaning Forward With Arms Extended Backward — left → -10",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Leaning_Forward_With_Arms_Extended_Backward",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -10,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 11
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_leaning_forward_with_arms_extended_backward_left_to_-5",
+      "name": "Running Leaning Forward With Arms Extended Backward — left → -5",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Leaning_Forward_With_Arms_Extended_Backward",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -5,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 11
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_leaning_forward_with_arms_extended_backward_left_to_0",
+      "name": "Running Leaning Forward With Arms Extended Backward — left → 0",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Leaning_Forward_With_Arms_Extended_Backward",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 11
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_leaning_forward_with_arms_extended_backward_right_to_13",
+      "name": "Running Leaning Forward With Arms Extended Backward — right → 13",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Leaning_Forward_With_Arms_Extended_Backward",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 13,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 11
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_leaning_forward_with_arms_extended_backward_right_to_10",
+      "name": "Running Leaning Forward With Arms Extended Backward — right → 10",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Leaning_Forward_With_Arms_Extended_Backward",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 10,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 11
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_leaning_forward_with_arms_extended_backward_right_to_5",
+      "name": "Running Leaning Forward With Arms Extended Backward — right → 5",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Leaning_Forward_With_Arms_Extended_Backward",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 5,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 11
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_leaning_forward_with_arms_extended_backward_right_to_0",
+      "name": "Running Leaning Forward With Arms Extended Backward — right → 0",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Leaning_Forward_With_Arms_Extended_Backward",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 11
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_medium_left_to_-13",
+      "name": "Running Medium — left → -13",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Medium",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -13,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 10
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_medium_left_to_-10",
+      "name": "Running Medium — left → -10",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Medium",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -10,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 10
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_medium_left_to_-5",
+      "name": "Running Medium — left → -5",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Medium",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -5,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 10
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_medium_left_to_0",
+      "name": "Running Medium — left → 0",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Medium",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 10
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_medium_right_to_13",
+      "name": "Running Medium — right → 13",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Medium",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 13,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 10
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_medium_right_to_10",
+      "name": "Running Medium — right → 10",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Medium",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 10,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 10
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_medium_right_to_5",
+      "name": "Running Medium — right → 5",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Medium",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 5,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 10
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_medium_right_to_0",
+      "name": "Running Medium — right → 0",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Medium",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 10
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_slow_left_to_-13",
+      "name": "Running Slow — left → -13",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Slow",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -13,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 5
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_slow_left_to_-10",
+      "name": "Running Slow — left → -10",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Slow",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -10,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 5
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_slow_left_to_-5",
+      "name": "Running Slow — left → -5",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Slow",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -5,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 5
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_slow_left_to_0",
+      "name": "Running Slow — left → 0",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Slow",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 5
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_slow_right_to_13",
+      "name": "Running Slow — right → 13",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Slow",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 13,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 5
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_slow_right_to_10",
+      "name": "Running Slow — right → 10",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Slow",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 10,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 5
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_slow_right_to_5",
+      "name": "Running Slow — right → 5",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Slow",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 5,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 5
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_slow_right_to_0",
+      "name": "Running Slow — right → 0",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Slow",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 5
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_standard_left_to_-13",
+      "name": "Running Standard — left → -13",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Standard",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -13,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_standard_left_to_-10",
+      "name": "Running Standard — left → -10",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Standard",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -10,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_standard_left_to_-5",
+      "name": "Running Standard — left → -5",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Standard",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -5,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_standard_left_to_0",
+      "name": "Running Standard — left → 0",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Standard",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_standard_right_to_13",
+      "name": "Running Standard — right → 13",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Standard",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 13,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_standard_right_to_10",
+      "name": "Running Standard — right → 10",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Standard",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 10,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_standard_right_to_5",
+      "name": "Running Standard — right → 5",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Standard",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 5,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_standard_right_to_0",
+      "name": "Running Standard — right → 0",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Standard",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_while_hiding_something_with_both_hands_left_to_-13",
+      "name": "Running While Hiding Something With Both Hands — left → -13",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_While_Hiding_Something_With_Both_Hands",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -13,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_while_hiding_something_with_both_hands_left_to_-10",
+      "name": "Running While Hiding Something With Both Hands — left → -10",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_While_Hiding_Something_With_Both_Hands",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -10,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_while_hiding_something_with_both_hands_left_to_-5",
+      "name": "Running While Hiding Something With Both Hands — left → -5",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_While_Hiding_Something_With_Both_Hands",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -5,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_while_hiding_something_with_both_hands_left_to_0",
+      "name": "Running While Hiding Something With Both Hands — left → 0",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_While_Hiding_Something_With_Both_Hands",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_while_hiding_something_with_both_hands_right_to_13",
+      "name": "Running While Hiding Something With Both Hands — right → 13",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_While_Hiding_Something_With_Both_Hands",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 13,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_while_hiding_something_with_both_hands_right_to_10",
+      "name": "Running While Hiding Something With Both Hands — right → 10",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_While_Hiding_Something_With_Both_Hands",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 10,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_while_hiding_something_with_both_hands_right_to_5",
+      "name": "Running While Hiding Something With Both Hands — right → 5",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_While_Hiding_Something_With_Both_Hands",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 5,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_while_hiding_something_with_both_hands_right_to_0",
+      "name": "Running While Hiding Something With Both Hands — right → 0",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_While_Hiding_Something_With_Both_Hands",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_with_open_hands_left_to_-13",
+      "name": "Running With Open Hands — left → -13",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_With_Open_Hands",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -13,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_with_open_hands_left_to_-10",
+      "name": "Running With Open Hands — left → -10",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_With_Open_Hands",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -10,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_with_open_hands_left_to_-5",
+      "name": "Running With Open Hands — left → -5",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_With_Open_Hands",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -5,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_with_open_hands_left_to_0",
+      "name": "Running With Open Hands — left → 0",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_With_Open_Hands",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_with_open_hands_right_to_13",
+      "name": "Running With Open Hands — right → 13",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_With_Open_Hands",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 13,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_with_open_hands_right_to_10",
+      "name": "Running With Open Hands — right → 10",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_With_Open_Hands",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 10,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_with_open_hands_right_to_5",
+      "name": "Running With Open Hands — right → 5",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_With_Open_Hands",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 5,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_running_with_open_hands_right_to_0",
+      "name": "Running With Open Hands — right → 0",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_With_Open_Hands",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_sprinting_forward_while_holding_gun_left_to_-13",
+      "name": "Sprinting Forward While Holding Gun — left → -13",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Sprinting_Forward_While_Holding_Gun",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -13,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 13
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_sprinting_forward_while_holding_gun_left_to_-10",
+      "name": "Sprinting Forward While Holding Gun — left → -10",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Sprinting_Forward_While_Holding_Gun",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -10,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 13
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_sprinting_forward_while_holding_gun_left_to_-5",
+      "name": "Sprinting Forward While Holding Gun — left → -5",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Sprinting_Forward_While_Holding_Gun",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -5,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 13
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_sprinting_forward_while_holding_gun_left_to_0",
+      "name": "Sprinting Forward While Holding Gun — left → 0",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Sprinting_Forward_While_Holding_Gun",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 13
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_sprinting_forward_while_holding_gun_right_to_13",
+      "name": "Sprinting Forward While Holding Gun — right → 13",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Sprinting_Forward_While_Holding_Gun",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 13,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 13
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_sprinting_forward_while_holding_gun_right_to_10",
+      "name": "Sprinting Forward While Holding Gun — right → 10",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Sprinting_Forward_While_Holding_Gun",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 10,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 13
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_sprinting_forward_while_holding_gun_right_to_5",
+      "name": "Sprinting Forward While Holding Gun — right → 5",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Sprinting_Forward_While_Holding_Gun",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 5,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 13
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "entry_running_sprinting_forward_while_holding_gun_right_to_0",
+      "name": "Sprinting Forward While Holding Gun — right → 0",
+      "category": "running",
+      "source": "entry",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 18,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Sprinting_Forward_While_Holding_Gun",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 0,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "running",
+              "speed": 13
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.35,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    }
+  ]
+}

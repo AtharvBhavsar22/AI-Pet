@@ -1,0 +1,12 @@
+# Exit_behaviour.txt
+# 9 exit behaviours — walking + running (nearest side)
+
+exit_walking_walking_normal
+exit_walking_walking_standard
+exit_walking_walking_chill
+exit_walking_walking_gentleman
+exit_walking_walking_sneaking
+exit_running_jogging
+exit_running_running_1
+exit_running_running_fast
+exit_running_running_standard

@@ -3,11 +3,13 @@ import type {
   BehaviourDefinition,
   BehaviourLibrary,
   BehaviourStep,
+  ExitStep,
   FrameFill,
   MoveStep,
   MovementGait,
   ParallelStep,
   RotateStep,
+  TeleportStep,
   Vector3JSON,
   WaitStep,
 } from "./BehaviourTypes";
@@ -62,6 +64,10 @@ function parseStep(
       return parseRotateStep(record, label);
     case "wait":
       return parseWaitStep(record, label);
+    case "teleport":
+      return parseTeleportStep(record, label);
+    case "exit":
+      return parseExitStep(record, label);
     case "parallel":
       if (insideParallel) {
         throw new Error(
@@ -108,14 +114,31 @@ function parseAnimateStep(
   return step;
 }
 
-function parseMoveStep(record: Record<string, unknown>, label: string): MoveStep {
-  const step: MoveStep = {
-    type: "move",
-    to: expectVector(record.to, `${label}.to`),
-  };
+function parseMoveStep(
+  record: Record<string, unknown>,
+  label: string,
+): MoveStep {
+  const step: MoveStep = { type: "move" };
+
+  if (record.to !== undefined) {
+    step.to = expectVector(record.to, `${label}.to`);
+  }
+
+  if (record.relative !== undefined) {
+    const rel = expectRecord(record.relative, `${label}.relative`);
+    step.relative = {
+      dx: expectNumber(rel.dx, `${label}.relative.dx`),
+      dz: expectNumber(rel.dz, `${label}.relative.dz`),
+    };
+  }
+
+  if (!step.to && !step.relative) {
+    throw new Error(
+      `[BehaviourLoader] ${label} must have either "to" or "relative".`,
+    );
+  }
 
   const speed = optionalNumber(record.speed, `${label}.speed`);
-
   if (speed !== undefined) step.speed = speed;
 
   if (record.movement !== undefined) {
@@ -132,7 +155,8 @@ function parseMoveStep(record: Record<string, unknown>, label: string): MoveStep
 
   if (record.waypoints !== undefined) {
     step.waypoints = expectArray(record.waypoints, `${label}.waypoints`).map(
-      (waypoint, index) => expectVector(waypoint, `${label}.waypoints[${index}]`),
+      (waypoint, index) =>
+        expectVector(waypoint, `${label}.waypoints[${index}]`),
     );
   }
 
@@ -155,11 +179,51 @@ function parseRotateStep(
   return step;
 }
 
-function parseWaitStep(record: Record<string, unknown>, label: string): WaitStep {
+function parseWaitStep(
+  record: Record<string, unknown>,
+  label: string,
+): WaitStep {
   return {
     type: "wait",
     duration: expectNumber(record.duration, `${label}.duration`),
   };
+}
+
+function parseTeleportStep(
+  record: Record<string, unknown>,
+  label: string,
+): TeleportStep {
+  return {
+    type: "teleport",
+    to: expectVector(record.to, `${label}.to`),
+  };
+}
+
+function parseExitStep(
+  record: Record<string, unknown>,
+  label: string,
+): ExitStep {
+  const step: ExitStep = { type: "exit" };
+
+  if (record.movement !== undefined) {
+    const gait = expectGait(record.movement, label);
+
+    if (gait === "stationary") {
+      throw new Error(
+        `[BehaviourLoader] ${label}.movement cannot be stationary on an exit step.`,
+      );
+    }
+
+    step.movement = gait;
+  }
+
+  const speed = optionalNumber(record.speed, `${label}.speed`);
+  if (speed !== undefined) step.speed = speed;
+
+  const distance = optionalNumber(record.distance, `${label}.distance`);
+  if (distance !== undefined) step.distance = distance;
+
+  return step;
 }
 
 function parseParallelStep(

@@ -81,6 +81,11 @@ export class MovementController {
     this.collisionManager.clearObstacles();
   }
 
+  /** Instantly move the character to a position (used by teleport step). */
+  setPosition(position: THREE.Vector3): void {
+    this.positionManager.setPosition(position);
+  }
+
   getPosition(): THREE.Vector3 {
     return this.positionManager.getPosition();
   }

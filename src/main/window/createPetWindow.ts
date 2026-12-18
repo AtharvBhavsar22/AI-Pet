@@ -16,34 +16,19 @@ export function createPetWindow(): BrowserWindow {
 
   const window = new BrowserWindow(getPetWindowConfig(bounds, preloadPath));
   const PREFIXES = [
-    "[PetScene]",
-    "[PetRuntime]",
-    "[SceneManager]",
-    "[LightingManager]",
     "[EnvironmentManager]",
-    "[CameraController]",
-    "[RenderManager]",
-    "[CharacterLoader]",
+    "[PetRuntime]",
+    "[PetScene]",
     "[CharacterLifecycle]",
-    "[CharacterController]",
-    "[AnimationLoader]",
-    "[AnimationRegistry]",
-    "[AnimationResolver]",
-    "[AnimationTransition]",
     "[AnimationPlayer]",
-    "[AnimationFSM]",
+    "[BehaviourOrchestrator]",
+    "[BehaviourRegistry]",
     "[MovementController]",
     "[MovementFSM]",
-    "[MovementSynchronizer]",
-    "[MovementTransition]",
     "[NavigationController]",
     "[RotationController]",
-    "[BoundaryManager]",
-    "[CollisionManager]",
+    "[MovementSynchronizer]",
     "[PathPlanner]",
-    "[BehaviourLoader]",
-    "[BehaviourRegistry]",
-    "[BehaviourOrchestrator]",
   ];
 
   window.webContents.on("console-message", (event) => {
@@ -66,7 +51,16 @@ export function createPetWindow(): BrowserWindow {
 
     void window.loadURL(pathToFileURL(rendererPath).toString());
   } else {
-    void window.loadURL("http://127.0.0.1:5173/");
+    const isTester = process.argv.includes("--tester");
+    const url = isTester
+      ? "http://127.0.0.1:5173/?tester=1"
+      : "http://127.0.0.1:5173/";
+
+    console.log(
+      `[createPetWindow] Loading URL: ${url}${isTester ? " (TESTER)" : ""}`,
+    );
+
+    void window.loadURL(url);
   }
 
   // Show without taking focus.

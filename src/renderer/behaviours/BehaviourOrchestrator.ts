@@ -13,9 +13,11 @@ import type {
   AnimateStep,
   BehaviourDefinition,
   BehaviourStep,
+  ExitStep,
   MoveStep,
   MovementGait,
   RotateStep,
+  TeleportStep,
   Vector3JSON,
 } from "./BehaviourTypes";
 
@@ -80,6 +82,20 @@ export class BehaviourOrchestrator {
     if (this.active.done) {
       this.advance();
     }
+  }
+
+  isSettled(): boolean {
+    if (!this.active) return true;
+    if (this.active.done) return true;
+
+    const step = this.active.step;
+
+    if (step.type === "animate") {
+      const fill = step.fill ?? "once";
+      return fill === "loop" && step.duration === undefined;
+    }
+
+    return false;
   }
 
   dispose(): void {
@@ -189,9 +205,17 @@ export class BehaviourOrchestrator {
         break;
       case "wait":
         break;
+      case "teleport":
+        this.startTeleport(step);
+        break;
+      case "exit":
+        this.startExit(step);
+        break;
       case "parallel": {
         run.children = step.steps.map((child) => new StepRun(child));
-        const groupHasMove = step.steps.some((child) => child.type === "move");
+        const groupHasMove = step.steps.some(
+          (child) => child.type === "move" || child.type === "exit",
+        );
 
         for (const child of run.children) {
           this.startRun(child, groupHasMove);
@@ -199,6 +223,66 @@ export class BehaviourOrchestrator {
         break;
       }
     }
+  }
+
+  /**
+   * Handles both absolute ("to") and relative ("relative") moves.
+   */
+  private startMove(step: MoveStep): void {
+    let destination: THREE.Vector3;
+
+    if (step.relative) {
+      const pos = this.deps.movement.getPosition();
+      destination = new THREE.Vector3(
+        pos.x + step.relative.dx,
+        0,
+        pos.z + step.relative.dz,
+      );
+    } else if (step.to) {
+      destination = toVector(step.to);
+    } else {
+      throw new Error(
+        "[BehaviourOrchestrator] Move step has neither 'to' nor 'relative'.",
+      );
+    }
+
+    console.log(
+      `[BehaviourOrchestrator] Move start -> (${destination.x}, ${destination.y}, ${destination.z}) gait=${step.movement ?? "walking"}`,
+    );
+
+    this.applyGait(step.movement ?? "walking");
+
+    if (step.speed !== undefined) {
+      this.deps.movement.setSpeed(step.speed);
+    }
+
+    const waypoints = (step.waypoints ?? []).map(toVector);
+
+    this.deps.movement.moveTo(destination, waypoints);
+    this.face({ x: destination.x, y: 0, z: destination.z });
+  }
+
+  /**
+   * Exit to the nearest off-screen side.
+   * If x >= 0 → exits right (+distance). If x < 0 → exits left (-distance).
+   */
+  private startExit(step: ExitStep): void {
+    const pos = this.deps.movement.getPosition();
+    const distance = step.distance ?? 19;
+    const targetX = pos.x >= 0 ? distance : -distance;
+
+    console.log(
+      `[BehaviourOrchestrator] Exit -> (${targetX}, 0, 0) gait=${step.movement ?? "walking"} (from x=${pos.x.toFixed(2)})`,
+    );
+
+    this.applyGait(step.movement ?? "walking");
+
+    if (step.speed !== undefined) {
+      this.deps.movement.setSpeed(step.speed);
+    }
+
+    this.deps.movement.moveTo(new THREE.Vector3(targetX, 0, 0), []);
+    this.face({ x: targetX, y: 0, z: 0 });
   }
 
   private startAnimate(
@@ -230,26 +314,6 @@ export class BehaviourOrchestrator {
     });
   }
 
-  private startMove(step: MoveStep): void {
-    console.log(
-      `[BehaviourOrchestrator] Move start -> (${step.to.x}, ${step.to.y}, ${step.to.z}) gait=${step.movement ?? "walking"}`,
-    );
-
-    this.applyGait(step.movement ?? "walking");
-
-    if (step.speed !== undefined) {
-      this.deps.movement.setSpeed(step.speed);
-    }
-
-    const destination = toVector(step.to);
-    const waypoints = (step.waypoints ?? []).map(toVector);
-
-    this.deps.movement.moveTo(destination, waypoints);
-
-    // Face the destination once when the move starts.
-    this.face(step.to);
-  }
-
   private startRotate(step: RotateStep): void {
     console.log(
       `[BehaviourOrchestrator] Rotate start -> (x=${step.x ?? 0}, y=${step.y ?? 0}, z=${step.z ?? 0}) deg`,
@@ -262,6 +326,14 @@ export class BehaviourOrchestrator {
         degreesToRadians(step.y ?? 0),
         degreesToRadians(step.z ?? 0),
       ),
+    );
+  }
+
+  private startTeleport(step: TeleportStep): void {
+    const target = toVector(step.to);
+    this.deps.movement.setPosition(target);
+    console.log(
+      `[BehaviourOrchestrator] Teleport -> (${target.x}, ${target.y}, ${target.z})`,
     );
   }
 
@@ -279,11 +351,16 @@ export class BehaviourOrchestrator {
         this.tickAnimate(run, step);
         break;
       case "move":
-        // NOTE: facing happens once in startMove() — do NOT call face() here.
+        run.done = run.elapsed > 0 && !this.deps.movement.isMoving();
+        break;
+      case "exit":
         run.done = run.elapsed > 0 && !this.deps.movement.isMoving();
         break;
       case "rotate":
         run.done = run.elapsed > 0 && !this.deps.movement.isRotating();
+        break;
+      case "teleport":
+        run.done = true;
         break;
       case "parallel":
         for (const child of run.children ?? []) {
@@ -328,6 +405,10 @@ export class BehaviourOrchestrator {
 
     if (step.type === "parallel") {
       return step.steps.some((child) => this.blocks(child));
+    }
+
+    if (step.type === "teleport") {
+      return false;
     }
 
     return true;
@@ -388,11 +469,18 @@ function describeStep(step: BehaviourStep): string {
     case "animate":
       return `animate ${step.animation} (${step.fill ?? "once"})`;
     case "move":
-      return `move to ${step.to.x}, ${step.to.y}, ${step.to.z}`;
+      if (step.relative) {
+        return `move relative (${step.relative.dx}, ${step.relative.dz})`;
+      }
+      return `move to ${step.to!.x}, ${step.to!.y}, ${step.to!.z}`;
     case "rotate":
       return `rotate y ${step.y ?? 0}`;
     case "wait":
       return `wait ${step.duration}s`;
+    case "teleport":
+      return `teleport to ${step.to.x}, ${step.to.y}, ${step.to.z}`;
+    case "exit":
+      return `exit (nearest side, gait=${step.movement ?? "walking"})`;
     case "parallel":
       return `parallel (${step.steps.map(describeStep).join(" + ")})`;
   }

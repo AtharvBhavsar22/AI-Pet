@@ -13,26 +13,33 @@ export class AnimationTransition {
 
     if (this.currentAction === nextAction) {
       nextAction.reset();
+      nextAction.setEffectiveWeight(1);
       nextAction.play();
       console.log(`[AnimationTransition] Restarting current: ${nextName}`);
       return;
     }
 
     if (this.currentAction) {
-      const prevName = this.currentAction.getClip().name;
-      nextAction.reset();
-      nextAction.enabled = true;
-      nextAction.crossFadeFrom(this.currentAction, duration, true);
-      nextAction.play();
-      console.log(
-        `[AnimationTransition] ${prevName} -> ${nextName} (fade ${duration}s)`,
-      );
-    } else {
-      nextAction.reset();
-      nextAction.enabled = true;
-      nextAction.fadeIn(duration);
-      nextAction.play();
-      console.log(`[AnimationTransition] ${nextName} (fade in ${duration}s)`);
+      if (duration > 0) {
+        this.currentAction.crossFadeTo(nextAction, duration, false);
+        console.log(
+          `[AnimationTransition] ${this.currentAction.getClip().name} fading -> ${nextName} (${duration}s)`,
+        );
+      } else {
+        this.currentAction.stop();
+        console.log(
+          `[AnimationTransition] ${this.currentAction.getClip().name} stopped -> ${nextName}`,
+        );
+      }
+    }
+
+    nextAction.reset();
+    nextAction.enabled = true;
+    nextAction.setEffectiveWeight(1);
+    nextAction.play();
+
+    if (!this.currentAction || duration <= 0) {
+      console.log(`[AnimationTransition] ${nextName} (instant)`);
     }
 
     this.currentAction = nextAction;

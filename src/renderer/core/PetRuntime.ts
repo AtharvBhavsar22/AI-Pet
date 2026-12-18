@@ -1,6 +1,7 @@
 import * as THREE from "three";
 
 import libraryFile from "../behaviours/data/behaviours.json" with { type: "json" };
+import testerFile from "../behaviours/data/tester.json" with { type: "json" };
 
 import { SceneManager } from "../scene/SceneManager";
 import { CameraController } from "../scene/CameraController";
@@ -19,7 +20,10 @@ import { MovementFSM } from "../movement/fsm/MovementFSM";
 import { parseBehaviourLibrary } from "../behaviours/BehaviourLoader";
 import { BehaviourRegistry } from "../behaviours/BehaviourRegistry";
 import { BehaviourOrchestrator } from "../behaviours/BehaviourOrchestrator";
-import type { BehaviourDefinition } from "../behaviours/BehaviourTypes";
+import { BehaviourScheduler } from "../behaviours/BehaviourScheduler";
+import { createPetBehaviourAPI } from "../behaviours/PetBehaviourAPI";
+
+type TesterMode = "loop" | "once";
 
 export class PetRuntime {
   private container: HTMLElement;
@@ -34,6 +38,8 @@ export class PetRuntime {
   private movement: MovementController | null = null;
   private movementFSM: MovementFSM | null = null;
   private orchestrator: BehaviourOrchestrator | null = null;
+  private behaviours: BehaviourRegistry | null = null;
+  private scheduler: BehaviourScheduler | null = null;
 
   private scene!: THREE.Scene;
   private camera!: THREE.OrthographicCamera;
@@ -48,6 +54,15 @@ export class PetRuntime {
 
   private petApi: Window["pet"] | null = null;
 
+  // ── Tester mode state ────────────────────────────────────────────
+  private isTester = false;
+  private testerMode: TesterMode = "loop";
+  private testerBehaviourIds: string[] = [];
+  private testerBehaviourIndex = 0;
+  private testerReplayDelay = 0;
+  private testerFinished = false;
+  private static readonly TESTER_REPLAY_PAUSE = 1;
+
   constructor(container: HTMLElement) {
     this.container = container;
   }
@@ -58,6 +73,18 @@ export class PetRuntime {
     console.log("[PetRuntime] Initializing runtime...");
 
     try {
+      const params = new URLSearchParams(window.location.search);
+      this.isTester = params.get("tester") === "1";
+
+      const modeParam = params.get("mode");
+      this.testerMode = modeParam === "once" ? "once" : "loop";
+
+      if (this.isTester) {
+        console.log(
+          `[PetRuntime] TESTER MODE — tester.json, mode=${this.testerMode}`,
+        );
+      }
+
       this.initializeScene();
       this.initializeCharacter();
 
@@ -93,7 +120,17 @@ export class PetRuntime {
       throw new Error("[PetRuntime] Behaviour orchestrator is not ready.");
     }
 
+    this.scheduler?.notifyManualPlay(behaviourId);
+    this.testerFinished = false;
     await this.orchestrator.play(behaviourId);
+  }
+
+  /** Switch between "loop" and "once" at runtime from console. */
+  setTesterMode(mode: TesterMode): void {
+    this.testerMode = mode;
+    this.testerFinished = false;
+    this.testerReplayDelay = 0;
+    console.log(`[PetRuntime] Tester mode set to: ${mode}`);
   }
 
   private initializeScene(): void {
@@ -141,10 +178,12 @@ export class PetRuntime {
       isFalling: () => false,
     });
 
-    const behaviours = new BehaviourRegistry(parseBehaviourLibrary(libraryFile));
+    const source = this.isTester ? testerFile : libraryFile;
+    const library = parseBehaviourLibrary(source);
+    this.behaviours = new BehaviourRegistry(library);
 
     this.orchestrator = new BehaviourOrchestrator({
-      behaviours,
+      behaviours: this.behaviours,
       clips,
       loader: new AnimationLoader(),
       animation: this.animationFSM,
@@ -152,21 +191,37 @@ export class PetRuntime {
       movementState: this.movementFSM,
     });
 
-    this.petApi = {
-      play: (behaviourId: string) => this.play(behaviourId),
-      playDefinition: (behaviour: BehaviourDefinition) => {
-        if (!this.orchestrator) {
-          return Promise.reject(
-            new Error("[PetRuntime] Behaviour orchestrator is not ready."),
-          );
-        }
+    if (!this.isTester) {
+      this.scheduler = new BehaviourScheduler(
+        this.orchestrator,
+        this.behaviours,
+        {
+          idleDelay: 5,
+          exclude: [library.defaultBehaviour],
+          useReviewGate: false,
+        },
+      );
+    } else {
+      this.testerBehaviourIds = library.behaviours.map((b) => b.id);
+      this.testerBehaviourIndex = 0;
 
-        return this.orchestrator.playDefinition(behaviour);
-      },
-      list: () => this.orchestrator?.list() ?? [],
+      console.log(
+        `[PetRuntime] Tester loaded ${this.testerBehaviourIds.length} behaviours: ${this.testerBehaviourIds.join(", ")}`,
+      );
+    }
+
+    this.petApi = createPetBehaviourAPI({
+      orchestrator: this.orchestrator,
+      registry: this.behaviours,
+    });
+
+    // Expose mode switch to console
+    const api = this.petApi as Window["pet"] & {
+      setTesterMode?: (m: TesterMode) => void;
     };
+    api.setTesterMode = (m: TesterMode) => this.setTesterMode(m);
 
-    window.pet = this.petApi;
+    window.pet = api;
   }
 
   private async playStartupBehaviour(): Promise<void> {
@@ -175,9 +230,13 @@ export class PetRuntime {
     const requested = new URLSearchParams(window.location.search).get(
       "behaviour",
     );
-    const behaviourId = requested ?? this.orchestrator.list().includes("walk_and_wave")
-      ? requested || "walk_and_wave"
-      : (this.orchestrator.list()[0] ?? "");
+
+    const source = this.isTester ? testerFile : libraryFile;
+    const library = parseBehaviourLibrary(source);
+
+    const behaviourId =
+      requested ||
+      (this.isTester ? this.testerBehaviourIds[0] : library.defaultBehaviour);
 
     if (!behaviourId) return;
 
@@ -222,10 +281,49 @@ export class PetRuntime {
 
   private update(delta: number): void {
     this.orchestrator?.update(delta);
+    this.scheduler?.update(delta);
     this.movement?.update(delta);
     this.movementFSM?.update(delta);
     this.animationFSM?.update(delta);
     this.characterController.update();
+
+    // ── Tester cycling ────────────────────────────────────────────
+    if (
+      this.isTester &&
+      this.orchestrator &&
+      this.testerBehaviourIds.length > 0 &&
+      !this.testerFinished
+    ) {
+      if (this.orchestrator.isSettled()) {
+        this.testerReplayDelay += delta;
+
+        if (this.testerReplayDelay >= PetRuntime.TESTER_REPLAY_PAUSE) {
+          this.testerReplayDelay = 0;
+
+          if (this.testerMode === "once") {
+            // Stop after the current behaviour finishes.
+            this.testerFinished = true;
+            console.log(
+              `[PetRuntime] Tester mode=once — finished on: ${this.testerBehaviourIds[this.testerBehaviourIndex]}`,
+            );
+            return;
+          }
+
+          // Loop mode — advance to next behaviour (wrap around)
+          this.testerBehaviourIndex =
+            (this.testerBehaviourIndex + 1) % this.testerBehaviourIds.length;
+
+          const nextId = this.testerBehaviourIds[this.testerBehaviourIndex];
+
+          if (nextId) {
+            console.log(`[PetRuntime] Tester cycling to: ${nextId}`);
+            void this.orchestrator.play(nextId);
+          }
+        }
+      } else {
+        this.testerReplayDelay = 0;
+      }
+    }
   }
 
   private render(): void {
@@ -240,6 +338,7 @@ export class PetRuntime {
 
     this.resizeObserver?.disconnect();
 
+    this.scheduler?.setEnabled(false);
     this.orchestrator?.dispose();
     this.animationFSM?.dispose();
     this.movementFSM?.dispose();
@@ -254,7 +353,9 @@ export class PetRuntime {
       Reflect.deleteProperty(window, "pet");
     }
 
+    this.scheduler = null;
     this.orchestrator = null;
+    this.behaviours = null;
     this.animationFSM = null;
     this.movementFSM = null;
     this.movement = null;

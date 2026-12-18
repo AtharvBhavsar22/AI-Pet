@@ -1,0 +1,374 @@
+{
+  "defaultBehaviour": "exit_walking_walking_normal",
+  "behaviours": [
+    {
+      "id": "exit_walking_walking_normal",
+      "name": "Walk out nearest side (Walking Normal)",
+      "category": "walking",
+      "source": "exit",
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Walking_Normal",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "exit",
+              "movement": "walking",
+              "distance": 19
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.2,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "exit_walking_walking_standard",
+      "name": "Walk out nearest side (Walking Standard)",
+      "category": "walking",
+      "source": "exit",
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Walking_Standard",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "exit",
+              "movement": "walking",
+              "distance": 19
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.2,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "exit_walking_walking_chill",
+      "name": "Walk out nearest side (Walking Chill)",
+      "category": "walking",
+      "source": "exit",
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Walking_Chill",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "exit",
+              "movement": "walking",
+              "distance": 19
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.2,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "exit_walking_walking_gentleman",
+      "name": "Walk out nearest side (Walking Gentleman)",
+      "category": "walking",
+      "source": "exit",
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Walking_Gentleman",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "exit",
+              "movement": "walking",
+              "distance": 19
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.2,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "exit_walking_walking_sneaking",
+      "name": "Walk out nearest side (Walking Sneaking)",
+      "category": "walking",
+      "source": "exit",
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Walking_Sneaking",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "exit",
+              "movement": "walking",
+              "distance": 19
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.2,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "exit_running_jogging",
+      "name": "Run out nearest side (Jogging)",
+      "category": "running",
+      "source": "exit",
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Jogging",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "exit",
+              "movement": "running",
+              "distance": 19
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.2,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "exit_running_running_1",
+      "name": "Run out nearest side (Running 1)",
+      "category": "running",
+      "source": "exit",
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_1",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "exit",
+              "movement": "running",
+              "distance": 19
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.2,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "exit_running_running_fast",
+      "name": "Run out nearest side (Running Fast)",
+      "category": "running",
+      "source": "exit",
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Fast",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "exit",
+              "movement": "running",
+              "distance": 19
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.2,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "exit_running_running_standard",
+      "name": "Run out nearest side (Running Standard)",
+      "category": "running",
+      "source": "exit",
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Standard",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "exit",
+              "movement": "running",
+              "distance": 19
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.2,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    }
+  ]
+}

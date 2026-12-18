@@ -1,0 +1,183 @@
+# Entry_walking_behaviour.txt
+# Generated behaviours per clip — 144 behaviours, 18 clips
+# Format: <clip> — <N> behaviours
+
+Walking_Chill — 8
+  walk_walking_chill_left_to_-13
+  walk_walking_chill_left_to_-10
+  walk_walking_chill_left_to_-5
+  walk_walking_chill_left_to_0
+  walk_walking_chill_right_to_13
+  walk_walking_chill_right_to_10
+  walk_walking_chill_right_to_5
+  walk_walking_chill_right_to_0
+
+Walking_Furious_And_Angry — 8
+  walk_walking_furious_and_angry_left_to_-13
+  walk_walking_furious_and_angry_left_to_-10
+  walk_walking_furious_and_angry_left_to_-5
+  walk_walking_furious_and_angry_left_to_0
+  walk_walking_furious_and_angry_right_to_13
+  walk_walking_furious_and_angry_right_to_10
+  walk_walking_furious_and_angry_right_to_5
+  walk_walking_furious_and_angry_right_to_0
+
+Walking_Gentleman — 8
+  walk_walking_gentleman_left_to_-13
+  walk_walking_gentleman_left_to_-10
+  walk_walking_gentleman_left_to_-5
+  walk_walking_gentleman_left_to_0
+  walk_walking_gentleman_right_to_13
+  walk_walking_gentleman_right_to_10
+  walk_walking_gentleman_right_to_5
+  walk_walking_gentleman_right_to_0
+
+Walking_Holding_Object_With_Both_Hands — 8
+  walk_walking_holding_object_with_both_hands_left_to_-13
+  walk_walking_holding_object_with_both_hands_left_to_-10
+  walk_walking_holding_object_with_both_hands_left_to_-5
+  walk_walking_holding_object_with_both_hands_left_to_0
+  walk_walking_holding_object_with_both_hands_right_to_13
+  walk_walking_holding_object_with_both_hands_right_to_10
+  walk_walking_holding_object_with_both_hands_right_to_5
+  walk_walking_holding_object_with_both_hands_right_to_0
+
+Walking_In_Boxing_Guard — 8
+  walk_walking_in_boxing_guard_left_to_-13
+  walk_walking_in_boxing_guard_left_to_-10
+  walk_walking_in_boxing_guard_left_to_-5
+  walk_walking_in_boxing_guard_left_to_0
+  walk_walking_in_boxing_guard_right_to_13
+  walk_walking_in_boxing_guard_right_to_10
+  walk_walking_in_boxing_guard_right_to_5
+  walk_walking_in_boxing_guard_right_to_0
+
+Walking_Less_Unconscious — 8
+  walk_walking_less_unconscious_left_to_-13
+  walk_walking_less_unconscious_left_to_-10
+  walk_walking_less_unconscious_left_to_-5
+  walk_walking_less_unconscious_left_to_0
+  walk_walking_less_unconscious_right_to_13
+  walk_walking_less_unconscious_right_to_10
+  walk_walking_less_unconscious_right_to_5
+  walk_walking_less_unconscious_right_to_0
+
+Walking_More_Unconscious — 8
+  walk_walking_more_unconscious_left_to_-13
+  walk_walking_more_unconscious_left_to_-10
+  walk_walking_more_unconscious_left_to_-5
+  walk_walking_more_unconscious_left_to_0
+  walk_walking_more_unconscious_right_to_13
+  walk_walking_more_unconscious_right_to_10
+  walk_walking_more_unconscious_right_to_5
+  walk_walking_more_unconscious_right_to_0
+
+Walking_Normal — 8
+  walk_walking_normal_left_to_-13
+  walk_walking_normal_left_to_-10
+  walk_walking_normal_left_to_-5
+  walk_walking_normal_left_to_0
+  walk_walking_normal_right_to_13
+  walk_walking_normal_right_to_10
+  walk_walking_normal_right_to_5
+  walk_walking_normal_right_to_0
+
+Walking_Sideways_In_Boxing_Guard_1 — 8
+  walk_walking_sideways_in_boxing_guard_1_left_to_-13
+  walk_walking_sideways_in_boxing_guard_1_left_to_-10
+  walk_walking_sideways_in_boxing_guard_1_left_to_-5
+  walk_walking_sideways_in_boxing_guard_1_left_to_0
+  walk_walking_sideways_in_boxing_guard_1_right_to_13
+  walk_walking_sideways_in_boxing_guard_1_right_to_10
+  walk_walking_sideways_in_boxing_guard_1_right_to_5
+  walk_walking_sideways_in_boxing_guard_1_right_to_0
+
+Walking_Sideways_In_Boxing_Guard_2 — 8
+  walk_walking_sideways_in_boxing_guard_2_left_to_-13
+  walk_walking_sideways_in_boxing_guard_2_left_to_-10
+  walk_walking_sideways_in_boxing_guard_2_left_to_-5
+  walk_walking_sideways_in_boxing_guard_2_left_to_0
+  walk_walking_sideways_in_boxing_guard_2_right_to_13
+  walk_walking_sideways_in_boxing_guard_2_right_to_10
+  walk_walking_sideways_in_boxing_guard_2_right_to_5
+  walk_walking_sideways_in_boxing_guard_2_right_to_0
+
+Walking_Sneaking — 8
+  walk_walking_sneaking_left_to_-13
+  walk_walking_sneaking_left_to_-10
+  walk_walking_sneaking_left_to_-5
+  walk_walking_sneaking_left_to_0
+  walk_walking_sneaking_right_to_13
+  walk_walking_sneaking_right_to_10
+  walk_walking_sneaking_right_to_5
+  walk_walking_sneaking_right_to_0
+
+Walking_Standard — 8
+  walk_walking_standard_left_to_-13
+  walk_walking_standard_left_to_-10
+  walk_walking_standard_left_to_-5
+  walk_walking_standard_left_to_0
+  walk_walking_standard_right_to_13
+  walk_walking_standard_right_to_10
+  walk_walking_standard_right_to_5
+  walk_walking_standard_right_to_0
+
+Walking_Stealth_1 — 8
+  walk_walking_stealth_1_left_to_-13
+  walk_walking_stealth_1_left_to_-10
+  walk_walking_stealth_1_left_to_-5
+  walk_walking_stealth_1_left_to_0
+  walk_walking_stealth_1_right_to_13
+  walk_walking_stealth_1_right_to_10
+  walk_walking_stealth_1_right_to_5
+  walk_walking_stealth_1_right_to_0
+
+Walking_Stealth_2 — 8
+  walk_walking_stealth_2_left_to_-13
+  walk_walking_stealth_2_left_to_-10
+  walk_walking_stealth_2_left_to_-5
+  walk_walking_stealth_2_left_to_0
+  walk_walking_stealth_2_right_to_13
+  walk_walking_stealth_2_right_to_10
+  walk_walking_stealth_2_right_to_5
+  walk_walking_stealth_2_right_to_0
+
+Walking_Stealth_Aiming_Gun — 8
+  walk_walking_stealth_aiming_gun_left_to_-13
+  walk_walking_stealth_aiming_gun_left_to_-10
+  walk_walking_stealth_aiming_gun_left_to_-5
+  walk_walking_stealth_aiming_gun_left_to_0
+  walk_walking_stealth_aiming_gun_right_to_13
+  walk_walking_stealth_aiming_gun_right_to_10
+  walk_walking_stealth_aiming_gun_right_to_5
+  walk_walking_stealth_aiming_gun_right_to_0
+
+Walking_Stealth_Aiming_Gun_Slow — 8
+  walk_walking_stealth_aiming_gun_slow_left_to_-13
+  walk_walking_stealth_aiming_gun_slow_left_to_-10
+  walk_walking_stealth_aiming_gun_slow_left_to_-5
+  walk_walking_stealth_aiming_gun_slow_left_to_0
+  walk_walking_stealth_aiming_gun_slow_right_to_13
+  walk_walking_stealth_aiming_gun_slow_right_to_10
+  walk_walking_stealth_aiming_gun_slow_right_to_5
+  walk_walking_stealth_aiming_gun_slow_right_to_0
+
+Walking_With_Attitude — 8
+  walk_walking_with_attitude_left_to_-13
+  walk_walking_with_attitude_left_to_-10
+  walk_walking_with_attitude_left_to_-5
+  walk_walking_with_attitude_left_to_0
+  walk_walking_with_attitude_right_to_13
+  walk_walking_with_attitude_right_to_10
+  walk_walking_with_attitude_right_to_5
+  walk_walking_with_attitude_right_to_0
+
+Walking_With_One_Leg_Injured — 8
+  walk_walking_with_one_leg_injured_left_to_-13
+  walk_walking_with_one_leg_injured_left_to_-10
+  walk_walking_with_one_leg_injured_left_to_-5
+  walk_walking_with_one_leg_injured_left_to_0
+  walk_walking_with_one_leg_injured_right_to_13
+  walk_walking_with_one_leg_injured_right_to_10
+  walk_walking_with_one_leg_injured_right_to_5
+  walk_walking_with_one_leg_injured_right_to_0

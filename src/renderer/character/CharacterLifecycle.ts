@@ -46,6 +46,7 @@ export class CharacterLifecycle {
   }
 
   private configureModel(model: THREE.Group): void {
+    // Reset transform and scale to target height
     model.position.set(0, 0, 0);
     model.scale.setScalar(CHARACTER_CONFIG.initialScale);
     model.updateMatrixWorld(true);
@@ -57,21 +58,14 @@ export class CharacterLifecycle {
       model.scale.setScalar((CHARACTER_CONFIG.height / size.y) * model.scale.x);
     }
 
-    model.updateMatrixWorld(true);
-
-    const fitted = new THREE.Box3().setFromObject(model);
-    model.position.y -= fitted.min.y;
-
     model.visible = CHARACTER_CONFIG.visible;
     model.updateMatrixWorld(true);
 
-    // Re-anchor after visibility is applied so feet land exactly on y = 0.
-    const finalBounds = new THREE.Box3().setFromObject(model);
-    model.position.y -= finalBounds.min.y;
-    model.updateMatrixWorld(true);
-
+    // Do NOT anchor Y here — the animation player anchors the feet to the
+    // floor after the first pose is evaluated, because a skinned mesh's
+    // bind-pose bounding box is not the same as its animated pose.
     console.log(
-      `[CharacterLifecycle] Model configured (scale=${model.scale.x.toFixed(4)}, feetY=${model.position.y.toFixed(4)}, visible=${model.visible}).`,
+      `[CharacterLifecycle] Model configured (scale=${model.scale.x.toFixed(4)}, visible=${model.visible}).`,
     );
   }
 
