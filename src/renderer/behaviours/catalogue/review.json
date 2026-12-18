@@ -1,0 +1,13 @@
+{
+  "good": [
+    "comm_wave",
+    "comm_nod_ack",
+    "emotion_laugh",
+    "dance_hiphop",
+    "exercise_pushups"
+  ],
+  "bad": ["emotion_defeated_2"],
+  "tweaks": {
+    "dance_hiphop": "maybe add Breakdance_Footwork_To_Idle after"
+  }
+}

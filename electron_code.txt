@@ -1,0 +1,1390 @@
+﻿AI PET - ELECTRON SOURCE CODE
+
+
+========== package.json ==========
+
+{
+  "name": "ai-pet",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "vite",
+    "dev:desktop": "concurrently -k \"vite --host 127.0.0.1 --port 5173 --strictPort\" \"wait-on http://127.0.0.1:5173 && electron .\"",
+    "build": "tsc -b && vite build",
+    "lint": "eslint .",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/electron": "^1.4.38",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.187.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "concurrently": "^10.1.0",
+    "electron": "^45.5.0",
+    "eslint": "^10.15.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "eslint-plugin-react-refresh": "^0.5.8",
+    "globals": "^17.14.0",
+    "typescript": "~6.0.3",
+    "typescript-eslint": "^8.73.0",
+    "vite": "^8.4.0",
+    "wait-on": "^9.5.1"
+  }
+}
+
+
+========== vite.config.ts ==========
+
+import { defineConfig } from "vite";
+import react from "@vitejs/plugin-react";
+
+export default defineConfig({
+  plugins: [react()],
+  server: {
+    hmr: {
+      overlay: false, // <--- THIS TURNS OFF THE RED SCREEN
+    },
+  },
+});
+
+
+
+========== tsconfig.json ==========
+
+{
+  "files": [],
+  "references": [
+    { "path": "./tsconfig.app.json" },
+    { "path": "./tsconfig.node.json" }
+  ]
+}
+
+
+========== tsconfig.node.json ==========
+
+{
+  "compilerOptions": {
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.node.tsbuildinfo",
+    "target": "es2023",
+    "lib": ["ES2023"],
+    "types": ["node"],
+    "skipLibCheck": true,
+
+    /* Bundler mode */
+    "module": "nodenext",
+    "allowImportingTsExtensions": true,
+    "verbatimModuleSyntax": true,
+    "moduleDetection": "force",
+    "noEmit": true,
+
+    /* Linting */
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "erasableSyntaxOnly": true,
+    "noFallthroughCasesInSwitch": true
+  },
+  "include": ["vite.config.ts"]
+}
+
+
+========== tsconfig.app.json ==========
+
+{
+  "compilerOptions": {
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.app.tsbuildinfo",
+    "target": "es2023",
+    "lib": ["ES2023", "DOM"],
+    "module": "esnext",
+    "types": ["vite/client"],
+    "allowArbitraryExtensions": true,
+    "skipLibCheck": true,
+
+    /* Bundler mode */
+    "moduleResolution": "bundler",
+    "resolveJsonModule": true,
+    "allowImportingTsExtensions": true,
+    "verbatimModuleSyntax": true,
+    "moduleDetection": "force",
+    "noEmit": true,
+    "jsx": "react-jsx",
+
+    /* Linting */
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "erasableSyntaxOnly": true,
+    "noFallthroughCasesInSwitch": true
+  },
+  "include": ["src"]
+}
+
+
+========== src/main.tsx ==========
+
+
+import React from "react";
+import ReactDOM from "react-dom/client";
+import App from "./App";
+import "./index.css";
+
+ReactDOM.createRoot(document.getElementById("root")!).render(
+  <React.StrictMode>
+    <App />
+  </React.StrictMode>
+);
+
+
+========== src/App.tsx ==========
+
+import PetScene from "./renderer/scene/PetScene";
+import "./App.css";
+
+function App() {
+  return (
+    <main className="app">
+      <PetScene />
+    </main>
+  );
+}
+
+export default App;
+
+
+========== src/renderer.d.ts ==========
+
+export {};
+
+declare global {
+  interface Window {
+    petAPI: {
+      show: () => Promise<boolean>;
+      hide: () => Promise<boolean>;
+
+      setMousePassthrough: (ignore: boolean) => Promise<boolean>;
+
+      notify: (title: string, body: string) => Promise<boolean>;
+
+      getSystemInfo: () => Promise<{
+        appVersion: string;
+        appName: string;
+        platform: {
+          platform: string;
+          architecture: string;
+          release: string;
+          hostname: string;
+          isWindows: boolean;
+          isMacOS: boolean;
+          isLinux: boolean;
+        };
+      }>;
+
+      launchApplication: (
+        appId: string,
+        confirmed: boolean,
+      ) => Promise<boolean>;
+
+      saveSecret: (
+        key: string,
+        value: string,
+        confirmed: boolean,
+      ) => Promise<boolean>;
+
+      readSecret: (key: string) => Promise<string | null>;
+    };
+
+    pet: {
+      play: (behaviourId: string) => Promise<void>;
+      playDefinition: (
+        behaviour: import("./renderer/behaviours/BehaviourTypes").BehaviourDefinition,
+      ) => Promise<void>;
+      list: () => string[];
+    };
+  }
+}
+
+
+========== D:\backup\AI Pet\src\main\main.ts ==========
+
+import { app } from "electron";
+
+import { initializeApplicationLifecycle } from "./system/applicationLifecycle";
+
+import { createSystemTray, destroySystemTray } from "./system/systemTray";
+
+import { initializePowerManager } from "./system/powerManager";
+
+import { initializeDesktopMonitor } from "./desktop/desktopMonitor";
+
+import { initializePermissionManager } from "./permissions/permissionManager";
+
+import { registerIpcHandlers, removeIpcHandlers } from "./ipc/ipcHandlers";
+
+import {
+  createManagedPetWindow,
+  destroyPetWindow,
+  hidePetWindow,
+} from "./window/windowManager";
+
+import { stopManagedProcesses } from "./system/processManager";
+
+let removePowerListeners: (() => void) | null = null;
+let removeDesktopListeners: (() => void) | null = null;
+
+let initialized = false;
+
+function initializeApplication(): void {
+  if (initialized) return;
+  initialized = true;
+
+  console.log("[AI Pet] Initializing...");
+
+  initializePermissionManager();
+
+  registerIpcHandlers();
+
+  createManagedPetWindow();
+
+  createSystemTray();
+
+  removeDesktopListeners = initializeDesktopMonitor();
+
+  removePowerListeners = initializePowerManager(
+    () => {
+      console.log("[AI Pet] Pausing for system suspend.");
+      hidePetWindow();
+    },
+    () => {
+      console.log("[AI Pet] System resumed.");
+      createManagedPetWindow();
+    },
+  );
+
+  console.log("[AI Pet] Initialized successfully.");
+}
+
+function shutdownApplication(): void {
+  console.log("[AI Pet] Shutting down...");
+
+  removePowerListeners?.();
+  removePowerListeners = null;
+
+  removeDesktopListeners?.();
+  removeDesktopListeners = null;
+
+  removeIpcHandlers();
+
+  destroySystemTray();
+  destroyPetWindow();
+
+  stopManagedProcesses();
+
+  console.log("[AI Pet] Shutdown complete.");
+}
+
+initializeApplicationLifecycle({
+  onReady: initializeApplication,
+  onBeforeQuit: shutdownApplication,
+});
+
+app.on("activate", () => {
+  createManagedPetWindow();
+});
+
+
+========== D:\backup\AI Pet\src\main\desktop\applicationLauncher.ts ==========
+
+import { shell } from "electron";
+import { execFile } from "node:child_process";
+
+// Approved applications that the AI Pet is allowed to launch.
+// Each application has its executable configured for supported operating systems.
+const APPLICATIONS: Record<
+  string,
+  {
+    windows: string;
+    mac?: string;
+    linux?: string;
+  }
+> = {
+  calculator: {
+    windows: "calc.exe",
+    mac: "Calculator",
+    linux: "gnome-calculator",
+  },
+
+  notepad: {
+    windows: "notepad.exe",
+  },
+};
+
+// Launches an application using its ID from the approved allowlist.
+export async function launchApplication(appId: string): Promise<void> {
+  // Find the requested application in the allowlist.
+  const application = APPLICATIONS[appId];
+
+  // Reject requests for applications that are not approved.
+  if (!application) {
+    throw new Error("Application is not in the approved allowlist.");
+  }
+
+  // Identify the operating system on which the application is running.
+  const platform = process.platform;
+
+  // Windows: Launch the configured executable directly.
+  if (platform === "win32") {
+    await new Promise<void>((resolve, reject) => {
+      execFile(application.windows, [], (error) => {
+        // Reject the Promise if the application fails to launch.
+        if (error) reject(error);
+        else resolve();
+      });
+    });
+
+    return;
+  }
+
+  // Select the executable configured for macOS or Linux.
+  const executable =
+    platform === "darwin" ? application.mac : application.linux;
+
+  // Reject the request if this application is not configured for this OS.
+  if (!executable) {
+    throw new Error("This application is not configured for this OS.");
+  }
+
+  // Ask the operating system to open the configured application.
+  const error = await shell.openPath(executable);
+
+  // Electron returns an error message if opening the path fails.
+  if (error) {
+    throw new Error(error);
+  }
+}
+
+
+========== D:\backup\AI Pet\src\main\desktop\desktopMonitor.ts ==========
+
+import { powerMonitor } from "electron";
+
+// Registers listeners for desktop session and system power events.
+export function initializeDesktopMonitor() {
+  // Called when the user locks their computer.
+  const onLock = () => {
+    console.log("[DesktopMonitor] Session locked.");
+  };
+
+  // Called when the user unlocks their computer.
+  const onUnlock = () => {
+    console.log("[DesktopMonitor] Session unlocked.");
+  };
+
+  // Called when the operating system suspends the computer.
+  const onSuspend = () => {
+    console.log("[DesktopMonitor] System suspended.");
+  };
+
+  // Called when the operating system resumes the computer.
+  const onResume = () => {
+    console.log("[DesktopMonitor] System resumed.");
+  };
+
+  // Register listeners for the corresponding Electron events.
+  powerMonitor.on("lock-screen", onLock);
+  powerMonitor.on("unlock-screen", onUnlock);
+  powerMonitor.on("suspend", onSuspend);
+  powerMonitor.on("resume", onResume);
+
+  // Return a cleanup function that unregisters all listeners.
+  return () => {
+    powerMonitor.removeListener("lock-screen", onLock);
+    powerMonitor.removeListener("unlock-screen", onUnlock);
+    powerMonitor.removeListener("suspend", onSuspend);
+    powerMonitor.removeListener("resume", onResume);
+  };
+}
+
+
+========== D:\backup\AI Pet\src\main\desktop\operatingSystem.ts ==========
+
+import os from "node:os";
+
+// Retrieves information about the operating system and computer.
+export function getOperatingSystemInfo() {
+  return {
+    // Operating system platform: win32, darwin, or linux.
+    platform: process.platform,
+
+    // Architecture of the running Node.js process: x64, arm64, etc.
+    architecture: process.arch,
+
+    // Operating system release version.
+    release: os.release(),
+
+    // Computer's network hostname.
+    hostname: os.hostname(),
+
+    // Boolean indicating whether the application runs on Windows.
+    isWindows: process.platform === "win32",
+
+    // Boolean indicating whether the application runs on macOS.
+    isMacOS: process.platform === "darwin",
+
+    // Boolean indicating whether the application runs on Linux.
+    isLinux: process.platform === "linux",
+  };
+}
+
+
+// {
+//   "platform": "win32",
+//   "architecture": "x64",
+//   "release": "10.0.26100",
+//   "hostname": "DESKTOP-ABC123",
+//   "isWindows": true,
+//   "isMacOS": false,
+//   "isLinux": false
+// }
+
+
+========== D:\backup\AI Pet\src\main\desktop\windowInspector.ts ==========
+
+import { getPetWindow } from "../window/windowManager";
+
+// Retrieves information about the currently managed pet window.
+export function getPetWindowInfo() {
+  // Get the existing pet window from the window manager.
+  const window = getPetWindow();
+
+  // Return null if the pet window does not exist.
+  if (!window || window.isDestroyed()) {
+    return null;
+  }
+
+  // Return the current state and properties of the pet window.
+  return {
+    // Unique Electron ID assigned to this window.
+    id: window.id,
+
+    // Current window position and dimensions: x, y, width, height.
+    bounds: window.getBounds(),
+
+    // Whether the window is currently visible.
+    isVisible: window.isVisible(),
+
+    // Whether the window currently has keyboard focus.
+    isFocused: window.isFocused(),
+
+    // Whether the window is currently minimized.
+    isMinimized: window.isMinimized(),
+
+    // Whether the window is currently fullscreen.
+    isFullScreen: window.isFullScreen(),
+  };
+}
+
+
+========== D:\backup\AI Pet\src\main\ipc\ipcChannels.ts ==========
+
+
+ // Defines the channel names used for communication between
+ // the Electron main process and renderer process.
+export const IPC_CHANNELS = {
+  PET_SHOW: "pet:show", // Requests the main process to show the pet window.
+  PET_HIDE: "pet:hide", // Requests the main process to hide the pet window.
+  PET_SET_MOUSE: "pet:set-mouse", // Requests the main process to enable or disable mouse passthrough.
+
+  SYSTEM_NOTIFY: "system:notify", // Requests the main process to display a desktop notification.
+  SYSTEM_GET_INFO: "system:get-info", // Requests application and operating system information.
+
+  APP_LAUNCH: "app:launch", // Requests the main process to launch an approved application.
+
+  SECRET_SAVE: "secret:save", // Requests the main process to securely save a secret.
+  SECRET_READ: "secret:read", // Requests the main process to retrieve a saved secret.
+} as const;
+
+
+========== D:\backup\AI Pet\src\main\ipc\ipcHandlers.ts ==========
+
+import { app, ipcMain, Notification } from "electron";
+
+import { IPC_CHANNELS } from "./ipcChannels";
+import { isValidBoolean, isValidSecret, isValidString } from "./ipcValidator";
+
+import {
+  hidePetWindow,
+  setPetMousePassthrough,
+  showPetWindow,
+} from "../window/windowManager";
+
+import { authorizeAction } from "../security/securityManager";
+import { readSecret, saveSecret } from "../security/secureStorage";
+
+import { launchApplication } from "../desktop/applicationLauncher";
+import { getOperatingSystemInfo } from "../desktop/operatingSystem";
+
+// Checks whether an action is permitted by the security manager.
+// Throws an error if the action is not authorized.
+function assertAuthorized(action: string, confirmed = false): void {
+  const result = authorizeAction(action, confirmed);
+
+  if (!result.allowed) {
+    throw new Error(result.reason);
+  }
+}
+
+// Registers handlers for all IPC channels.
+// These handlers receive requests from the renderer process
+// and execute the corresponding operations in the main process.
+export function registerIpcHandlers(): void {
+  // Shows the pet window after checking authorization.
+  ipcMain.handle(IPC_CHANNELS.PET_SHOW, () => {
+    assertAuthorized("show-pet");
+    showPetWindow();
+    return true;
+  });
+
+  // Hides the pet window after checking authorization.
+  ipcMain.handle(IPC_CHANNELS.PET_HIDE, () => {
+    assertAuthorized("hide-pet");
+    hidePetWindow();
+    return true;
+  });
+
+  // Changes the pet window's mouse passthrough setting.
+  // Validates the incoming value before using it.
+  ipcMain.handle(IPC_CHANNELS.PET_SET_MOUSE, (_event, ignore: unknown) => {
+    if (!isValidBoolean(ignore)) {
+      throw new Error("Invalid mouse setting.");
+    }
+
+    setPetMousePassthrough(ignore);
+    return true;
+  });
+
+  // Displays a desktop notification using the supplied title and body.
+  ipcMain.handle(
+    IPC_CHANNELS.SYSTEM_NOTIFY,
+    (_event, title: unknown, body: unknown) => {
+      // Check whether displaying a notification is authorized.
+      assertAuthorized("notify");
+
+      // Validate the notification title and body.
+      if (!isValidString(title, 100) || !isValidString(body, 1000)) {
+        throw new Error("Invalid notification.");
+      }
+
+      // Display the notification only if the operating system
+      // supports Electron desktop notifications.
+      if (Notification.isSupported()) {
+        new Notification({
+          title,
+          body,
+        }).show();
+      }
+
+      // Return whether desktop notifications are supported.
+      return Notification.isSupported();
+    },
+  );
+
+  // Returns application details and operating system information.
+  ipcMain.handle(IPC_CHANNELS.SYSTEM_GET_INFO, () => ({
+    appVersion: app.getVersion(),
+    appName: app.getName(),
+    platform: getOperatingSystemInfo(),
+  }));
+
+  // Launches an approved application using its application ID.
+  ipcMain.handle(
+    IPC_CHANNELS.APP_LAUNCH,
+    async (_event, appId: unknown, confirmed: unknown) => {
+      // Check authorization, including the confirmation argument.
+      assertAuthorized("launch-application", confirmed === true);
+
+      // Validate the application ID before passing it to the launcher.
+      if (!isValidString(appId, 100)) {
+        throw new Error("Invalid application ID.");
+      }
+
+      // Launch the requested application and wait for completion.
+      await launchApplication(appId);
+
+      return true;
+    },
+  );
+
+  // Saves a secret in secure storage.
+  ipcMain.handle(
+    IPC_CHANNELS.SECRET_SAVE,
+    async (_event, key: unknown, value: unknown, confirmed: unknown) => {
+      // Check authorization before allowing a secret to be saved.
+      assertAuthorized("save-secret", confirmed === true);
+
+      // Validate the secret key and value.
+      if (!isValidSecret(key, value)) {
+        throw new Error("Invalid secret.");
+      }
+
+      // Save the validated secret using the secure storage module.
+      await saveSecret(key, value as string);
+
+      return true;
+    },
+  );
+
+  // Retrieves a previously stored secret using its key.
+  ipcMain.handle(IPC_CHANNELS.SECRET_READ, async (_event, key: unknown) => {
+    // Check authorization before reading secure storage.
+    assertAuthorized("read-secret");
+
+    // Validate the key format and length.
+    if (typeof key !== "string" || !/^[a-zA-Z0-9_.-]{1,100}$/.test(key)) {
+      throw new Error("Invalid secret key.");
+    }
+
+    // Retrieve and return the stored secret.
+    return readSecret(key);
+  });
+}
+
+// Removes all registered IPC handlers.
+// This prevents old handlers from remaining registered
+// during application cleanup or reinitialization.
+export function removeIpcHandlers(): void {
+  for (const channel of Object.values(IPC_CHANNELS)) {
+    ipcMain.removeHandler(channel);
+  }
+}
+
+
+========== D:\backup\AI Pet\src\main\ipc\ipcValidator.ts ==========
+
+// Checks whether a value is a non-empty string within the
+// specified maximum length.
+export function isValidString(
+  value: unknown,
+  maxLength = 500,
+): value is string {
+  return (
+    typeof value === "string" &&
+    value.trim().length > 0 &&
+    value.length <= maxLength
+  );
+}
+
+// Checks whether a value is a boolean (true or false).
+export function isValidBoolean(value: unknown): value is boolean {
+  return typeof value === "boolean";
+}
+
+// Validates a secret's key and value before storing it.
+//
+// The key must contain only letters, numbers, underscores,
+// dots or hyphens and must be between 1 and 100 characters.
+// The secret value must be a string of at most 10,000 characters.
+export function isValidSecret(key: unknown, value: unknown): key is string {
+  return (
+    typeof key === "string" &&
+    /^[a-zA-Z0-9_.-]{1,100}$/.test(key) &&
+    typeof value === "string" &&
+    value.length <= 10000
+  );
+}
+
+
+========== D:\backup\AI Pet\src\main\permissions\permissionManager.ts ==========
+
+import { session } from "electron";
+
+import { isPermissionAllowed } from "./permissionPolicy";
+
+// Registers permission checks and permission requests
+// for the application's default Electron session.
+export function initializePermissionManager(): void {
+  // Get the default browser session used by the application.
+  const defaultSession = session.defaultSession;
+
+  // Checks whether a website or renderer is allowed to use
+  // a particular permission.
+  defaultSession.setPermissionCheckHandler((_webContents, permission) => {
+    // Return true if the permission is allowed by our permission policy.
+    return isPermissionAllowed(permission);
+  });
+
+  // Handles requests when a website or renderer asks to use
+  // a permission, such as accessing the microphone or camera.
+  defaultSession.setPermissionRequestHandler(
+    (_webContents, permission, callback) => {
+      // Approve or reject the permission request based on our policy.
+      callback(isPermissionAllowed(permission));
+    },
+  );
+}
+
+
+========== D:\backup\AI Pet\src\main\permissions\permissionPolicy.ts ==========
+
+export type PermissionName =
+  | "media"
+  | "mediaKeySystem"
+  | "notifications"
+  | "geolocation"
+  | "display-capture";
+
+const allowedPermissions = new Set<PermissionName>([
+  "media",
+  "notifications",
+  "display-capture",
+]);
+
+export function isPermissionAllowed(
+  permission: string,
+): permission is PermissionName {
+  return allowedPermissions.has(permission as PermissionName);
+}
+
+
+========== D:\backup\AI Pet\src\main\security\actionPolicy.ts ==========
+
+
+// Defines all action names that the application recognizes.
+export type ActionName =
+  | "show-pet"
+  | "hide-pet"
+  | "notify"
+  | "launch-application"
+  | "save-secret"
+  | "read-secret";
+
+// Stores all actions that the application is allowed to perform.
+const allowedActions = new Set<ActionName>([
+  "show-pet",
+  "hide-pet",
+  "notify",
+  "launch-application",
+  "save-secret",
+  "read-secret",
+]);
+
+// Stores actions that require user confirmation before execution.
+const confirmationRequired = new Set<ActionName>([
+  "launch-application",
+  "save-secret",
+]);
+
+// Checks whether an action exists in the list of allowed actions.
+export function isActionAllowed(action: string): action is ActionName {
+  return allowedActions.has(action as ActionName);
+}
+
+// Checks whether a particular action requires user confirmation.
+export function requiresConfirmation(action: ActionName): boolean {
+  return confirmationRequired.has(action);
+}
+
+
+========== D:\backup\AI Pet\src\main\security\secureStorage.ts ==========
+
+
+import { app, safeStorage } from "electron";
+import fs from "node:fs/promises";
+import path from "node:path";
+
+// Defines the structure of the secret storage object.
+// Each key is a secret name and each value is its encrypted string.
+type SecretStore = Record<string, string>;
+
+// Returns the location of the file used to store encrypted secrets.
+const storePath = () =>
+  path.join(app.getPath("userData"), "secure-secrets.json");
+
+// Checks whether a secret key contains only allowed characters
+// and has a length between 1 and 100 characters.
+function validateKey(key: string): void {
+  if (!/^[a-zA-Z0-9_.-]{1,100}$/.test(key)) {
+    throw new Error("Invalid secret key.");
+  }
+}
+
+// Reads the encrypted secret data from the storage file.
+async function readStore(): Promise<SecretStore> {
+  try {
+    // Read the storage file as UTF-8 text.
+    const content = await fs.readFile(storePath(), "utf8");
+
+    // Convert the JSON text into a JavaScript value.
+    const parsed: unknown = JSON.parse(content);
+
+    // Make sure the parsed data is a non-null object and not an array.
+    if (
+      typeof parsed !== "object" ||
+      parsed === null ||
+      Array.isArray(parsed)
+    ) {
+      throw new Error("Invalid secret store.");
+    }
+
+    // Treat the validated object as our secret storage structure.
+    return parsed as SecretStore;
+  } catch (error) {
+    // Check whether the storage file does not exist.
+    if ((error as NodeJS.ErrnoException).code === "ENOENT") {
+      // Return an empty store when no secrets have been saved yet.
+      return {};
+    }
+
+    // Re-throw other errors instead of silently ignoring them.
+    throw error;
+  }
+}
+
+// Writes the updated secret storage object to the storage file.
+async function writeStore(store: SecretStore): Promise<void> {
+  // Create the application data directory if it does not exist.
+  await fs.mkdir(app.getPath("userData"), {
+    recursive: true,
+  });
+
+  // Convert the storage object into formatted JSON and write it to disk.
+  await fs.writeFile(storePath(), JSON.stringify(store, null, 2), {
+    // Set restrictive file permissions where supported.
+    mode: 0o600,
+  });
+}
+
+// Encrypts and saves a secret using the operating system's encryption.
+export async function saveSecret(key: string, value: string): Promise<void> {
+  // Validate the secret key before using it.
+  validateKey(key);
+
+  // Make sure Electron's operating-system encryption is available.
+  if (!safeStorage.isEncryptionAvailable()) {
+    throw new Error("OS encryption is unavailable. Secret was not saved.");
+  }
+
+  // Read the existing secrets so they are not overwritten.
+  const store = await readStore();
+
+  // Encrypt the secret, convert the encrypted bytes to Base64,
+  // and store the result under the supplied key.
+  store[key] = safeStorage.encryptString(value).toString("base64");
+
+  // Save the updated storage object to the file.
+  await writeStore(store);
+}
+
+// Retrieves and decrypts a saved secret using its key.
+export async function readSecret(key: string): Promise<string | null> {
+  // Validate the secret key before looking it up.
+  validateKey(key);
+
+  // Make sure operating-system encryption is available.
+  if (!safeStorage.isEncryptionAvailable()) {
+    throw new Error("OS encryption is unavailable.");
+  }
+
+  // Read all stored secrets.
+  const store = await readStore();
+
+  // Get the encrypted value associated with the requested key.
+  const encrypted = store[key];
+
+  // Return null if the requested secret does not exist.
+  if (!encrypted) return null;
+
+  // Convert the Base64 value back into encrypted bytes,
+  // then decrypt it and return the original secret.
+  return safeStorage.decryptString(Buffer.from(encrypted, "base64"));
+}
+
+// Deletes a saved secret using its key.
+export async function deleteSecret(key: string): Promise<void> {
+  // Validate the secret key before deleting it.
+  validateKey(key);
+
+  // Read the existing secrets.
+  const store = await readStore();
+
+  // Remove the requested key and its associated value.
+  delete store[key];
+
+  // Save the updated storage object without the deleted secret.
+  await writeStore(store);
+}
+
+
+========== D:\backup\AI Pet\src\main\security\securityManager.ts ==========
+
+
+import {
+  isActionAllowed,
+  requiresConfirmation,
+} from "./actionPolicy";
+
+// Checks whether an action is permitted by the application's security policy.
+export function authorizeAction(
+  action: string,
+  confirmed = false,
+): { allowed: boolean; reason?: string } {
+
+  // Reject the request if the action is not in the allowed actions list.
+  if (!isActionAllowed(action)) {
+    return {
+      allowed: false,
+      reason: "Action is not permitted.",
+    };
+  }
+
+  // Reject the request if the action requires confirmation
+  // but confirmation has not been provided.
+  if (requiresConfirmation(action) && !confirmed) {
+    return {
+      allowed: false,
+      reason: "User confirmation is required.",
+    };
+  }
+
+  // Allow the action if it passes all security checks.
+  return { allowed: true };
+}
+
+
+========== D:\backup\AI Pet\src\main\system\applicationLifecycle.ts ==========
+
+import { app, BrowserWindow } from "electron";
+
+interface LifecycleOptions {
+  onReady: () => void;
+  onBeforeQuit: () => void;
+}
+
+export function initializeApplicationLifecycle(
+  options: LifecycleOptions,
+): void {
+  const hasLock = app.requestSingleInstanceLock();
+
+  if (!hasLock) {
+    app.quit();
+    return;
+  }
+
+  app.on("second-instance", () => {
+    const window = BrowserWindow.getAllWindows()[0];
+
+    if (window && !window.isDestroyed()) {
+      if (window.isMinimized()) {
+        window.restore();
+      }
+
+      window.showInactive();
+    }
+  });
+
+  app.whenReady().then(options.onReady);
+
+  app.on("before-quit", options.onBeforeQuit);
+
+  app.on("window-all-closed", () => {
+    // Keep the application running in the system tray.
+    // Explicitly quit using the tray menu.
+  });
+}
+
+
+========== D:\backup\AI Pet\src\main\system\notificationManager.ts ==========
+
+import { Notification } from "electron";
+
+export function showNotification(title: string, body: string): boolean {
+  if (!Notification.isSupported()) {
+    return false;
+  }
+
+  new Notification({
+    title,
+    body,
+  }).show();
+
+  return true;
+}
+
+
+========== D:\backup\AI Pet\src\main\system\powerManager.ts ==========
+
+import { powerMonitor } from "electron";
+
+export function initializePowerManager(
+  onSuspend: () => void,
+  onResume: () => void,
+): () => void {
+  powerMonitor.on("suspend", onSuspend);
+  powerMonitor.on("resume", onResume);
+
+  return () => {
+    powerMonitor.removeListener("suspend", onSuspend);
+    powerMonitor.removeListener("resume", onResume);
+  };
+}
+
+
+========== D:\backup\AI Pet\src\main\system\processManager.ts ==========
+
+import { spawn, type ChildProcess } from "node:child_process";
+
+const managedProcesses = new Set<ChildProcess>();
+
+export function startManagedProcess(
+  executable: string,
+  args: string[] = [],
+): ChildProcess {
+  const child = spawn(executable, args, {
+    shell: false,
+    stdio: "ignore",
+    windowsHide: true,
+  });
+
+  managedProcesses.add(child);
+
+  child.once("exit", () => {
+    managedProcesses.delete(child);
+  });
+
+  child.once("error", () => {
+    managedProcesses.delete(child);
+  });
+
+  return child;
+}
+
+export function stopManagedProcesses(): void {
+  for (const child of managedProcesses) {
+    if (!child.killed) {
+      child.kill();
+    }
+  }
+
+  managedProcesses.clear();
+}
+
+
+========== D:\backup\AI Pet\src\main\system\startupManager.ts ==========
+
+
+import { app } from "electron";
+
+export function setStartupEnabled(enabled: boolean): void {
+  app.setLoginItemSettings({
+    openAtLogin: enabled,
+  });
+}
+
+export function isStartupEnabled(): boolean {
+  return app.getLoginItemSettings().openAtLogin;
+}
+
+
+========== D:\backup\AI Pet\src\main\system\systemTray.ts ==========
+
+import { app, Menu, Tray, nativeImage } from "electron";
+
+import path from "node:path";
+
+import { hidePetWindow, showPetWindow } from "../window/windowManager";
+
+let tray: Tray | null = null;
+
+export function createSystemTray(): void {
+  if (tray) return;
+
+  const iconPath = path.join(app.getAppPath(), "public", "icons", "tray.png");
+
+  const icon = nativeImage.createFromPath(iconPath);
+
+  if (icon.isEmpty()) {
+    console.error("[SystemTray] Missing or invalid tray icon:", iconPath);
+
+    return;
+  }
+
+  tray = new Tray(icon);
+
+  tray.setToolTip("AI Pet");
+
+  tray.setContextMenu(
+    Menu.buildFromTemplate([
+      {
+        label: "Show Pet",
+        click: showPetWindow,
+      },
+      {
+        label: "Hide Pet",
+        click: hidePetWindow,
+      },
+      { type: "separator" },
+      {
+        label: "Quit",
+        click: () => app.quit(),
+      },
+    ]),
+  );
+
+  tray.on("double-click", showPetWindow);
+}
+
+export function destroySystemTray(): void {
+  tray?.destroy();
+  tray = null;
+}
+
+
+========== D:\backup\AI Pet\src\main\window\createPetWindow.ts ==========
+
+import { app, BrowserWindow, type Rectangle } from "electron";
+
+import path from "node:path";
+import { pathToFileURL } from "node:url";
+
+import { getPetWindowConfig } from "./windowConfig";
+import { getPrimaryDisplayBounds } from "./displayManager";
+
+export function createPetWindow(): BrowserWindow {
+  const bounds: Rectangle = getPrimaryDisplayBounds();
+
+  const preloadPath = path.join(__dirname, "../../preload/preload.js");
+
+  const window = new BrowserWindow(getPetWindowConfig(bounds, preloadPath));
+
+  window.setAlwaysOnTop(true, "floating");
+
+  if (app.isPackaged) {
+    const rendererPath = path.join(app.getAppPath(), "dist", "index.html");
+
+    void window.loadURL(pathToFileURL(rendererPath).toString());
+  } else {
+    void window.loadURL("http://127.0.0.1:5173/");
+    window.webContents.openDevTools({ mode: "detach" });
+  }
+
+  window.once("ready-to-show", () => {
+    if (!window.isDestroyed()) {
+      window.showInactive();
+    }
+  });
+
+  return window;
+}
+
+
+========== D:\backup\AI Pet\src\main\window\displayManager.ts ==========
+
+import { screen, type Rectangle } from "electron";
+
+export function getPrimaryDisplayBounds(): Rectangle {
+  return screen.getPrimaryDisplay().bounds;
+}
+
+export function getAllDisplays() {
+  return screen.getAllDisplays().map((display) => ({
+    id: display.id,
+    bounds: display.bounds,
+    workArea: display.workArea,
+    scaleFactor: display.scaleFactor,
+    rotation: display.rotation,
+    isPrimary: display.id === screen.getPrimaryDisplay().id,
+  }));
+}
+
+export function onDisplayChanged(callback: () => void): () => void {
+  screen.on("display-added", callback);
+  screen.on("display-removed", callback);
+  screen.on("display-metrics-changed", callback);
+
+  return () => {
+    screen.removeListener("display-added", callback);
+    screen.removeListener("display-removed", callback);
+    screen.removeListener("display-metrics-changed", callback);
+  };
+}
+
+
+========== D:\backup\AI Pet\src\main\window\windowConfig.ts ==========
+
+import type { BrowserWindowConstructorOptions } from "electron";
+
+export function getPetWindowConfig(
+  bounds: Electron.Rectangle,
+  preloadPath: string,
+): BrowserWindowConstructorOptions {
+  return {
+    x: bounds.x,
+    y: bounds.y,
+    width: bounds.width,
+    height: bounds.height,
+
+    frame: false,
+    transparent: true,
+    backgroundColor: "#00000000",
+
+    resizable: false,
+    movable: false,
+    minimizable: false,
+    maximizable: false,
+    closable: true,
+
+    focusable: true,
+    alwaysOnTop: true,
+    skipTaskbar: true,
+    autoHideMenuBar: true,
+
+    show: false,
+
+    webPreferences: {
+      preload: preloadPath,
+      nodeIntegration: false,
+      contextIsolation: true,
+      sandbox: true,
+    },
+  };
+}
+
+
+========== D:\backup\AI Pet\src\main\window\windowManager.ts ==========
+
+import { BrowserWindow } from "electron";
+
+import { createPetWindow } from "./createPetWindow";
+import { getPrimaryDisplayBounds, onDisplayChanged } from "./displayManager";
+
+let petWindow: BrowserWindow | null = null;
+let removeDisplayListener: (() => void) | null = null;
+
+export function getPetWindow(): BrowserWindow | null {
+  if (!petWindow || petWindow.isDestroyed()) {
+    return null;
+  }
+
+  return petWindow;
+}
+
+export function createManagedPetWindow(): BrowserWindow {
+  if (getPetWindow()) {
+    return petWindow!;
+  }
+
+  petWindow = createPetWindow();
+
+  petWindow.on("closed", () => {
+    petWindow = null;
+  });
+
+  removeDisplayListener ??= onDisplayChanged(() => {
+    const window = getPetWindow();
+
+    if (!window) return;
+
+    const bounds = getPrimaryDisplayBounds();
+    window.setBounds(bounds);
+  });
+
+  return petWindow;
+}
+
+export function showPetWindow(): void {
+  getPetWindow()?.showInactive();
+}
+
+export function hidePetWindow(): void {
+  getPetWindow()?.hide();
+}
+
+export function setPetMousePassthrough(ignore: boolean): void {
+  const window = getPetWindow();
+
+  if (!window) return;
+
+  if (ignore) {
+    window.setIgnoreMouseEvents(true, {
+      forward: true,
+    });
+  } else {
+    window.setIgnoreMouseEvents(false);
+  }
+}
+
+export function destroyPetWindow(): void {
+  removeDisplayListener?.();
+  removeDisplayListener = null;
+
+  const window = getPetWindow();
+
+  if (window) {
+    window.destroy();
+  }
+
+  petWindow = null;
+}
+
+
+========== D:\backup\AI Pet\src\preload\preload.ts ==========
+
+import { contextBridge, ipcRenderer } from "electron";
+
+import { IPC_CHANNELS } from "../main/ipc/ipcChannels";
+
+const petAPI = {
+  // Window visibility
+  show: (): Promise<boolean> => ipcRenderer.invoke(IPC_CHANNELS.PET_SHOW),
+
+  hide: (): Promise<boolean> => ipcRenderer.invoke(IPC_CHANNELS.PET_HIDE),
+
+  // Mouse click-through control
+  setMousePassthrough: (ignore: boolean): Promise<boolean> =>
+    ipcRenderer.invoke(IPC_CHANNELS.PET_SET_MOUSE, ignore),
+
+  // System notification
+  notify: (title: string, body: string): Promise<boolean> =>
+    ipcRenderer.invoke(IPC_CHANNELS.SYSTEM_NOTIFY, title, body),
+
+  // Application + OS info
+  getSystemInfo: (): Promise<{
+    appVersion: string;
+    appName: string;
+    platform: {
+      platform: string;
+      architecture: string;
+      release: string;
+      hostname: string;
+      isWindows: boolean;
+      isMacOS: boolean;
+      isLinux: boolean;
+    };
+  }> => ipcRenderer.invoke(IPC_CHANNELS.SYSTEM_GET_INFO),
+
+  // Launch an approved application (requires confirmation)
+  launchApplication: (appId: string, confirmed: boolean): Promise<boolean> =>
+    ipcRenderer.invoke(IPC_CHANNELS.APP_LAUNCH, appId, confirmed),
+
+  // Secure storage
+  saveSecret: (
+    key: string,
+    value: string,
+    confirmed: boolean,
+  ): Promise<boolean> =>
+    ipcRenderer.invoke(IPC_CHANNELS.SECRET_SAVE, key, value, confirmed),
+
+  readSecret: (key: string): Promise<string | null> =>
+    ipcRenderer.invoke(IPC_CHANNELS.SECRET_READ, key),
+} as const;
+
+export type PetAPI = typeof petAPI;
+
+contextBridge.exposeInMainWorld("petAPI", petAPI);

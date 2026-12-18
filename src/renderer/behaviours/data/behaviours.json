@@ -1,0 +1,1209 @@
+{
+  "defaultBehaviour": "walk_and_wave",
+  "behaviours": [
+    {
+      "id": "idle",
+      "name": "Stand idle",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "idle_casual",
+      "name": "Casual leaning idle",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Standing_Casual_Leaning_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "idle_happy",
+      "name": "Happy idle",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Happy_Idle_Level_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "idle_bored",
+      "name": "Bored idle",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Bored_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "idle_sad",
+      "name": "Sad idle",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Mild_Sad_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "idle_lookaround",
+      "name": "Look around alertly",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Standing_Alert_Idle_Looking_Around_And_Observing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "wave",
+      "name": "Wave hello",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Waving_Hello_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "wave_two_hands",
+      "name": "Wave with both hands",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Two_Handed_Waving_Hello",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "wave_lean",
+      "name": "Lean and wave",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Leaning_Waving_Hello_With_Hand_On_Hip",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "nod_acknowledge",
+      "name": "Acknowledge with nod",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Acknowledging_With_Head_Nod",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "nod_agree",
+      "name": "Agree with nod",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Agreeing_With_Head_Nod",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "shake_no",
+      "name": "Shake head no",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Shaking_Head_No",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "greet_formal",
+      "name": "Formal bow",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Formal_Head_Bow",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "greet_casual_bow",
+      "name": "Casual bow",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Casual_Bow",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "salute",
+      "name": "Salute",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Salute",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "handshake_friendly",
+      "name": "Friendly handshake",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Friendly_Handshake",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "handshake_formal",
+      "name": "Formal handshake",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Formal_Handshake",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "cheer",
+      "name": "Cheer",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Both_Arms_Cheering",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "jump_hooray",
+      "name": "Jump hooray",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Jumping_Hooray",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "laugh",
+      "name": "Laugh",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Laughing",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "clap",
+      "name": "Clap",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Standing_Clapping",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "thumbs_up",
+      "name": "Thumbs up",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Standing_Yes_Fist_Pump",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "peace",
+      "name": "Peace sign",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Peace_Sign_Celebration",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "blow_kiss",
+      "name": "Blow a kiss",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Blowing_A_Kiss",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "thankful",
+      "name": "Express gratitude",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Expressing_Gratitude_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "angry",
+      "name": "Angry fist shake",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Angry_Fist_Shaking_Inward",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "sad",
+      "name": "Very sad",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Very_Sad_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "cry",
+      "name": "Cry",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Crying",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "thinking",
+      "name": "Thinking",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Thinking_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "yawning",
+      "name": "Yawn",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Yawning_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "relieved",
+      "name": "Relieved sigh",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Relieved_Sigh",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "defeated",
+      "name": "Defeated",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Defeated_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "dance_hiphop",
+      "name": "Hip hop dance",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Bboy_Hip_Hop_Move_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Bboy_Hip_Hop_Move_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "dance_excited",
+      "name": "Excited dance",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Excited_Dancing_And_Pointing_With_Both_Index_Fingers",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "dance_uprock",
+      "name": "Breakdance uprock",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Breakdance_Uprock_01_Start",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Breakdance_Uprock_02_Middle",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Breakdance_Uprock_03_End",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "dance_brooklyn",
+      "name": "Brooklyn uprock",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Brooklyn_Uprock_Dance_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Brooklyn_Uprock_Dance_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Brooklyn_Uprock_Dance_3",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "dance_butterfly",
+      "name": "Butterfly twirl",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Butterfly_Twirl",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "play_guitar",
+      "name": "Play guitar",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Playing_Guitar_Casually_And_Vibing",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "play_drums",
+      "name": "Play drums",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Playing_Drums",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "play_piano",
+      "name": "Play piano",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Playing_Piano_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "workout_pushups",
+      "name": "Push ups",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Push_Up_01_Get_Down",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Push_Up_02_Exercise",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Push_Up_03_Return_To_Standing",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "workout_jumping_jacks",
+      "name": "Jumping jacks",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Jumping_Jacks_01_Start",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Jumping_Jacks_02_Exercise",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Jumping_Jacks_03_Stop",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "workout_warmup",
+      "name": "Warm up",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Warming_Up",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "sit_down",
+      "name": "Sit down and idle",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Standing_To_Sitting",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "sit_cross_legged",
+      "name": "Sit cross legged",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Sitting_Cross_Legged",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "stand_up",
+      "name": "Stand up from sitting",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Sitting_To_Standing",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "sleep",
+      "name": "Lie down and sleep",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Lying_Down_And_Falling_Asleep",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Lying_Down_Sleeping_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "wake_up",
+      "name": "Wake up and stand",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Waking_Up_From_Unconsciousness",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "walk_and_wave",
+      "name": "Walk across and wave",
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Walking_Normal",
+              "startFrame": 0,
+              "endFrame": 30,
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": { "x": 4, "y": 0, "z": 0 },
+              "movement": "walking"
+            }
+          ]
+        },
+        { "type": "rotate", "y": 0 },
+        {
+          "type": "animate",
+          "animation": "Waving_Hello_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "walk_and_greet",
+      "name": "Walk across and bow",
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Walking_Normal",
+              "startFrame": 0,
+              "endFrame": 30,
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": { "x": 4, "y": 0, "z": 0 },
+              "movement": "walking"
+            }
+          ]
+        },
+        { "type": "rotate", "y": 0 },
+        {
+          "type": "animate",
+          "animation": "Formal_Head_Bow",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "enter_from_left",
+      "name": "Walk in from left, wave, stay",
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Walking_Normal",
+              "startFrame": 0,
+              "endFrame": 30,
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": { "x": 0, "y": 0, "z": 0 },
+              "movement": "walking",
+              "speed": 4
+            }
+          ]
+        },
+        { "type": "rotate", "y": 0 },
+        {
+          "type": "animate",
+          "animation": "Waving_Hello_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "walk_run_idle",
+      "name": "Walk, then jog, then idle",
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Walking_Normal",
+              "startFrame": 0,
+              "endFrame": 30,
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": { "x": 3, "y": 0, "z": 0 },
+              "movement": "walking"
+            }
+          ]
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_1",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": { "x": 8, "y": 0, "z": 0 },
+              "movement": "running",
+              "speed": 8
+            }
+          ]
+        },
+        { "type": "rotate", "y": 0 },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "run_to_center",
+      "name": "Sprint in and stop",
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Fast",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": { "x": 0, "y": 0, "z": 0 },
+              "movement": "running",
+              "speed": 8
+            }
+          ]
+        },
+        { "type": "rotate", "y": 0 },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "walk_turn_wave",
+      "name": "Walk, turn, wave",
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Walking_Normal",
+              "startFrame": 0,
+              "endFrame": 30,
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": { "x": 0, "y": 0, "z": 4 },
+              "movement": "walking"
+            }
+          ]
+        },
+        { "type": "rotate", "y": 0 },
+        {
+          "type": "animate",
+          "animation": "Waving_Hello_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    }
+  ]
+}
