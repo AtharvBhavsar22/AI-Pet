@@ -1,0 +1,1625 @@
+{
+  "defaultBehaviour": "at_lying_lying_cross_legged_on_ground_peacefully_idle",
+  "behaviours": [
+    {
+      "id": "at_lying_lying_cross_legged_on_ground_peacefully_idle",
+      "name": "Lying Cross Legged On Ground Peacefully Idle (at current position)",
+      "category": "lying",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Lying_Cross_Legged_On_Ground_Peacefully_Idle",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_lying_lying_cross_legged_on_ground_peacefully_idle",
+      "name": "Lying Cross Legged On Ground Peacefully Idle (appear at random x)",
+      "category": "lying",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Lying_Cross_Legged_On_Ground_Peacefully_Idle",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_lying_lying_down_and_breathing_heavily",
+      "name": "Lying Down And Breathing Heavily (at current position)",
+      "category": "lying",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Lying_Down_And_Breathing_Heavily",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_lying_lying_down_and_breathing_heavily",
+      "name": "Lying Down And Breathing Heavily (appear at random x)",
+      "category": "lying",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Lying_Down_And_Breathing_Heavily",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_lying_lying_down_and_falling_asleep",
+      "name": "Lying Down And Falling Asleep (at current position)",
+      "category": "lying",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Lying_Down_And_Falling_Asleep",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_lying_lying_down_and_falling_asleep",
+      "name": "Lying Down And Falling Asleep (appear at random x)",
+      "category": "lying",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Lying_Down_And_Falling_Asleep",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_lying_lying_down_hand_gesture",
+      "name": "Lying Down Hand Gesture (at current position)",
+      "category": "lying",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Lying_Down_Hand_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_lying_lying_down_hand_gesture",
+      "name": "Lying Down Hand Gesture (appear at random x)",
+      "category": "lying",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Lying_Down_Hand_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_lying_lying_down_head_nodding",
+      "name": "Lying Down Head Nodding (at current position)",
+      "category": "lying",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Lying_Down_Head_Nodding",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_lying_lying_down_head_nodding",
+      "name": "Lying Down Head Nodding (appear at random x)",
+      "category": "lying",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Lying_Down_Head_Nodding",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_lying_lying_down_mild_coughing",
+      "name": "Lying Down Mild Coughing (at current position)",
+      "category": "lying",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Lying_Down_Mild_Coughing",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_lying_lying_down_mild_coughing",
+      "name": "Lying Down Mild Coughing (appear at random x)",
+      "category": "lying",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Lying_Down_Mild_Coughing",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_lying_lying_down_moaning",
+      "name": "Lying Down Moaning (at current position)",
+      "category": "lying",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Lying_Down_Moaning",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_lying_lying_down_moaning",
+      "name": "Lying Down Moaning (appear at random x)",
+      "category": "lying",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Lying_Down_Moaning",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_lying_lying_down_reaching_down_with_one_arm",
+      "name": "Lying Down Reaching Down With One Arm (at current position)",
+      "category": "lying",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Lying_Down_Reaching_Down_With_One_Arm",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_lying_lying_down_reaching_down_with_one_arm",
+      "name": "Lying Down Reaching Down With One Arm (appear at random x)",
+      "category": "lying",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Lying_Down_Reaching_Down_With_One_Arm",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_lying_lying_down_severe_coughing",
+      "name": "Lying Down Severe Coughing (at current position)",
+      "category": "lying",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Lying_Down_Severe_Coughing",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_lying_lying_down_severe_coughing",
+      "name": "Lying Down Severe Coughing (appear at random x)",
+      "category": "lying",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Lying_Down_Severe_Coughing",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_lying_lying_down_shaking_head",
+      "name": "Lying Down Shaking Head (at current position)",
+      "category": "lying",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Lying_Down_Shaking_Head",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_lying_lying_down_shaking_head",
+      "name": "Lying Down Shaking Head (appear at random x)",
+      "category": "lying",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Lying_Down_Shaking_Head",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_lying_lying_down_shrugging",
+      "name": "Lying Down Shrugging (at current position)",
+      "category": "lying",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Lying_Down_Shrugging",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_lying_lying_down_shrugging",
+      "name": "Lying Down Shrugging (appear at random x)",
+      "category": "lying",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Lying_Down_Shrugging",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_lying_lying_down_sleeping_idle",
+      "name": "Lying Down Sleeping Idle (at current position)",
+      "category": "lying",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Lying_Down_Sleeping_Idle",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_lying_lying_down_sleeping_idle",
+      "name": "Lying Down Sleeping Idle (appear at random x)",
+      "category": "lying",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Lying_Down_Sleeping_Idle",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_lying_lying_left_roll_while_holding_gun",
+      "name": "Lying Left Roll While Holding Gun (at current position)",
+      "category": "lying",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Lying_Left_Roll_While_Holding_Gun",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_lying_lying_left_roll_while_holding_gun",
+      "name": "Lying Left Roll While Holding Gun (appear at random x)",
+      "category": "lying",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Lying_Left_Roll_While_Holding_Gun",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_lying_lying_on_back_idle",
+      "name": "Lying On Back Idle (at current position)",
+      "category": "lying",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Lying_On_Back_Idle",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_lying_lying_on_back_idle",
+      "name": "Lying On Back Idle (appear at random x)",
+      "category": "lying",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Lying_On_Back_Idle",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_lying_lying_with_legs_crossed_and_stretched_idle",
+      "name": "Lying With Legs Crossed And Stretched Idle (at current position)",
+      "category": "lying",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Lying_With_Legs_Crossed_And_Stretched_Idle",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_lying_lying_with_legs_crossed_and_stretched_idle",
+      "name": "Lying With Legs Crossed And Stretched Idle (appear at random x)",
+      "category": "lying",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Lying_With_Legs_Crossed_And_Stretched_Idle",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_lying_sleeping",
+      "name": "Sleeping (at current position)",
+      "category": "lying",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Sleeping",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_lying_sleeping",
+      "name": "Sleeping (appear at random x)",
+      "category": "lying",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Sleeping",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_lying_sleeping_still_idle",
+      "name": "Sleeping Still Idle (at current position)",
+      "category": "lying",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Sleeping_Still_Idle",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_lying_sleeping_still_idle",
+      "name": "Sleeping Still Idle (appear at random x)",
+      "category": "lying",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Sleeping_Still_Idle",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_lying_sleeping_with_hand_movement_1",
+      "name": "Sleeping With Hand Movement 1 (at current position)",
+      "category": "lying",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Sleeping_With_Hand_Movement_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_lying_sleeping_with_hand_movement_1",
+      "name": "Sleeping With Hand Movement 1 (appear at random x)",
+      "category": "lying",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Sleeping_With_Hand_Movement_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_lying_sleeping_with_hand_movement_2",
+      "name": "Sleeping With Hand Movement 2 (at current position)",
+      "category": "lying",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Sleeping_With_Hand_Movement_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_lying_sleeping_with_hand_movement_2",
+      "name": "Sleeping With Hand Movement 2 (appear at random x)",
+      "category": "lying",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Sleeping_With_Hand_Movement_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_lying_sleeping_with_head_movement",
+      "name": "Sleeping With Head Movement (at current position)",
+      "category": "lying",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Sleeping_With_Head_Movement",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_lying_sleeping_with_head_movement",
+      "name": "Sleeping With Head Movement (appear at random x)",
+      "category": "lying",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Sleeping_With_Head_Movement",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_lying_sleeping_with_slight_movement_idle",
+      "name": "Sleeping With Slight Movement Idle (at current position)",
+      "category": "lying",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Sleeping_With_Slight_Movement_Idle",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_lying_sleeping_with_slight_movement_idle",
+      "name": "Sleeping With Slight Movement Idle (appear at random x)",
+      "category": "lying",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Sleeping_With_Slight_Movement_Idle",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_lying_getting_up_from_prone_position_into_guard",
+      "name": "Getting Up From Prone Position Into Guard (at current position)",
+      "category": "lying",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Getting_Up_From_Prone_Position_Into_Guard",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_lying_getting_up_from_prone_position_into_guard",
+      "name": "Getting Up From Prone Position Into Guard (appear at random x)",
+      "category": "lying",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Getting_Up_From_Prone_Position_Into_Guard",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_lying_getting_up_from_supine_position_into_guard",
+      "name": "Getting Up From Supine Position Into Guard (at current position)",
+      "category": "lying",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Getting_Up_From_Supine_Position_Into_Guard",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_lying_getting_up_from_supine_position_into_guard",
+      "name": "Getting Up From Supine Position Into Guard (appear at random x)",
+      "category": "lying",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Getting_Up_From_Supine_Position_Into_Guard",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_lying_kip_up_from_ground",
+      "name": "Kip Up From Ground (at current position)",
+      "category": "lying",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Kip_Up_From_Ground",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_lying_kip_up_from_ground",
+      "name": "Kip Up From Ground (appear at random x)",
+      "category": "lying",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Kip_Up_From_Ground",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_lying_rising_from_floor_3",
+      "name": "Rising From Floor 3 (at current position)",
+      "category": "lying",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Rising_From_Floor_3",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_lying_rising_from_floor_3",
+      "name": "Rising From Floor 3 (appear at random x)",
+      "category": "lying",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Rising_From_Floor_3",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_lying_waking_up_from_unconsciousness",
+      "name": "Waking Up From Unconsciousness (at current position)",
+      "category": "lying",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Waking_Up_From_Unconsciousness",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_lying_waking_up_from_unconsciousness",
+      "name": "Waking Up From Unconsciousness (appear at random x)",
+      "category": "lying",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Waking_Up_From_Unconsciousness",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_lying_waking_up_from_unconsciousness_2",
+      "name": "Waking Up From Unconsciousness 2 (at current position)",
+      "category": "lying",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Waking_Up_From_Unconsciousness_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_lying_waking_up_from_unconsciousness_2",
+      "name": "Waking Up From Unconsciousness 2 (appear at random x)",
+      "category": "lying",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Waking_Up_From_Unconsciousness_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    }
+  ]
+}

@@ -103,6 +103,33 @@ export class AnimationFSM {
     this.currentState.update(this.context, delta);
   }
 
+  getCurrentState(): AnimationStateName {
+    return this.currentState.name;
+  }
+
+  onFinished(listener: () => void): () => void {
+    return this.player.onFinished(listener);
+  }
+
+  getCurrentAnimation(): string | null {
+    const action = this.player.getCurrentAction();
+    return action?.getClip().name ?? null;
+  }
+
+  getCurrentClipDuration(): number {
+    const action = this.player.getCurrentAction();
+    return action?.getClip().duration ?? 0;
+  }
+
+  dispose(): void {
+    this.player.dispose();
+    this.transitionRemaining = 0;
+    this.targetState = "stopped";
+    this.resumeState = "stopped";
+    this.changeState("stopped");
+    console.log("[AnimationFSM] Disposed.");
+  }
+
   private beginTransition(target: AnimationStateName, duration: number): void {
     this.targetState = target;
     this.transitionRemaining = duration;
@@ -126,27 +153,5 @@ export class AnimationFSM {
     this.currentState.enter(this.context);
 
     console.log(`[AnimationFSM] State changed: ${this.currentState.name}`);
-  }
-
-  getCurrentState(): AnimationStateName {
-    return this.currentState.name;
-  }
-
-  onFinished(listener: () => void): () => void {
-    return this.player.onFinished(listener);
-  }
-
-  getCurrentAnimation(): string | null {
-    const action = this.player.getCurrentAction();
-    return action?.getClip().name ?? null;
-  }
-
-  dispose(): void {
-    this.player.dispose();
-    this.transitionRemaining = 0;
-    this.targetState = "stopped";
-    this.resumeState = "stopped";
-    this.changeState("stopped");
-    console.log("[AnimationFSM] Disposed.");
   }
 }

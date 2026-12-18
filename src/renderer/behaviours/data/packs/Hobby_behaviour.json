@@ -1,0 +1,785 @@
+{
+  "defaultBehaviour": "at_hobby_checking_held_playing_cards",
+  "behaviours": [
+    {
+      "id": "at_hobby_checking_held_playing_cards",
+      "name": "Checking Held Playing Cards (at current position)",
+      "category": "hobby",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Checking_Held_Playing_Cards",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_hobby_checking_held_playing_cards",
+      "name": "Checking Held Playing Cards (appear at random x)",
+      "category": "hobby",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Checking_Held_Playing_Cards",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_hobby_distributing_playing_cards",
+      "name": "Distributing Playing Cards (at current position)",
+      "category": "hobby",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Distributing_Playing_Cards",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_hobby_distributing_playing_cards",
+      "name": "Distributing Playing Cards (appear at random x)",
+      "category": "hobby",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Distributing_Playing_Cards",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_hobby_playing_drums",
+      "name": "Playing Drums (at current position)",
+      "category": "hobby",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Playing_Drums",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_hobby_playing_drums",
+      "name": "Playing Drums (appear at random x)",
+      "category": "hobby",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Playing_Drums",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_hobby_playing_electric_guitar_rock",
+      "name": "Playing Electric Guitar Rock (at current position)",
+      "category": "hobby",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Playing_Electric_Guitar_Rock",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_hobby_playing_electric_guitar_rock",
+      "name": "Playing Electric Guitar Rock (appear at random x)",
+      "category": "hobby",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Playing_Electric_Guitar_Rock",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_hobby_playing_guitar_casually_and_vibing",
+      "name": "Playing Guitar Casually And Vibing (at current position)",
+      "category": "hobby",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Playing_Guitar_Casually_And_Vibing",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_hobby_playing_guitar_casually_and_vibing",
+      "name": "Playing Guitar Casually And Vibing (appear at random x)",
+      "category": "hobby",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Playing_Guitar_Casually_And_Vibing",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_hobby_playing_piano_1",
+      "name": "Playing Piano 1 (at current position)",
+      "category": "hobby",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Playing_Piano_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_hobby_playing_piano_1",
+      "name": "Playing Piano 1 (appear at random x)",
+      "category": "hobby",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Playing_Piano_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_hobby_playing_piano_2",
+      "name": "Playing Piano 2 (at current position)",
+      "category": "hobby",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Playing_Piano_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_hobby_playing_piano_2",
+      "name": "Playing Piano 2 (appear at random x)",
+      "category": "hobby",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Playing_Piano_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_hobby_playing_video_games",
+      "name": "Playing Video Games (at current position)",
+      "category": "hobby",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Playing_Video_Games",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_hobby_playing_video_games",
+      "name": "Playing Video Games (appear at random x)",
+      "category": "hobby",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Playing_Video_Games",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_hobby_playing_violin",
+      "name": "Playing Violin (at current position)",
+      "category": "hobby",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Playing_Violin",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_hobby_playing_violin",
+      "name": "Playing Violin (appear at random x)",
+      "category": "hobby",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Playing_Violin",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_hobby_rapping",
+      "name": "Rapping (at current position)",
+      "category": "hobby",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Rapping",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_hobby_rapping",
+      "name": "Rapping (appear at random x)",
+      "category": "hobby",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Rapping",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_hobby_revealing_playing_cards",
+      "name": "Revealing Playing Cards (at current position)",
+      "category": "hobby",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Revealing_Playing_Cards",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_hobby_revealing_playing_cards",
+      "name": "Revealing Playing Cards (appear at random x)",
+      "category": "hobby",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Revealing_Playing_Cards",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_hobby_singing",
+      "name": "Singing (at current position)",
+      "category": "hobby",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Singing",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_hobby_singing",
+      "name": "Singing (appear at random x)",
+      "category": "hobby",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Singing",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_hobby_throwing_frisbee",
+      "name": "Throwing Frisbee (at current position)",
+      "category": "hobby",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Throwing_Frisbee",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_hobby_throwing_frisbee",
+      "name": "Throwing Frisbee (appear at random x)",
+      "category": "hobby",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Throwing_Frisbee",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    }
+  ]
+}

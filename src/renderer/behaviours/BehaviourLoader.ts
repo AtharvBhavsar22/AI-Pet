@@ -10,6 +10,7 @@ import type {
   ParallelStep,
   RotateStep,
   TeleportStep,
+  TeleportRandomStep,
   Vector3JSON,
   WaitStep,
 } from "./BehaviourTypes";
@@ -66,6 +67,8 @@ function parseStep(
       return parseWaitStep(record, label);
     case "teleport":
       return parseTeleportStep(record, label);
+    case "teleport_random":
+      return parseTeleportRandomStep(record, label);
     case "exit":
       return parseExitStep(record, label);
     case "parallel":
@@ -94,6 +97,7 @@ function parseAnimateStep(
   const endFrame = optionalNumber(record.endFrame, `${label}.endFrame`);
   const fps = optionalNumber(record.fps, `${label}.fps`);
   const duration = optionalNumber(record.duration, `${label}.duration`);
+  const times = optionalNumber(record.times, `${label}.times`);
   const fade = optionalNumber(record.fade, `${label}.fade`);
   const timeScale = optionalNumber(record.timeScale, `${label}.timeScale`);
 
@@ -101,6 +105,7 @@ function parseAnimateStep(
   if (endFrame !== undefined) step.endFrame = endFrame;
   if (fps !== undefined) step.fps = fps;
   if (duration !== undefined) step.duration = duration;
+  if (times !== undefined) step.times = times;
   if (fade !== undefined) step.fade = fade;
   if (timeScale !== undefined) step.timeScale = timeScale;
   if (record.fill !== undefined) step.fill = expectFill(record.fill, label);
@@ -196,6 +201,26 @@ function parseTeleportStep(
   return {
     type: "teleport",
     to: expectVector(record.to, `${label}.to`),
+  };
+}
+
+function parseTeleportRandomStep(
+  record: Record<string, unknown>,
+  label: string,
+): TeleportRandomStep {
+  const xs = expectArray(record.xs, `${label}.xs`).map((value, index) =>
+    expectNumber(value, `${label}.xs[${index}]`),
+  );
+
+  if (xs.length === 0) {
+    throw new Error(`[BehaviourLoader] ${label}.xs must not be empty.`);
+  }
+
+  return {
+    type: "teleport_random",
+    xs,
+    y: expectNumber(record.y, `${label}.y`),
+    z: expectNumber(record.z, `${label}.z`),
   };
 }
 

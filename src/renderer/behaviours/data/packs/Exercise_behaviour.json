@@ -1,0 +1,785 @@
+{
+  "defaultBehaviour": "at_exercise_barbell_shoulder_squat_exercise",
+  "behaviours": [
+    {
+      "id": "at_exercise_barbell_shoulder_squat_exercise",
+      "name": "Barbell Shoulder Squat Exercise (at current position)",
+      "category": "exercise",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Barbell_Shoulder_Squat_Exercise",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_exercise_barbell_shoulder_squat_exercise",
+      "name": "Barbell Shoulder Squat Exercise (appear at random x)",
+      "category": "exercise",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Barbell_Shoulder_Squat_Exercise",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_exercise_bicep_curl",
+      "name": "Bicep Curl (at current position)",
+      "category": "exercise",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Bicep_Curl",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_exercise_bicep_curl",
+      "name": "Bicep Curl (appear at random x)",
+      "category": "exercise",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Bicep_Curl",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_exercise_bicycle_crunch",
+      "name": "Bicycle Crunch (at current position)",
+      "category": "exercise",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Bicycle_Crunch",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_exercise_bicycle_crunch",
+      "name": "Bicycle Crunch (appear at random x)",
+      "category": "exercise",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Bicycle_Crunch",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_exercise_boxing_speed_bag_training",
+      "name": "Boxing Speed Bag Training (at current position)",
+      "category": "exercise",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Boxing_Speed_Bag_Training",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_exercise_boxing_speed_bag_training",
+      "name": "Boxing Speed Bag Training (appear at random x)",
+      "category": "exercise",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Boxing_Speed_Bag_Training",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_exercise_circle_crunch",
+      "name": "Circle Crunch (at current position)",
+      "category": "exercise",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Circle_Crunch",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_exercise_circle_crunch",
+      "name": "Circle Crunch (appear at random x)",
+      "category": "exercise",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Circle_Crunch",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_exercise_clean_and_jerk",
+      "name": "Clean And Jerk (at current position)",
+      "category": "exercise",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Clean_And_Jerk",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_exercise_clean_and_jerk",
+      "name": "Clean And Jerk (appear at random x)",
+      "category": "exercise",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Clean_And_Jerk",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_exercise_dumbbell_front_raises",
+      "name": "Dumbbell Front Raises (at current position)",
+      "category": "exercise",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Dumbbell_Front_Raises",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_exercise_dumbbell_front_raises",
+      "name": "Dumbbell Front Raises (appear at random x)",
+      "category": "exercise",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Dumbbell_Front_Raises",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_exercise_explosive_push_up",
+      "name": "Explosive Push Up (at current position)",
+      "category": "exercise",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Explosive_Push_Up",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_exercise_explosive_push_up",
+      "name": "Explosive Push Up (appear at random x)",
+      "category": "exercise",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Explosive_Push_Up",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_exercise_neck_stretching",
+      "name": "Neck Stretching (at current position)",
+      "category": "exercise",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Neck_Stretching",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_exercise_neck_stretching",
+      "name": "Neck Stretching (appear at random x)",
+      "category": "exercise",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Neck_Stretching",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_exercise_push_up_03_return_to_standing",
+      "name": "Push Up 03 Return To Standing (at current position)",
+      "category": "exercise",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Push_Up_03_Return_To_Standing",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_exercise_push_up_03_return_to_standing",
+      "name": "Push Up 03 Return To Standing (appear at random x)",
+      "category": "exercise",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Push_Up_03_Return_To_Standing",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_exercise_squat_bent_arms_2",
+      "name": "Squat Bent Arms 2 (at current position)",
+      "category": "exercise",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Squat_Bent_Arms_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_exercise_squat_bent_arms_2",
+      "name": "Squat Bent Arms 2 (appear at random x)",
+      "category": "exercise",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Squat_Bent_Arms_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_exercise_squat_hands_raised_1",
+      "name": "Squat Hands Raised 1 (at current position)",
+      "category": "exercise",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Squat_Hands_Raised_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_exercise_squat_hands_raised_1",
+      "name": "Squat Hands Raised 1 (appear at random x)",
+      "category": "exercise",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Squat_Hands_Raised_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_exercise_warming_up",
+      "name": "Warming Up (at current position)",
+      "category": "exercise",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Warming_Up",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_exercise_warming_up",
+      "name": "Warming Up (appear at random x)",
+      "category": "exercise",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Warming_Up",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    }
+  ]
+}

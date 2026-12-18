@@ -18,6 +18,7 @@ import type {
   MovementGait,
   RotateStep,
   TeleportStep,
+  TeleportRandomStep,
   Vector3JSON,
 } from "./BehaviourTypes";
 
@@ -208,6 +209,9 @@ export class BehaviourOrchestrator {
       case "teleport":
         this.startTeleport(step);
         break;
+      case "teleport_random":
+        this.startTeleportRandom(step);
+        break;
       case "exit":
         this.startExit(step);
         break;
@@ -225,9 +229,6 @@ export class BehaviourOrchestrator {
     }
   }
 
-  /**
-   * Handles both absolute ("to") and relative ("relative") moves.
-   */
   private startMove(step: MoveStep): void {
     let destination: THREE.Vector3;
 
@@ -262,10 +263,6 @@ export class BehaviourOrchestrator {
     this.face({ x: destination.x, y: 0, z: destination.z });
   }
 
-  /**
-   * Exit to the nearest off-screen side.
-   * If x >= 0 → exits right (+distance). If x < 0 → exits left (-distance).
-   */
   private startExit(step: ExitStep): void {
     const pos = this.deps.movement.getPosition();
     const distance = step.distance ?? 19;
@@ -337,6 +334,15 @@ export class BehaviourOrchestrator {
     );
   }
 
+  private startTeleportRandom(step: TeleportRandomStep): void {
+    const x = step.xs[Math.floor(Math.random() * step.xs.length)];
+    const target = new THREE.Vector3(x, step.y, step.z);
+    this.deps.movement.setPosition(target);
+    console.log(
+      `[BehaviourOrchestrator] Teleport random -> (${target.x}, ${target.y}, ${target.z})`,
+    );
+  }
+
   private tick(run: StepRun, delta: number): void {
     if (run.done) return;
 
@@ -362,6 +368,9 @@ export class BehaviourOrchestrator {
       case "teleport":
         run.done = true;
         break;
+      case "teleport_random":
+        run.done = true;
+        break;
       case "parallel":
         for (const child of run.children ?? []) {
           this.tick(child, delta);
@@ -374,6 +383,23 @@ export class BehaviourOrchestrator {
 
   private tickAnimate(run: StepRun, step: AnimateStep): void {
     const fill = step.fill ?? "once";
+
+    // `times` — loop count for loop clips (0 = forever)
+    if (step.times !== undefined && fill === "loop") {
+      if (step.times === 0) {
+        run.done = false;
+        return;
+      }
+
+      const clipDuration = this.deps.animation.getCurrentClipDuration();
+      if (clipDuration <= 0) {
+        run.done = run.animationDone;
+        return;
+      }
+
+      run.done = run.elapsed >= clipDuration * step.times;
+      return;
+    }
 
     if (fill === "loop") {
       run.done = step.duration !== undefined && run.elapsed >= step.duration;
@@ -407,7 +433,7 @@ export class BehaviourOrchestrator {
       return step.steps.some((child) => this.blocks(child));
     }
 
-    if (step.type === "teleport") {
+    if (step.type === "teleport" || step.type === "teleport_random") {
       return false;
     }
 
@@ -479,6 +505,8 @@ function describeStep(step: BehaviourStep): string {
       return `wait ${step.duration}s`;
     case "teleport":
       return `teleport to ${step.to.x}, ${step.to.y}, ${step.to.z}`;
+    case "teleport_random":
+      return `teleport random (${step.xs.length} positions)`;
     case "exit":
       return `exit (nearest side, gait=${step.movement ?? "walking"})`;
     case "parallel":

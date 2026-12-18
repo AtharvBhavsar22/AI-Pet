@@ -16,6 +16,8 @@ export interface AnimateStep {
   fps?: number;
   fill?: FrameFill;
   duration?: number;
+  /** How many full clip loops to play. 0 = forever. Only applies to fill: "loop". */
+  times?: number;
   fade?: number;
   timeScale?: number;
   inPlace?: boolean;
@@ -62,6 +64,12 @@ export interface ParallelStep {
   type: "parallel";
   steps: BehaviourStep[];
 }
+export interface TeleportRandomStep {
+  type: "teleport_random";
+  xs: number[];
+  y: number;
+  z: number;
+}
 
 export type BehaviourStep =
   | AnimateStep
@@ -69,6 +77,7 @@ export type BehaviourStep =
   | RotateStep
   | WaitStep
   | TeleportStep
+  | TeleportRandomStep // ← add this line
   | ExitStep
   | ParallelStep;
 

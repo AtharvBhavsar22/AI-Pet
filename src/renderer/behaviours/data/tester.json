@@ -1,364 +1,255 @@
 {
-  "defaultBehaviour": "exit_walking_walking_normal",
+  "defaultBehaviour": "at_sleeping_lying_down_sleeping_idle",
   "behaviours": [
     {
-      "id": "exit_walking_walking_normal",
-      "name": "Walk out nearest side (Walking Normal)",
-      "category": "walking",
-      "source": "exit",
+      "id": "at_sleeping_lying_down_sleeping_idle",
+      "name": "Lying Down Sleeping Idle (at current position)",
+      "category": "sleeping",
+      "source": "at_position",
       "steps": [
         {
-          "type": "parallel",
-          "steps": [
-            {
-              "type": "animate",
-              "animation": "Walking_Normal",
-              "fill": "loop",
-              "inPlace": true
-            },
-            {
-              "type": "exit",
-              "movement": "walking",
-              "distance": 19
-            }
-          ]
+          "type": "animate",
+          "animation": "Lying_Down_Sleeping_Idle",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
         },
         {
           "type": "animate",
           "animation": "Standing_Idle_Breathing",
           "fill": "loop",
-          "duration": 0.2,
           "inPlace": true,
           "movement": "stationary",
           "fade": 0.15
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0
         }
       ]
     },
     {
-      "id": "exit_walking_walking_standard",
-      "name": "Walk out nearest side (Walking Standard)",
-      "category": "walking",
-      "source": "exit",
+      "id": "appear_sleeping_lying_down_sleeping_idle",
+      "name": "Lying Down Sleeping Idle (appear at random x)",
+      "category": "sleeping",
+      "source": "appear_random",
       "steps": [
         {
-          "type": "parallel",
-          "steps": [
-            {
-              "type": "animate",
-              "animation": "Walking_Standard",
-              "fill": "loop",
-              "inPlace": true
-            },
-            {
-              "type": "exit",
-              "movement": "walking",
-              "distance": 19
-            }
-          ]
+          "type": "teleport_random",
+          "xs": [-13, -10, -5, 0, 5, 10, 13],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Lying_Down_Sleeping_Idle",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
         },
         {
           "type": "animate",
           "animation": "Standing_Idle_Breathing",
           "fill": "loop",
-          "duration": 0.2,
           "inPlace": true,
           "movement": "stationary",
           "fade": 0.15
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0
         }
       ]
     },
     {
-      "id": "exit_walking_walking_chill",
-      "name": "Walk out nearest side (Walking Chill)",
-      "category": "walking",
-      "source": "exit",
+      "id": "at_sleeping_sleeping",
+      "name": "Sleeping (at current position)",
+      "category": "sleeping",
+      "source": "at_position",
       "steps": [
         {
-          "type": "parallel",
-          "steps": [
-            {
-              "type": "animate",
-              "animation": "Walking_Chill",
-              "fill": "loop",
-              "inPlace": true
-            },
-            {
-              "type": "exit",
-              "movement": "walking",
-              "distance": 19
-            }
-          ]
+          "type": "animate",
+          "animation": "Sleeping",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
         },
         {
           "type": "animate",
           "animation": "Standing_Idle_Breathing",
           "fill": "loop",
-          "duration": 0.2,
           "inPlace": true,
           "movement": "stationary",
           "fade": 0.15
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0
         }
       ]
     },
     {
-      "id": "exit_walking_walking_gentleman",
-      "name": "Walk out nearest side (Walking Gentleman)",
-      "category": "walking",
-      "source": "exit",
+      "id": "appear_sleeping_sleeping",
+      "name": "Sleeping (appear at random x)",
+      "category": "sleeping",
+      "source": "appear_random",
       "steps": [
         {
-          "type": "parallel",
-          "steps": [
-            {
-              "type": "animate",
-              "animation": "Walking_Gentleman",
-              "fill": "loop",
-              "inPlace": true
-            },
-            {
-              "type": "exit",
-              "movement": "walking",
-              "distance": 19
-            }
-          ]
+          "type": "teleport_random",
+          "xs": [-13, -10, -5, 0, 5, 10, 13],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Sleeping",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
         },
         {
           "type": "animate",
           "animation": "Standing_Idle_Breathing",
           "fill": "loop",
-          "duration": 0.2,
           "inPlace": true,
           "movement": "stationary",
           "fade": 0.15
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0
         }
       ]
     },
     {
-      "id": "exit_walking_walking_sneaking",
-      "name": "Walk out nearest side (Walking Sneaking)",
-      "category": "walking",
-      "source": "exit",
+      "id": "at_sleeping_sleeping_still_idle",
+      "name": "Sleeping Still Idle (at current position)",
+      "category": "sleeping",
+      "source": "at_position",
       "steps": [
         {
-          "type": "parallel",
-          "steps": [
-            {
-              "type": "animate",
-              "animation": "Walking_Sneaking",
-              "fill": "loop",
-              "inPlace": true
-            },
-            {
-              "type": "exit",
-              "movement": "walking",
-              "distance": 19
-            }
-          ]
+          "type": "animate",
+          "animation": "Sleeping_Still_Idle",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
         },
         {
           "type": "animate",
           "animation": "Standing_Idle_Breathing",
           "fill": "loop",
-          "duration": 0.2,
           "inPlace": true,
           "movement": "stationary",
           "fade": 0.15
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0
         }
       ]
     },
     {
-      "id": "exit_running_jogging",
-      "name": "Run out nearest side (Jogging)",
-      "category": "running",
-      "source": "exit",
+      "id": "appear_sleeping_sleeping_still_idle",
+      "name": "Sleeping Still Idle (appear at random x)",
+      "category": "sleeping",
+      "source": "appear_random",
       "steps": [
         {
-          "type": "parallel",
-          "steps": [
-            {
-              "type": "animate",
-              "animation": "Jogging",
-              "fill": "loop",
-              "inPlace": true
-            },
-            {
-              "type": "exit",
-              "movement": "running",
-              "distance": 19
-            }
-          ]
+          "type": "teleport_random",
+          "xs": [-13, -10, -5, 0, 5, 10, 13],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Sleeping_Still_Idle",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
         },
         {
           "type": "animate",
           "animation": "Standing_Idle_Breathing",
           "fill": "loop",
-          "duration": 0.2,
           "inPlace": true,
           "movement": "stationary",
           "fade": 0.15
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0
         }
       ]
     },
     {
-      "id": "exit_running_running_1",
-      "name": "Run out nearest side (Running 1)",
-      "category": "running",
-      "source": "exit",
+      "id": "at_sleeping_sleeping_with_hand_movement_1",
+      "name": "Sleeping With Hand Movement 1 (at current position)",
+      "category": "sleeping",
+      "source": "at_position",
       "steps": [
         {
-          "type": "parallel",
-          "steps": [
-            {
-              "type": "animate",
-              "animation": "Running_1",
-              "fill": "loop",
-              "inPlace": true
-            },
-            {
-              "type": "exit",
-              "movement": "running",
-              "distance": 19
-            }
-          ]
+          "type": "animate",
+          "animation": "Sleeping_With_Hand_Movement_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
         },
         {
           "type": "animate",
           "animation": "Standing_Idle_Breathing",
           "fill": "loop",
-          "duration": 0.2,
           "inPlace": true,
           "movement": "stationary",
           "fade": 0.15
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0
         }
       ]
     },
     {
-      "id": "exit_running_running_fast",
-      "name": "Run out nearest side (Running Fast)",
-      "category": "running",
-      "source": "exit",
+      "id": "appear_sleeping_sleeping_with_hand_movement_1",
+      "name": "Sleeping With Hand Movement 1 (appear at random x)",
+      "category": "sleeping",
+      "source": "appear_random",
       "steps": [
         {
-          "type": "parallel",
-          "steps": [
-            {
-              "type": "animate",
-              "animation": "Running_Fast",
-              "fill": "loop",
-              "inPlace": true
-            },
-            {
-              "type": "exit",
-              "movement": "running",
-              "distance": 19
-            }
-          ]
+          "type": "teleport_random",
+          "xs": [-13, -10, -5, 0, 5, 10, 13],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Sleeping_With_Hand_Movement_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
         },
         {
           "type": "animate",
           "animation": "Standing_Idle_Breathing",
           "fill": "loop",
-          "duration": 0.2,
           "inPlace": true,
           "movement": "stationary",
           "fade": 0.15
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0
         }
       ]
     },
     {
-      "id": "exit_running_running_standard",
-      "name": "Run out nearest side (Running Standard)",
-      "category": "running",
-      "source": "exit",
+      "id": "at_sleeping_sleeping_with_hand_movement_2",
+      "name": "Sleeping With Hand Movement 2 (at current position)",
+      "category": "sleeping",
+      "source": "at_position",
       "steps": [
         {
-          "type": "parallel",
-          "steps": [
-            {
-              "type": "animate",
-              "animation": "Running_Standard",
-              "fill": "loop",
-              "inPlace": true
-            },
-            {
-              "type": "exit",
-              "movement": "running",
-              "distance": 19
-            }
-          ]
+          "type": "animate",
+          "animation": "Sleeping_With_Hand_Movement_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
         },
         {
           "type": "animate",
           "animation": "Standing_Idle_Breathing",
           "fill": "loop",
-          "duration": 0.2,
           "inPlace": true,
           "movement": "stationary",
           "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_sleeping_sleeping_with_hand_movement_2",
+      "name": "Sleeping With Hand Movement 2 (appear at random x)",
+      "category": "sleeping",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [-13, -10, -5, 0, 5, 10, 13],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Sleeping_With_Hand_Movement_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
         },
         {
           "type": "animate",
@@ -366,7 +257,111 @@
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
-          "fade": 0
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_sleeping_sleeping_with_head_movement",
+      "name": "Sleeping With Head Movement (at current position)",
+      "category": "sleeping",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Sleeping_With_Head_Movement",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_sleeping_sleeping_with_head_movement",
+      "name": "Sleeping With Head Movement (appear at random x)",
+      "category": "sleeping",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [-13, -10, -5, 0, 5, 10, 13],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Sleeping_With_Head_Movement",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at_sleeping_sleeping_with_slight_movement_idle",
+      "name": "Sleeping With Slight Movement Idle (at current position)",
+      "category": "sleeping",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Sleeping_With_Slight_Movement_Idle",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear_sleeping_sleeping_with_slight_movement_idle",
+      "name": "Sleeping With Slight Movement Idle (appear at random x)",
+      "category": "sleeping",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [-13, -10, -5, 0, 5, 10, 13],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Sleeping_With_Slight_Movement_Idle",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
         }
       ]
     }
