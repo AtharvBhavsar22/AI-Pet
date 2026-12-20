@@ -1,28 +1,218 @@
 # Farming_behaviour.txt
-# 24 farming behaviours
-# 12 farming clips × (1 at_position + 1 appear_random)
+# ---------------------------------------------------------------------------
+# PACK        : Farming_behaviour
+# GENERATED   : 24 behaviours (12 tester)
+# CLIPS       : 12 clips × (at_position + appear_random)
+# ID FORMAT   : <variant>__<state>__<category>__<subCategory>__<group>__<face>__<motion>__<clip>
+# FACE VALUES : front (0°)
+# MOTION      : still (in place) | moving (translates across screen)
+# VARIANT     : at (no teleport) | appear (teleport_random xs [-13,-10,-5,0,5,10,13])
+# SOURCE      : at_position | appear_random
+# IDLE SETTLE : Standing_Idle_Breathing
+# ---------------------------------------------------------------------------
 
-at_farming_digging
-appear_farming_digging
-at_farming_digging_and_planting_seeds
-appear_farming_digging_and_planting_seeds
-at_farming_harvesting_crops
-appear_farming_harvesting_crops
-at_farming_kneeling_pulling_and_throwing_plant
-appear_farming_kneeling_pulling_and_throwing_plant
-at_farming_milking_cow
-appear_farming_milking_cow
-at_farming_picking_fruit_from_ground
-appear_farming_picking_fruit_from_ground
-at_farming_picking_fruit_from_small_bush
-appear_farming_picking_fruit_from_small_bush
-at_farming_picking_fruit_from_tree
-appear_farming_picking_fruit_from_tree
-at_farming_planting_a_plant
-appear_farming_planting_a_plant
-at_farming_planting_a_tree
-appear_farming_planting_a_tree
-at_farming_standing_pulling_and_throwing_plant
-appear_farming_standing_pulling_and_throwing_plant
-at_farming_watering_plants
-appear_farming_watering_plants
+
+═══════════════════════════════════════════════════════════════
+GROUP: farming_digging
+  state=standing | category=farming | subCategory=dig
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Digging
+    animation : Digging
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__farming__dig__farming_digging__front__still__digging
+        variant=at | source=at_position | steps=animate(Digging, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__farming__dig__farming_digging__front__still__digging
+        variant=appear | source=appear_random | steps=teleport_random → animate(Digging, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: farming_planting
+  state=standing | category=farming | subCategory=plant
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Digging_And_Planting_Seeds
+    animation : Digging_And_Planting_Seeds
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__farming__plant__farming_planting__front__still__digging_and_planting_seeds
+        variant=at | source=at_position | steps=animate(Digging_And_Planting_Seeds, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__farming__plant__farming_planting__front__still__digging_and_planting_seeds
+        variant=appear | source=appear_random | steps=teleport_random → animate(Digging_And_Planting_Seeds, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Planting_A_Plant
+    animation : Planting_A_Plant
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__farming__plant__farming_planting__front__still__planting_a_plant
+        variant=at | source=at_position | steps=animate(Planting_A_Plant, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__farming__plant__farming_planting__front__still__planting_a_plant
+        variant=appear | source=appear_random | steps=teleport_random → animate(Planting_A_Plant, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Planting_A_Tree
+    animation : Planting_A_Tree
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__farming__plant__farming_planting__front__still__planting_a_tree
+        variant=at | source=at_position | steps=animate(Planting_A_Tree, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__farming__plant__farming_planting__front__still__planting_a_tree
+        variant=appear | source=appear_random | steps=teleport_random → animate(Planting_A_Tree, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: farming_harvesting
+  state=standing | category=farming | subCategory=harvest
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Harvesting_Crops
+    animation : Harvesting_Crops
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__farming__harvest__farming_harvesting__front__still__harvesting_crops
+        variant=at | source=at_position | steps=animate(Harvesting_Crops, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__farming__harvest__farming_harvesting__front__still__harvesting_crops
+        variant=appear | source=appear_random | steps=teleport_random → animate(Harvesting_Crops, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: farming_picking_fruit
+  state=standing | category=farming | subCategory=harvest
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Picking_Fruit_From_Ground
+    animation : Picking_Fruit_From_Ground
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__farming__harvest__farming_picking_fruit__front__still__picking_fruit_from_ground
+        variant=at | source=at_position | steps=animate(Picking_Fruit_From_Ground, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__farming__harvest__farming_picking_fruit__front__still__picking_fruit_from_ground
+        variant=appear | source=appear_random | steps=teleport_random → animate(Picking_Fruit_From_Ground, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Picking_Fruit_From_Small_Bush
+    animation : Picking_Fruit_From_Small_Bush
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__farming__harvest__farming_picking_fruit__front__still__picking_fruit_from_small_bush
+        variant=at | source=at_position | steps=animate(Picking_Fruit_From_Small_Bush, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__farming__harvest__farming_picking_fruit__front__still__picking_fruit_from_small_bush
+        variant=appear | source=appear_random | steps=teleport_random → animate(Picking_Fruit_From_Small_Bush, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Picking_Fruit_From_Tree
+    animation : Picking_Fruit_From_Tree
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__farming__harvest__farming_picking_fruit__front__still__picking_fruit_from_tree
+        variant=at | source=at_position | steps=animate(Picking_Fruit_From_Tree, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__farming__harvest__farming_picking_fruit__front__still__picking_fruit_from_tree
+        variant=appear | source=appear_random | steps=teleport_random → animate(Picking_Fruit_From_Tree, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: farming_pulling_plant
+  state=standing | category=farming | subCategory=plant_handling
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Kneeling_Pulling_And_Throwing_Plant
+    animation : Kneeling_Pulling_And_Throwing_Plant
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__farming__plant_handling__farming_pulling_plant__front__still__kneeling_pulling_and_throwing_plant
+        variant=at | source=at_position | steps=animate(Kneeling_Pulling_And_Throwing_Plant, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__farming__plant_handling__farming_pulling_plant__front__still__kneeling_pulling_and_throwing_plant
+        variant=appear | source=appear_random | steps=teleport_random → animate(Kneeling_Pulling_And_Throwing_Plant, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Standing_Pulling_And_Throwing_Plant
+    animation : Standing_Pulling_And_Throwing_Plant
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__farming__plant_handling__farming_pulling_plant__front__still__standing_pulling_and_throwing_plant
+        variant=at | source=at_position | steps=animate(Standing_Pulling_And_Throwing_Plant, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__farming__plant_handling__farming_pulling_plant__front__still__standing_pulling_and_throwing_plant
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Pulling_And_Throwing_Plant, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: farming_milking
+  state=standing | category=farming | subCategory=animal
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Milking_Cow
+    animation : Milking_Cow
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__farming__animal__farming_milking__front__still__milking_cow
+        variant=at | source=at_position | steps=animate(Milking_Cow, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__farming__animal__farming_milking__front__still__milking_cow
+        variant=appear | source=appear_random | steps=teleport_random → animate(Milking_Cow, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: farming_watering
+  state=standing | category=farming | subCategory=water
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Watering_Plants
+    animation : Watering_Plants
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__farming__water__farming_watering__front__still__watering_plants
+        variant=at | source=at_position | steps=animate(Watering_Plants, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__farming__water__farming_watering__front__still__watering_plants
+        variant=appear | source=appear_random | steps=teleport_random → animate(Watering_Plants, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+SUMMARY
+═══════════════════════════════════════════════════════════════
+
+  Total behaviours    : 24
+  Tester behaviours   : 12
+  Total clips         : 12
+
+  By group:
+    farming_digging            2
+    farming_planting           6
+    farming_harvesting         2
+    farming_picking_fruit      6
+    farming_pulling_plant      4
+    farming_milking            2
+    farming_watering           2
+
+  By face:
+    front      24
+
+  By motion:
+    still      24
+
+  Category: farming
+  Idle settle clip: Standing_Idle_Breathing

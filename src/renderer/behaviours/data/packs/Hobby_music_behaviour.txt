@@ -1,0 +1,172 @@
+# Hobby_music_behaviour.txt
+# ---------------------------------------------------------------------------
+# PACK        : Hobby_music_behaviour
+# GENERATED   : 16 behaviours
+# CLIPS       : 8 clips × (at_position + appear_random)
+# ID FORMAT   : <variant>__<state>__<category>__<subCategory>__<group>__<face>__<motion>__<clip>
+# FACE VALUES : front (0°)
+# MOTION      : still (in place) | moving (translates across screen)
+# VARIANT     : at (no teleport) | appear (teleport_random xs [-13,-10,-5,0,5,10,13])
+# SOURCE      : at_position | appear_random
+# SETTLE CLIPS: standing → Standing_Idle_Breathing | sitting → Sitting_Idle_1
+# ---------------------------------------------------------------------------
+
+
+═══════════════════════════════════════════════════════════════
+GROUP: hobby_music_drums
+  state=standing | category=hobby_music | subCategory=instrument
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Playing_Drums
+    animation : Playing_Drums
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__hobby_music__instrument__hobby_music_drums__front__still__playing_drums
+        variant=at | source=at_position | steps=animate(Playing_Drums, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__hobby_music__instrument__hobby_music_drums__front__still__playing_drums
+        variant=appear | source=appear_random | steps=teleport_random → animate(Playing_Drums, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: hobby_music_electric_guitar
+  state=standing | category=hobby_music | subCategory=instrument
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Playing_Electric_Guitar_Rock
+    animation : Playing_Electric_Guitar_Rock
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__hobby_music__instrument__hobby_music_electric_guitar__front__still__playing_electric_guitar_rock
+        variant=at | source=at_position | steps=animate(Playing_Electric_Guitar_Rock, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__hobby_music__instrument__hobby_music_electric_guitar__front__still__playing_electric_guitar_rock
+        variant=appear | source=appear_random | steps=teleport_random → animate(Playing_Electric_Guitar_Rock, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: hobby_music_guitar
+  state=standing | category=hobby_music | subCategory=instrument
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Playing_Guitar_Casually_And_Vibing
+    animation : Playing_Guitar_Casually_And_Vibing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__hobby_music__instrument__hobby_music_guitar__front__still__playing_guitar_casually_and_vibing
+        variant=at | source=at_position | steps=animate(Playing_Guitar_Casually_And_Vibing, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__hobby_music__instrument__hobby_music_guitar__front__still__playing_guitar_casually_and_vibing
+        variant=appear | source=appear_random | steps=teleport_random → animate(Playing_Guitar_Casually_And_Vibing, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: hobby_music_piano
+  state=sitting | category=hobby_music | subCategory=instrument
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Playing_Piano_1
+    animation : Playing_Piano_1
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__hobby_music__instrument__hobby_music_piano__front__still__playing_piano_1
+        variant=at | source=at_position | steps=animate(Playing_Piano_1, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__hobby_music__instrument__hobby_music_piano__front__still__playing_piano_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Playing_Piano_1, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Playing_Piano_2
+    animation : Playing_Piano_2
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__hobby_music__instrument__hobby_music_piano__front__still__playing_piano_2
+        variant=at | source=at_position | steps=animate(Playing_Piano_2, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__hobby_music__instrument__hobby_music_piano__front__still__playing_piano_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Playing_Piano_2, once) → animate(Sitting_Idle_1, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: hobby_music_violin
+  state=standing | category=hobby_music | subCategory=instrument
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Playing_Violin
+    animation : Playing_Violin
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__hobby_music__instrument__hobby_music_violin__front__still__playing_violin
+        variant=at | source=at_position | steps=animate(Playing_Violin, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__hobby_music__instrument__hobby_music_violin__front__still__playing_violin
+        variant=appear | source=appear_random | steps=teleport_random → animate(Playing_Violin, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: hobby_music_rapping
+  state=standing | category=hobby_music | subCategory=vocal
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Rapping
+    animation : Rapping
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__hobby_music__vocal__hobby_music_rapping__front__still__rapping
+        variant=at | source=at_position | steps=animate(Rapping, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__hobby_music__vocal__hobby_music_rapping__front__still__rapping
+        variant=appear | source=appear_random | steps=teleport_random → animate(Rapping, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: hobby_music_singing
+  state=standing | category=hobby_music | subCategory=vocal
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Singing
+    animation : Singing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__hobby_music__vocal__hobby_music_singing__front__still__singing
+        variant=at | source=at_position | steps=animate(Singing, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__hobby_music__vocal__hobby_music_singing__front__still__singing
+        variant=appear | source=appear_random | steps=teleport_random → animate(Singing, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+SUMMARY
+═══════════════════════════════════════════════════════════════
+
+  Total behaviours : 16
+  Total clips      : 8
+
+  By group:
+    hobby_music_drums              2
+    hobby_music_electric_guitar    2
+    hobby_music_guitar             2
+    hobby_music_piano              4
+    hobby_music_violin             2
+    hobby_music_rapping            2
+    hobby_music_singing            2
+
+  By face:
+    front      16
+
+  By motion:
+    still      16
+
+  By state:
+    standing       12
+    sitting        4
+
+  Idle settle clips: standing → Standing_Idle_Breathing | sitting → Sitting_Idle_1

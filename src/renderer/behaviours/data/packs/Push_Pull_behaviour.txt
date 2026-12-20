@@ -1,0 +1,122 @@
+# Push_Pull_behaviour.txt
+# ---------------------------------------------------------------------------
+# PACK        : Push_Pull_behaviour
+# GENERATED   : 8 behaviours
+# ID FORMAT   : <variant>__<state>__<category>__<subCategory>__<group>__<face>__<clip>__<direction>
+# FACE VALUES : left (-90°) | right (90°)
+# VARIANT     : at (single variant per behaviour)
+# SOURCE      : object_move
+# EDGE        : ±19
+# PUSH_SPEED  : 2
+# PULL_SPEED  : 2
+# MODE        : forward (push) | backward (pull)
+# ---------------------------------------------------------------------------
+
+
+═══════════════════════════════════════════════════════════════
+GROUP: object_push
+  state=standing | category=object | subCategory=push
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__object__push__object_push__left__pushing_object_4__right_to_left
+    mode      : forward
+    direction : right_to_left
+    face      : left
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(19) → rotate(y=-90°) → parallel(animate(Pushing_Object_4, loop) + move→(x=-19, speed=2)) → animate(Standing_Idle_Breathing, loop) → rotate(y=0°)
+
+  CLIP: at__standing__object__push__object_push__right__pushing_object_4__left_to_right
+    mode      : forward
+    direction : left_to_right
+    face      : right
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-19) → rotate(y=90°) → parallel(animate(Pushing_Object_4, loop) + move→(x=19, speed=2)) → animate(Standing_Idle_Breathing, loop) → rotate(y=0°)
+
+  CLIP: at__standing__object__push__object_push__left__standing_pushing_object__right_to_left
+    mode      : forward
+    direction : right_to_left
+    face      : left
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(19) → rotate(y=-90°) → parallel(animate(Standing_Pushing_Object, loop) + move→(x=-19, speed=2)) → animate(Standing_Idle_Breathing, loop) → rotate(y=0°)
+
+  CLIP: at__standing__object__push__object_push__right__standing_pushing_object__left_to_right
+    mode      : forward
+    direction : left_to_right
+    face      : right
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-19) → rotate(y=90°) → parallel(animate(Standing_Pushing_Object, loop) + move→(x=19, speed=2)) → animate(Standing_Idle_Breathing, loop) → rotate(y=0°)
+
+  CLIP: at__standing__object__push__object_push__left__standing_pushing_object_with_intense_effort__right_to_left
+    mode      : forward
+    direction : right_to_left
+    face      : left
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(19) → rotate(y=-90°) → parallel(animate(Standing_Pushing_Object_With_Intense_Effort, loop) + move→(x=-19, speed=2)) → animate(Standing_Idle_Breathing, loop) → rotate(y=0°)
+
+  CLIP: at__standing__object__push__object_push__right__standing_pushing_object_with_intense_effort__left_to_right
+    mode      : forward
+    direction : left_to_right
+    face      : right
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-19) → rotate(y=90°) → parallel(animate(Standing_Pushing_Object_With_Intense_Effort, loop) + move→(x=19, speed=2)) → animate(Standing_Idle_Breathing, loop) → rotate(y=0°)
+
+═══════════════════════════════════════════════════════════════
+GROUP: object_pull
+  state=standing | category=object | subCategory=pull
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__object__pull__object_pull__right__pulling_heavy_object__right_to_left
+    mode      : backward
+    direction : right_to_left
+    face      : right
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(19) → rotate(y=90°) → parallel(animate(Pulling_Heavy_Object, loop) + move→(x=-19, speed=2)) → animate(Standing_Idle_Breathing, loop) → rotate(y=0°)
+
+  CLIP: at__standing__object__pull__object_pull__right__pulling_heavy_object__left_to_right
+    mode      : backward
+    direction : left_to_right
+    face      : right
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(19) → rotate(y=90°) → parallel(animate(Pulling_Heavy_Object, loop) + move→(x=-19, speed=2)) → animate(Standing_Idle_Breathing, loop) → rotate(y=0°)
+
+═══════════════════════════════════════════════════════════════
+SUMMARY
+═══════════════════════════════════════════════════════════════
+
+  Total behaviours : 8
+
+  By group:
+    object_push    6
+    object_pull    2
+
+  By mode:
+    forward        6
+    backward       2
+
+  By direction:
+    right_to_left    4
+    left_to_right    4
+
+  By face:
+    left           3
+    right          5
+
+  By state: standing
+  By category: object
+  Idle settle clip: Standing_Idle_Breathing

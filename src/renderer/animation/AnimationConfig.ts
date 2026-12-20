@@ -1,5 +1,5 @@
 export const ANIMATION_CONFIG = {
-  basePath: "/assets/animations/Library/",
+  basePath: "/assets/animations/source/",
   fileExtension: ".fbx",
 
   defaultFadeDuration: 0.25,

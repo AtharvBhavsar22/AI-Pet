@@ -1,0 +1,728 @@
+# Daily_Work_behaviour.txt
+# ---------------------------------------------------------------------------
+# PACK        : Daily_Work_behaviour
+# GENERATED   : 270 behaviours
+# BREAKDOWN   : daily=180 | work=24 | object=60 | push=6
+# ID FORMAT   : <variant>__<state>__<category>__<subCategory>__<group>__<face>__<motion>__<clip>[__<orientation>]
+# FACE VALUES : front | right | left (orientation-matched)
+# MOTION      : still | moving
+# ROTATION    : 0 / ±45 / ±90 (baked per orientation)
+# SOURCE      : at_position | appear_random | object_move
+# SETTLE CLIPS: standing → Standing_Idle_Breathing | sitting → Sitting_Idle_1
+# ---------------------------------------------------------------------------
+
+
+═══════════════════════════════════════════════════════════════
+DAILY — 180 behaviours
+═══════════════════════════════════════════════════════════════
+
+── Drinking
+   subCategory=consumption | group=daily_consumption | state=standing | 10 behaviours
+  at__standing__daily__consumption__daily_consumption__front__still__drinking__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=at_position | steps=3
+  appear__standing__daily__consumption__daily_consumption__front__still__drinking__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=appear_random | steps=4
+  at__standing__daily__consumption__daily_consumption__right__still__drinking__right
+    face=right | motion=still | rotation=90° | orientation=right | source=at_position | steps=3
+  appear__standing__daily__consumption__daily_consumption__right__still__drinking__right
+    face=right | motion=still | rotation=90° | orientation=right | source=appear_random | steps=4
+  at__standing__daily__consumption__daily_consumption__left__still__drinking__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=at_position | steps=3
+  appear__standing__daily__consumption__daily_consumption__left__still__drinking__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=appear_random | steps=4
+  at__standing__daily__consumption__daily_consumption__right__still__drinking__right_45
+    face=right | motion=still | rotation=45° | orientation=right_45 | source=at_position | steps=3
+  appear__standing__daily__consumption__daily_consumption__right__still__drinking__right_45
+    face=right | motion=still | rotation=45° | orientation=right_45 | source=appear_random | steps=4
+  at__standing__daily__consumption__daily_consumption__left__still__drinking__left_45
+    face=left | motion=still | rotation=-45° | orientation=left_45 | source=at_position | steps=3
+  appear__standing__daily__consumption__daily_consumption__left__still__drinking__left_45
+    face=left | motion=still | rotation=-45° | orientation=left_45 | source=appear_random | steps=4
+
+── Smoking
+   subCategory=consumption | group=daily_consumption | state=standing | 10 behaviours
+  at__standing__daily__consumption__daily_consumption__front__still__smoking__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=at_position | steps=3
+  appear__standing__daily__consumption__daily_consumption__front__still__smoking__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=appear_random | steps=4
+  at__standing__daily__consumption__daily_consumption__right__still__smoking__right
+    face=right | motion=still | rotation=90° | orientation=right | source=at_position | steps=3
+  appear__standing__daily__consumption__daily_consumption__right__still__smoking__right
+    face=right | motion=still | rotation=90° | orientation=right | source=appear_random | steps=4
+  at__standing__daily__consumption__daily_consumption__left__still__smoking__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=at_position | steps=3
+  appear__standing__daily__consumption__daily_consumption__left__still__smoking__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=appear_random | steps=4
+  at__standing__daily__consumption__daily_consumption__right__still__smoking__right_45
+    face=right | motion=still | rotation=45° | orientation=right_45 | source=at_position | steps=3
+  appear__standing__daily__consumption__daily_consumption__right__still__smoking__right_45
+    face=right | motion=still | rotation=45° | orientation=right_45 | source=appear_random | steps=4
+  at__standing__daily__consumption__daily_consumption__left__still__smoking__left_45
+    face=left | motion=still | rotation=-45° | orientation=left_45 | source=at_position | steps=3
+  appear__standing__daily__consumption__daily_consumption__left__still__smoking__left_45
+    face=left | motion=still | rotation=-45° | orientation=left_45 | source=appear_random | steps=4
+
+── Bartending
+   subCategory=consumption | group=daily_consumption | state=standing | 10 behaviours
+  at__standing__daily__consumption__daily_consumption__front__still__bartending__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=at_position | steps=3
+  appear__standing__daily__consumption__daily_consumption__front__still__bartending__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=appear_random | steps=4
+  at__standing__daily__consumption__daily_consumption__right__still__bartending__right
+    face=right | motion=still | rotation=90° | orientation=right | source=at_position | steps=3
+  appear__standing__daily__consumption__daily_consumption__right__still__bartending__right
+    face=right | motion=still | rotation=90° | orientation=right | source=appear_random | steps=4
+  at__standing__daily__consumption__daily_consumption__left__still__bartending__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=at_position | steps=3
+  appear__standing__daily__consumption__daily_consumption__left__still__bartending__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=appear_random | steps=4
+  at__standing__daily__consumption__daily_consumption__right__still__bartending__right_45
+    face=right | motion=still | rotation=45° | orientation=right_45 | source=at_position | steps=3
+  appear__standing__daily__consumption__daily_consumption__right__still__bartending__right_45
+    face=right | motion=still | rotation=45° | orientation=right_45 | source=appear_random | steps=4
+  at__standing__daily__consumption__daily_consumption__left__still__bartending__left_45
+    face=left | motion=still | rotation=-45° | orientation=left_45 | source=at_position | steps=3
+  appear__standing__daily__consumption__daily_consumption__left__still__bartending__left_45
+    face=left | motion=still | rotation=-45° | orientation=left_45 | source=appear_random | steps=4
+
+── Operating_Fax_Machine
+   subCategory=office | group=daily_office | state=standing | 10 behaviours
+  at__standing__daily__office__daily_office__front__still__operating_fax_machine__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=at_position | steps=3
+  appear__standing__daily__office__daily_office__front__still__operating_fax_machine__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=appear_random | steps=4
+  at__standing__daily__office__daily_office__right__still__operating_fax_machine__right
+    face=right | motion=still | rotation=90° | orientation=right | source=at_position | steps=3
+  appear__standing__daily__office__daily_office__right__still__operating_fax_machine__right
+    face=right | motion=still | rotation=90° | orientation=right | source=appear_random | steps=4
+  at__standing__daily__office__daily_office__left__still__operating_fax_machine__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=at_position | steps=3
+  appear__standing__daily__office__daily_office__left__still__operating_fax_machine__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=appear_random | steps=4
+  at__standing__daily__office__daily_office__right__still__operating_fax_machine__right_45
+    face=right | motion=still | rotation=45° | orientation=right_45 | source=at_position | steps=3
+  appear__standing__daily__office__daily_office__right__still__operating_fax_machine__right_45
+    face=right | motion=still | rotation=45° | orientation=right_45 | source=appear_random | steps=4
+  at__standing__daily__office__daily_office__left__still__operating_fax_machine__left_45
+    face=left | motion=still | rotation=-45° | orientation=left_45 | source=at_position | steps=3
+  appear__standing__daily__office__daily_office__left__still__operating_fax_machine__left_45
+    face=left | motion=still | rotation=-45° | orientation=left_45 | source=appear_random | steps=4
+
+── Sending_Fax
+   subCategory=office | group=daily_office | state=standing | 10 behaviours
+  at__standing__daily__office__daily_office__front__still__sending_fax__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=at_position | steps=3
+  appear__standing__daily__office__daily_office__front__still__sending_fax__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=appear_random | steps=4
+  at__standing__daily__office__daily_office__right__still__sending_fax__right
+    face=right | motion=still | rotation=90° | orientation=right | source=at_position | steps=3
+  appear__standing__daily__office__daily_office__right__still__sending_fax__right
+    face=right | motion=still | rotation=90° | orientation=right | source=appear_random | steps=4
+  at__standing__daily__office__daily_office__left__still__sending_fax__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=at_position | steps=3
+  appear__standing__daily__office__daily_office__left__still__sending_fax__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=appear_random | steps=4
+  at__standing__daily__office__daily_office__right__still__sending_fax__right_45
+    face=right | motion=still | rotation=45° | orientation=right_45 | source=at_position | steps=3
+  appear__standing__daily__office__daily_office__right__still__sending_fax__right_45
+    face=right | motion=still | rotation=45° | orientation=right_45 | source=appear_random | steps=4
+  at__standing__daily__office__daily_office__left__still__sending_fax__left_45
+    face=left | motion=still | rotation=-45° | orientation=left_45 | source=at_position | steps=3
+  appear__standing__daily__office__daily_office__left__still__sending_fax__left_45
+    face=left | motion=still | rotation=-45° | orientation=left_45 | source=appear_random | steps=4
+
+── Patting
+   subCategory=affection | group=daily_affection | state=standing | 10 behaviours
+  at__standing__daily__affection__daily_affection__front__still__patting__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=at_position | steps=3
+  appear__standing__daily__affection__daily_affection__front__still__patting__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=appear_random | steps=4
+  at__standing__daily__affection__daily_affection__right__still__patting__right
+    face=right | motion=still | rotation=90° | orientation=right | source=at_position | steps=3
+  appear__standing__daily__affection__daily_affection__right__still__patting__right
+    face=right | motion=still | rotation=90° | orientation=right | source=appear_random | steps=4
+  at__standing__daily__affection__daily_affection__left__still__patting__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=at_position | steps=3
+  appear__standing__daily__affection__daily_affection__left__still__patting__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=appear_random | steps=4
+  at__standing__daily__affection__daily_affection__right__still__patting__right_45
+    face=right | motion=still | rotation=45° | orientation=right_45 | source=at_position | steps=3
+  appear__standing__daily__affection__daily_affection__right__still__patting__right_45
+    face=right | motion=still | rotation=45° | orientation=right_45 | source=appear_random | steps=4
+  at__standing__daily__affection__daily_affection__left__still__patting__left_45
+    face=left | motion=still | rotation=-45° | orientation=left_45 | source=at_position | steps=3
+  appear__standing__daily__affection__daily_affection__left__still__patting__left_45
+    face=left | motion=still | rotation=-45° | orientation=left_45 | source=appear_random | steps=4
+
+── Petting_Animal
+   subCategory=affection | group=daily_affection | state=standing | 10 behaviours
+  at__standing__daily__affection__daily_affection__front__still__petting_animal__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=at_position | steps=3
+  appear__standing__daily__affection__daily_affection__front__still__petting_animal__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=appear_random | steps=4
+  at__standing__daily__affection__daily_affection__right__still__petting_animal__right
+    face=right | motion=still | rotation=90° | orientation=right | source=at_position | steps=3
+  appear__standing__daily__affection__daily_affection__right__still__petting_animal__right
+    face=right | motion=still | rotation=90° | orientation=right | source=appear_random | steps=4
+  at__standing__daily__affection__daily_affection__left__still__petting_animal__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=at_position | steps=3
+  appear__standing__daily__affection__daily_affection__left__still__petting_animal__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=appear_random | steps=4
+  at__standing__daily__affection__daily_affection__right__still__petting_animal__right_45
+    face=right | motion=still | rotation=45° | orientation=right_45 | source=at_position | steps=3
+  appear__standing__daily__affection__daily_affection__right__still__petting_animal__right_45
+    face=right | motion=still | rotation=45° | orientation=right_45 | source=appear_random | steps=4
+  at__standing__daily__affection__daily_affection__left__still__petting_animal__left_45
+    face=left | motion=still | rotation=-45° | orientation=left_45 | source=at_position | steps=3
+  appear__standing__daily__affection__daily_affection__left__still__petting_animal__left_45
+    face=left | motion=still | rotation=-45° | orientation=left_45 | source=appear_random | steps=4
+
+── Fishing_Cast
+   subCategory=fishing | group=daily_fishing | state=standing | 10 behaviours
+  at__standing__daily__fishing__daily_fishing__front__still__fishing_cast__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=at_position | steps=3
+  appear__standing__daily__fishing__daily_fishing__front__still__fishing_cast__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=appear_random | steps=4
+  at__standing__daily__fishing__daily_fishing__right__still__fishing_cast__right
+    face=right | motion=still | rotation=90° | orientation=right | source=at_position | steps=3
+  appear__standing__daily__fishing__daily_fishing__right__still__fishing_cast__right
+    face=right | motion=still | rotation=90° | orientation=right | source=appear_random | steps=4
+  at__standing__daily__fishing__daily_fishing__left__still__fishing_cast__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=at_position | steps=3
+  appear__standing__daily__fishing__daily_fishing__left__still__fishing_cast__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=appear_random | steps=4
+  at__standing__daily__fishing__daily_fishing__right__still__fishing_cast__right_45
+    face=right | motion=still | rotation=45° | orientation=right_45 | source=at_position | steps=3
+  appear__standing__daily__fishing__daily_fishing__right__still__fishing_cast__right_45
+    face=right | motion=still | rotation=45° | orientation=right_45 | source=appear_random | steps=4
+  at__standing__daily__fishing__daily_fishing__left__still__fishing_cast__left_45
+    face=left | motion=still | rotation=-45° | orientation=left_45 | source=at_position | steps=3
+  appear__standing__daily__fishing__daily_fishing__left__still__fishing_cast__left_45
+    face=left | motion=still | rotation=-45° | orientation=left_45 | source=appear_random | steps=4
+
+── Fishing_Idle
+   subCategory=fishing | group=daily_fishing | state=standing | 10 behaviours
+  at__standing__daily__fishing__daily_fishing__front__still__fishing_idle__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=at_position | steps=3
+  appear__standing__daily__fishing__daily_fishing__front__still__fishing_idle__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=appear_random | steps=4
+  at__standing__daily__fishing__daily_fishing__right__still__fishing_idle__right
+    face=right | motion=still | rotation=90° | orientation=right | source=at_position | steps=3
+  appear__standing__daily__fishing__daily_fishing__right__still__fishing_idle__right
+    face=right | motion=still | rotation=90° | orientation=right | source=appear_random | steps=4
+  at__standing__daily__fishing__daily_fishing__left__still__fishing_idle__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=at_position | steps=3
+  appear__standing__daily__fishing__daily_fishing__left__still__fishing_idle__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=appear_random | steps=4
+  at__standing__daily__fishing__daily_fishing__right__still__fishing_idle__right_45
+    face=right | motion=still | rotation=45° | orientation=right_45 | source=at_position | steps=3
+  appear__standing__daily__fishing__daily_fishing__right__still__fishing_idle__right_45
+    face=right | motion=still | rotation=45° | orientation=right_45 | source=appear_random | steps=4
+  at__standing__daily__fishing__daily_fishing__left__still__fishing_idle__left_45
+    face=left | motion=still | rotation=-45° | orientation=left_45 | source=at_position | steps=3
+  appear__standing__daily__fishing__daily_fishing__left__still__fishing_idle__left_45
+    face=left | motion=still | rotation=-45° | orientation=left_45 | source=appear_random | steps=4
+
+── Praying_1
+   subCategory=spiritual | group=daily_spiritual | state=standing | 10 behaviours
+  at__standing__daily__spiritual__daily_spiritual__front__still__praying_1__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=at_position | steps=3
+  appear__standing__daily__spiritual__daily_spiritual__front__still__praying_1__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=appear_random | steps=4
+  at__standing__daily__spiritual__daily_spiritual__right__still__praying_1__right
+    face=right | motion=still | rotation=90° | orientation=right | source=at_position | steps=3
+  appear__standing__daily__spiritual__daily_spiritual__right__still__praying_1__right
+    face=right | motion=still | rotation=90° | orientation=right | source=appear_random | steps=4
+  at__standing__daily__spiritual__daily_spiritual__left__still__praying_1__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=at_position | steps=3
+  appear__standing__daily__spiritual__daily_spiritual__left__still__praying_1__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=appear_random | steps=4
+  at__standing__daily__spiritual__daily_spiritual__right__still__praying_1__right_45
+    face=right | motion=still | rotation=45° | orientation=right_45 | source=at_position | steps=3
+  appear__standing__daily__spiritual__daily_spiritual__right__still__praying_1__right_45
+    face=right | motion=still | rotation=45° | orientation=right_45 | source=appear_random | steps=4
+  at__standing__daily__spiritual__daily_spiritual__left__still__praying_1__left_45
+    face=left | motion=still | rotation=-45° | orientation=left_45 | source=at_position | steps=3
+  appear__standing__daily__spiritual__daily_spiritual__left__still__praying_1__left_45
+    face=left | motion=still | rotation=-45° | orientation=left_45 | source=appear_random | steps=4
+
+── Praying_2
+   subCategory=spiritual | group=daily_spiritual | state=standing | 10 behaviours
+  at__standing__daily__spiritual__daily_spiritual__front__still__praying_2__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=at_position | steps=3
+  appear__standing__daily__spiritual__daily_spiritual__front__still__praying_2__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=appear_random | steps=4
+  at__standing__daily__spiritual__daily_spiritual__right__still__praying_2__right
+    face=right | motion=still | rotation=90° | orientation=right | source=at_position | steps=3
+  appear__standing__daily__spiritual__daily_spiritual__right__still__praying_2__right
+    face=right | motion=still | rotation=90° | orientation=right | source=appear_random | steps=4
+  at__standing__daily__spiritual__daily_spiritual__left__still__praying_2__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=at_position | steps=3
+  appear__standing__daily__spiritual__daily_spiritual__left__still__praying_2__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=appear_random | steps=4
+  at__standing__daily__spiritual__daily_spiritual__right__still__praying_2__right_45
+    face=right | motion=still | rotation=45° | orientation=right_45 | source=at_position | steps=3
+  appear__standing__daily__spiritual__daily_spiritual__right__still__praying_2__right_45
+    face=right | motion=still | rotation=45° | orientation=right_45 | source=appear_random | steps=4
+  at__standing__daily__spiritual__daily_spiritual__left__still__praying_2__left_45
+    face=left | motion=still | rotation=-45° | orientation=left_45 | source=at_position | steps=3
+  appear__standing__daily__spiritual__daily_spiritual__left__still__praying_2__left_45
+    face=left | motion=still | rotation=-45° | orientation=left_45 | source=appear_random | steps=4
+
+── Praying_3
+   subCategory=spiritual | group=daily_spiritual | state=standing | 10 behaviours
+  at__standing__daily__spiritual__daily_spiritual__front__still__praying_3__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=at_position | steps=3
+  appear__standing__daily__spiritual__daily_spiritual__front__still__praying_3__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=appear_random | steps=4
+  at__standing__daily__spiritual__daily_spiritual__right__still__praying_3__right
+    face=right | motion=still | rotation=90° | orientation=right | source=at_position | steps=3
+  appear__standing__daily__spiritual__daily_spiritual__right__still__praying_3__right
+    face=right | motion=still | rotation=90° | orientation=right | source=appear_random | steps=4
+  at__standing__daily__spiritual__daily_spiritual__left__still__praying_3__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=at_position | steps=3
+  appear__standing__daily__spiritual__daily_spiritual__left__still__praying_3__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=appear_random | steps=4
+  at__standing__daily__spiritual__daily_spiritual__right__still__praying_3__right_45
+    face=right | motion=still | rotation=45° | orientation=right_45 | source=at_position | steps=3
+  appear__standing__daily__spiritual__daily_spiritual__right__still__praying_3__right_45
+    face=right | motion=still | rotation=45° | orientation=right_45 | source=appear_random | steps=4
+  at__standing__daily__spiritual__daily_spiritual__left__still__praying_3__left_45
+    face=left | motion=still | rotation=-45° | orientation=left_45 | source=at_position | steps=3
+  appear__standing__daily__spiritual__daily_spiritual__left__still__praying_3__left_45
+    face=left | motion=still | rotation=-45° | orientation=left_45 | source=appear_random | steps=4
+
+── Praying_4
+   subCategory=spiritual | group=daily_spiritual | state=standing | 10 behaviours
+  at__standing__daily__spiritual__daily_spiritual__front__still__praying_4__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=at_position | steps=3
+  appear__standing__daily__spiritual__daily_spiritual__front__still__praying_4__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=appear_random | steps=4
+  at__standing__daily__spiritual__daily_spiritual__right__still__praying_4__right
+    face=right | motion=still | rotation=90° | orientation=right | source=at_position | steps=3
+  appear__standing__daily__spiritual__daily_spiritual__right__still__praying_4__right
+    face=right | motion=still | rotation=90° | orientation=right | source=appear_random | steps=4
+  at__standing__daily__spiritual__daily_spiritual__left__still__praying_4__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=at_position | steps=3
+  appear__standing__daily__spiritual__daily_spiritual__left__still__praying_4__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=appear_random | steps=4
+  at__standing__daily__spiritual__daily_spiritual__right__still__praying_4__right_45
+    face=right | motion=still | rotation=45° | orientation=right_45 | source=at_position | steps=3
+  appear__standing__daily__spiritual__daily_spiritual__right__still__praying_4__right_45
+    face=right | motion=still | rotation=45° | orientation=right_45 | source=appear_random | steps=4
+  at__standing__daily__spiritual__daily_spiritual__left__still__praying_4__left_45
+    face=left | motion=still | rotation=-45° | orientation=left_45 | source=at_position | steps=3
+  appear__standing__daily__spiritual__daily_spiritual__left__still__praying_4__left_45
+    face=left | motion=still | rotation=-45° | orientation=left_45 | source=appear_random | steps=4
+
+── Praying_5
+   subCategory=spiritual | group=daily_spiritual | state=standing | 10 behaviours
+  at__standing__daily__spiritual__daily_spiritual__front__still__praying_5__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=at_position | steps=3
+  appear__standing__daily__spiritual__daily_spiritual__front__still__praying_5__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=appear_random | steps=4
+  at__standing__daily__spiritual__daily_spiritual__right__still__praying_5__right
+    face=right | motion=still | rotation=90° | orientation=right | source=at_position | steps=3
+  appear__standing__daily__spiritual__daily_spiritual__right__still__praying_5__right
+    face=right | motion=still | rotation=90° | orientation=right | source=appear_random | steps=4
+  at__standing__daily__spiritual__daily_spiritual__left__still__praying_5__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=at_position | steps=3
+  appear__standing__daily__spiritual__daily_spiritual__left__still__praying_5__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=appear_random | steps=4
+  at__standing__daily__spiritual__daily_spiritual__right__still__praying_5__right_45
+    face=right | motion=still | rotation=45° | orientation=right_45 | source=at_position | steps=3
+  appear__standing__daily__spiritual__daily_spiritual__right__still__praying_5__right_45
+    face=right | motion=still | rotation=45° | orientation=right_45 | source=appear_random | steps=4
+  at__standing__daily__spiritual__daily_spiritual__left__still__praying_5__left_45
+    face=left | motion=still | rotation=-45° | orientation=left_45 | source=at_position | steps=3
+  appear__standing__daily__spiritual__daily_spiritual__left__still__praying_5__left_45
+    face=left | motion=still | rotation=-45° | orientation=left_45 | source=appear_random | steps=4
+
+── Counting_1
+   subCategory=counting | group=daily_counting | state=standing | 10 behaviours
+  at__standing__daily__counting__daily_counting__front__still__counting_1__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=at_position | steps=3
+  appear__standing__daily__counting__daily_counting__front__still__counting_1__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=appear_random | steps=4
+  at__standing__daily__counting__daily_counting__right__still__counting_1__right
+    face=right | motion=still | rotation=90° | orientation=right | source=at_position | steps=3
+  appear__standing__daily__counting__daily_counting__right__still__counting_1__right
+    face=right | motion=still | rotation=90° | orientation=right | source=appear_random | steps=4
+  at__standing__daily__counting__daily_counting__left__still__counting_1__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=at_position | steps=3
+  appear__standing__daily__counting__daily_counting__left__still__counting_1__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=appear_random | steps=4
+  at__standing__daily__counting__daily_counting__right__still__counting_1__right_45
+    face=right | motion=still | rotation=45° | orientation=right_45 | source=at_position | steps=3
+  appear__standing__daily__counting__daily_counting__right__still__counting_1__right_45
+    face=right | motion=still | rotation=45° | orientation=right_45 | source=appear_random | steps=4
+  at__standing__daily__counting__daily_counting__left__still__counting_1__left_45
+    face=left | motion=still | rotation=-45° | orientation=left_45 | source=at_position | steps=3
+  appear__standing__daily__counting__daily_counting__left__still__counting_1__left_45
+    face=left | motion=still | rotation=-45° | orientation=left_45 | source=appear_random | steps=4
+
+── Counting_2
+   subCategory=counting | group=daily_counting | state=standing | 10 behaviours
+  at__standing__daily__counting__daily_counting__front__still__counting_2__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=at_position | steps=3
+  appear__standing__daily__counting__daily_counting__front__still__counting_2__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=appear_random | steps=4
+  at__standing__daily__counting__daily_counting__right__still__counting_2__right
+    face=right | motion=still | rotation=90° | orientation=right | source=at_position | steps=3
+  appear__standing__daily__counting__daily_counting__right__still__counting_2__right
+    face=right | motion=still | rotation=90° | orientation=right | source=appear_random | steps=4
+  at__standing__daily__counting__daily_counting__left__still__counting_2__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=at_position | steps=3
+  appear__standing__daily__counting__daily_counting__left__still__counting_2__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=appear_random | steps=4
+  at__standing__daily__counting__daily_counting__right__still__counting_2__right_45
+    face=right | motion=still | rotation=45° | orientation=right_45 | source=at_position | steps=3
+  appear__standing__daily__counting__daily_counting__right__still__counting_2__right_45
+    face=right | motion=still | rotation=45° | orientation=right_45 | source=appear_random | steps=4
+  at__standing__daily__counting__daily_counting__left__still__counting_2__left_45
+    face=left | motion=still | rotation=-45° | orientation=left_45 | source=at_position | steps=3
+  appear__standing__daily__counting__daily_counting__left__still__counting_2__left_45
+    face=left | motion=still | rotation=-45° | orientation=left_45 | source=appear_random | steps=4
+
+── Standing_Thumbs_Up
+   subCategory=gesture | group=daily_gesture | state=standing | 10 behaviours
+  at__standing__daily__gesture__daily_gesture__front__still__standing_thumbs_up__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=at_position | steps=3
+  appear__standing__daily__gesture__daily_gesture__front__still__standing_thumbs_up__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=appear_random | steps=4
+  at__standing__daily__gesture__daily_gesture__right__still__standing_thumbs_up__right
+    face=right | motion=still | rotation=90° | orientation=right | source=at_position | steps=3
+  appear__standing__daily__gesture__daily_gesture__right__still__standing_thumbs_up__right
+    face=right | motion=still | rotation=90° | orientation=right | source=appear_random | steps=4
+  at__standing__daily__gesture__daily_gesture__left__still__standing_thumbs_up__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=at_position | steps=3
+  appear__standing__daily__gesture__daily_gesture__left__still__standing_thumbs_up__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=appear_random | steps=4
+  at__standing__daily__gesture__daily_gesture__right__still__standing_thumbs_up__right_45
+    face=right | motion=still | rotation=45° | orientation=right_45 | source=at_position | steps=3
+  appear__standing__daily__gesture__daily_gesture__right__still__standing_thumbs_up__right_45
+    face=right | motion=still | rotation=45° | orientation=right_45 | source=appear_random | steps=4
+  at__standing__daily__gesture__daily_gesture__left__still__standing_thumbs_up__left_45
+    face=left | motion=still | rotation=-45° | orientation=left_45 | source=at_position | steps=3
+  appear__standing__daily__gesture__daily_gesture__left__still__standing_thumbs_up__left_45
+    face=left | motion=still | rotation=-45° | orientation=left_45 | source=appear_random | steps=4
+
+── Sitting_Thumbs_Up
+   subCategory=gesture | group=daily_gesture | state=sitting | 10 behaviours
+  at__sitting__daily__gesture__daily_gesture__front__still__sitting_thumbs_up__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=at_position | steps=3
+  appear__sitting__daily__gesture__daily_gesture__front__still__sitting_thumbs_up__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=appear_random | steps=4
+  at__sitting__daily__gesture__daily_gesture__right__still__sitting_thumbs_up__right
+    face=right | motion=still | rotation=90° | orientation=right | source=at_position | steps=3
+  appear__sitting__daily__gesture__daily_gesture__right__still__sitting_thumbs_up__right
+    face=right | motion=still | rotation=90° | orientation=right | source=appear_random | steps=4
+  at__sitting__daily__gesture__daily_gesture__left__still__sitting_thumbs_up__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=at_position | steps=3
+  appear__sitting__daily__gesture__daily_gesture__left__still__sitting_thumbs_up__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=appear_random | steps=4
+  at__sitting__daily__gesture__daily_gesture__right__still__sitting_thumbs_up__right_45
+    face=right | motion=still | rotation=45° | orientation=right_45 | source=at_position | steps=3
+  appear__sitting__daily__gesture__daily_gesture__right__still__sitting_thumbs_up__right_45
+    face=right | motion=still | rotation=45° | orientation=right_45 | source=appear_random | steps=4
+  at__sitting__daily__gesture__daily_gesture__left__still__sitting_thumbs_up__left_45
+    face=left | motion=still | rotation=-45° | orientation=left_45 | source=at_position | steps=3
+  appear__sitting__daily__gesture__daily_gesture__left__still__sitting_thumbs_up__left_45
+    face=left | motion=still | rotation=-45° | orientation=left_45 | source=appear_random | steps=4
+
+═══════════════════════════════════════════════════════════════
+WORK — 24 behaviours
+═══════════════════════════════════════════════════════════════
+
+── Typing_On_Keyboard
+   subCategory=desk | group=work_desk | state=sitting | 6 behaviours
+  at__sitting__work__desk__work_desk__front__still__typing_on_keyboard__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=at_position | steps=3
+  appear__sitting__work__desk__work_desk__front__still__typing_on_keyboard__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=appear_random | steps=4
+  at__sitting__work__desk__work_desk__right__still__typing_on_keyboard__right
+    face=right | motion=still | rotation=90° | orientation=right | source=at_position | steps=3
+  appear__sitting__work__desk__work_desk__right__still__typing_on_keyboard__right
+    face=right | motion=still | rotation=90° | orientation=right | source=appear_random | steps=4
+  at__sitting__work__desk__work_desk__left__still__typing_on_keyboard__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=at_position | steps=3
+  appear__sitting__work__desk__work_desk__left__still__typing_on_keyboard__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=appear_random | steps=4
+
+── Writing
+   subCategory=desk | group=work_desk | state=sitting | 6 behaviours
+  at__sitting__work__desk__work_desk__front__still__writing__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=at_position | steps=3
+  appear__sitting__work__desk__work_desk__front__still__writing__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=appear_random | steps=4
+  at__sitting__work__desk__work_desk__right__still__writing__right
+    face=right | motion=still | rotation=90° | orientation=right | source=at_position | steps=3
+  appear__sitting__work__desk__work_desk__right__still__writing__right
+    face=right | motion=still | rotation=90° | orientation=right | source=appear_random | steps=4
+  at__sitting__work__desk__work_desk__left__still__writing__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=at_position | steps=3
+  appear__sitting__work__desk__work_desk__left__still__writing__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=appear_random | steps=4
+
+── Sitting_Down_And_Start_Typing
+   subCategory=desk | group=work_desk | state=sitting | 6 behaviours
+  at__sitting__work__desk__work_desk__front__still__sitting_down_and_start_typing__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=at_position | steps=3
+  appear__sitting__work__desk__work_desk__front__still__sitting_down_and_start_typing__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=appear_random | steps=4
+  at__sitting__work__desk__work_desk__right__still__sitting_down_and_start_typing__right
+    face=right | motion=still | rotation=90° | orientation=right | source=at_position | steps=3
+  appear__sitting__work__desk__work_desk__right__still__sitting_down_and_start_typing__right
+    face=right | motion=still | rotation=90° | orientation=right | source=appear_random | steps=4
+  at__sitting__work__desk__work_desk__left__still__sitting_down_and_start_typing__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=at_position | steps=3
+  appear__sitting__work__desk__work_desk__left__still__sitting_down_and_start_typing__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=appear_random | steps=4
+
+── Sitting_And_Stopping_Typing
+   subCategory=desk | group=work_desk | state=sitting | 6 behaviours
+  at__sitting__work__desk__work_desk__front__still__sitting_and_stopping_typing__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=at_position | steps=3
+  appear__sitting__work__desk__work_desk__front__still__sitting_and_stopping_typing__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=appear_random | steps=4
+  at__sitting__work__desk__work_desk__right__still__sitting_and_stopping_typing__right
+    face=right | motion=still | rotation=90° | orientation=right | source=at_position | steps=3
+  appear__sitting__work__desk__work_desk__right__still__sitting_and_stopping_typing__right
+    face=right | motion=still | rotation=90° | orientation=right | source=appear_random | steps=4
+  at__sitting__work__desk__work_desk__left__still__sitting_and_stopping_typing__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=at_position | steps=3
+  appear__sitting__work__desk__work_desk__left__still__sitting_and_stopping_typing__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=appear_random | steps=4
+
+═══════════════════════════════════════════════════════════════
+OBJECT — 60 behaviours
+═══════════════════════════════════════════════════════════════
+
+── Carrying_Object
+   subCategory=carry | group=object_carry | state=standing | 6 behaviours
+  at__standing__object__carry__object_carry__front__still__carrying_object__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=at_position | steps=3
+  appear__standing__object__carry__object_carry__front__still__carrying_object__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=appear_random | steps=4
+  at__standing__object__carry__object_carry__right__still__carrying_object__right
+    face=right | motion=still | rotation=90° | orientation=right | source=at_position | steps=3
+  appear__standing__object__carry__object_carry__right__still__carrying_object__right
+    face=right | motion=still | rotation=90° | orientation=right | source=appear_random | steps=4
+  at__standing__object__carry__object_carry__left__still__carrying_object__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=at_position | steps=3
+  appear__standing__object__carry__object_carry__left__still__carrying_object__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=appear_random | steps=4
+
+── Opening_Container_Lid
+   subCategory=container | group=object_container | state=standing | 6 behaviours
+  at__standing__object__container__object_container__front__still__opening_container_lid__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=at_position | steps=3
+  appear__standing__object__container__object_container__front__still__opening_container_lid__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=appear_random | steps=4
+  at__standing__object__container__object_container__right__still__opening_container_lid__right
+    face=right | motion=still | rotation=90° | orientation=right | source=at_position | steps=3
+  appear__standing__object__container__object_container__right__still__opening_container_lid__right
+    face=right | motion=still | rotation=90° | orientation=right | source=appear_random | steps=4
+  at__standing__object__container__object_container__left__still__opening_container_lid__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=at_position | steps=3
+  appear__standing__object__container__object_container__left__still__opening_container_lid__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=appear_random | steps=4
+
+── Closing_Container_Lid
+   subCategory=container | group=object_container | state=standing | 6 behaviours
+  at__standing__object__container__object_container__front__still__closing_container_lid__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=at_position | steps=3
+  appear__standing__object__container__object_container__front__still__closing_container_lid__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=appear_random | steps=4
+  at__standing__object__container__object_container__right__still__closing_container_lid__right
+    face=right | motion=still | rotation=90° | orientation=right | source=at_position | steps=3
+  appear__standing__object__container__object_container__right__still__closing_container_lid__right
+    face=right | motion=still | rotation=90° | orientation=right | source=appear_random | steps=4
+  at__standing__object__container__object_container__left__still__closing_container_lid__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=at_position | steps=3
+  appear__standing__object__container__object_container__left__still__closing_container_lid__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=appear_random | steps=4
+
+── Opening_Door_Inward
+   subCategory=door | group=object_door | state=standing | 6 behaviours
+  at__standing__object__door__object_door__front__still__opening_door_inward__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=at_position | steps=3
+  appear__standing__object__door__object_door__front__still__opening_door_inward__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=appear_random | steps=4
+  at__standing__object__door__object_door__right__still__opening_door_inward__right
+    face=right | motion=still | rotation=90° | orientation=right | source=at_position | steps=3
+  appear__standing__object__door__object_door__right__still__opening_door_inward__right
+    face=right | motion=still | rotation=90° | orientation=right | source=appear_random | steps=4
+  at__standing__object__door__object_door__left__still__opening_door_inward__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=at_position | steps=3
+  appear__standing__object__door__object_door__left__still__opening_door_inward__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=appear_random | steps=4
+
+── Opening_Door_Outward
+   subCategory=door | group=object_door | state=standing | 6 behaviours
+  at__standing__object__door__object_door__front__still__opening_door_outward__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=at_position | steps=3
+  appear__standing__object__door__object_door__front__still__opening_door_outward__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=appear_random | steps=4
+  at__standing__object__door__object_door__right__still__opening_door_outward__right
+    face=right | motion=still | rotation=90° | orientation=right | source=at_position | steps=3
+  appear__standing__object__door__object_door__right__still__opening_door_outward__right
+    face=right | motion=still | rotation=90° | orientation=right | source=appear_random | steps=4
+  at__standing__object__door__object_door__left__still__opening_door_outward__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=at_position | steps=3
+  appear__standing__object__door__object_door__left__still__opening_door_outward__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=appear_random | steps=4
+
+── Picking_Up_Small_Object_With_One_Hand
+   subCategory=pickup | group=object_pickup | state=standing | 6 behaviours
+  at__standing__object__pickup__object_pickup__front__still__picking_up_small_object_with_one_hand__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=at_position | steps=3
+  appear__standing__object__pickup__object_pickup__front__still__picking_up_small_object_with_one_hand__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=appear_random | steps=4
+  at__standing__object__pickup__object_pickup__right__still__picking_up_small_object_with_one_hand__right
+    face=right | motion=still | rotation=90° | orientation=right | source=at_position | steps=3
+  appear__standing__object__pickup__object_pickup__right__still__picking_up_small_object_with_one_hand__right
+    face=right | motion=still | rotation=90° | orientation=right | source=appear_random | steps=4
+  at__standing__object__pickup__object_pickup__left__still__picking_up_small_object_with_one_hand__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=at_position | steps=3
+  appear__standing__object__pickup__object_pickup__left__still__picking_up_small_object_with_one_hand__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=appear_random | steps=4
+
+── Picking_Up_And_Overhand_Throwing_Object
+   subCategory=pickup | group=object_pickup | state=standing | 6 behaviours
+  at__standing__object__pickup__object_pickup__front__still__picking_up_and_overhand_throwing_object__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=at_position | steps=3
+  appear__standing__object__pickup__object_pickup__front__still__picking_up_and_overhand_throwing_object__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=appear_random | steps=4
+  at__standing__object__pickup__object_pickup__right__still__picking_up_and_overhand_throwing_object__right
+    face=right | motion=still | rotation=90° | orientation=right | source=at_position | steps=3
+  appear__standing__object__pickup__object_pickup__right__still__picking_up_and_overhand_throwing_object__right
+    face=right | motion=still | rotation=90° | orientation=right | source=appear_random | steps=4
+  at__standing__object__pickup__object_pickup__left__still__picking_up_and_overhand_throwing_object__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=at_position | steps=3
+  appear__standing__object__pickup__object_pickup__left__still__picking_up_and_overhand_throwing_object__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=appear_random | steps=4
+
+── Pulling_Heavy_Object
+   subCategory=pull | group=object_pull | state=standing | 6 behaviours
+  at__standing__object__pull__object_pull__front__still__pulling_heavy_object__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=at_position | steps=3
+  appear__standing__object__pull__object_pull__front__still__pulling_heavy_object__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=appear_random | steps=4
+  at__standing__object__pull__object_pull__right__still__pulling_heavy_object__right
+    face=right | motion=still | rotation=90° | orientation=right | source=at_position | steps=3
+  appear__standing__object__pull__object_pull__right__still__pulling_heavy_object__right
+    face=right | motion=still | rotation=90° | orientation=right | source=appear_random | steps=4
+  at__standing__object__pull__object_pull__left__still__pulling_heavy_object__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=at_position | steps=3
+  appear__standing__object__pull__object_pull__left__still__pulling_heavy_object__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=appear_random | steps=4
+
+── Pulling_Lever
+   subCategory=pull | group=object_pull | state=standing | 6 behaviours
+  at__standing__object__pull__object_pull__front__still__pulling_lever__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=at_position | steps=3
+  appear__standing__object__pull__object_pull__front__still__pulling_lever__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=appear_random | steps=4
+  at__standing__object__pull__object_pull__right__still__pulling_lever__right
+    face=right | motion=still | rotation=90° | orientation=right | source=at_position | steps=3
+  appear__standing__object__pull__object_pull__right__still__pulling_lever__right
+    face=right | motion=still | rotation=90° | orientation=right | source=appear_random | steps=4
+  at__standing__object__pull__object_pull__left__still__pulling_lever__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=at_position | steps=3
+  appear__standing__object__pull__object_pull__left__still__pulling_lever__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=appear_random | steps=4
+
+── Struggling_To_Lift_Heavy_Object_And_Dropping_It
+   subCategory=lift | group=object_lift | state=standing | 6 behaviours
+  at__standing__object__lift__object_lift__front__still__struggling_to_lift_heavy_object_and_dropping_it__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=at_position | steps=3
+  appear__standing__object__lift__object_lift__front__still__struggling_to_lift_heavy_object_and_dropping_it__camera
+    face=front | motion=still | rotation=0° | orientation=camera | source=appear_random | steps=4
+  at__standing__object__lift__object_lift__right__still__struggling_to_lift_heavy_object_and_dropping_it__right
+    face=right | motion=still | rotation=90° | orientation=right | source=at_position | steps=3
+  appear__standing__object__lift__object_lift__right__still__struggling_to_lift_heavy_object_and_dropping_it__right
+    face=right | motion=still | rotation=90° | orientation=right | source=appear_random | steps=4
+  at__standing__object__lift__object_lift__left__still__struggling_to_lift_heavy_object_and_dropping_it__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=at_position | steps=3
+  appear__standing__object__lift__object_lift__left__still__struggling_to_lift_heavy_object_and_dropping_it__left
+    face=left | motion=still | rotation=-90° | orientation=left | source=appear_random | steps=4
+
+═══════════════════════════════════════════════════════════════
+PUSH (move across ±19) — 6 behaviours
+═══════════════════════════════════════════════════════════════
+
+── Pushing_Object_4
+   subCategory=push | group=object_push
+  at__standing__object__push__object_push__left__moving__pushing_object_4_right_to_left
+    direction=right_to_left | face=left | motion=moving | rotation=-90° | source=object_move | steps=5
+  at__standing__object__push__object_push__right__moving__pushing_object_4_left_to_right
+    direction=left_to_right | face=right | motion=moving | rotation=90° | source=object_move | steps=5
+
+── Standing_Pushing_Object
+   subCategory=push | group=object_push
+  at__standing__object__push__object_push__left__moving__standing_pushing_object_right_to_left
+    direction=right_to_left | face=left | motion=moving | rotation=-90° | source=object_move | steps=5
+  at__standing__object__push__object_push__right__moving__standing_pushing_object_left_to_right
+    direction=left_to_right | face=right | motion=moving | rotation=90° | source=object_move | steps=5
+  at__standing__object__push__object_push__left__moving__standing_pushing_object_with_intense_effort_right_to_left
+    direction=right_to_left | face=left | motion=moving | rotation=-90° | source=object_move | steps=5
+  at__standing__object__push__object_push__right__moving__standing_pushing_object_with_intense_effort_left_to_right
+    direction=left_to_right | face=right | motion=moving | rotation=90° | source=object_move | steps=5
+
+── Standing_Pushing_Object_With_Intense_Effort
+   subCategory=push | group=object_push
+  at__standing__object__push__object_push__left__moving__standing_pushing_object_with_intense_effort_right_to_left
+    direction=right_to_left | face=left | motion=moving | rotation=-90° | source=object_move | steps=5
+  at__standing__object__push__object_push__right__moving__standing_pushing_object_with_intense_effort_left_to_right
+    direction=left_to_right | face=right | motion=moving | rotation=90° | source=object_move | steps=5
+
+═══════════════════════════════════════════════════════════════
+SUMMARY
+═══════════════════════════════════════════════════════════════
+
+  Total behaviours : 270
+  Daily behaviours : 180
+  Work behaviours  : 24
+  Object behaviours: 60
+  Push behaviours  : 6
+
+  By category:
+    daily        180
+    work         24
+    object       66
+
+  By state:
+    standing     236
+    sitting      34
+
+  By face:
+    front        64
+    right        103
+    left         103
+
+  By motion:
+    still        264
+    moving       6
+
+  By subCategory:
+    consumption          30
+    office               20
+    affection            20
+    fishing              20
+    spiritual            50
+    counting             20
+    gesture              20
+    desk                 24
+    carry                6
+    container            12
+    door                 12
+    pickup               12
+    pull                 12
+    lift                 6
+    push                 6
+
+  Daily clips  : 18  (standing/sitting × 5 orientations)
+  Work clips   : 4  (sitting × 3 orientations)
+  Object clips : 10  (standing × 3 orientations)
+  Push clips   : 3  (move across ±19)

@@ -1,0 +1,365 @@
+{
+  "defaultBehaviour": "at__standing__movement__ascending__stairs_ascending__front__moving__ascending_stairs_2",
+  "behaviours": [
+    {
+      "id": "at__standing__movement__ascending__stairs_ascending__front__moving__ascending_stairs_2",
+      "name": "[standing | movement | ascending | stairs_ascending | front | moving] Ascending Stairs 2 (at current position)",
+      "state": "standing",
+      "category": "movement",
+      "subCategory": "ascending",
+      "group": "stairs_ascending",
+      "face": "front",
+      "motion": "moving",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Ascending_Stairs_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__movement__ascending__stairs_ascending__front__moving__ascending_stairs_2",
+      "name": "[standing | movement | ascending | stairs_ascending | front | moving] Ascending Stairs 2 (appear at random x)",
+      "state": "standing",
+      "category": "movement",
+      "subCategory": "ascending",
+      "group": "stairs_ascending",
+      "face": "front",
+      "motion": "moving",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Ascending_Stairs_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__movement__ascending__stairs_ascending__front__moving__walking_up_stairs",
+      "name": "[standing | movement | ascending | stairs_ascending | front | moving] Walking Up Stairs (at current position)",
+      "state": "standing",
+      "category": "movement",
+      "subCategory": "ascending",
+      "group": "stairs_ascending",
+      "face": "front",
+      "motion": "moving",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Walking_Up_Stairs",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__movement__ascending__stairs_ascending__front__moving__walking_up_stairs",
+      "name": "[standing | movement | ascending | stairs_ascending | front | moving] Walking Up Stairs (appear at random x)",
+      "state": "standing",
+      "category": "movement",
+      "subCategory": "ascending",
+      "group": "stairs_ascending",
+      "face": "front",
+      "motion": "moving",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Walking_Up_Stairs",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__movement__ascending__stairs_ascending__front__moving__running_up_stairs",
+      "name": "[standing | movement | ascending | stairs_ascending | front | moving] Running Up Stairs (at current position)",
+      "state": "standing",
+      "category": "movement",
+      "subCategory": "ascending",
+      "group": "stairs_ascending",
+      "face": "front",
+      "motion": "moving",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Running_Up_Stairs",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__movement__ascending__stairs_ascending__front__moving__running_up_stairs",
+      "name": "[standing | movement | ascending | stairs_ascending | front | moving] Running Up Stairs (appear at random x)",
+      "state": "standing",
+      "category": "movement",
+      "subCategory": "ascending",
+      "group": "stairs_ascending",
+      "face": "front",
+      "motion": "moving",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Running_Up_Stairs",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__movement__descending__stairs_descending__front__moving__descending_stairs_1",
+      "name": "[standing | movement | descending | stairs_descending | front | moving] Descending Stairs 1 (at current position)",
+      "state": "standing",
+      "category": "movement",
+      "subCategory": "descending",
+      "group": "stairs_descending",
+      "face": "front",
+      "motion": "moving",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Descending_Stairs_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__movement__descending__stairs_descending__front__moving__descending_stairs_1",
+      "name": "[standing | movement | descending | stairs_descending | front | moving] Descending Stairs 1 (appear at random x)",
+      "state": "standing",
+      "category": "movement",
+      "subCategory": "descending",
+      "group": "stairs_descending",
+      "face": "front",
+      "motion": "moving",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Descending_Stairs_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__movement__descending__stairs_descending__front__moving__descending_stairs_2",
+      "name": "[standing | movement | descending | stairs_descending | front | moving] Descending Stairs 2 (at current position)",
+      "state": "standing",
+      "category": "movement",
+      "subCategory": "descending",
+      "group": "stairs_descending",
+      "face": "front",
+      "motion": "moving",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Descending_Stairs_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__movement__descending__stairs_descending__front__moving__descending_stairs_2",
+      "name": "[standing | movement | descending | stairs_descending | front | moving] Descending Stairs 2 (appear at random x)",
+      "state": "standing",
+      "category": "movement",
+      "subCategory": "descending",
+      "group": "stairs_descending",
+      "face": "front",
+      "motion": "moving",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Descending_Stairs_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    }
+  ]
+}

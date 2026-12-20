@@ -1,0 +1,345 @@
+{
+  "defaultBehaviour": "at__standing__water__swim__water_paddling__left__moving__paddling_right_to_left",
+  "behaviours": [
+    {
+      "id": "at__standing__water__swim__water_paddling__left__moving__paddling_right_to_left",
+      "name": "[standing | water | swim | water_paddling | left | moving] paddling right to left — move right → left",
+      "state": "standing",
+      "category": "water",
+      "subCategory": "swim",
+      "group": "water_paddling",
+      "face": "left",
+      "motion": "moving",
+      "source": "water_move",
+      "direction": "right_to_left",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 21,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Paddling",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -21,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "walking",
+              "speed": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "at__standing__water__swim__water_paddling__right__moving__paddling_left_to_right",
+      "name": "[standing | water | swim | water_paddling | right | moving] paddling left to right — move left → right",
+      "state": "standing",
+      "category": "water",
+      "subCategory": "swim",
+      "group": "water_paddling",
+      "face": "right",
+      "motion": "moving",
+      "source": "water_move",
+      "direction": "left_to_right",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -21,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Paddling",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 21,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "walking",
+              "speed": 4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "at__standing__water__swim__water_swimming__left__moving__swimming_right_to_left",
+      "name": "[standing | water | swim | water_swimming | left | moving] swimming right to left — move right → left",
+      "state": "standing",
+      "category": "water",
+      "subCategory": "swim",
+      "group": "water_swimming",
+      "face": "left",
+      "motion": "moving",
+      "source": "water_move",
+      "direction": "right_to_left",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 21,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Swimming",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -21,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "walking",
+              "speed": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "at__standing__water__swim__water_swimming__right__moving__swimming_left_to_right",
+      "name": "[standing | water | swim | water_swimming | right | moving] swimming left to right — move left → right",
+      "state": "standing",
+      "category": "water",
+      "subCategory": "swim",
+      "group": "water_swimming",
+      "face": "right",
+      "motion": "moving",
+      "source": "water_move",
+      "direction": "left_to_right",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -21,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Swimming",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 21,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "walking",
+              "speed": 5
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "at__standing__water__swim__water_swimming__right__moving__swimming_to_edge_left",
+      "name": "[standing | water | swim | water_swimming | right | moving] swimming to edge left — move left → 14, then Towards Edge → idle → rotate to camera",
+      "state": "standing",
+      "category": "water",
+      "subCategory": "swim",
+      "group": "water_swimming",
+      "face": "right",
+      "motion": "moving",
+      "source": "water_move",
+      "direction": "left_to_right",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -21,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Swimming",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 14,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "walking",
+              "speed": 5
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Swimming_Towards_Edge",
+          "fill": "hold",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.2
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__water__swim__water_swimming__left__moving__swimming_to_edge_right",
+      "name": "[standing | water | swim | water_swimming | left | moving] swimming to edge right — move right → -14, then Towards Edge → idle → rotate to camera",
+      "state": "standing",
+      "category": "water",
+      "subCategory": "swim",
+      "group": "water_swimming",
+      "face": "left",
+      "motion": "moving",
+      "source": "water_move",
+      "direction": "right_to_left",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 21,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Swimming",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -14,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "walking",
+              "speed": 5
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Swimming_Towards_Edge",
+          "fill": "hold",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.2
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    }
+  ]
+}

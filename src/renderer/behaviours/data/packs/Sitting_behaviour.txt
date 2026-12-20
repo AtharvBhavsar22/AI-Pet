@@ -1,100 +1,436 @@
 # Sitting_behaviour.txt
-# 96 sitting behaviours
-# 48 clips × (1 at_position + 1 appear_random)
+# ---------------------------------------------------------------------------
+# PACK        : Sitting_behaviour
+# GENERATED   : 60 behaviours
+# CLIPS       : 10 clips × 3 orientations × 2 variants
+# ID FORMAT   : <variant>__<state>__<category>__<subCategory>__<group>__<face>__<motion>__<clip>
+# FACE VALUES : front (0°) | right (90°) | left (-90°)
+# MOTION      : still (in place) | moving (translates across screen)
+# VARIANT     : at (no teleport) | appear (teleport_random xs [-13,-10,-5,0,5,10,13])
+# SOURCE      : at_position | appear_random
+# IDLE SETTLE : Sitting_Idle_1
+# ---------------------------------------------------------------------------
 
-at_sitting_sitting_idle_1
-appear_sitting_sitting_idle_1
-at_sitting_sitting_idle_2
-appear_sitting_sitting_idle_2
-at_sitting_sitting_idle_3
-appear_sitting_sitting_idle_3
-at_sitting_sitting_cross_legged
-appear_sitting_sitting_cross_legged
-at_sitting_sitting_gangster_style
-appear_sitting_sitting_gangster_style
-at_sitting_sitting_in_masti
-appear_sitting_sitting_in_masti
-at_sitting_sitting_on_floor_idle
-appear_sitting_sitting_on_floor_idle
-at_sitting_sitting_on_ground_dazed
-appear_sitting_sitting_on_ground_dazed
-at_sitting_sitting_and_looking_around_1
-appear_sitting_sitting_and_looking_around_1
-at_sitting_sitting_and_looking_around_2
-appear_sitting_sitting_and_looking_around_2
-at_sitting_sitting_and_laughing
-appear_sitting_sitting_and_laughing
-at_sitting_sitting_and_listening_with_hand_to_ear
-appear_sitting_sitting_and_listening_with_hand_to_ear
-at_sitting_sitting_and_pointing_at_something
-appear_sitting_sitting_and_pointing_at_something
-at_sitting_sitting_and_pointing_at_viewer
-appear_sitting_sitting_and_pointing_at_viewer
-at_sitting_sitting_and_pushing_object_then_standing_up
-appear_sitting_sitting_and_pushing_object_then_standing_up
-at_sitting_sitting_and_stopping_typing
-appear_sitting_sitting_and_stopping_typing
-at_sitting_sitting_and_talking
-appear_sitting_sitting_and_talking
-at_sitting_sitting_and_yelling
-appear_sitting_sitting_and_yelling
-at_sitting_sitting_bicep_flex
-appear_sitting_sitting_bicep_flex
-at_sitting_sitting_cheering_level_1
-appear_sitting_sitting_cheering_level_1
-at_sitting_sitting_cheering_level_2
-appear_sitting_sitting_cheering_level_2
-at_sitting_sitting_cheering_level_3
-appear_sitting_sitting_cheering_level_3
-at_sitting_sitting_clapping
-appear_sitting_sitting_clapping
-at_sitting_sitting_cross_legged_and_talking
-appear_sitting_sitting_cross_legged_and_talking
-at_sitting_sitting_disapproval_gesture_with_index_finger
-appear_sitting_sitting_disapproval_gesture_with_index_finger
-at_sitting_sitting_disbelief_gesture_1
-appear_sitting_sitting_disbelief_gesture_1
-at_sitting_sitting_disbelief_gesture_2
-appear_sitting_sitting_disbelief_gesture_2
-at_sitting_sitting_down_and_start_typing
-appear_sitting_sitting_down_and_start_typing
-at_sitting_sitting_excited_fist_pump_gesture
-appear_sitting_sitting_excited_fist_pump_gesture
-at_sitting_sitting_fast_clapping
-appear_sitting_sitting_fast_clapping
-at_sitting_sitting_fast_clapping_with_hands_raised
-appear_sitting_sitting_fast_clapping_with_hands_raised
-at_sitting_sitting_intense_yes_fist_pump
-appear_sitting_sitting_intense_yes_fist_pump
-at_sitting_sitting_slow_clapping
-appear_sitting_sitting_slow_clapping
-at_sitting_sitting_slow_clapping_with_hands_raised
-appear_sitting_sitting_slow_clapping_with_hands_raised
-at_sitting_sitting_thumbs_up_gesture
-appear_sitting_sitting_thumbs_up_gesture
-at_sitting_sitting_victory_gesture
-appear_sitting_sitting_victory_gesture
-at_sitting_sitting_yes_fist_pump
-appear_sitting_sitting_yes_fist_pump
-at_sitting_sitting_to_standing
-appear_sitting_sitting_to_standing
-at_sitting_standing_to_sitting
-appear_sitting_standing_to_sitting
-at_sitting_standing_to_sitting_and_drinking
-appear_sitting_standing_to_sitting_and_drinking
-at_sitting_standing_up_from_chair
-appear_sitting_standing_up_from_chair
-at_sitting_standing_up_from_chair_and_appreciative_clapping
-appear_sitting_standing_up_from_chair_and_appreciative_clapping
-at_sitting_standing_up_from_chair_and_clapping
-appear_sitting_standing_up_from_chair_and_clapping
-at_sitting_standing_up_from_chair_and_clapping_high
-appear_sitting_standing_up_from_chair_and_clapping_high
-at_sitting_standing_up_from_chair_and_clapping_with_fast_repeated_claps
-appear_sitting_standing_up_from_chair_and_clapping_with_fast_repeated_claps
-at_sitting_standing_up_from_chair_and_clapping_with_wide_arm_movements
-appear_sitting_standing_up_from_chair_and_clapping_with_wide_arm_movements
-at_sitting_standing_up_from_chair_and_intense_yes_fist_pump
-appear_sitting_standing_up_from_chair_and_intense_yes_fist_pump
-at_sitting_standing_up_from_chair_and_yes_fist_pump
-appear_sitting_standing_up_from_chair_and_yes_fist_pump
+
+═══════════════════════════════════════════════════════════════
+GROUP: sitting_idle_plain
+  state=sitting | category=sitting | subCategory=idle
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Sitting_Idle_1
+    animation : Sitting_Idle_1
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__sitting__idle__sitting_idle_plain__front__still__sitting_idle_1
+        variant=at | source=at_position | steps=animate(Sitting_Idle_1, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__sitting__idle__sitting_idle_plain__front__still__sitting_idle_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sitting_Idle_1, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_Idle_1
+    animation : Sitting_Idle_1
+    face      : right
+    motion    : still
+    rotation  : 90°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__sitting__idle__sitting_idle_plain__right__still__sitting_idle_1
+        variant=at | source=at_position | steps=rotate(90°) → animate(Sitting_Idle_1, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__sitting__idle__sitting_idle_plain__right__still__sitting_idle_1
+        variant=appear | source=appear_random | steps=teleport_random → rotate(90°) → animate(Sitting_Idle_1, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_Idle_1
+    animation : Sitting_Idle_1
+    face      : left
+    motion    : still
+    rotation  : -90°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__sitting__idle__sitting_idle_plain__left__still__sitting_idle_1
+        variant=at | source=at_position | steps=rotate(-90°) → animate(Sitting_Idle_1, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__sitting__idle__sitting_idle_plain__left__still__sitting_idle_1
+        variant=appear | source=appear_random | steps=teleport_random → rotate(-90°) → animate(Sitting_Idle_1, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_Idle_2
+    animation : Sitting_Idle_2
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__sitting__idle__sitting_idle_plain__front__still__sitting_idle_2
+        variant=at | source=at_position | steps=animate(Sitting_Idle_2, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__sitting__idle__sitting_idle_plain__front__still__sitting_idle_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sitting_Idle_2, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_Idle_2
+    animation : Sitting_Idle_2
+    face      : right
+    motion    : still
+    rotation  : 90°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__sitting__idle__sitting_idle_plain__right__still__sitting_idle_2
+        variant=at | source=at_position | steps=rotate(90°) → animate(Sitting_Idle_2, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__sitting__idle__sitting_idle_plain__right__still__sitting_idle_2
+        variant=appear | source=appear_random | steps=teleport_random → rotate(90°) → animate(Sitting_Idle_2, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_Idle_2
+    animation : Sitting_Idle_2
+    face      : left
+    motion    : still
+    rotation  : -90°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__sitting__idle__sitting_idle_plain__left__still__sitting_idle_2
+        variant=at | source=at_position | steps=rotate(-90°) → animate(Sitting_Idle_2, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__sitting__idle__sitting_idle_plain__left__still__sitting_idle_2
+        variant=appear | source=appear_random | steps=teleport_random → rotate(-90°) → animate(Sitting_Idle_2, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_Idle_3
+    animation : Sitting_Idle_3
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__sitting__idle__sitting_idle_plain__front__still__sitting_idle_3
+        variant=at | source=at_position | steps=animate(Sitting_Idle_3, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__sitting__idle__sitting_idle_plain__front__still__sitting_idle_3
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sitting_Idle_3, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_Idle_3
+    animation : Sitting_Idle_3
+    face      : right
+    motion    : still
+    rotation  : 90°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__sitting__idle__sitting_idle_plain__right__still__sitting_idle_3
+        variant=at | source=at_position | steps=rotate(90°) → animate(Sitting_Idle_3, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__sitting__idle__sitting_idle_plain__right__still__sitting_idle_3
+        variant=appear | source=appear_random | steps=teleport_random → rotate(90°) → animate(Sitting_Idle_3, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_Idle_3
+    animation : Sitting_Idle_3
+    face      : left
+    motion    : still
+    rotation  : -90°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__sitting__idle__sitting_idle_plain__left__still__sitting_idle_3
+        variant=at | source=at_position | steps=rotate(-90°) → animate(Sitting_Idle_3, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__sitting__idle__sitting_idle_plain__left__still__sitting_idle_3
+        variant=appear | source=appear_random | steps=teleport_random → rotate(-90°) → animate(Sitting_Idle_3, once) → animate(Sitting_Idle_1, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: sitting_idle_cross_legged
+  state=sitting | category=sitting | subCategory=idle
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Sitting_Cross_Legged
+    animation : Sitting_Cross_Legged
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__sitting__idle__sitting_idle_cross_legged__front__still__sitting_cross_legged
+        variant=at | source=at_position | steps=animate(Sitting_Cross_Legged, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__sitting__idle__sitting_idle_cross_legged__front__still__sitting_cross_legged
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sitting_Cross_Legged, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_Cross_Legged
+    animation : Sitting_Cross_Legged
+    face      : right
+    motion    : still
+    rotation  : 90°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__sitting__idle__sitting_idle_cross_legged__right__still__sitting_cross_legged
+        variant=at | source=at_position | steps=rotate(90°) → animate(Sitting_Cross_Legged, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__sitting__idle__sitting_idle_cross_legged__right__still__sitting_cross_legged
+        variant=appear | source=appear_random | steps=teleport_random → rotate(90°) → animate(Sitting_Cross_Legged, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_Cross_Legged
+    animation : Sitting_Cross_Legged
+    face      : left
+    motion    : still
+    rotation  : -90°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__sitting__idle__sitting_idle_cross_legged__left__still__sitting_cross_legged
+        variant=at | source=at_position | steps=rotate(-90°) → animate(Sitting_Cross_Legged, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__sitting__idle__sitting_idle_cross_legged__left__still__sitting_cross_legged
+        variant=appear | source=appear_random | steps=teleport_random → rotate(-90°) → animate(Sitting_Cross_Legged, once) → animate(Sitting_Idle_1, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: sitting_idle_gangster
+  state=sitting | category=sitting | subCategory=idle
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Sitting_Gangster_Style
+    animation : Sitting_Gangster_Style
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__sitting__idle__sitting_idle_gangster__front__still__sitting_gangster_style
+        variant=at | source=at_position | steps=animate(Sitting_Gangster_Style, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__sitting__idle__sitting_idle_gangster__front__still__sitting_gangster_style
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sitting_Gangster_Style, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_Gangster_Style
+    animation : Sitting_Gangster_Style
+    face      : right
+    motion    : still
+    rotation  : 90°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__sitting__idle__sitting_idle_gangster__right__still__sitting_gangster_style
+        variant=at | source=at_position | steps=rotate(90°) → animate(Sitting_Gangster_Style, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__sitting__idle__sitting_idle_gangster__right__still__sitting_gangster_style
+        variant=appear | source=appear_random | steps=teleport_random → rotate(90°) → animate(Sitting_Gangster_Style, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_Gangster_Style
+    animation : Sitting_Gangster_Style
+    face      : left
+    motion    : still
+    rotation  : -90°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__sitting__idle__sitting_idle_gangster__left__still__sitting_gangster_style
+        variant=at | source=at_position | steps=rotate(-90°) → animate(Sitting_Gangster_Style, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__sitting__idle__sitting_idle_gangster__left__still__sitting_gangster_style
+        variant=appear | source=appear_random | steps=teleport_random → rotate(-90°) → animate(Sitting_Gangster_Style, once) → animate(Sitting_Idle_1, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: sitting_idle_masti
+  state=sitting | category=sitting | subCategory=idle
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Sitting_In_Masti
+    animation : Sitting_In_Masti
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__sitting__idle__sitting_idle_masti__front__still__sitting_in_masti
+        variant=at | source=at_position | steps=animate(Sitting_In_Masti, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__sitting__idle__sitting_idle_masti__front__still__sitting_in_masti
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sitting_In_Masti, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_In_Masti
+    animation : Sitting_In_Masti
+    face      : right
+    motion    : still
+    rotation  : 90°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__sitting__idle__sitting_idle_masti__right__still__sitting_in_masti
+        variant=at | source=at_position | steps=rotate(90°) → animate(Sitting_In_Masti, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__sitting__idle__sitting_idle_masti__right__still__sitting_in_masti
+        variant=appear | source=appear_random | steps=teleport_random → rotate(90°) → animate(Sitting_In_Masti, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_In_Masti
+    animation : Sitting_In_Masti
+    face      : left
+    motion    : still
+    rotation  : -90°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__sitting__idle__sitting_idle_masti__left__still__sitting_in_masti
+        variant=at | source=at_position | steps=rotate(-90°) → animate(Sitting_In_Masti, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__sitting__idle__sitting_idle_masti__left__still__sitting_in_masti
+        variant=appear | source=appear_random | steps=teleport_random → rotate(-90°) → animate(Sitting_In_Masti, once) → animate(Sitting_Idle_1, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: sitting_idle_floor
+  state=sitting | category=sitting | subCategory=idle
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Sitting_On_Floor_Idle
+    animation : Sitting_On_Floor_Idle
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__sitting__idle__sitting_idle_floor__front__still__sitting_on_floor_idle
+        variant=at | source=at_position | steps=animate(Sitting_On_Floor_Idle, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__sitting__idle__sitting_idle_floor__front__still__sitting_on_floor_idle
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sitting_On_Floor_Idle, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_On_Floor_Idle
+    animation : Sitting_On_Floor_Idle
+    face      : right
+    motion    : still
+    rotation  : 90°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__sitting__idle__sitting_idle_floor__right__still__sitting_on_floor_idle
+        variant=at | source=at_position | steps=rotate(90°) → animate(Sitting_On_Floor_Idle, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__sitting__idle__sitting_idle_floor__right__still__sitting_on_floor_idle
+        variant=appear | source=appear_random | steps=teleport_random → rotate(90°) → animate(Sitting_On_Floor_Idle, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_On_Floor_Idle
+    animation : Sitting_On_Floor_Idle
+    face      : left
+    motion    : still
+    rotation  : -90°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__sitting__idle__sitting_idle_floor__left__still__sitting_on_floor_idle
+        variant=at | source=at_position | steps=rotate(-90°) → animate(Sitting_On_Floor_Idle, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__sitting__idle__sitting_idle_floor__left__still__sitting_on_floor_idle
+        variant=appear | source=appear_random | steps=teleport_random → rotate(-90°) → animate(Sitting_On_Floor_Idle, once) → animate(Sitting_Idle_1, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: sitting_idle_dazed
+  state=sitting | category=sitting | subCategory=idle
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Sitting_On_Ground_Dazed
+    animation : Sitting_On_Ground_Dazed
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__sitting__idle__sitting_idle_dazed__front__still__sitting_on_ground_dazed
+        variant=at | source=at_position | steps=animate(Sitting_On_Ground_Dazed, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__sitting__idle__sitting_idle_dazed__front__still__sitting_on_ground_dazed
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sitting_On_Ground_Dazed, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_On_Ground_Dazed
+    animation : Sitting_On_Ground_Dazed
+    face      : right
+    motion    : still
+    rotation  : 90°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__sitting__idle__sitting_idle_dazed__right__still__sitting_on_ground_dazed
+        variant=at | source=at_position | steps=rotate(90°) → animate(Sitting_On_Ground_Dazed, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__sitting__idle__sitting_idle_dazed__right__still__sitting_on_ground_dazed
+        variant=appear | source=appear_random | steps=teleport_random → rotate(90°) → animate(Sitting_On_Ground_Dazed, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_On_Ground_Dazed
+    animation : Sitting_On_Ground_Dazed
+    face      : left
+    motion    : still
+    rotation  : -90°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__sitting__idle__sitting_idle_dazed__left__still__sitting_on_ground_dazed
+        variant=at | source=at_position | steps=rotate(-90°) → animate(Sitting_On_Ground_Dazed, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__sitting__idle__sitting_idle_dazed__left__still__sitting_on_ground_dazed
+        variant=appear | source=appear_random | steps=teleport_random → rotate(-90°) → animate(Sitting_On_Ground_Dazed, once) → animate(Sitting_Idle_1, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: sitting_idle_looking_around
+  state=sitting | category=sitting | subCategory=idle
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Sitting_And_Looking_Around_1
+    animation : Sitting_And_Looking_Around_1
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__sitting__idle__sitting_idle_looking_around__front__still__sitting_and_looking_around_1
+        variant=at | source=at_position | steps=animate(Sitting_And_Looking_Around_1, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__sitting__idle__sitting_idle_looking_around__front__still__sitting_and_looking_around_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sitting_And_Looking_Around_1, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_And_Looking_Around_1
+    animation : Sitting_And_Looking_Around_1
+    face      : right
+    motion    : still
+    rotation  : 90°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__sitting__idle__sitting_idle_looking_around__right__still__sitting_and_looking_around_1
+        variant=at | source=at_position | steps=rotate(90°) → animate(Sitting_And_Looking_Around_1, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__sitting__idle__sitting_idle_looking_around__right__still__sitting_and_looking_around_1
+        variant=appear | source=appear_random | steps=teleport_random → rotate(90°) → animate(Sitting_And_Looking_Around_1, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_And_Looking_Around_1
+    animation : Sitting_And_Looking_Around_1
+    face      : left
+    motion    : still
+    rotation  : -90°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__sitting__idle__sitting_idle_looking_around__left__still__sitting_and_looking_around_1
+        variant=at | source=at_position | steps=rotate(-90°) → animate(Sitting_And_Looking_Around_1, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__sitting__idle__sitting_idle_looking_around__left__still__sitting_and_looking_around_1
+        variant=appear | source=appear_random | steps=teleport_random → rotate(-90°) → animate(Sitting_And_Looking_Around_1, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_And_Looking_Around_2
+    animation : Sitting_And_Looking_Around_2
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__sitting__idle__sitting_idle_looking_around__front__still__sitting_and_looking_around_2
+        variant=at | source=at_position | steps=animate(Sitting_And_Looking_Around_2, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__sitting__idle__sitting_idle_looking_around__front__still__sitting_and_looking_around_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sitting_And_Looking_Around_2, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_And_Looking_Around_2
+    animation : Sitting_And_Looking_Around_2
+    face      : right
+    motion    : still
+    rotation  : 90°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__sitting__idle__sitting_idle_looking_around__right__still__sitting_and_looking_around_2
+        variant=at | source=at_position | steps=rotate(90°) → animate(Sitting_And_Looking_Around_2, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__sitting__idle__sitting_idle_looking_around__right__still__sitting_and_looking_around_2
+        variant=appear | source=appear_random | steps=teleport_random → rotate(90°) → animate(Sitting_And_Looking_Around_2, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_And_Looking_Around_2
+    animation : Sitting_And_Looking_Around_2
+    face      : left
+    motion    : still
+    rotation  : -90°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__sitting__idle__sitting_idle_looking_around__left__still__sitting_and_looking_around_2
+        variant=at | source=at_position | steps=rotate(-90°) → animate(Sitting_And_Looking_Around_2, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__sitting__idle__sitting_idle_looking_around__left__still__sitting_and_looking_around_2
+        variant=appear | source=appear_random | steps=teleport_random → rotate(-90°) → animate(Sitting_And_Looking_Around_2, once) → animate(Sitting_Idle_1, loop)
+
+═══════════════════════════════════════════════════════════════
+SUMMARY
+═══════════════════════════════════════════════════════════════
+
+  Total behaviours : 60
+  Total clips      : 10
+
+  By group:
+    sitting_idle_plain             18
+    sitting_idle_cross_legged      6
+    sitting_idle_gangster          6
+    sitting_idle_masti             6
+    sitting_idle_floor             6
+    sitting_idle_dazed             6
+    sitting_idle_looking_around    12
+
+  By face:
+    front      20
+    right      20
+    left       20
+
+  By motion:
+    still          60
+
+  By state: sitting
+  By category: sitting
+  Idle settle clip: Sitting_Idle_1

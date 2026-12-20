@@ -1,0 +1,161 @@
+# Hanging_behaviour.txt
+# ---------------------------------------------------------------------------
+# PACK        : Hanging_behaviour
+# GENERATED   : 8 behaviours
+# ID FORMAT   : <variant>__<state>__<category>__<subCategory>__<group>__<face>__<motion>__<clip>__<direction>_<stop>
+# FACE VALUES : right (left_to_right) | left (right_to_left)
+# MOTION      : moving (translates across screen)
+# ROTATION    : left_to_right → 90° | right_to_left → -90°
+# SOURCE      : hanging_move | hanging_drop
+# EDGE        : ±19
+# HANG Y      : random in [5, 10] (baked at generation time)
+# STOP X      : random in [-10, +10] per drop behaviour (baked at generation time)
+# CLIP ↔ DIR  : left_to_right uses *_Right clip; right_to_left uses *_Left clip (swapped)
+# LANDING CLIP: Releasing_Ledge_And_Landing_On_Floor
+# IDLE CLIP   : Standing_Idle_Breathing
+# ---------------------------------------------------------------------------
+
+
+═══════════════════════════════════════════════════════════════
+GROUP: hanging_hop
+  state=standing | category=hanging | subCategory=hop
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Hanging_Hopping_Right
+    animation : Hanging_Hopping_Right
+    direction : left_to_right
+    stopX     : (edge)
+    hangY     : 7
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : hanging_move
+    steps     : 2
+    id        : at__standing__hanging__hop__hanging_hop__right__moving__hanging_hopping_right__left_edge
+
+  CLIP: Hanging_Hopping_Left
+    animation : Hanging_Hopping_Left
+    direction : right_to_left
+    stopX     : (edge)
+    hangY     : 5
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : hanging_move
+    steps     : 2
+    id        : at__standing__hanging__hop__hanging_hop__left__moving__hanging_hopping_left__right_edge
+
+═══════════════════════════════════════════════════════════════
+GROUP: hanging_shift
+  state=standing | category=hanging | subCategory=shift
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Hanging_Shifting_Right
+    animation : Hanging_Shifting_Right
+    direction : left_to_right
+    stopX     : (edge)
+    hangY     : 6
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : hanging_move
+    steps     : 2
+    id        : at__standing__hanging__shift__hanging_shift__right__moving__hanging_shifting_right__left_edge
+
+  CLIP: Hanging_Shifting_Left
+    animation : Hanging_Shifting_Left
+    direction : right_to_left
+    stopX     : (edge)
+    hangY     : 9
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : hanging_move
+    steps     : 2
+    id        : at__standing__hanging__shift__hanging_shift__left__moving__hanging_shifting_left__right_edge
+
+═══════════════════════════════════════════════════════════════
+GROUP: hanging_hop_drop
+  state=standing | category=hanging | subCategory=hop
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Hanging_Hopping_Right
+    animation : Hanging_Hopping_Right
+    direction : left_to_right
+    stopX     : 9
+    hangY     : 8
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : hanging_drop
+    steps     : 7
+    id        : at__standing__hanging__hop__hanging_hop_drop__right__moving__hanging_hopping_right__left_9
+
+  CLIP: Hanging_Hopping_Left
+    animation : Hanging_Hopping_Left
+    direction : right_to_left
+    stopX     : -9
+    hangY     : 7
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : hanging_drop
+    steps     : 7
+    id        : at__standing__hanging__hop__hanging_hop_drop__left__moving__hanging_hopping_left__right_neg9
+
+═══════════════════════════════════════════════════════════════
+GROUP: hanging_shift_drop
+  state=standing | category=hanging | subCategory=shift
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Hanging_Shifting_Right
+    animation : Hanging_Shifting_Right
+    direction : left_to_right
+    stopX     : -9
+    hangY     : 10
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : hanging_drop
+    steps     : 7
+    id        : at__standing__hanging__shift__hanging_shift_drop__right__moving__hanging_shifting_right__left_neg9
+
+  CLIP: Hanging_Shifting_Left
+    animation : Hanging_Shifting_Left
+    direction : right_to_left
+    stopX     : 10
+    hangY     : 10
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : hanging_drop
+    steps     : 7
+    id        : at__standing__hanging__shift__hanging_shift_drop__left__moving__hanging_shifting_left__right_10
+
+═══════════════════════════════════════════════════════════════
+SUMMARY
+═══════════════════════════════════════════════════════════════
+
+  Total behaviours : 8
+  (4 across + 4 drop)
+
+  By state:
+    standing   8
+
+  By face:
+    right      4
+    left       4
+
+  By motion:
+    moving     8
+
+  By subCategory:
+    hop                  4
+    shift                4
+
+  By direction:
+    left_to_right    4
+    right_to_left    4
+
+  Idle settle clip: Standing_Idle_Breathing
+  Landing clip    : Releasing_Ledge_And_Landing_On_Floor

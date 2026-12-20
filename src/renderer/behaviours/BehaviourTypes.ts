@@ -84,6 +84,7 @@ export type BehaviourStep =
 export interface BehaviourDefinition {
   id: string;
   name: string;
+  group?: string;
   steps: BehaviourStep[];
 }
 

@@ -1,58 +1,777 @@
 # Lying_behaviour.txt
-# 54 lying behaviours
-# 27 clips × (1 at_position + 1 appear_random)
+# ---------------------------------------------------------------------------
+# PACK        : Lying_behaviour
+# GENERATED   : 126 behaviours
+# CLIPS       : 21 clips × 3 orientations × 2 variants
+# ID FORMAT   : <variant>__<state>__<category>__<subCategory>__<group>__<face>__<motion>__<clip>__<orientation>
+# FACE        : none (lying is a state, not a facing direction)
+# MOTION      : still (lying behaviours stay in place)
+# ORIENTATIONS: head_right_legs_left (-90°) | head_left_legs_right (90°) | legs_toward_head_away (180°)
+# VARIANT     : at (no teleport) | appear (teleport_random xs [-13,-10,-5,0,5,10,13])
+# SOURCE      : at_position | appear_random
+# SETTLE CLIPS: lying → Lying_On_Back_Idle | sleeping → Sleeping_Still_Idle
+# ---------------------------------------------------------------------------
 
-at_lying_lying_cross_legged_on_ground_peacefully_idle
-appear_lying_lying_cross_legged_on_ground_peacefully_idle
-at_lying_lying_down_and_breathing_heavily
-appear_lying_lying_down_and_breathing_heavily
-at_lying_lying_down_and_falling_asleep
-appear_lying_lying_down_and_falling_asleep
-at_lying_lying_down_hand_gesture
-appear_lying_lying_down_hand_gesture
-at_lying_lying_down_head_nodding
-appear_lying_lying_down_head_nodding
-at_lying_lying_down_mild_coughing
-appear_lying_lying_down_mild_coughing
-at_lying_lying_down_moaning
-appear_lying_lying_down_moaning
-at_lying_lying_down_reaching_down_with_one_arm
-appear_lying_lying_down_reaching_down_with_one_arm
-at_lying_lying_down_severe_coughing
-appear_lying_lying_down_severe_coughing
-at_lying_lying_down_shaking_head
-appear_lying_lying_down_shaking_head
-at_lying_lying_down_shrugging
-appear_lying_lying_down_shrugging
-at_lying_lying_down_sleeping_idle
-appear_lying_lying_down_sleeping_idle
-at_lying_lying_left_roll_while_holding_gun
-appear_lying_lying_left_roll_while_holding_gun
-at_lying_lying_on_back_idle
-appear_lying_lying_on_back_idle
-at_lying_lying_with_legs_crossed_and_stretched_idle
-appear_lying_lying_with_legs_crossed_and_stretched_idle
-at_lying_sleeping
-appear_lying_sleeping
-at_lying_sleeping_still_idle
-appear_lying_sleeping_still_idle
-at_lying_sleeping_with_hand_movement_1
-appear_lying_sleeping_with_hand_movement_1
-at_lying_sleeping_with_hand_movement_2
-appear_lying_sleeping_with_hand_movement_2
-at_lying_sleeping_with_head_movement
-appear_lying_sleeping_with_head_movement
-at_lying_sleeping_with_slight_movement_idle
-appear_lying_sleeping_with_slight_movement_idle
-at_lying_getting_up_from_prone_position_into_guard
-appear_lying_getting_up_from_prone_position_into_guard
-at_lying_getting_up_from_supine_position_into_guard
-appear_lying_getting_up_from_supine_position_into_guard
-at_lying_kip_up_from_ground
-appear_lying_kip_up_from_ground
-at_lying_rising_from_floor_3
-appear_lying_rising_from_floor_3
-at_lying_waking_up_from_unconsciousness
-appear_lying_waking_up_from_unconsciousness
-at_lying_waking_up_from_unconsciousness_2
-appear_lying_waking_up_from_unconsciousness_2
+
+═══════════════════════════════════════════════════════════════
+GROUP: lying_idle
+  subCategory=idle | settle=Lying_On_Back_Idle
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Lying_Cross_Legged_On_Ground_Peacefully_Idle
+    orientation : head_right_legs_left | rotation=-90°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__idle__lying_idle__none__still__lying_cross_legged_on_ground_peacefully_idle__head_right_legs_left
+        variant=at | source=at_position | steps=rotate(-90°) → animate(Lying_Cross_Legged_On_Ground_Peacefully_Idle, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__idle__lying_idle__none__still__lying_cross_legged_on_ground_peacefully_idle__head_right_legs_left
+        variant=appear | source=appear_random | steps=teleport_random → rotate(-90°) → animate(Lying_Cross_Legged_On_Ground_Peacefully_Idle, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_Cross_Legged_On_Ground_Peacefully_Idle
+    orientation : head_left_legs_right | rotation=90°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__idle__lying_idle__none__still__lying_cross_legged_on_ground_peacefully_idle__head_left_legs_right
+        variant=at | source=at_position | steps=rotate(90°) → animate(Lying_Cross_Legged_On_Ground_Peacefully_Idle, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__idle__lying_idle__none__still__lying_cross_legged_on_ground_peacefully_idle__head_left_legs_right
+        variant=appear | source=appear_random | steps=teleport_random → rotate(90°) → animate(Lying_Cross_Legged_On_Ground_Peacefully_Idle, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_Cross_Legged_On_Ground_Peacefully_Idle
+    orientation : legs_toward_head_away | rotation=180°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__idle__lying_idle__none__still__lying_cross_legged_on_ground_peacefully_idle__legs_toward_head_away
+        variant=at | source=at_position | steps=rotate(180°) → animate(Lying_Cross_Legged_On_Ground_Peacefully_Idle, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__idle__lying_idle__none__still__lying_cross_legged_on_ground_peacefully_idle__legs_toward_head_away
+        variant=appear | source=appear_random | steps=teleport_random → rotate(180°) → animate(Lying_Cross_Legged_On_Ground_Peacefully_Idle, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_On_Back_Idle
+    orientation : head_right_legs_left | rotation=-90°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__idle__lying_idle__none__still__lying_on_back_idle__head_right_legs_left
+        variant=at | source=at_position | steps=rotate(-90°) → animate(Lying_On_Back_Idle, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__idle__lying_idle__none__still__lying_on_back_idle__head_right_legs_left
+        variant=appear | source=appear_random | steps=teleport_random → rotate(-90°) → animate(Lying_On_Back_Idle, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_On_Back_Idle
+    orientation : head_left_legs_right | rotation=90°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__idle__lying_idle__none__still__lying_on_back_idle__head_left_legs_right
+        variant=at | source=at_position | steps=rotate(90°) → animate(Lying_On_Back_Idle, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__idle__lying_idle__none__still__lying_on_back_idle__head_left_legs_right
+        variant=appear | source=appear_random | steps=teleport_random → rotate(90°) → animate(Lying_On_Back_Idle, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_On_Back_Idle
+    orientation : legs_toward_head_away | rotation=180°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__idle__lying_idle__none__still__lying_on_back_idle__legs_toward_head_away
+        variant=at | source=at_position | steps=rotate(180°) → animate(Lying_On_Back_Idle, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__idle__lying_idle__none__still__lying_on_back_idle__legs_toward_head_away
+        variant=appear | source=appear_random | steps=teleport_random → rotate(180°) → animate(Lying_On_Back_Idle, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_With_Legs_Crossed_And_Stretched_Idle
+    orientation : head_right_legs_left | rotation=-90°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__idle__lying_idle__none__still__lying_with_legs_crossed_and_stretched_idle__head_right_legs_left
+        variant=at | source=at_position | steps=rotate(-90°) → animate(Lying_With_Legs_Crossed_And_Stretched_Idle, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__idle__lying_idle__none__still__lying_with_legs_crossed_and_stretched_idle__head_right_legs_left
+        variant=appear | source=appear_random | steps=teleport_random → rotate(-90°) → animate(Lying_With_Legs_Crossed_And_Stretched_Idle, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_With_Legs_Crossed_And_Stretched_Idle
+    orientation : head_left_legs_right | rotation=90°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__idle__lying_idle__none__still__lying_with_legs_crossed_and_stretched_idle__head_left_legs_right
+        variant=at | source=at_position | steps=rotate(90°) → animate(Lying_With_Legs_Crossed_And_Stretched_Idle, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__idle__lying_idle__none__still__lying_with_legs_crossed_and_stretched_idle__head_left_legs_right
+        variant=appear | source=appear_random | steps=teleport_random → rotate(90°) → animate(Lying_With_Legs_Crossed_And_Stretched_Idle, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_With_Legs_Crossed_And_Stretched_Idle
+    orientation : legs_toward_head_away | rotation=180°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__idle__lying_idle__none__still__lying_with_legs_crossed_and_stretched_idle__legs_toward_head_away
+        variant=at | source=at_position | steps=rotate(180°) → animate(Lying_With_Legs_Crossed_And_Stretched_Idle, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__idle__lying_idle__none__still__lying_with_legs_crossed_and_stretched_idle__legs_toward_head_away
+        variant=appear | source=appear_random | steps=teleport_random → rotate(180°) → animate(Lying_With_Legs_Crossed_And_Stretched_Idle, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_Down_Sleeping_Idle
+    orientation : head_right_legs_left | rotation=-90°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__idle__lying_idle__none__still__lying_down_sleeping_idle__head_right_legs_left
+        variant=at | source=at_position | steps=rotate(-90°) → animate(Lying_Down_Sleeping_Idle, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__idle__lying_idle__none__still__lying_down_sleeping_idle__head_right_legs_left
+        variant=appear | source=appear_random | steps=teleport_random → rotate(-90°) → animate(Lying_Down_Sleeping_Idle, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_Down_Sleeping_Idle
+    orientation : head_left_legs_right | rotation=90°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__idle__lying_idle__none__still__lying_down_sleeping_idle__head_left_legs_right
+        variant=at | source=at_position | steps=rotate(90°) → animate(Lying_Down_Sleeping_Idle, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__idle__lying_idle__none__still__lying_down_sleeping_idle__head_left_legs_right
+        variant=appear | source=appear_random | steps=teleport_random → rotate(90°) → animate(Lying_Down_Sleeping_Idle, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_Down_Sleeping_Idle
+    orientation : legs_toward_head_away | rotation=180°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__idle__lying_idle__none__still__lying_down_sleeping_idle__legs_toward_head_away
+        variant=at | source=at_position | steps=rotate(180°) → animate(Lying_Down_Sleeping_Idle, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__idle__lying_idle__none__still__lying_down_sleeping_idle__legs_toward_head_away
+        variant=appear | source=appear_random | steps=teleport_random → rotate(180°) → animate(Lying_Down_Sleeping_Idle, once) → animate(Lying_On_Back_Idle, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: sit_to_lie
+  subCategory=transition | settle=Lying_On_Back_Idle
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Lying_Down_And_Falling_Asleep
+    orientation : head_right_legs_left | rotation=-90°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__transition__sit_to_lie__none__still__lying_down_and_falling_asleep__head_right_legs_left
+        variant=at | source=at_position | steps=rotate(-90°) → animate(Lying_Down_And_Falling_Asleep, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__transition__sit_to_lie__none__still__lying_down_and_falling_asleep__head_right_legs_left
+        variant=appear | source=appear_random | steps=teleport_random → rotate(-90°) → animate(Lying_Down_And_Falling_Asleep, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_Down_And_Falling_Asleep
+    orientation : head_left_legs_right | rotation=90°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__transition__sit_to_lie__none__still__lying_down_and_falling_asleep__head_left_legs_right
+        variant=at | source=at_position | steps=rotate(90°) → animate(Lying_Down_And_Falling_Asleep, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__transition__sit_to_lie__none__still__lying_down_and_falling_asleep__head_left_legs_right
+        variant=appear | source=appear_random | steps=teleport_random → rotate(90°) → animate(Lying_Down_And_Falling_Asleep, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_Down_And_Falling_Asleep
+    orientation : legs_toward_head_away | rotation=180°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__transition__sit_to_lie__none__still__lying_down_and_falling_asleep__legs_toward_head_away
+        variant=at | source=at_position | steps=rotate(180°) → animate(Lying_Down_And_Falling_Asleep, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__transition__sit_to_lie__none__still__lying_down_and_falling_asleep__legs_toward_head_away
+        variant=appear | source=appear_random | steps=teleport_random → rotate(180°) → animate(Lying_Down_And_Falling_Asleep, once) → animate(Lying_On_Back_Idle, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: lying_coughing
+  subCategory=coughing | settle=Lying_On_Back_Idle
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Lying_Down_And_Breathing_Heavily
+    orientation : head_right_legs_left | rotation=-90°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__coughing__lying_coughing__none__still__lying_down_and_breathing_heavily__head_right_legs_left
+        variant=at | source=at_position | steps=rotate(-90°) → animate(Lying_Down_And_Breathing_Heavily, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__coughing__lying_coughing__none__still__lying_down_and_breathing_heavily__head_right_legs_left
+        variant=appear | source=appear_random | steps=teleport_random → rotate(-90°) → animate(Lying_Down_And_Breathing_Heavily, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_Down_And_Breathing_Heavily
+    orientation : head_left_legs_right | rotation=90°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__coughing__lying_coughing__none__still__lying_down_and_breathing_heavily__head_left_legs_right
+        variant=at | source=at_position | steps=rotate(90°) → animate(Lying_Down_And_Breathing_Heavily, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__coughing__lying_coughing__none__still__lying_down_and_breathing_heavily__head_left_legs_right
+        variant=appear | source=appear_random | steps=teleport_random → rotate(90°) → animate(Lying_Down_And_Breathing_Heavily, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_Down_And_Breathing_Heavily
+    orientation : legs_toward_head_away | rotation=180°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__coughing__lying_coughing__none__still__lying_down_and_breathing_heavily__legs_toward_head_away
+        variant=at | source=at_position | steps=rotate(180°) → animate(Lying_Down_And_Breathing_Heavily, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__coughing__lying_coughing__none__still__lying_down_and_breathing_heavily__legs_toward_head_away
+        variant=appear | source=appear_random | steps=teleport_random → rotate(180°) → animate(Lying_Down_And_Breathing_Heavily, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_Down_Mild_Coughing
+    orientation : head_right_legs_left | rotation=-90°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__coughing__lying_coughing__none__still__lying_down_mild_coughing__head_right_legs_left
+        variant=at | source=at_position | steps=rotate(-90°) → animate(Lying_Down_Mild_Coughing, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__coughing__lying_coughing__none__still__lying_down_mild_coughing__head_right_legs_left
+        variant=appear | source=appear_random | steps=teleport_random → rotate(-90°) → animate(Lying_Down_Mild_Coughing, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_Down_Mild_Coughing
+    orientation : head_left_legs_right | rotation=90°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__coughing__lying_coughing__none__still__lying_down_mild_coughing__head_left_legs_right
+        variant=at | source=at_position | steps=rotate(90°) → animate(Lying_Down_Mild_Coughing, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__coughing__lying_coughing__none__still__lying_down_mild_coughing__head_left_legs_right
+        variant=appear | source=appear_random | steps=teleport_random → rotate(90°) → animate(Lying_Down_Mild_Coughing, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_Down_Mild_Coughing
+    orientation : legs_toward_head_away | rotation=180°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__coughing__lying_coughing__none__still__lying_down_mild_coughing__legs_toward_head_away
+        variant=at | source=at_position | steps=rotate(180°) → animate(Lying_Down_Mild_Coughing, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__coughing__lying_coughing__none__still__lying_down_mild_coughing__legs_toward_head_away
+        variant=appear | source=appear_random | steps=teleport_random → rotate(180°) → animate(Lying_Down_Mild_Coughing, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_Down_Severe_Coughing
+    orientation : head_right_legs_left | rotation=-90°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__coughing__lying_coughing__none__still__lying_down_severe_coughing__head_right_legs_left
+        variant=at | source=at_position | steps=rotate(-90°) → animate(Lying_Down_Severe_Coughing, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__coughing__lying_coughing__none__still__lying_down_severe_coughing__head_right_legs_left
+        variant=appear | source=appear_random | steps=teleport_random → rotate(-90°) → animate(Lying_Down_Severe_Coughing, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_Down_Severe_Coughing
+    orientation : head_left_legs_right | rotation=90°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__coughing__lying_coughing__none__still__lying_down_severe_coughing__head_left_legs_right
+        variant=at | source=at_position | steps=rotate(90°) → animate(Lying_Down_Severe_Coughing, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__coughing__lying_coughing__none__still__lying_down_severe_coughing__head_left_legs_right
+        variant=appear | source=appear_random | steps=teleport_random → rotate(90°) → animate(Lying_Down_Severe_Coughing, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_Down_Severe_Coughing
+    orientation : legs_toward_head_away | rotation=180°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__coughing__lying_coughing__none__still__lying_down_severe_coughing__legs_toward_head_away
+        variant=at | source=at_position | steps=rotate(180°) → animate(Lying_Down_Severe_Coughing, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__coughing__lying_coughing__none__still__lying_down_severe_coughing__legs_toward_head_away
+        variant=appear | source=appear_random | steps=teleport_random → rotate(180°) → animate(Lying_Down_Severe_Coughing, once) → animate(Lying_On_Back_Idle, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: lying_moaning
+  subCategory=moaning | settle=Lying_On_Back_Idle
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Lying_Down_Moaning
+    orientation : head_right_legs_left | rotation=-90°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__moaning__lying_moaning__none__still__lying_down_moaning__head_right_legs_left
+        variant=at | source=at_position | steps=rotate(-90°) → animate(Lying_Down_Moaning, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__moaning__lying_moaning__none__still__lying_down_moaning__head_right_legs_left
+        variant=appear | source=appear_random | steps=teleport_random → rotate(-90°) → animate(Lying_Down_Moaning, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_Down_Moaning
+    orientation : head_left_legs_right | rotation=90°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__moaning__lying_moaning__none__still__lying_down_moaning__head_left_legs_right
+        variant=at | source=at_position | steps=rotate(90°) → animate(Lying_Down_Moaning, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__moaning__lying_moaning__none__still__lying_down_moaning__head_left_legs_right
+        variant=appear | source=appear_random | steps=teleport_random → rotate(90°) → animate(Lying_Down_Moaning, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_Down_Moaning
+    orientation : legs_toward_head_away | rotation=180°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__moaning__lying_moaning__none__still__lying_down_moaning__legs_toward_head_away
+        variant=at | source=at_position | steps=rotate(180°) → animate(Lying_Down_Moaning, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__moaning__lying_moaning__none__still__lying_down_moaning__legs_toward_head_away
+        variant=appear | source=appear_random | steps=teleport_random → rotate(180°) → animate(Lying_Down_Moaning, once) → animate(Lying_On_Back_Idle, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: lying_gestures
+  subCategory=gesture | settle=Lying_On_Back_Idle
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Lying_Down_Hand_Gesture
+    orientation : head_right_legs_left | rotation=-90°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__gesture__lying_gestures__none__still__lying_down_hand_gesture__head_right_legs_left
+        variant=at | source=at_position | steps=rotate(-90°) → animate(Lying_Down_Hand_Gesture, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__gesture__lying_gestures__none__still__lying_down_hand_gesture__head_right_legs_left
+        variant=appear | source=appear_random | steps=teleport_random → rotate(-90°) → animate(Lying_Down_Hand_Gesture, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_Down_Hand_Gesture
+    orientation : head_left_legs_right | rotation=90°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__gesture__lying_gestures__none__still__lying_down_hand_gesture__head_left_legs_right
+        variant=at | source=at_position | steps=rotate(90°) → animate(Lying_Down_Hand_Gesture, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__gesture__lying_gestures__none__still__lying_down_hand_gesture__head_left_legs_right
+        variant=appear | source=appear_random | steps=teleport_random → rotate(90°) → animate(Lying_Down_Hand_Gesture, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_Down_Hand_Gesture
+    orientation : legs_toward_head_away | rotation=180°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__gesture__lying_gestures__none__still__lying_down_hand_gesture__legs_toward_head_away
+        variant=at | source=at_position | steps=rotate(180°) → animate(Lying_Down_Hand_Gesture, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__gesture__lying_gestures__none__still__lying_down_hand_gesture__legs_toward_head_away
+        variant=appear | source=appear_random | steps=teleport_random → rotate(180°) → animate(Lying_Down_Hand_Gesture, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_Down_Head_Nodding
+    orientation : head_right_legs_left | rotation=-90°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__gesture__lying_gestures__none__still__lying_down_head_nodding__head_right_legs_left
+        variant=at | source=at_position | steps=rotate(-90°) → animate(Lying_Down_Head_Nodding, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__gesture__lying_gestures__none__still__lying_down_head_nodding__head_right_legs_left
+        variant=appear | source=appear_random | steps=teleport_random → rotate(-90°) → animate(Lying_Down_Head_Nodding, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_Down_Head_Nodding
+    orientation : head_left_legs_right | rotation=90°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__gesture__lying_gestures__none__still__lying_down_head_nodding__head_left_legs_right
+        variant=at | source=at_position | steps=rotate(90°) → animate(Lying_Down_Head_Nodding, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__gesture__lying_gestures__none__still__lying_down_head_nodding__head_left_legs_right
+        variant=appear | source=appear_random | steps=teleport_random → rotate(90°) → animate(Lying_Down_Head_Nodding, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_Down_Head_Nodding
+    orientation : legs_toward_head_away | rotation=180°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__gesture__lying_gestures__none__still__lying_down_head_nodding__legs_toward_head_away
+        variant=at | source=at_position | steps=rotate(180°) → animate(Lying_Down_Head_Nodding, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__gesture__lying_gestures__none__still__lying_down_head_nodding__legs_toward_head_away
+        variant=appear | source=appear_random | steps=teleport_random → rotate(180°) → animate(Lying_Down_Head_Nodding, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_Down_Shaking_Head
+    orientation : head_right_legs_left | rotation=-90°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__gesture__lying_gestures__none__still__lying_down_shaking_head__head_right_legs_left
+        variant=at | source=at_position | steps=rotate(-90°) → animate(Lying_Down_Shaking_Head, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__gesture__lying_gestures__none__still__lying_down_shaking_head__head_right_legs_left
+        variant=appear | source=appear_random | steps=teleport_random → rotate(-90°) → animate(Lying_Down_Shaking_Head, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_Down_Shaking_Head
+    orientation : head_left_legs_right | rotation=90°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__gesture__lying_gestures__none__still__lying_down_shaking_head__head_left_legs_right
+        variant=at | source=at_position | steps=rotate(90°) → animate(Lying_Down_Shaking_Head, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__gesture__lying_gestures__none__still__lying_down_shaking_head__head_left_legs_right
+        variant=appear | source=appear_random | steps=teleport_random → rotate(90°) → animate(Lying_Down_Shaking_Head, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_Down_Shaking_Head
+    orientation : legs_toward_head_away | rotation=180°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__gesture__lying_gestures__none__still__lying_down_shaking_head__legs_toward_head_away
+        variant=at | source=at_position | steps=rotate(180°) → animate(Lying_Down_Shaking_Head, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__gesture__lying_gestures__none__still__lying_down_shaking_head__legs_toward_head_away
+        variant=appear | source=appear_random | steps=teleport_random → rotate(180°) → animate(Lying_Down_Shaking_Head, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_Down_Shrugging
+    orientation : head_right_legs_left | rotation=-90°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__gesture__lying_gestures__none__still__lying_down_shrugging__head_right_legs_left
+        variant=at | source=at_position | steps=rotate(-90°) → animate(Lying_Down_Shrugging, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__gesture__lying_gestures__none__still__lying_down_shrugging__head_right_legs_left
+        variant=appear | source=appear_random | steps=teleport_random → rotate(-90°) → animate(Lying_Down_Shrugging, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_Down_Shrugging
+    orientation : head_left_legs_right | rotation=90°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__gesture__lying_gestures__none__still__lying_down_shrugging__head_left_legs_right
+        variant=at | source=at_position | steps=rotate(90°) → animate(Lying_Down_Shrugging, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__gesture__lying_gestures__none__still__lying_down_shrugging__head_left_legs_right
+        variant=appear | source=appear_random | steps=teleport_random → rotate(90°) → animate(Lying_Down_Shrugging, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_Down_Shrugging
+    orientation : legs_toward_head_away | rotation=180°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__gesture__lying_gestures__none__still__lying_down_shrugging__legs_toward_head_away
+        variant=at | source=at_position | steps=rotate(180°) → animate(Lying_Down_Shrugging, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__gesture__lying_gestures__none__still__lying_down_shrugging__legs_toward_head_away
+        variant=appear | source=appear_random | steps=teleport_random → rotate(180°) → animate(Lying_Down_Shrugging, once) → animate(Lying_On_Back_Idle, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: lying_reaching
+  subCategory=reaching | settle=Lying_On_Back_Idle
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Lying_Down_Reaching_Down_With_One_Arm
+    orientation : head_right_legs_left | rotation=-90°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__reaching__lying_reaching__none__still__lying_down_reaching_down_with_one_arm__head_right_legs_left
+        variant=at | source=at_position | steps=rotate(-90°) → animate(Lying_Down_Reaching_Down_With_One_Arm, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__reaching__lying_reaching__none__still__lying_down_reaching_down_with_one_arm__head_right_legs_left
+        variant=appear | source=appear_random | steps=teleport_random → rotate(-90°) → animate(Lying_Down_Reaching_Down_With_One_Arm, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_Down_Reaching_Down_With_One_Arm
+    orientation : head_left_legs_right | rotation=90°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__reaching__lying_reaching__none__still__lying_down_reaching_down_with_one_arm__head_left_legs_right
+        variant=at | source=at_position | steps=rotate(90°) → animate(Lying_Down_Reaching_Down_With_One_Arm, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__reaching__lying_reaching__none__still__lying_down_reaching_down_with_one_arm__head_left_legs_right
+        variant=appear | source=appear_random | steps=teleport_random → rotate(90°) → animate(Lying_Down_Reaching_Down_With_One_Arm, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_Down_Reaching_Down_With_One_Arm
+    orientation : legs_toward_head_away | rotation=180°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__reaching__lying_reaching__none__still__lying_down_reaching_down_with_one_arm__legs_toward_head_away
+        variant=at | source=at_position | steps=rotate(180°) → animate(Lying_Down_Reaching_Down_With_One_Arm, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__reaching__lying_reaching__none__still__lying_down_reaching_down_with_one_arm__legs_toward_head_away
+        variant=appear | source=appear_random | steps=teleport_random → rotate(180°) → animate(Lying_Down_Reaching_Down_With_One_Arm, once) → animate(Lying_On_Back_Idle, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: lying_rolling
+  subCategory=gun | settle=Lying_On_Back_Idle
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Lying_Left_Roll_While_Holding_Gun
+    orientation : head_right_legs_left | rotation=-90°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__gun__lying_rolling__none__still__lying_left_roll_while_holding_gun__head_right_legs_left
+        variant=at | source=at_position | steps=rotate(-90°) → animate(Lying_Left_Roll_While_Holding_Gun, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__gun__lying_rolling__none__still__lying_left_roll_while_holding_gun__head_right_legs_left
+        variant=appear | source=appear_random | steps=teleport_random → rotate(-90°) → animate(Lying_Left_Roll_While_Holding_Gun, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_Left_Roll_While_Holding_Gun
+    orientation : head_left_legs_right | rotation=90°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__gun__lying_rolling__none__still__lying_left_roll_while_holding_gun__head_left_legs_right
+        variant=at | source=at_position | steps=rotate(90°) → animate(Lying_Left_Roll_While_Holding_Gun, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__gun__lying_rolling__none__still__lying_left_roll_while_holding_gun__head_left_legs_right
+        variant=appear | source=appear_random | steps=teleport_random → rotate(90°) → animate(Lying_Left_Roll_While_Holding_Gun, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_Left_Roll_While_Holding_Gun
+    orientation : legs_toward_head_away | rotation=180°
+    face        : none
+    motion      : still
+    settle      : Lying_On_Back_Idle
+    variants    :
+      - at__lying__lying__gun__lying_rolling__none__still__lying_left_roll_while_holding_gun__legs_toward_head_away
+        variant=at | source=at_position | steps=rotate(180°) → animate(Lying_Left_Roll_While_Holding_Gun, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__lying__gun__lying_rolling__none__still__lying_left_roll_while_holding_gun__legs_toward_head_away
+        variant=appear | source=appear_random | steps=teleport_random → rotate(180°) → animate(Lying_Left_Roll_While_Holding_Gun, once) → animate(Lying_On_Back_Idle, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: sleeping
+  subCategory=sleep | settle=Sleeping_Still_Idle
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Sleeping
+    orientation : head_right_legs_left | rotation=-90°
+    face        : none
+    motion      : still
+    settle      : Sleeping_Still_Idle
+    variants    :
+      - at__lying__sleeping__sleep__sleeping__none__still__sleeping__head_right_legs_left
+        variant=at | source=at_position | steps=rotate(-90°) → animate(Sleeping, once) → animate(Sleeping_Still_Idle, loop)
+      - appear__lying__sleeping__sleep__sleeping__none__still__sleeping__head_right_legs_left
+        variant=appear | source=appear_random | steps=teleport_random → rotate(-90°) → animate(Sleeping, once) → animate(Sleeping_Still_Idle, loop)
+
+  CLIP: Sleeping
+    orientation : head_left_legs_right | rotation=90°
+    face        : none
+    motion      : still
+    settle      : Sleeping_Still_Idle
+    variants    :
+      - at__lying__sleeping__sleep__sleeping__none__still__sleeping__head_left_legs_right
+        variant=at | source=at_position | steps=rotate(90°) → animate(Sleeping, once) → animate(Sleeping_Still_Idle, loop)
+      - appear__lying__sleeping__sleep__sleeping__none__still__sleeping__head_left_legs_right
+        variant=appear | source=appear_random | steps=teleport_random → rotate(90°) → animate(Sleeping, once) → animate(Sleeping_Still_Idle, loop)
+
+  CLIP: Sleeping
+    orientation : legs_toward_head_away | rotation=180°
+    face        : none
+    motion      : still
+    settle      : Sleeping_Still_Idle
+    variants    :
+      - at__lying__sleeping__sleep__sleeping__none__still__sleeping__legs_toward_head_away
+        variant=at | source=at_position | steps=rotate(180°) → animate(Sleeping, once) → animate(Sleeping_Still_Idle, loop)
+      - appear__lying__sleeping__sleep__sleeping__none__still__sleeping__legs_toward_head_away
+        variant=appear | source=appear_random | steps=teleport_random → rotate(180°) → animate(Sleeping, once) → animate(Sleeping_Still_Idle, loop)
+
+  CLIP: Sleeping_Still_Idle
+    orientation : head_right_legs_left | rotation=-90°
+    face        : none
+    motion      : still
+    settle      : Sleeping_Still_Idle
+    variants    :
+      - at__lying__sleeping__sleep__sleeping__none__still__sleeping_still_idle__head_right_legs_left
+        variant=at | source=at_position | steps=rotate(-90°) → animate(Sleeping_Still_Idle, once) → animate(Sleeping_Still_Idle, loop)
+      - appear__lying__sleeping__sleep__sleeping__none__still__sleeping_still_idle__head_right_legs_left
+        variant=appear | source=appear_random | steps=teleport_random → rotate(-90°) → animate(Sleeping_Still_Idle, once) → animate(Sleeping_Still_Idle, loop)
+
+  CLIP: Sleeping_Still_Idle
+    orientation : head_left_legs_right | rotation=90°
+    face        : none
+    motion      : still
+    settle      : Sleeping_Still_Idle
+    variants    :
+      - at__lying__sleeping__sleep__sleeping__none__still__sleeping_still_idle__head_left_legs_right
+        variant=at | source=at_position | steps=rotate(90°) → animate(Sleeping_Still_Idle, once) → animate(Sleeping_Still_Idle, loop)
+      - appear__lying__sleeping__sleep__sleeping__none__still__sleeping_still_idle__head_left_legs_right
+        variant=appear | source=appear_random | steps=teleport_random → rotate(90°) → animate(Sleeping_Still_Idle, once) → animate(Sleeping_Still_Idle, loop)
+
+  CLIP: Sleeping_Still_Idle
+    orientation : legs_toward_head_away | rotation=180°
+    face        : none
+    motion      : still
+    settle      : Sleeping_Still_Idle
+    variants    :
+      - at__lying__sleeping__sleep__sleeping__none__still__sleeping_still_idle__legs_toward_head_away
+        variant=at | source=at_position | steps=rotate(180°) → animate(Sleeping_Still_Idle, once) → animate(Sleeping_Still_Idle, loop)
+      - appear__lying__sleeping__sleep__sleeping__none__still__sleeping_still_idle__legs_toward_head_away
+        variant=appear | source=appear_random | steps=teleport_random → rotate(180°) → animate(Sleeping_Still_Idle, once) → animate(Sleeping_Still_Idle, loop)
+
+  CLIP: Sleeping_With_Hand_Movement_1
+    orientation : head_right_legs_left | rotation=-90°
+    face        : none
+    motion      : still
+    settle      : Sleeping_Still_Idle
+    variants    :
+      - at__lying__sleeping__sleep__sleeping__none__still__sleeping_with_hand_movement_1__head_right_legs_left
+        variant=at | source=at_position | steps=rotate(-90°) → animate(Sleeping_With_Hand_Movement_1, once) → animate(Sleeping_Still_Idle, loop)
+      - appear__lying__sleeping__sleep__sleeping__none__still__sleeping_with_hand_movement_1__head_right_legs_left
+        variant=appear | source=appear_random | steps=teleport_random → rotate(-90°) → animate(Sleeping_With_Hand_Movement_1, once) → animate(Sleeping_Still_Idle, loop)
+
+  CLIP: Sleeping_With_Hand_Movement_1
+    orientation : head_left_legs_right | rotation=90°
+    face        : none
+    motion      : still
+    settle      : Sleeping_Still_Idle
+    variants    :
+      - at__lying__sleeping__sleep__sleeping__none__still__sleeping_with_hand_movement_1__head_left_legs_right
+        variant=at | source=at_position | steps=rotate(90°) → animate(Sleeping_With_Hand_Movement_1, once) → animate(Sleeping_Still_Idle, loop)
+      - appear__lying__sleeping__sleep__sleeping__none__still__sleeping_with_hand_movement_1__head_left_legs_right
+        variant=appear | source=appear_random | steps=teleport_random → rotate(90°) → animate(Sleeping_With_Hand_Movement_1, once) → animate(Sleeping_Still_Idle, loop)
+
+  CLIP: Sleeping_With_Hand_Movement_1
+    orientation : legs_toward_head_away | rotation=180°
+    face        : none
+    motion      : still
+    settle      : Sleeping_Still_Idle
+    variants    :
+      - at__lying__sleeping__sleep__sleeping__none__still__sleeping_with_hand_movement_1__legs_toward_head_away
+        variant=at | source=at_position | steps=rotate(180°) → animate(Sleeping_With_Hand_Movement_1, once) → animate(Sleeping_Still_Idle, loop)
+      - appear__lying__sleeping__sleep__sleeping__none__still__sleeping_with_hand_movement_1__legs_toward_head_away
+        variant=appear | source=appear_random | steps=teleport_random → rotate(180°) → animate(Sleeping_With_Hand_Movement_1, once) → animate(Sleeping_Still_Idle, loop)
+
+  CLIP: Sleeping_With_Hand_Movement_2
+    orientation : head_right_legs_left | rotation=-90°
+    face        : none
+    motion      : still
+    settle      : Sleeping_Still_Idle
+    variants    :
+      - at__lying__sleeping__sleep__sleeping__none__still__sleeping_with_hand_movement_2__head_right_legs_left
+        variant=at | source=at_position | steps=rotate(-90°) → animate(Sleeping_With_Hand_Movement_2, once) → animate(Sleeping_Still_Idle, loop)
+      - appear__lying__sleeping__sleep__sleeping__none__still__sleeping_with_hand_movement_2__head_right_legs_left
+        variant=appear | source=appear_random | steps=teleport_random → rotate(-90°) → animate(Sleeping_With_Hand_Movement_2, once) → animate(Sleeping_Still_Idle, loop)
+
+  CLIP: Sleeping_With_Hand_Movement_2
+    orientation : head_left_legs_right | rotation=90°
+    face        : none
+    motion      : still
+    settle      : Sleeping_Still_Idle
+    variants    :
+      - at__lying__sleeping__sleep__sleeping__none__still__sleeping_with_hand_movement_2__head_left_legs_right
+        variant=at | source=at_position | steps=rotate(90°) → animate(Sleeping_With_Hand_Movement_2, once) → animate(Sleeping_Still_Idle, loop)
+      - appear__lying__sleeping__sleep__sleeping__none__still__sleeping_with_hand_movement_2__head_left_legs_right
+        variant=appear | source=appear_random | steps=teleport_random → rotate(90°) → animate(Sleeping_With_Hand_Movement_2, once) → animate(Sleeping_Still_Idle, loop)
+
+  CLIP: Sleeping_With_Hand_Movement_2
+    orientation : legs_toward_head_away | rotation=180°
+    face        : none
+    motion      : still
+    settle      : Sleeping_Still_Idle
+    variants    :
+      - at__lying__sleeping__sleep__sleeping__none__still__sleeping_with_hand_movement_2__legs_toward_head_away
+        variant=at | source=at_position | steps=rotate(180°) → animate(Sleeping_With_Hand_Movement_2, once) → animate(Sleeping_Still_Idle, loop)
+      - appear__lying__sleeping__sleep__sleeping__none__still__sleeping_with_hand_movement_2__legs_toward_head_away
+        variant=appear | source=appear_random | steps=teleport_random → rotate(180°) → animate(Sleeping_With_Hand_Movement_2, once) → animate(Sleeping_Still_Idle, loop)
+
+  CLIP: Sleeping_With_Head_Movement
+    orientation : head_right_legs_left | rotation=-90°
+    face        : none
+    motion      : still
+    settle      : Sleeping_Still_Idle
+    variants    :
+      - at__lying__sleeping__sleep__sleeping__none__still__sleeping_with_head_movement__head_right_legs_left
+        variant=at | source=at_position | steps=rotate(-90°) → animate(Sleeping_With_Head_Movement, once) → animate(Sleeping_Still_Idle, loop)
+      - appear__lying__sleeping__sleep__sleeping__none__still__sleeping_with_head_movement__head_right_legs_left
+        variant=appear | source=appear_random | steps=teleport_random → rotate(-90°) → animate(Sleeping_With_Head_Movement, once) → animate(Sleeping_Still_Idle, loop)
+
+  CLIP: Sleeping_With_Head_Movement
+    orientation : head_left_legs_right | rotation=90°
+    face        : none
+    motion      : still
+    settle      : Sleeping_Still_Idle
+    variants    :
+      - at__lying__sleeping__sleep__sleeping__none__still__sleeping_with_head_movement__head_left_legs_right
+        variant=at | source=at_position | steps=rotate(90°) → animate(Sleeping_With_Head_Movement, once) → animate(Sleeping_Still_Idle, loop)
+      - appear__lying__sleeping__sleep__sleeping__none__still__sleeping_with_head_movement__head_left_legs_right
+        variant=appear | source=appear_random | steps=teleport_random → rotate(90°) → animate(Sleeping_With_Head_Movement, once) → animate(Sleeping_Still_Idle, loop)
+
+  CLIP: Sleeping_With_Head_Movement
+    orientation : legs_toward_head_away | rotation=180°
+    face        : none
+    motion      : still
+    settle      : Sleeping_Still_Idle
+    variants    :
+      - at__lying__sleeping__sleep__sleeping__none__still__sleeping_with_head_movement__legs_toward_head_away
+        variant=at | source=at_position | steps=rotate(180°) → animate(Sleeping_With_Head_Movement, once) → animate(Sleeping_Still_Idle, loop)
+      - appear__lying__sleeping__sleep__sleeping__none__still__sleeping_with_head_movement__legs_toward_head_away
+        variant=appear | source=appear_random | steps=teleport_random → rotate(180°) → animate(Sleeping_With_Head_Movement, once) → animate(Sleeping_Still_Idle, loop)
+
+  CLIP: Sleeping_With_Slight_Movement_Idle
+    orientation : head_right_legs_left | rotation=-90°
+    face        : none
+    motion      : still
+    settle      : Sleeping_Still_Idle
+    variants    :
+      - at__lying__sleeping__sleep__sleeping__none__still__sleeping_with_slight_movement_idle__head_right_legs_left
+        variant=at | source=at_position | steps=rotate(-90°) → animate(Sleeping_With_Slight_Movement_Idle, once) → animate(Sleeping_Still_Idle, loop)
+      - appear__lying__sleeping__sleep__sleeping__none__still__sleeping_with_slight_movement_idle__head_right_legs_left
+        variant=appear | source=appear_random | steps=teleport_random → rotate(-90°) → animate(Sleeping_With_Slight_Movement_Idle, once) → animate(Sleeping_Still_Idle, loop)
+
+  CLIP: Sleeping_With_Slight_Movement_Idle
+    orientation : head_left_legs_right | rotation=90°
+    face        : none
+    motion      : still
+    settle      : Sleeping_Still_Idle
+    variants    :
+      - at__lying__sleeping__sleep__sleeping__none__still__sleeping_with_slight_movement_idle__head_left_legs_right
+        variant=at | source=at_position | steps=rotate(90°) → animate(Sleeping_With_Slight_Movement_Idle, once) → animate(Sleeping_Still_Idle, loop)
+      - appear__lying__sleeping__sleep__sleeping__none__still__sleeping_with_slight_movement_idle__head_left_legs_right
+        variant=appear | source=appear_random | steps=teleport_random → rotate(90°) → animate(Sleeping_With_Slight_Movement_Idle, once) → animate(Sleeping_Still_Idle, loop)
+
+  CLIP: Sleeping_With_Slight_Movement_Idle
+    orientation : legs_toward_head_away | rotation=180°
+    face        : none
+    motion      : still
+    settle      : Sleeping_Still_Idle
+    variants    :
+      - at__lying__sleeping__sleep__sleeping__none__still__sleeping_with_slight_movement_idle__legs_toward_head_away
+        variant=at | source=at_position | steps=rotate(180°) → animate(Sleeping_With_Slight_Movement_Idle, once) → animate(Sleeping_Still_Idle, loop)
+      - appear__lying__sleeping__sleep__sleeping__none__still__sleeping_with_slight_movement_idle__legs_toward_head_away
+        variant=appear | source=appear_random | steps=teleport_random → rotate(180°) → animate(Sleeping_With_Slight_Movement_Idle, once) → animate(Sleeping_Still_Idle, loop)
+
+═══════════════════════════════════════════════════════════════
+SUMMARY
+═══════════════════════════════════════════════════════════════
+
+  Total behaviours : 126
+  Total clips      : 21 × 3 orientations × 2 variants
+
+  By group:
+    lying_idle           24
+    sit_to_lie           6
+    lying_coughing       18
+    lying_moaning        6
+    lying_gestures       24
+    lying_reaching       6
+    lying_rolling        6
+    sleeping             36
+
+  By orientation:
+    head_right_legs_left     42
+    head_left_legs_right     42
+    legs_toward_head_away    42
+
+  By face:
+    none       126
+
+  By motion:
+    still      126
+
+  Idle settle clips: lying → Lying_On_Back_Idle | sleeping → Sleeping_Still_Idle

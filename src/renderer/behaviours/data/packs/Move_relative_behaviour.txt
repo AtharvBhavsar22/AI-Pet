@@ -1,0 +1,569 @@
+# Move_relative_behaviour.txt
+# ---------------------------------------------------------------------------
+# PACK        : Move_relative_behaviour
+# GENERATED   : 36 relative-move behaviours
+# CLIPS       : 9 clips × 2 directions × 2 distances
+# ID FORMAT   : <variant>__<state>__<category>__<subCategory>__<group>__<face>__<motion>__<clip>__<direction>_<distance>
+# FACE VALUES : left (-90°) | right (90°)
+# MOTION      : moving (translates across screen)
+# VARIANT     : at (single variant per behaviour)
+# SOURCE      : relative
+# GROUP       : move_left / move_right
+# SUBCATEGORY : clip style (normal, fast, chill, …)
+# DISTANCES   : 2, 6
+# IDLE SETTLE : Standing_Idle_Breathing
+# ---------------------------------------------------------------------------
+
+
+═══════════════════════════════════════════════════════════════
+GROUP: move_left
+  direction=left | face=left | motion=moving
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__normal__move_left__left__moving__walking_normal__left_2
+    clip      : walking_normal
+    direction : left
+    distance  : 2
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    category  : walking | subCategory: normal
+    steps     : 4
+
+    step-seq  : parallel(animate(Walking_Normal, loop) + move relative(dx=-2, dz=0, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.3s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__normal__move_left__left__moving__walking_normal__left_6
+    clip      : walking_normal
+    direction : left
+    distance  : 6
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    category  : walking | subCategory: normal
+    steps     : 4
+
+    step-seq  : parallel(animate(Walking_Normal, loop) + move relative(dx=-6, dz=0, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.3s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: move_right
+  direction=right | face=right | motion=moving
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__normal__move_right__right__moving__walking_normal__right_2
+    clip      : walking_normal
+    direction : right
+    distance  : 2
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    category  : walking | subCategory: normal
+    steps     : 4
+
+    step-seq  : parallel(animate(Walking_Normal, loop) + move relative(dx=2, dz=0, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.3s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__normal__move_right__right__moving__walking_normal__right_6
+    clip      : walking_normal
+    direction : right
+    distance  : 6
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    category  : walking | subCategory: normal
+    steps     : 4
+
+    step-seq  : parallel(animate(Walking_Normal, loop) + move relative(dx=6, dz=0, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.3s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: move_left
+  direction=left | face=left | motion=moving
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__standard__move_left__left__moving__walking_standard__left_2
+    clip      : walking_standard
+    direction : left
+    distance  : 2
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    category  : walking | subCategory: standard
+    steps     : 4
+
+    step-seq  : parallel(animate(Walking_Standard, loop) + move relative(dx=-2, dz=0, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.3s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__standard__move_left__left__moving__walking_standard__left_6
+    clip      : walking_standard
+    direction : left
+    distance  : 6
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    category  : walking | subCategory: standard
+    steps     : 4
+
+    step-seq  : parallel(animate(Walking_Standard, loop) + move relative(dx=-6, dz=0, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.3s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: move_right
+  direction=right | face=right | motion=moving
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__standard__move_right__right__moving__walking_standard__right_2
+    clip      : walking_standard
+    direction : right
+    distance  : 2
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    category  : walking | subCategory: standard
+    steps     : 4
+
+    step-seq  : parallel(animate(Walking_Standard, loop) + move relative(dx=2, dz=0, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.3s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__standard__move_right__right__moving__walking_standard__right_6
+    clip      : walking_standard
+    direction : right
+    distance  : 6
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    category  : walking | subCategory: standard
+    steps     : 4
+
+    step-seq  : parallel(animate(Walking_Standard, loop) + move relative(dx=6, dz=0, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.3s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: move_left
+  direction=left | face=left | motion=moving
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__chill__move_left__left__moving__walking_chill__left_2
+    clip      : walking_chill
+    direction : left
+    distance  : 2
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    category  : walking | subCategory: chill
+    steps     : 4
+
+    step-seq  : parallel(animate(Walking_Chill, loop) + move relative(dx=-2, dz=0, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.3s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__chill__move_left__left__moving__walking_chill__left_6
+    clip      : walking_chill
+    direction : left
+    distance  : 6
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    category  : walking | subCategory: chill
+    steps     : 4
+
+    step-seq  : parallel(animate(Walking_Chill, loop) + move relative(dx=-6, dz=0, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.3s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: move_right
+  direction=right | face=right | motion=moving
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__chill__move_right__right__moving__walking_chill__right_2
+    clip      : walking_chill
+    direction : right
+    distance  : 2
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    category  : walking | subCategory: chill
+    steps     : 4
+
+    step-seq  : parallel(animate(Walking_Chill, loop) + move relative(dx=2, dz=0, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.3s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__chill__move_right__right__moving__walking_chill__right_6
+    clip      : walking_chill
+    direction : right
+    distance  : 6
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    category  : walking | subCategory: chill
+    steps     : 4
+
+    step-seq  : parallel(animate(Walking_Chill, loop) + move relative(dx=6, dz=0, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.3s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: move_left
+  direction=left | face=left | motion=moving
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__gentleman__move_left__left__moving__walking_gentleman__left_2
+    clip      : walking_gentleman
+    direction : left
+    distance  : 2
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    category  : walking | subCategory: gentleman
+    steps     : 4
+
+    step-seq  : parallel(animate(Walking_Gentleman, loop) + move relative(dx=-2, dz=0, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.3s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__gentleman__move_left__left__moving__walking_gentleman__left_6
+    clip      : walking_gentleman
+    direction : left
+    distance  : 6
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    category  : walking | subCategory: gentleman
+    steps     : 4
+
+    step-seq  : parallel(animate(Walking_Gentleman, loop) + move relative(dx=-6, dz=0, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.3s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: move_right
+  direction=right | face=right | motion=moving
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__gentleman__move_right__right__moving__walking_gentleman__right_2
+    clip      : walking_gentleman
+    direction : right
+    distance  : 2
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    category  : walking | subCategory: gentleman
+    steps     : 4
+
+    step-seq  : parallel(animate(Walking_Gentleman, loop) + move relative(dx=2, dz=0, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.3s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__gentleman__move_right__right__moving__walking_gentleman__right_6
+    clip      : walking_gentleman
+    direction : right
+    distance  : 6
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    category  : walking | subCategory: gentleman
+    steps     : 4
+
+    step-seq  : parallel(animate(Walking_Gentleman, loop) + move relative(dx=6, dz=0, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.3s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: move_left
+  direction=left | face=left | motion=moving
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__sneaking__move_left__left__moving__walking_sneaking__left_2
+    clip      : walking_sneaking
+    direction : left
+    distance  : 2
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    category  : walking | subCategory: sneaking
+    steps     : 4
+
+    step-seq  : parallel(animate(Walking_Sneaking, loop) + move relative(dx=-2, dz=0, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.3s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__sneaking__move_left__left__moving__walking_sneaking__left_6
+    clip      : walking_sneaking
+    direction : left
+    distance  : 6
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    category  : walking | subCategory: sneaking
+    steps     : 4
+
+    step-seq  : parallel(animate(Walking_Sneaking, loop) + move relative(dx=-6, dz=0, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.3s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: move_right
+  direction=right | face=right | motion=moving
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__sneaking__move_right__right__moving__walking_sneaking__right_2
+    clip      : walking_sneaking
+    direction : right
+    distance  : 2
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    category  : walking | subCategory: sneaking
+    steps     : 4
+
+    step-seq  : parallel(animate(Walking_Sneaking, loop) + move relative(dx=2, dz=0, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.3s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__sneaking__move_right__right__moving__walking_sneaking__right_6
+    clip      : walking_sneaking
+    direction : right
+    distance  : 6
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    category  : walking | subCategory: sneaking
+    steps     : 4
+
+    step-seq  : parallel(animate(Walking_Sneaking, loop) + move relative(dx=6, dz=0, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.3s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: move_left
+  direction=left | face=left | motion=moving
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__running__jogging__move_left__left__moving__jogging__left_2
+    clip      : jogging
+    direction : left
+    distance  : 2
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    category  : running | subCategory: jogging
+    steps     : 4
+
+    step-seq  : parallel(animate(Jogging, loop) + move relative(dx=-2, dz=0, speed=6)) → animate(Standing_Idle_Breathing, loop dur=0.3s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__running__jogging__move_left__left__moving__jogging__left_6
+    clip      : jogging
+    direction : left
+    distance  : 6
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    category  : running | subCategory: jogging
+    steps     : 4
+
+    step-seq  : parallel(animate(Jogging, loop) + move relative(dx=-6, dz=0, speed=6)) → animate(Standing_Idle_Breathing, loop dur=0.3s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: move_right
+  direction=right | face=right | motion=moving
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__running__jogging__move_right__right__moving__jogging__right_2
+    clip      : jogging
+    direction : right
+    distance  : 2
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    category  : running | subCategory: jogging
+    steps     : 4
+
+    step-seq  : parallel(animate(Jogging, loop) + move relative(dx=2, dz=0, speed=6)) → animate(Standing_Idle_Breathing, loop dur=0.3s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__running__jogging__move_right__right__moving__jogging__right_6
+    clip      : jogging
+    direction : right
+    distance  : 6
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    category  : running | subCategory: jogging
+    steps     : 4
+
+    step-seq  : parallel(animate(Jogging, loop) + move relative(dx=6, dz=0, speed=6)) → animate(Standing_Idle_Breathing, loop dur=0.3s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: move_left
+  direction=left | face=left | motion=moving
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__running__1__move_left__left__moving__running_1__left_2
+    clip      : running_1
+    direction : left
+    distance  : 2
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    category  : running | subCategory: 1
+    steps     : 4
+
+    step-seq  : parallel(animate(Running_1, loop) + move relative(dx=-2, dz=0, speed=9)) → animate(Standing_Idle_Breathing, loop dur=0.3s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__running__1__move_left__left__moving__running_1__left_6
+    clip      : running_1
+    direction : left
+    distance  : 6
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    category  : running | subCategory: 1
+    steps     : 4
+
+    step-seq  : parallel(animate(Running_1, loop) + move relative(dx=-6, dz=0, speed=9)) → animate(Standing_Idle_Breathing, loop dur=0.3s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: move_right
+  direction=right | face=right | motion=moving
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__running__1__move_right__right__moving__running_1__right_2
+    clip      : running_1
+    direction : right
+    distance  : 2
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    category  : running | subCategory: 1
+    steps     : 4
+
+    step-seq  : parallel(animate(Running_1, loop) + move relative(dx=2, dz=0, speed=9)) → animate(Standing_Idle_Breathing, loop dur=0.3s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__running__1__move_right__right__moving__running_1__right_6
+    clip      : running_1
+    direction : right
+    distance  : 6
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    category  : running | subCategory: 1
+    steps     : 4
+
+    step-seq  : parallel(animate(Running_1, loop) + move relative(dx=6, dz=0, speed=9)) → animate(Standing_Idle_Breathing, loop dur=0.3s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: move_left
+  direction=left | face=left | motion=moving
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__running__fast__move_left__left__moving__running_fast__left_2
+    clip      : running_fast
+    direction : left
+    distance  : 2
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    category  : running | subCategory: fast
+    steps     : 4
+
+    step-seq  : parallel(animate(Running_Fast, loop) + move relative(dx=-2, dz=0, speed=12)) → animate(Standing_Idle_Breathing, loop dur=0.3s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__running__fast__move_left__left__moving__running_fast__left_6
+    clip      : running_fast
+    direction : left
+    distance  : 6
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    category  : running | subCategory: fast
+    steps     : 4
+
+    step-seq  : parallel(animate(Running_Fast, loop) + move relative(dx=-6, dz=0, speed=12)) → animate(Standing_Idle_Breathing, loop dur=0.3s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: move_right
+  direction=right | face=right | motion=moving
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__running__fast__move_right__right__moving__running_fast__right_2
+    clip      : running_fast
+    direction : right
+    distance  : 2
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    category  : running | subCategory: fast
+    steps     : 4
+
+    step-seq  : parallel(animate(Running_Fast, loop) + move relative(dx=2, dz=0, speed=12)) → animate(Standing_Idle_Breathing, loop dur=0.3s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__running__fast__move_right__right__moving__running_fast__right_6
+    clip      : running_fast
+    direction : right
+    distance  : 6
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    category  : running | subCategory: fast
+    steps     : 4
+
+    step-seq  : parallel(animate(Running_Fast, loop) + move relative(dx=6, dz=0, speed=12)) → animate(Standing_Idle_Breathing, loop dur=0.3s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: move_left
+  direction=left | face=left | motion=moving
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__running__standard__move_left__left__moving__running_standard__left_2
+    clip      : running_standard
+    direction : left
+    distance  : 2
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    category  : running | subCategory: standard
+    steps     : 4
+
+    step-seq  : parallel(animate(Running_Standard, loop) + move relative(dx=-2, dz=0, speed=9)) → animate(Standing_Idle_Breathing, loop dur=0.3s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__running__standard__move_left__left__moving__running_standard__left_6
+    clip      : running_standard
+    direction : left
+    distance  : 6
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    category  : running | subCategory: standard
+    steps     : 4
+
+    step-seq  : parallel(animate(Running_Standard, loop) + move relative(dx=-6, dz=0, speed=9)) → animate(Standing_Idle_Breathing, loop dur=0.3s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: move_right
+  direction=right | face=right | motion=moving
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__running__standard__move_right__right__moving__running_standard__right_2
+    clip      : running_standard
+    direction : right
+    distance  : 2
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    category  : running | subCategory: standard
+    steps     : 4
+
+    step-seq  : parallel(animate(Running_Standard, loop) + move relative(dx=2, dz=0, speed=9)) → animate(Standing_Idle_Breathing, loop dur=0.3s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__running__standard__move_right__right__moving__running_standard__right_6
+    clip      : running_standard
+    direction : right
+    distance  : 6
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    category  : running | subCategory: standard
+    steps     : 4
+
+    step-seq  : parallel(animate(Running_Standard, loop) + move relative(dx=6, dz=0, speed=9)) → animate(Standing_Idle_Breathing, loop dur=0.3s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+SUMMARY
+═══════════════════════════════════════════════════════════════
+
+  Total behaviours : 36
+
+  By group (move side):
+    move_left      18
+    move_right     18
+
+  By face:
+    left           18
+    right          18
+
+  By motion:
+    moving         36
+
+  By category (movement type):
+    walking        20
+    running        16
+
+  By subCategory (clip style):
+    1              4
+    normal         4
+    standard       8
+    chill          4
+    gentleman      4
+    sneaking       4
+    jogging        4
+    fast           4

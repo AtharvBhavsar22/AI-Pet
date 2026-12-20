@@ -1,0 +1,146 @@
+# Vehicle_behaviour.txt
+# ---------------------------------------------------------------------------
+# PACK        : Vehicle_behaviour
+# GENERATED   : 6 behaviours
+# ID FORMAT   : <variant>__<state>__<category>__<subCategory>__<group>__<face>__<motion>__<clip>
+# FACE        : facing direction (front | front_right | right | back_right | back | back_left | left | front_left)
+# MOTION      : still (in place) | moving (translates across screen)
+# VARIANT     : at (single variant per behaviour — no appear_random)
+# SOURCE      : vehicle_sequence
+# EDGE        : ±20
+# STOP RANGE  : -13..13
+# IDLE CLIP   : Standing_Natural_Idle
+# DRIVE SPEED : 6
+# ENTER / EXIT: fill "hold" → idle burst → rotate
+# DRIVE(5/6)  : last frame only (119-120 @ 30fps, hold)
+# ---------------------------------------------------------------------------
+
+
+═══════════════════════════════════════════════════════════════
+GROUP: vehicle_drive_across
+  state=standing | category=daily | subCategory=vehicle
+═══════════════════════════════════════════════════════════════
+
+  CLIP: drive_across_right_to_left
+    pattern   : drive_across
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    source    : vehicle_sequence
+    clips     : Driving
+    notes     : Driving loops for the full move. Start +20 → end −20.
+    steps     : 3
+    id        : at__standing__daily__vehicle__vehicle_drive_across__left__moving__drive_across_right_to_left
+
+    step-seq  : teleport(20, 0, 0) → rotate(y=-90°) → parallel(animate(Driving, loop) + move→(-20,0,0))
+
+  CLIP: drive_across_left_to_right
+    pattern   : drive_across
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    source    : vehicle_sequence
+    clips     : Driving
+    notes     : Driving loops for the full move. Start −20 → end +20.
+    steps     : 3
+    id        : at__standing__daily__vehicle__vehicle_drive_across__right__moving__drive_across_left_to_right
+
+    step-seq  : teleport(-20, 0, 0) → rotate(y=90°) → parallel(animate(Driving, loop) + move→(20,0,0))
+
+═══════════════════════════════════════════════════════════════
+GROUP: vehicle_drive_in_exit
+  state=standing | category=daily | subCategory=vehicle
+═══════════════════════════════════════════════════════════════
+
+  CLIP: drive_in_exit_from_right
+    pattern   : drive_in_exit
+    direction : from_right
+    face      : left
+    motion    : moving
+    source    : vehicle_sequence
+    clips     : Standing_Natural_Idle, Driving, Exiting_Car
+    notes     : Teleport +20 → drive to random stop (-13..13) → Exiting_Car (hold) → idle → rotate y:0 → idle
+    steps     : 8
+    id        : at__standing__daily__vehicle__vehicle_drive_in_exit__left__moving__drive_in_exit_from_right
+
+    step-seq  : animate(Standing_Natural_Idle, loop dur=0.3s) → teleport(20, 0, 0) → rotate(y=-90°) → parallel(animate(Driving, loop) + move→(7,0,0)) → animate(Exiting_Car, hold) → animate(Standing_Natural_Idle, loop dur=0.3s) → rotate(y=0°) → animate(Standing_Natural_Idle, loop)
+
+  CLIP: drive_in_exit_from_left
+    pattern   : drive_in_exit
+    direction : from_left
+    face      : right
+    motion    : moving
+    source    : vehicle_sequence
+    clips     : Standing_Natural_Idle, Driving, Exiting_Car
+    notes     : Teleport −20 → drive to random stop (-13..13) → Exiting_Car (hold) → idle → rotate y:0 → idle
+    steps     : 8
+    id        : at__standing__daily__vehicle__vehicle_drive_in_exit__right__moving__drive_in_exit_from_left
+
+    step-seq  : animate(Standing_Natural_Idle, loop dur=0.3s) → teleport(-20, 0, 0) → rotate(y=90°) → parallel(animate(Driving, loop) + move→(5,0,0)) → animate(Exiting_Car, hold) → animate(Standing_Natural_Idle, loop dur=0.3s) → rotate(y=0°) → animate(Standing_Natural_Idle, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: vehicle_enter_drive_off
+  state=standing | category=daily | subCategory=vehicle
+═══════════════════════════════════════════════════════════════
+
+  CLIP: enter_car_drive_off_right
+    pattern   : enter_drive_off
+    direction : to_right
+    face      : right
+    motion    : moving
+    source    : vehicle_sequence
+    clips     : Standing_Natural_Idle, Entering_Car, Driving
+    notes     : From CURRENT x — no teleport. Entering_Car (hold) → idle → rotate y:90 → Driving LAST FRAME (hold, frames 119-120 @ 30fps) + move to +20
+    steps     : 5
+    id        : at__standing__daily__vehicle__vehicle_enter_drive_off__right__moving__enter_car_drive_off_right
+
+    step-seq  : animate(Standing_Natural_Idle, loop dur=0.3s) → animate(Entering_Car, hold) → animate(Standing_Natural_Idle, loop dur=0.3s) → rotate(y=90°) → parallel(animate(Driving, hold frames=119-120) + move→(20,0,0))
+
+  CLIP: enter_car_drive_off_left
+    pattern   : enter_drive_off
+    direction : to_left
+    face      : left
+    motion    : moving
+    source    : vehicle_sequence
+    clips     : Standing_Natural_Idle, Entering_Car, Driving
+    notes     : From CURRENT x — no teleport. Entering_Car (hold) → idle → rotate y:-90 → Driving LAST FRAME (hold, frames 119-120 @ 30fps) + move to −20
+    steps     : 5
+    id        : at__standing__daily__vehicle__vehicle_enter_drive_off__left__moving__enter_car_drive_off_left
+
+    step-seq  : animate(Standing_Natural_Idle, loop dur=0.3s) → animate(Entering_Car, hold) → animate(Standing_Natural_Idle, loop dur=0.3s) → rotate(y=-90°) → parallel(animate(Driving, hold frames=119-120) + move→(-20,0,0))
+
+═══════════════════════════════════════════════════════════════
+SUMMARY
+═══════════════════════════════════════════════════════════════
+
+  Total behaviours : 6
+
+  By group:
+    vehicle_drive_across       2
+    vehicle_drive_in_exit      2
+    vehicle_enter_drive_off    2
+
+  By face:
+    left           3
+    right          3
+
+  By motion:
+    moving         6
+
+  By pattern:
+    drive_across         2
+    drive_in_exit        2
+    enter_drive_off      2
+
+  By direction:
+    right_to_left    1
+    left_to_right    1
+    from_right       1
+    from_left        1
+    to_right         1
+    to_left          1
+
+  By state: standing
+  By category: daily
+  By subCategory: vehicle
+  Idle clip: Standing_Natural_Idle

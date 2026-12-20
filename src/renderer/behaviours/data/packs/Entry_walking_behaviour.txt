@@ -1,183 +1,1488 @@
 # Entry_walking_behaviour.txt
-# Generated behaviours per clip — 144 behaviours, 18 clips
-# Format: <clip> — <N> behaviours
+# ---------------------------------------------------------------------------
+# PACK        : Entry_walking_behaviour
+# GENERATED   : 144 entry-walking behaviours
+# CLIPS       : 18 clips × 4 stops × 2 directions
+# ID FORMAT   : <variant>__<state>__<category>__<subCategory>__<group>__<face>__<motion>__<clip>__<direction>_<stop>
+# FACE VALUES : right (from left) | left (from right)
+# MOTION      : moving (translates across screen)
+# SOURCE      : entry
+# START EDGE  : left=-18 | right=18
+# STOP POINTS : left=[-13,-10,-5,0] | right=[13,10,5,0]
+# IDLE SETTLE : Standing_Idle_Breathing
+# ---------------------------------------------------------------------------
 
-Walking_Chill — 8
-  walk_walking_chill_left_to_-13
-  walk_walking_chill_left_to_-10
-  walk_walking_chill_left_to_-5
-  walk_walking_chill_left_to_0
-  walk_walking_chill_right_to_13
-  walk_walking_chill_right_to_10
-  walk_walking_chill_right_to_5
-  walk_walking_chill_right_to_0
 
-Walking_Furious_And_Angry — 8
-  walk_walking_furious_and_angry_left_to_-13
-  walk_walking_furious_and_angry_left_to_-10
-  walk_walking_furious_and_angry_left_to_-5
-  walk_walking_furious_and_angry_left_to_0
-  walk_walking_furious_and_angry_right_to_13
-  walk_walking_furious_and_angry_right_to_10
-  walk_walking_furious_and_angry_right_to_5
-  walk_walking_furious_and_angry_right_to_0
+═══════════════════════════════════════════════════════════════
+SUBCATEGORY: move_left
+  state=standing | category=walking | group=walking_entry | face=right | motion=moving
+═══════════════════════════════════════════════════════════════
 
-Walking_Gentleman — 8
-  walk_walking_gentleman_left_to_-13
-  walk_walking_gentleman_left_to_-10
-  walk_walking_gentleman_left_to_-5
-  walk_walking_gentleman_left_to_0
-  walk_walking_gentleman_right_to_13
-  walk_walking_gentleman_right_to_10
-  walk_walking_gentleman_right_to_5
-  walk_walking_gentleman_right_to_0
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_chill__left_neg13
+    clip      : walking_chill
+    direction : left
+    stopX     : -13
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
 
-Walking_Holding_Object_With_Both_Hands — 8
-  walk_walking_holding_object_with_both_hands_left_to_-13
-  walk_walking_holding_object_with_both_hands_left_to_-10
-  walk_walking_holding_object_with_both_hands_left_to_-5
-  walk_walking_holding_object_with_both_hands_left_to_0
-  walk_walking_holding_object_with_both_hands_right_to_13
-  walk_walking_holding_object_with_both_hands_right_to_10
-  walk_walking_holding_object_with_both_hands_right_to_5
-  walk_walking_holding_object_with_both_hands_right_to_0
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_chill__left_neg10
+    clip      : walking_chill
+    direction : left
+    stopX     : -10
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
 
-Walking_In_Boxing_Guard — 8
-  walk_walking_in_boxing_guard_left_to_-13
-  walk_walking_in_boxing_guard_left_to_-10
-  walk_walking_in_boxing_guard_left_to_-5
-  walk_walking_in_boxing_guard_left_to_0
-  walk_walking_in_boxing_guard_right_to_13
-  walk_walking_in_boxing_guard_right_to_10
-  walk_walking_in_boxing_guard_right_to_5
-  walk_walking_in_boxing_guard_right_to_0
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_chill__left_neg5
+    clip      : walking_chill
+    direction : left
+    stopX     : -5
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
 
-Walking_Less_Unconscious — 8
-  walk_walking_less_unconscious_left_to_-13
-  walk_walking_less_unconscious_left_to_-10
-  walk_walking_less_unconscious_left_to_-5
-  walk_walking_less_unconscious_left_to_0
-  walk_walking_less_unconscious_right_to_13
-  walk_walking_less_unconscious_right_to_10
-  walk_walking_less_unconscious_right_to_5
-  walk_walking_less_unconscious_right_to_0
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_chill__left_0
+    clip      : walking_chill
+    direction : left
+    stopX     : 0
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
 
-Walking_More_Unconscious — 8
-  walk_walking_more_unconscious_left_to_-13
-  walk_walking_more_unconscious_left_to_-10
-  walk_walking_more_unconscious_left_to_-5
-  walk_walking_more_unconscious_left_to_0
-  walk_walking_more_unconscious_right_to_13
-  walk_walking_more_unconscious_right_to_10
-  walk_walking_more_unconscious_right_to_5
-  walk_walking_more_unconscious_right_to_0
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_furious_and_angry__left_neg13
+    clip      : walking_furious_and_angry
+    direction : left
+    stopX     : -13
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
 
-Walking_Normal — 8
-  walk_walking_normal_left_to_-13
-  walk_walking_normal_left_to_-10
-  walk_walking_normal_left_to_-5
-  walk_walking_normal_left_to_0
-  walk_walking_normal_right_to_13
-  walk_walking_normal_right_to_10
-  walk_walking_normal_right_to_5
-  walk_walking_normal_right_to_0
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_furious_and_angry__left_neg10
+    clip      : walking_furious_and_angry
+    direction : left
+    stopX     : -10
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
 
-Walking_Sideways_In_Boxing_Guard_1 — 8
-  walk_walking_sideways_in_boxing_guard_1_left_to_-13
-  walk_walking_sideways_in_boxing_guard_1_left_to_-10
-  walk_walking_sideways_in_boxing_guard_1_left_to_-5
-  walk_walking_sideways_in_boxing_guard_1_left_to_0
-  walk_walking_sideways_in_boxing_guard_1_right_to_13
-  walk_walking_sideways_in_boxing_guard_1_right_to_10
-  walk_walking_sideways_in_boxing_guard_1_right_to_5
-  walk_walking_sideways_in_boxing_guard_1_right_to_0
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_furious_and_angry__left_neg5
+    clip      : walking_furious_and_angry
+    direction : left
+    stopX     : -5
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
 
-Walking_Sideways_In_Boxing_Guard_2 — 8
-  walk_walking_sideways_in_boxing_guard_2_left_to_-13
-  walk_walking_sideways_in_boxing_guard_2_left_to_-10
-  walk_walking_sideways_in_boxing_guard_2_left_to_-5
-  walk_walking_sideways_in_boxing_guard_2_left_to_0
-  walk_walking_sideways_in_boxing_guard_2_right_to_13
-  walk_walking_sideways_in_boxing_guard_2_right_to_10
-  walk_walking_sideways_in_boxing_guard_2_right_to_5
-  walk_walking_sideways_in_boxing_guard_2_right_to_0
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_furious_and_angry__left_0
+    clip      : walking_furious_and_angry
+    direction : left
+    stopX     : 0
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
 
-Walking_Sneaking — 8
-  walk_walking_sneaking_left_to_-13
-  walk_walking_sneaking_left_to_-10
-  walk_walking_sneaking_left_to_-5
-  walk_walking_sneaking_left_to_0
-  walk_walking_sneaking_right_to_13
-  walk_walking_sneaking_right_to_10
-  walk_walking_sneaking_right_to_5
-  walk_walking_sneaking_right_to_0
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_gentleman__left_neg13
+    clip      : walking_gentleman
+    direction : left
+    stopX     : -13
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
 
-Walking_Standard — 8
-  walk_walking_standard_left_to_-13
-  walk_walking_standard_left_to_-10
-  walk_walking_standard_left_to_-5
-  walk_walking_standard_left_to_0
-  walk_walking_standard_right_to_13
-  walk_walking_standard_right_to_10
-  walk_walking_standard_right_to_5
-  walk_walking_standard_right_to_0
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_gentleman__left_neg10
+    clip      : walking_gentleman
+    direction : left
+    stopX     : -10
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
 
-Walking_Stealth_1 — 8
-  walk_walking_stealth_1_left_to_-13
-  walk_walking_stealth_1_left_to_-10
-  walk_walking_stealth_1_left_to_-5
-  walk_walking_stealth_1_left_to_0
-  walk_walking_stealth_1_right_to_13
-  walk_walking_stealth_1_right_to_10
-  walk_walking_stealth_1_right_to_5
-  walk_walking_stealth_1_right_to_0
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_gentleman__left_neg5
+    clip      : walking_gentleman
+    direction : left
+    stopX     : -5
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
 
-Walking_Stealth_2 — 8
-  walk_walking_stealth_2_left_to_-13
-  walk_walking_stealth_2_left_to_-10
-  walk_walking_stealth_2_left_to_-5
-  walk_walking_stealth_2_left_to_0
-  walk_walking_stealth_2_right_to_13
-  walk_walking_stealth_2_right_to_10
-  walk_walking_stealth_2_right_to_5
-  walk_walking_stealth_2_right_to_0
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_gentleman__left_0
+    clip      : walking_gentleman
+    direction : left
+    stopX     : 0
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
 
-Walking_Stealth_Aiming_Gun — 8
-  walk_walking_stealth_aiming_gun_left_to_-13
-  walk_walking_stealth_aiming_gun_left_to_-10
-  walk_walking_stealth_aiming_gun_left_to_-5
-  walk_walking_stealth_aiming_gun_left_to_0
-  walk_walking_stealth_aiming_gun_right_to_13
-  walk_walking_stealth_aiming_gun_right_to_10
-  walk_walking_stealth_aiming_gun_right_to_5
-  walk_walking_stealth_aiming_gun_right_to_0
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_holding_object_with_both_hands__left_neg13
+    clip      : walking_holding_object_with_both_hands
+    direction : left
+    stopX     : -13
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
 
-Walking_Stealth_Aiming_Gun_Slow — 8
-  walk_walking_stealth_aiming_gun_slow_left_to_-13
-  walk_walking_stealth_aiming_gun_slow_left_to_-10
-  walk_walking_stealth_aiming_gun_slow_left_to_-5
-  walk_walking_stealth_aiming_gun_slow_left_to_0
-  walk_walking_stealth_aiming_gun_slow_right_to_13
-  walk_walking_stealth_aiming_gun_slow_right_to_10
-  walk_walking_stealth_aiming_gun_slow_right_to_5
-  walk_walking_stealth_aiming_gun_slow_right_to_0
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_holding_object_with_both_hands__left_neg10
+    clip      : walking_holding_object_with_both_hands
+    direction : left
+    stopX     : -10
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
 
-Walking_With_Attitude — 8
-  walk_walking_with_attitude_left_to_-13
-  walk_walking_with_attitude_left_to_-10
-  walk_walking_with_attitude_left_to_-5
-  walk_walking_with_attitude_left_to_0
-  walk_walking_with_attitude_right_to_13
-  walk_walking_with_attitude_right_to_10
-  walk_walking_with_attitude_right_to_5
-  walk_walking_with_attitude_right_to_0
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_holding_object_with_both_hands__left_neg5
+    clip      : walking_holding_object_with_both_hands
+    direction : left
+    stopX     : -5
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
 
-Walking_With_One_Leg_Injured — 8
-  walk_walking_with_one_leg_injured_left_to_-13
-  walk_walking_with_one_leg_injured_left_to_-10
-  walk_walking_with_one_leg_injured_left_to_-5
-  walk_walking_with_one_leg_injured_left_to_0
-  walk_walking_with_one_leg_injured_right_to_13
-  walk_walking_with_one_leg_injured_right_to_10
-  walk_walking_with_one_leg_injured_right_to_5
-  walk_walking_with_one_leg_injured_right_to_0
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_holding_object_with_both_hands__left_0
+    clip      : walking_holding_object_with_both_hands
+    direction : left
+    stopX     : 0
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_in_boxing_guard__left_neg13
+    clip      : walking_in_boxing_guard
+    direction : left
+    stopX     : -13
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_in_boxing_guard__left_neg10
+    clip      : walking_in_boxing_guard
+    direction : left
+    stopX     : -10
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_in_boxing_guard__left_neg5
+    clip      : walking_in_boxing_guard
+    direction : left
+    stopX     : -5
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_in_boxing_guard__left_0
+    clip      : walking_in_boxing_guard
+    direction : left
+    stopX     : 0
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_less_unconscious__left_neg13
+    clip      : walking_less_unconscious
+    direction : left
+    stopX     : -13
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_less_unconscious__left_neg10
+    clip      : walking_less_unconscious
+    direction : left
+    stopX     : -10
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_less_unconscious__left_neg5
+    clip      : walking_less_unconscious
+    direction : left
+    stopX     : -5
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_less_unconscious__left_0
+    clip      : walking_less_unconscious
+    direction : left
+    stopX     : 0
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_more_unconscious__left_neg13
+    clip      : walking_more_unconscious
+    direction : left
+    stopX     : -13
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_more_unconscious__left_neg10
+    clip      : walking_more_unconscious
+    direction : left
+    stopX     : -10
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_more_unconscious__left_neg5
+    clip      : walking_more_unconscious
+    direction : left
+    stopX     : -5
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_more_unconscious__left_0
+    clip      : walking_more_unconscious
+    direction : left
+    stopX     : 0
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_normal__left_neg13
+    clip      : walking_normal
+    direction : left
+    stopX     : -13
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_normal__left_neg10
+    clip      : walking_normal
+    direction : left
+    stopX     : -10
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_normal__left_neg5
+    clip      : walking_normal
+    direction : left
+    stopX     : -5
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_normal__left_0
+    clip      : walking_normal
+    direction : left
+    stopX     : 0
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_sideways_in_boxing_guard_1__left_neg13
+    clip      : walking_sideways_in_boxing_guard_1
+    direction : left
+    stopX     : -13
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_sideways_in_boxing_guard_1__left_neg10
+    clip      : walking_sideways_in_boxing_guard_1
+    direction : left
+    stopX     : -10
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_sideways_in_boxing_guard_1__left_neg5
+    clip      : walking_sideways_in_boxing_guard_1
+    direction : left
+    stopX     : -5
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_sideways_in_boxing_guard_1__left_0
+    clip      : walking_sideways_in_boxing_guard_1
+    direction : left
+    stopX     : 0
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_sideways_in_boxing_guard_2__left_neg13
+    clip      : walking_sideways_in_boxing_guard_2
+    direction : left
+    stopX     : -13
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_sideways_in_boxing_guard_2__left_neg10
+    clip      : walking_sideways_in_boxing_guard_2
+    direction : left
+    stopX     : -10
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_sideways_in_boxing_guard_2__left_neg5
+    clip      : walking_sideways_in_boxing_guard_2
+    direction : left
+    stopX     : -5
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_sideways_in_boxing_guard_2__left_0
+    clip      : walking_sideways_in_boxing_guard_2
+    direction : left
+    stopX     : 0
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_sneaking__left_neg13
+    clip      : walking_sneaking
+    direction : left
+    stopX     : -13
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_sneaking__left_neg10
+    clip      : walking_sneaking
+    direction : left
+    stopX     : -10
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_sneaking__left_neg5
+    clip      : walking_sneaking
+    direction : left
+    stopX     : -5
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_sneaking__left_0
+    clip      : walking_sneaking
+    direction : left
+    stopX     : 0
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_standard__left_neg13
+    clip      : walking_standard
+    direction : left
+    stopX     : -13
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_standard__left_neg10
+    clip      : walking_standard
+    direction : left
+    stopX     : -10
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_standard__left_neg5
+    clip      : walking_standard
+    direction : left
+    stopX     : -5
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_standard__left_0
+    clip      : walking_standard
+    direction : left
+    stopX     : 0
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_stealth_1__left_neg13
+    clip      : walking_stealth_1
+    direction : left
+    stopX     : -13
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_stealth_1__left_neg10
+    clip      : walking_stealth_1
+    direction : left
+    stopX     : -10
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_stealth_1__left_neg5
+    clip      : walking_stealth_1
+    direction : left
+    stopX     : -5
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_stealth_1__left_0
+    clip      : walking_stealth_1
+    direction : left
+    stopX     : 0
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_stealth_2__left_neg13
+    clip      : walking_stealth_2
+    direction : left
+    stopX     : -13
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_stealth_2__left_neg10
+    clip      : walking_stealth_2
+    direction : left
+    stopX     : -10
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_stealth_2__left_neg5
+    clip      : walking_stealth_2
+    direction : left
+    stopX     : -5
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_stealth_2__left_0
+    clip      : walking_stealth_2
+    direction : left
+    stopX     : 0
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_stealth_aiming_gun__left_neg13
+    clip      : walking_stealth_aiming_gun
+    direction : left
+    stopX     : -13
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_stealth_aiming_gun__left_neg10
+    clip      : walking_stealth_aiming_gun
+    direction : left
+    stopX     : -10
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_stealth_aiming_gun__left_neg5
+    clip      : walking_stealth_aiming_gun
+    direction : left
+    stopX     : -5
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_stealth_aiming_gun__left_0
+    clip      : walking_stealth_aiming_gun
+    direction : left
+    stopX     : 0
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_stealth_aiming_gun_slow__left_neg13
+    clip      : walking_stealth_aiming_gun_slow
+    direction : left
+    stopX     : -13
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_stealth_aiming_gun_slow__left_neg10
+    clip      : walking_stealth_aiming_gun_slow
+    direction : left
+    stopX     : -10
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_stealth_aiming_gun_slow__left_neg5
+    clip      : walking_stealth_aiming_gun_slow
+    direction : left
+    stopX     : -5
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_stealth_aiming_gun_slow__left_0
+    clip      : walking_stealth_aiming_gun_slow
+    direction : left
+    stopX     : 0
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_with_attitude__left_neg13
+    clip      : walking_with_attitude
+    direction : left
+    stopX     : -13
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_with_attitude__left_neg10
+    clip      : walking_with_attitude
+    direction : left
+    stopX     : -10
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_with_attitude__left_neg5
+    clip      : walking_with_attitude
+    direction : left
+    stopX     : -5
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_with_attitude__left_0
+    clip      : walking_with_attitude
+    direction : left
+    stopX     : 0
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_with_one_leg_injured__left_neg13
+    clip      : walking_with_one_leg_injured
+    direction : left
+    stopX     : -13
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_with_one_leg_injured__left_neg10
+    clip      : walking_with_one_leg_injured
+    direction : left
+    stopX     : -10
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_with_one_leg_injured__left_neg5
+    clip      : walking_with_one_leg_injured
+    direction : left
+    stopX     : -5
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_left__walking_entry__right__moving__walking_with_one_leg_injured__left_0
+    clip      : walking_with_one_leg_injured
+    direction : left
+    stopX     : 0
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+═══════════════════════════════════════════════════════════════
+SUBCATEGORY: move_right
+  state=standing | category=walking | group=walking_entry | face=left | motion=moving
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_chill__right_13
+    clip      : walking_chill
+    direction : right
+    stopX     : 13
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_chill__right_10
+    clip      : walking_chill
+    direction : right
+    stopX     : 10
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_chill__right_5
+    clip      : walking_chill
+    direction : right
+    stopX     : 5
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_chill__right_0
+    clip      : walking_chill
+    direction : right
+    stopX     : 0
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_furious_and_angry__right_13
+    clip      : walking_furious_and_angry
+    direction : right
+    stopX     : 13
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_furious_and_angry__right_10
+    clip      : walking_furious_and_angry
+    direction : right
+    stopX     : 10
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_furious_and_angry__right_5
+    clip      : walking_furious_and_angry
+    direction : right
+    stopX     : 5
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_furious_and_angry__right_0
+    clip      : walking_furious_and_angry
+    direction : right
+    stopX     : 0
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_gentleman__right_13
+    clip      : walking_gentleman
+    direction : right
+    stopX     : 13
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_gentleman__right_10
+    clip      : walking_gentleman
+    direction : right
+    stopX     : 10
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_gentleman__right_5
+    clip      : walking_gentleman
+    direction : right
+    stopX     : 5
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_gentleman__right_0
+    clip      : walking_gentleman
+    direction : right
+    stopX     : 0
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_holding_object_with_both_hands__right_13
+    clip      : walking_holding_object_with_both_hands
+    direction : right
+    stopX     : 13
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_holding_object_with_both_hands__right_10
+    clip      : walking_holding_object_with_both_hands
+    direction : right
+    stopX     : 10
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_holding_object_with_both_hands__right_5
+    clip      : walking_holding_object_with_both_hands
+    direction : right
+    stopX     : 5
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_holding_object_with_both_hands__right_0
+    clip      : walking_holding_object_with_both_hands
+    direction : right
+    stopX     : 0
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_in_boxing_guard__right_13
+    clip      : walking_in_boxing_guard
+    direction : right
+    stopX     : 13
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_in_boxing_guard__right_10
+    clip      : walking_in_boxing_guard
+    direction : right
+    stopX     : 10
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_in_boxing_guard__right_5
+    clip      : walking_in_boxing_guard
+    direction : right
+    stopX     : 5
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_in_boxing_guard__right_0
+    clip      : walking_in_boxing_guard
+    direction : right
+    stopX     : 0
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_less_unconscious__right_13
+    clip      : walking_less_unconscious
+    direction : right
+    stopX     : 13
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_less_unconscious__right_10
+    clip      : walking_less_unconscious
+    direction : right
+    stopX     : 10
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_less_unconscious__right_5
+    clip      : walking_less_unconscious
+    direction : right
+    stopX     : 5
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_less_unconscious__right_0
+    clip      : walking_less_unconscious
+    direction : right
+    stopX     : 0
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_more_unconscious__right_13
+    clip      : walking_more_unconscious
+    direction : right
+    stopX     : 13
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_more_unconscious__right_10
+    clip      : walking_more_unconscious
+    direction : right
+    stopX     : 10
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_more_unconscious__right_5
+    clip      : walking_more_unconscious
+    direction : right
+    stopX     : 5
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_more_unconscious__right_0
+    clip      : walking_more_unconscious
+    direction : right
+    stopX     : 0
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_normal__right_13
+    clip      : walking_normal
+    direction : right
+    stopX     : 13
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_normal__right_10
+    clip      : walking_normal
+    direction : right
+    stopX     : 10
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_normal__right_5
+    clip      : walking_normal
+    direction : right
+    stopX     : 5
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_normal__right_0
+    clip      : walking_normal
+    direction : right
+    stopX     : 0
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_sideways_in_boxing_guard_1__right_13
+    clip      : walking_sideways_in_boxing_guard_1
+    direction : right
+    stopX     : 13
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_sideways_in_boxing_guard_1__right_10
+    clip      : walking_sideways_in_boxing_guard_1
+    direction : right
+    stopX     : 10
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_sideways_in_boxing_guard_1__right_5
+    clip      : walking_sideways_in_boxing_guard_1
+    direction : right
+    stopX     : 5
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_sideways_in_boxing_guard_1__right_0
+    clip      : walking_sideways_in_boxing_guard_1
+    direction : right
+    stopX     : 0
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_sideways_in_boxing_guard_2__right_13
+    clip      : walking_sideways_in_boxing_guard_2
+    direction : right
+    stopX     : 13
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_sideways_in_boxing_guard_2__right_10
+    clip      : walking_sideways_in_boxing_guard_2
+    direction : right
+    stopX     : 10
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_sideways_in_boxing_guard_2__right_5
+    clip      : walking_sideways_in_boxing_guard_2
+    direction : right
+    stopX     : 5
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_sideways_in_boxing_guard_2__right_0
+    clip      : walking_sideways_in_boxing_guard_2
+    direction : right
+    stopX     : 0
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_sneaking__right_13
+    clip      : walking_sneaking
+    direction : right
+    stopX     : 13
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_sneaking__right_10
+    clip      : walking_sneaking
+    direction : right
+    stopX     : 10
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_sneaking__right_5
+    clip      : walking_sneaking
+    direction : right
+    stopX     : 5
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_sneaking__right_0
+    clip      : walking_sneaking
+    direction : right
+    stopX     : 0
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_standard__right_13
+    clip      : walking_standard
+    direction : right
+    stopX     : 13
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_standard__right_10
+    clip      : walking_standard
+    direction : right
+    stopX     : 10
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_standard__right_5
+    clip      : walking_standard
+    direction : right
+    stopX     : 5
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_standard__right_0
+    clip      : walking_standard
+    direction : right
+    stopX     : 0
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_stealth_1__right_13
+    clip      : walking_stealth_1
+    direction : right
+    stopX     : 13
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_stealth_1__right_10
+    clip      : walking_stealth_1
+    direction : right
+    stopX     : 10
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_stealth_1__right_5
+    clip      : walking_stealth_1
+    direction : right
+    stopX     : 5
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_stealth_1__right_0
+    clip      : walking_stealth_1
+    direction : right
+    stopX     : 0
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_stealth_2__right_13
+    clip      : walking_stealth_2
+    direction : right
+    stopX     : 13
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_stealth_2__right_10
+    clip      : walking_stealth_2
+    direction : right
+    stopX     : 10
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_stealth_2__right_5
+    clip      : walking_stealth_2
+    direction : right
+    stopX     : 5
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_stealth_2__right_0
+    clip      : walking_stealth_2
+    direction : right
+    stopX     : 0
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_stealth_aiming_gun__right_13
+    clip      : walking_stealth_aiming_gun
+    direction : right
+    stopX     : 13
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_stealth_aiming_gun__right_10
+    clip      : walking_stealth_aiming_gun
+    direction : right
+    stopX     : 10
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_stealth_aiming_gun__right_5
+    clip      : walking_stealth_aiming_gun
+    direction : right
+    stopX     : 5
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_stealth_aiming_gun__right_0
+    clip      : walking_stealth_aiming_gun
+    direction : right
+    stopX     : 0
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_stealth_aiming_gun_slow__right_13
+    clip      : walking_stealth_aiming_gun_slow
+    direction : right
+    stopX     : 13
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_stealth_aiming_gun_slow__right_10
+    clip      : walking_stealth_aiming_gun_slow
+    direction : right
+    stopX     : 10
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_stealth_aiming_gun_slow__right_5
+    clip      : walking_stealth_aiming_gun_slow
+    direction : right
+    stopX     : 5
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_stealth_aiming_gun_slow__right_0
+    clip      : walking_stealth_aiming_gun_slow
+    direction : right
+    stopX     : 0
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_with_attitude__right_13
+    clip      : walking_with_attitude
+    direction : right
+    stopX     : 13
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_with_attitude__right_10
+    clip      : walking_with_attitude
+    direction : right
+    stopX     : 10
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_with_attitude__right_5
+    clip      : walking_with_attitude
+    direction : right
+    stopX     : 5
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_with_attitude__right_0
+    clip      : walking_with_attitude
+    direction : right
+    stopX     : 0
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_with_one_leg_injured__right_13
+    clip      : walking_with_one_leg_injured
+    direction : right
+    stopX     : 13
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_with_one_leg_injured__right_10
+    clip      : walking_with_one_leg_injured
+    direction : right
+    stopX     : 10
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_with_one_leg_injured__right_5
+    clip      : walking_with_one_leg_injured
+    direction : right
+    stopX     : 5
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__walking__move_right__walking_entry__left__moving__walking_with_one_leg_injured__right_0
+    clip      : walking_with_one_leg_injured
+    direction : right
+    stopX     : 0
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+═══════════════════════════════════════════════════════════════
+SUMMARY
+═══════════════════════════════════════════════════════════════
+
+  Total behaviours : 144
+  Total clips      : 18
+
+  By subCategory:
+    move_left      72
+    move_right     72
+
+  By face:
+    right          72
+    left           72
+
+  By motion:
+    moving         144
+
+  By direction:
+    left           72
+    right          72
+
+  Idle settle clip: Standing_Idle_Breathing

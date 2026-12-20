@@ -1,124 +1,261 @@
 # Standing_behaviour.txt
-# 120 standing behaviours
-# 60 clips × (1 at_position + 1 appear_random)
+# ---------------------------------------------------------------------------
+# PACK        : Standing_behaviour
+# GENERATED   : 30 behaviours
+# CLIPS       : 15 clips × 2 variants (at_position + appear_random)
+# ID FORMAT   : <variant>__<state>__<category>__<subCategory>__<group>__<face>__<motion>__<clip>
+# FACE VALUES : front | front_right | right | back_right | back | back_left | left | front_left
+# MOTION      : still (in place) | moving (translates across screen)
+# VARIANT     : at (no teleport) | appear (teleport_random xs [-13,-10,-5,0,5,10,13])
+# SOURCE      : at_position | appear_random
+# IDLE SETTLE : Standing_Idle_Breathing
+# ---------------------------------------------------------------------------
 
-at_standing_standing_natural_idle
-appear_standing_standing_natural_idle
-at_standing_standing_natural_idle_2
-appear_standing_standing_natural_idle_2
-at_standing_standing_still_idle
-appear_standing_standing_still_idle
-at_standing_standing_still_idle_with_breathing
-appear_standing_standing_still_idle_with_breathing
-at_standing_standing_idle_breathing
-appear_standing_standing_idle_breathing
-at_standing_standing_casual_leaning_idle
-appear_standing_standing_casual_leaning_idle
-at_standing_standing_weight_shifting
-appear_standing_standing_weight_shifting
-at_standing_standing_weight_shifting_with_gesture
-appear_standing_standing_weight_shifting_with_gesture
-at_standing_standing_monk_idle
-appear_standing_standing_monk_idle
-at_standing_standing_alert_idle_legs_together
-appear_standing_standing_alert_idle_legs_together
-at_standing_standing_alert_idle_looking_around_and_observing
-appear_standing_standing_alert_idle_looking_around_and_observing
-at_standing_standing_alert_idle_with_intense_breathing
-appear_standing_standing_alert_idle_with_intense_breathing
-at_standing_standing_looking_around_to_alert
-appear_standing_standing_looking_around_to_alert
-at_standing_standing_idle_holding_gun
-appear_standing_standing_idle_holding_gun
-at_standing_standing_and_pointing_at_viewer
-appear_standing_standing_and_pointing_at_viewer
-at_standing_standing_aggressive_chest_thumping
-appear_standing_standing_aggressive_chest_thumping
-at_standing_standing_checking_floor
-appear_standing_standing_checking_floor
-at_standing_standing_clapping
-appear_standing_standing_clapping
-at_standing_standing_clapping_4
-appear_standing_standing_clapping_4
-at_standing_standing_fist_pump_1
-appear_standing_standing_fist_pump_1
-at_standing_standing_frustrated_arguing
-appear_standing_standing_frustrated_arguing
-at_standing_standing_furious_roar
-appear_standing_standing_furious_roar
-at_standing_standing_loud_battle_roar
-appear_standing_standing_loud_battle_roar
-at_standing_standing_loud_yell_with_cupped_hands
-appear_standing_standing_loud_yell_with_cupped_hands
-at_standing_standing_mild_arguing
-appear_standing_standing_mild_arguing
-at_standing_standing_overhand_object_throw
-appear_standing_standing_overhand_object_throw
-at_standing_standing_pulling_and_throwing_plant
-appear_standing_standing_pulling_and_throwing_plant
-at_standing_standing_pushing_object
-appear_standing_standing_pushing_object
-at_standing_standing_pushing_object_with_intense_effort
-appear_standing_standing_pushing_object_with_intense_effort
-at_standing_standing_underhand_object_throw
-appear_standing_standing_underhand_object_throw
-at_standing_standing_yes_fist_pump
-appear_standing_standing_yes_fist_pump
-at_standing_standing_to_sitting
-appear_standing_standing_to_sitting
-at_standing_standing_to_sitting_and_drinking
-appear_standing_standing_to_sitting_and_drinking
-at_standing_standing_up_from_chair
-appear_standing_standing_up_from_chair
-at_standing_standing_up_from_chair_and_appreciative_clapping
-appear_standing_standing_up_from_chair_and_appreciative_clapping
-at_standing_standing_up_from_chair_and_clapping
-appear_standing_standing_up_from_chair_and_clapping
-at_standing_standing_up_from_chair_and_clapping_high
-appear_standing_standing_up_from_chair_and_clapping_high
-at_standing_standing_up_from_chair_and_clapping_with_fast_repeated_claps
-appear_standing_standing_up_from_chair_and_clapping_with_fast_repeated_claps
-at_standing_standing_up_from_chair_and_clapping_with_wide_arm_movements
-appear_standing_standing_up_from_chair_and_clapping_with_wide_arm_movements
-at_standing_standing_up_from_chair_and_intense_yes_fist_pump
-appear_standing_standing_up_from_chair_and_intense_yes_fist_pump
-at_standing_standing_up_from_chair_and_yes_fist_pump
-appear_standing_standing_up_from_chair_and_yes_fist_pump
-at_standing_standing_turning_180_degrees_backward_with_gun_aimed_from_stomach
-appear_standing_standing_turning_180_degrees_backward_with_gun_aimed_from_stomach
-at_standing_standing_turning_360_degrees_backward_to_the_right
-appear_standing_standing_turning_360_degrees_backward_to_the_right
-at_standing_standing_turning_left_45_degrees_with_gun
-appear_standing_standing_turning_left_45_degrees_with_gun
-at_standing_standing_turning_left_90_degrees_with_gun_3
-appear_standing_standing_turning_left_90_degrees_with_gun_3
-at_standing_standing_turning_left_90_degrees_with_gun_aimed_from_stomach
-appear_standing_standing_turning_left_90_degrees_with_gun_aimed_from_stomach
-at_standing_standing_turning_left_and_returning_to_still
-appear_standing_standing_turning_left_and_returning_to_still
-at_standing_standing_turning_right_45_degrees_with_gun
-appear_standing_standing_turning_right_45_degrees_with_gun
-at_standing_standing_turning_right_90_degrees_with_gun
-appear_standing_standing_turning_right_90_degrees_with_gun
-at_standing_standing_turning_right_90_degrees_with_gun_aimed_from_stomach
-appear_standing_standing_turning_right_90_degrees_with_gun_aimed_from_stomach
-at_standing_standing_turning_right_and_returning_to_still
-appear_standing_standing_turning_right_and_returning_to_still
-at_standing_standing_boxing_stance
-appear_standing_standing_boxing_stance
-at_standing_standing_boxing_stance_2
-appear_standing_standing_boxing_stance_2
-at_standing_standing_martial_arts_stance_1
-appear_standing_standing_martial_arts_stance_1
-at_standing_standing_martial_arts_stance_2
-appear_standing_standing_martial_arts_stance_2
-at_standing_standing_forward_dive_roll_fast
-appear_standing_standing_forward_dive_roll_fast
-at_standing_standing_forward_dive_roll_slow
-appear_standing_standing_forward_dive_roll_slow
-at_standing_standing_forward_dive_roll_while_holding_gun
-appear_standing_standing_forward_dive_roll_while_holding_gun
-at_standing_standing_backflip
-appear_standing_standing_backflip
-at_standing_angled_standing_backflip
-appear_standing_angled_standing_backflip
+
+═══════════════════════════════════════════════════════════════
+GROUP: standing_idle_natural
+  state=standing | category=standing | subCategory=idle
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Standing_Natural_Idle
+    animation : Standing_Natural_Idle
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__standing__idle__standing_idle_natural__front__still__standing_natural_idle
+        variant=at | source=at_position | steps=animate(Standing_Natural_Idle, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__standing__idle__standing_idle_natural__front__still__standing_natural_idle
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Natural_Idle, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Standing_Natural_Idle_2
+    animation : Standing_Natural_Idle_2
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__standing__idle__standing_idle_natural__front__still__standing_natural_idle_2
+        variant=at | source=at_position | steps=animate(Standing_Natural_Idle_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__standing__idle__standing_idle_natural__front__still__standing_natural_idle_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Natural_Idle_2, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: standing_idle_still
+  state=standing | category=standing | subCategory=idle
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Standing_Still_Idle
+    animation : Standing_Still_Idle
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__standing__idle__standing_idle_still__front__still__standing_still_idle
+        variant=at | source=at_position | steps=animate(Standing_Still_Idle, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__standing__idle__standing_idle_still__front__still__standing_still_idle
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Still_Idle, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: standing_idle_breathing
+  state=standing | category=standing | subCategory=idle
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Standing_Still_Idle_With_Breathing
+    animation : Standing_Still_Idle_With_Breathing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__standing__idle__standing_idle_breathing__front__still__standing_still_idle_with_breathing
+        variant=at | source=at_position | steps=animate(Standing_Still_Idle_With_Breathing, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__standing__idle__standing_idle_breathing__front__still__standing_still_idle_with_breathing
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Still_Idle_With_Breathing, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Standing_Idle_Breathing
+    animation : Standing_Idle_Breathing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__standing__idle__standing_idle_breathing__front__still__standing_idle_breathing
+        variant=at | source=at_position | steps=animate(Standing_Idle_Breathing, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__standing__idle__standing_idle_breathing__front__still__standing_idle_breathing
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Idle_Breathing, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: standing_idle_casual
+  state=standing | category=standing | subCategory=idle
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Standing_Casual_Leaning_Idle
+    animation : Standing_Casual_Leaning_Idle
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__standing__idle__standing_idle_casual__front__still__standing_casual_leaning_idle
+        variant=at | source=at_position | steps=animate(Standing_Casual_Leaning_Idle, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__standing__idle__standing_idle_casual__front__still__standing_casual_leaning_idle
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Casual_Leaning_Idle, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: standing_idle_weight_shift
+  state=standing | category=standing | subCategory=idle
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Standing_Weight_Shifting
+    animation : Standing_Weight_Shifting
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__standing__idle__standing_idle_weight_shift__front__still__standing_weight_shifting
+        variant=at | source=at_position | steps=animate(Standing_Weight_Shifting, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__standing__idle__standing_idle_weight_shift__front__still__standing_weight_shifting
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Weight_Shifting, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Standing_Weight_Shifting_With_Gesture
+    animation : Standing_Weight_Shifting_With_Gesture
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__standing__idle__standing_idle_weight_shift__front__still__standing_weight_shifting_with_gesture
+        variant=at | source=at_position | steps=animate(Standing_Weight_Shifting_With_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__standing__idle__standing_idle_weight_shift__front__still__standing_weight_shifting_with_gesture
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Weight_Shifting_With_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: standing_idle_monk
+  state=standing | category=standing | subCategory=idle
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Standing_Monk_Idle
+    animation : Standing_Monk_Idle
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__standing__idle__standing_idle_monk__front__still__standing_monk_idle
+        variant=at | source=at_position | steps=animate(Standing_Monk_Idle, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__standing__idle__standing_idle_monk__front__still__standing_monk_idle
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Monk_Idle, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: standing_idle_sinister
+  state=standing | category=standing | subCategory=idle
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Sinister_Dance_Idle
+    animation : Sinister_Dance_Idle
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__standing__idle__standing_idle_sinister__front__still__sinister_dance_idle
+        variant=at | source=at_position | steps=animate(Sinister_Dance_Idle, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__standing__idle__standing_idle_sinister__front__still__sinister_dance_idle
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sinister_Dance_Idle, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: standing_idle_alert
+  state=standing | category=standing | subCategory=alert
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Standing_Alert_Idle_Legs_Together
+    animation : Standing_Alert_Idle_Legs_Together
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__standing__alert__standing_idle_alert__front__still__standing_alert_idle_legs_together
+        variant=at | source=at_position | steps=animate(Standing_Alert_Idle_Legs_Together, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__standing__alert__standing_idle_alert__front__still__standing_alert_idle_legs_together
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Alert_Idle_Legs_Together, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Standing_Alert_Idle_Looking_Around_And_Observing
+    animation : Standing_Alert_Idle_Looking_Around_And_Observing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__standing__alert__standing_idle_alert__front__still__standing_alert_idle_looking_around_and_observing
+        variant=at | source=at_position | steps=animate(Standing_Alert_Idle_Looking_Around_And_Observing, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__standing__alert__standing_idle_alert__front__still__standing_alert_idle_looking_around_and_observing
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Alert_Idle_Looking_Around_And_Observing, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Standing_Alert_Idle_With_Intense_Breathing
+    animation : Standing_Alert_Idle_With_Intense_Breathing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__standing__alert__standing_idle_alert__front__still__standing_alert_idle_with_intense_breathing
+        variant=at | source=at_position | steps=animate(Standing_Alert_Idle_With_Intense_Breathing, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__standing__alert__standing_idle_alert__front__still__standing_alert_idle_with_intense_breathing
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Alert_Idle_With_Intense_Breathing, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Standing_Looking_Around_To_Alert
+    animation : Standing_Looking_Around_To_Alert
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__standing__alert__standing_idle_alert__front__still__standing_looking_around_to_alert
+        variant=at | source=at_position | steps=animate(Standing_Looking_Around_To_Alert, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__standing__alert__standing_idle_alert__front__still__standing_looking_around_to_alert
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Looking_Around_To_Alert, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: standing_idle_gun
+  state=standing | category=standing | subCategory=gun
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Standing_Idle_Holding_Gun
+    animation : Standing_Idle_Holding_Gun
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__standing__gun__standing_idle_gun__front__still__standing_idle_holding_gun
+        variant=at | source=at_position | steps=animate(Standing_Idle_Holding_Gun, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__standing__gun__standing_idle_gun__front__still__standing_idle_holding_gun
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Idle_Holding_Gun, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+SUMMARY
+═══════════════════════════════════════════════════════════════
+
+  Total behaviours : 30
+  Total clips      : 15
+  Total variants   : at_position (15) + appear_random (15)
+
+  By group:
+    standing_idle_natural        4
+    standing_idle_still          2
+    standing_idle_breathing      4
+    standing_idle_casual         2
+    standing_idle_weight_shift   4
+    standing_idle_monk           2
+    standing_idle_sinister       2
+    standing_idle_alert          8
+    standing_idle_gun            2
+
+  By face:
+    front          30
+
+  By motion:
+    still          30
+
+  By state:
+    standing       30
+
+  By category:
+    standing       30
+
+  By subCategory:
+    idle           20
+    alert          8
+    gun            2
+
+  Idle settle clip: Standing_Idle_Breathing

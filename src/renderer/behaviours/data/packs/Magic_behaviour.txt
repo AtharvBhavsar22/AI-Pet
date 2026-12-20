@@ -1,0 +1,357 @@
+# Magic_behaviour.txt
+# ---------------------------------------------------------------------------
+# PACK        : Magic_behaviour
+# GENERATED   : 42 behaviours
+# CLIPS       : 21 clips × (at_position + appear_random)
+# ID FORMAT   : <variant>__<state>__<category>__<subCategory>__<group>__<face>__<motion>__<clip>
+# FACE VALUES : front (0°)
+# MOTION      : still (in place)
+# ROTATION    : 0°
+# VARIANT     : at (no teleport) | appear (teleport_random xs [-13,-10,-5,0,5,10,13])
+# SOURCE      : at_position | appear_random
+# SETTLE CLIPS: standing → Standing_Idle_Breathing
+# DUPLICATES  : 0 skipped
+# ---------------------------------------------------------------------------
+
+
+═══════════════════════════════════════════════════════════════
+GROUP: magic_casting
+  state=standing | category=magic | subCategory=casting
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Casting_Spell
+    animation : Casting_Spell
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__magic__casting__magic_casting__front__still__casting_spell
+        variant=at | source=at_position | steps=animate(Casting_Spell, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__magic__casting__magic_casting__front__still__casting_spell
+        variant=appear | source=appear_random | steps=teleport_random → animate(Casting_Spell, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Magic_Spell_Casting
+    animation : Magic_Spell_Casting
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__magic__casting__magic_casting__front__still__magic_spell_casting
+        variant=at | source=at_position | steps=animate(Magic_Spell_Casting, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__magic__casting__magic_casting__front__still__magic_spell_casting
+        variant=appear | source=appear_random | steps=teleport_random → animate(Magic_Spell_Casting, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Spell_Casting_1
+    animation : Spell_Casting_1
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__magic__casting__magic_casting__front__still__spell_casting_1
+        variant=at | source=at_position | steps=animate(Spell_Casting_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__magic__casting__magic_casting__front__still__spell_casting_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Spell_Casting_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Spell_Casting_2
+    animation : Spell_Casting_2
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__magic__casting__magic_casting__front__still__spell_casting_2
+        variant=at | source=at_position | steps=animate(Spell_Casting_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__magic__casting__magic_casting__front__still__spell_casting_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Spell_Casting_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Fireball_Casting
+    animation : Fireball_Casting
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__magic__casting__magic_casting__front__still__fireball_casting
+        variant=at | source=at_position | steps=animate(Fireball_Casting, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__magic__casting__magic_casting__front__still__fireball_casting
+        variant=appear | source=appear_random | steps=teleport_random → animate(Fireball_Casting, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: magic_one_hand
+  state=standing | category=magic | subCategory=one_hand
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Standing_One_Hand_Spell_Casting
+    animation : Standing_One_Hand_Spell_Casting
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__magic__one_hand__magic_one_hand__front__still__standing_one_hand_spell_casting
+        variant=at | source=at_position | steps=animate(Standing_One_Hand_Spell_Casting, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__magic__one_hand__magic_one_hand__front__still__standing_one_hand_spell_casting
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_One_Hand_Spell_Casting, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Standing_One_Hand_Magic_Attack_1
+    animation : Standing_One_Hand_Magic_Attack_1
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__magic__one_hand__magic_one_hand__front__still__standing_one_hand_magic_attack_1
+        variant=at | source=at_position | steps=animate(Standing_One_Hand_Magic_Attack_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__magic__one_hand__magic_one_hand__front__still__standing_one_hand_magic_attack_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_One_Hand_Magic_Attack_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Standing_One_Hand_Magic_Attack_2
+    animation : Standing_One_Hand_Magic_Attack_2
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__magic__one_hand__magic_one_hand__front__still__standing_one_hand_magic_attack_2
+        variant=at | source=at_position | steps=animate(Standing_One_Hand_Magic_Attack_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__magic__one_hand__magic_one_hand__front__still__standing_one_hand_magic_attack_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_One_Hand_Magic_Attack_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Standing_One_Hand_Magic_Attack_3
+    animation : Standing_One_Hand_Magic_Attack_3
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__magic__one_hand__magic_one_hand__front__still__standing_one_hand_magic_attack_3
+        variant=at | source=at_position | steps=animate(Standing_One_Hand_Magic_Attack_3, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__magic__one_hand__magic_one_hand__front__still__standing_one_hand_magic_attack_3
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_One_Hand_Magic_Attack_3, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: magic_two_hand
+  state=standing | category=magic | subCategory=two_hand
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Standing_Two_Hand_Spell_Casting
+    animation : Standing_Two_Hand_Spell_Casting
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__magic__two_hand__magic_two_hand__front__still__standing_two_hand_spell_casting
+        variant=at | source=at_position | steps=animate(Standing_Two_Hand_Spell_Casting, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__magic__two_hand__magic_two_hand__front__still__standing_two_hand_spell_casting
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Two_Hand_Spell_Casting, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Two_Hand_Spell_Casting
+    animation : Two_Hand_Spell_Casting
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__magic__two_hand__magic_two_hand__front__still__two_hand_spell_casting
+        variant=at | source=at_position | steps=animate(Two_Hand_Spell_Casting, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__magic__two_hand__magic_two_hand__front__still__two_hand_spell_casting
+        variant=appear | source=appear_random | steps=teleport_random → animate(Two_Hand_Spell_Casting, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Standing_Two_Hand_Magic_Attack_1
+    animation : Standing_Two_Hand_Magic_Attack_1
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__magic__two_hand__magic_two_hand__front__still__standing_two_hand_magic_attack_1
+        variant=at | source=at_position | steps=animate(Standing_Two_Hand_Magic_Attack_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__magic__two_hand__magic_two_hand__front__still__standing_two_hand_magic_attack_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Two_Hand_Magic_Attack_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Standing_Two_Hand_Magic_Attack_2
+    animation : Standing_Two_Hand_Magic_Attack_2
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__magic__two_hand__magic_two_hand__front__still__standing_two_hand_magic_attack_2
+        variant=at | source=at_position | steps=animate(Standing_Two_Hand_Magic_Attack_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__magic__two_hand__magic_two_hand__front__still__standing_two_hand_magic_attack_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Two_Hand_Magic_Attack_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Standing_Two_Hand_Magic_Attack_3
+    animation : Standing_Two_Hand_Magic_Attack_3
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__magic__two_hand__magic_two_hand__front__still__standing_two_hand_magic_attack_3
+        variant=at | source=at_position | steps=animate(Standing_Two_Hand_Magic_Attack_3, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__magic__two_hand__magic_two_hand__front__still__standing_two_hand_magic_attack_3
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Two_Hand_Magic_Attack_3, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Standing_Two_Hand_Magic_Attack_4
+    animation : Standing_Two_Hand_Magic_Attack_4
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__magic__two_hand__magic_two_hand__front__still__standing_two_hand_magic_attack_4
+        variant=at | source=at_position | steps=animate(Standing_Two_Hand_Magic_Attack_4, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__magic__two_hand__magic_two_hand__front__still__standing_two_hand_magic_attack_4
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Two_Hand_Magic_Attack_4, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Standing_Two_Hand_Magic_Attack_5
+    animation : Standing_Two_Hand_Magic_Attack_5
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__magic__two_hand__magic_two_hand__front__still__standing_two_hand_magic_attack_5
+        variant=at | source=at_position | steps=animate(Standing_Two_Hand_Magic_Attack_5, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__magic__two_hand__magic_two_hand__front__still__standing_two_hand_magic_attack_5
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Two_Hand_Magic_Attack_5, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: magic_area
+  state=standing | category=magic | subCategory=area
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Standing_Two_Hand_Area_Magic_Attack_1
+    animation : Standing_Two_Hand_Area_Magic_Attack_1
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__magic__area__magic_area__front__still__standing_two_hand_area_magic_attack_1
+        variant=at | source=at_position | steps=animate(Standing_Two_Hand_Area_Magic_Attack_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__magic__area__magic_area__front__still__standing_two_hand_area_magic_attack_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Two_Hand_Area_Magic_Attack_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Standing_Two_Hand_Area_Magic_Attack_2
+    animation : Standing_Two_Hand_Area_Magic_Attack_2
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__magic__area__magic_area__front__still__standing_two_hand_area_magic_attack_2
+        variant=at | source=at_position | steps=animate(Standing_Two_Hand_Area_Magic_Attack_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__magic__area__magic_area__front__still__standing_two_hand_area_magic_attack_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Two_Hand_Area_Magic_Attack_2, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: magic_wide_arm
+  state=standing | category=magic | subCategory=wide_arm
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Wide_Arm_Spell_Casting
+    animation : Wide_Arm_Spell_Casting
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__magic__wide_arm__magic_wide_arm__front__still__wide_arm_spell_casting
+        variant=at | source=at_position | steps=animate(Wide_Arm_Spell_Casting, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__magic__wide_arm__magic_wide_arm__front__still__wide_arm_spell_casting
+        variant=appear | source=appear_random | steps=teleport_random → animate(Wide_Arm_Spell_Casting, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: magic_healing
+  state=standing | category=magic | subCategory=healing
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Magic_Healing
+    animation : Magic_Healing
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__magic__healing__magic_healing__front__still__magic_healing
+        variant=at | source=at_position | steps=animate(Magic_Healing, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__magic__healing__magic_healing__front__still__magic_healing
+        variant=appear | source=appear_random | steps=teleport_random → animate(Magic_Healing, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: magic_music
+  state=standing | category=magic | subCategory=music
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Listening_To_Music
+    animation : Listening_To_Music
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__magic__music__magic_music__front__still__listening_to_music
+        variant=at | source=at_position | steps=animate(Listening_To_Music, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__magic__music__magic_music__front__still__listening_to_music
+        variant=appear | source=appear_random | steps=teleport_random → animate(Listening_To_Music, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+SUMMARY
+═══════════════════════════════════════════════════════════════
+
+  Total behaviours : 42
+  Total clips      : 21
+
+  By state:
+    standing   42
+
+  By face:
+    front      42
+
+  By motion:
+    still      42
+
+  By subCategory (clips | behaviours):
+    casting                5 clips |   10 behaviours
+    one_hand               4 clips |    8 behaviours
+    two_hand               7 clips |   14 behaviours
+    area                   2 clips |    4 behaviours
+    wide_arm               1 clips |    2 behaviours
+    healing                1 clips |    2 behaviours
+    music                  1 clips |    2 behaviours
+
+  By group (behaviours):
+    magic_casting        10
+    magic_one_hand       8
+    magic_two_hand       14
+    magic_area           4
+    magic_wide_arm       2
+    magic_healing        2
+    magic_music          2

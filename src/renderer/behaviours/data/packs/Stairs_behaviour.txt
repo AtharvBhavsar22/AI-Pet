@@ -1,0 +1,114 @@
+# Stairs_behaviour.txt
+# ---------------------------------------------------------------------------
+# PACK        : Stairs_behaviour
+# GENERATED   : 10 behaviours
+# CLIPS       : 5 clips × (at_position + appear_random)
+# ID FORMAT   : <variant>__<state>__<category>__<subCategory>__<group>__<face>__<motion>__<clip>
+# FACE VALUES : front (0°)
+# MOTION      : moving (in place unless flipped to still)
+# ROTATION    : 0°
+# VARIANT     : at (no teleport) | appear (teleport_random xs [-13,-10,-5,0,5,10,13])
+# SOURCE      : at_position | appear_random
+# SETTLE CLIPS: standing → Standing_Idle_Breathing
+# DUPLICATES  : 0 skipped
+# ---------------------------------------------------------------------------
+
+
+═══════════════════════════════════════════════════════════════
+GROUP: stairs_ascending
+  state=standing | category=movement | subCategory=ascending
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Ascending_Stairs_2
+    animation : Ascending_Stairs_2
+    state     : standing
+    face      : front
+    motion    : moving
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__movement__ascending__stairs_ascending__front__moving__ascending_stairs_2
+        variant=at | source=at_position | steps=animate(Ascending_Stairs_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__movement__ascending__stairs_ascending__front__moving__ascending_stairs_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Ascending_Stairs_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Walking_Up_Stairs
+    animation : Walking_Up_Stairs
+    state     : standing
+    face      : front
+    motion    : moving
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__movement__ascending__stairs_ascending__front__moving__walking_up_stairs
+        variant=at | source=at_position | steps=animate(Walking_Up_Stairs, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__movement__ascending__stairs_ascending__front__moving__walking_up_stairs
+        variant=appear | source=appear_random | steps=teleport_random → animate(Walking_Up_Stairs, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Running_Up_Stairs
+    animation : Running_Up_Stairs
+    state     : standing
+    face      : front
+    motion    : moving
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__movement__ascending__stairs_ascending__front__moving__running_up_stairs
+        variant=at | source=at_position | steps=animate(Running_Up_Stairs, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__movement__ascending__stairs_ascending__front__moving__running_up_stairs
+        variant=appear | source=appear_random | steps=teleport_random → animate(Running_Up_Stairs, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: stairs_descending
+  state=standing | category=movement | subCategory=descending
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Descending_Stairs_1
+    animation : Descending_Stairs_1
+    state     : standing
+    face      : front
+    motion    : moving
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__movement__descending__stairs_descending__front__moving__descending_stairs_1
+        variant=at | source=at_position | steps=animate(Descending_Stairs_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__movement__descending__stairs_descending__front__moving__descending_stairs_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Descending_Stairs_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Descending_Stairs_2
+    animation : Descending_Stairs_2
+    state     : standing
+    face      : front
+    motion    : moving
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__movement__descending__stairs_descending__front__moving__descending_stairs_2
+        variant=at | source=at_position | steps=animate(Descending_Stairs_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__movement__descending__stairs_descending__front__moving__descending_stairs_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Descending_Stairs_2, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+SUMMARY
+═══════════════════════════════════════════════════════════════
+
+  Total behaviours : 10
+  Total clips      : 5
+
+  By state:
+    standing   10
+
+  By face:
+    front      10
+
+  By motion:
+    moving     10
+
+  By subCategory (clips | behaviours):
+    ascending              3 clips |    6 behaviours
+    descending             2 clips |    4 behaviours
+
+  By group (behaviours):
+    stairs_ascending     6
+    stairs_descending    4

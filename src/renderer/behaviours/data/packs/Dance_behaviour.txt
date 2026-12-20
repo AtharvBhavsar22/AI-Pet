@@ -1,0 +1,1330 @@
+# Dance_behaviour.txt
+# ---------------------------------------------------------------------------
+# PACK        : Dance_behaviour
+# GENERATED   : 218 behaviours
+# CLIPS       : 109 (1 routines + 108 singles) × 2 variants
+# ID FORMAT   : <variant>__<state>__<category>__<subCategory>__<group>__<face>__<motion>__<clip>
+# FACE VALUES : front | front_right | right | back_right | back | back_left | left | front_left
+# MOTION      : still (in place) | moving (translates across screen)
+# VARIANT     : at (no teleport) | appear (teleport_random xs [-13,-10,-5,0,5,10,13])
+# SOURCE      : at_position | appear_random
+# IDLE SETTLE : Standing_Idle_Breathing
+# ---------------------------------------------------------------------------
+
+
+═══════════════════════════════════════════════════════════════
+CHAINED ROUTINES
+═══════════════════════════════════════════════════════════════
+
+  CLIP: breakdance_footwork
+    animation : Breakdance_Footwork_1 → Breakdance_Footwork_2 → Breakdance_Footwork_3 → Breakdance_Footwork_To_Freeze → Breakdance_Footwork_To_Idle
+    mode      : chain | clips=5
+    face      : front
+    motion    : still
+    rotation  : 0°
+    group     : dance_breakdance_footwork | subCategory: breakdance
+    variants  :
+      - at__standing__dance__breakdance__dance_breakdance_footwork__front__still__breakdance_footwork
+        variant=at | source=at_position
+      - appear__standing__dance__breakdance__dance_breakdance_footwork__front__still__breakdance_footwork
+        variant=appear | source=appear_random
+
+═══════════════════════════════════════════════════════════════
+SINGLE-CLIP DANCES
+═══════════════════════════════════════════════════════════════
+
+── GROUP: dance_breakdance_ready | subCategory: breakdance
+
+  CLIP: Breakdance_Ready
+    animation : Breakdance_Ready
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__breakdance__dance_breakdance_ready__front__still__breakdance_ready
+        variant=at | source=at_position
+      - appear__standing__dance__breakdance__dance_breakdance_ready__front__still__breakdance_ready
+        variant=appear | source=appear_random
+
+  CLIP: Breakdance_Ready_1
+    animation : Breakdance_Ready_1
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__breakdance__dance_breakdance_ready__front__still__breakdance_ready_1
+        variant=at | source=at_position
+      - appear__standing__dance__breakdance__dance_breakdance_ready__front__still__breakdance_ready_1
+        variant=appear | source=appear_random
+
+  CLIP: Breakdance_Ready_2
+    animation : Breakdance_Ready_2
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__breakdance__dance_breakdance_ready__front__still__breakdance_ready_2
+        variant=at | source=at_position
+      - appear__standing__dance__breakdance__dance_breakdance_ready__front__still__breakdance_ready_2
+        variant=appear | source=appear_random
+
+── GROUP: dance_breakdance_ending | subCategory: breakdance
+
+  CLIP: Breakdance_Ending_1
+    animation : Breakdance_Ending_1
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__breakdance__dance_breakdance_ending__front__still__breakdance_ending_1
+        variant=at | source=at_position
+      - appear__standing__dance__breakdance__dance_breakdance_ending__front__still__breakdance_ending_1
+        variant=appear | source=appear_random
+
+  CLIP: Breakdance_Ending_2
+    animation : Breakdance_Ending_2
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__breakdance__dance_breakdance_ending__front__still__breakdance_ending_2
+        variant=at | source=at_position
+      - appear__standing__dance__breakdance__dance_breakdance_ending__front__still__breakdance_ending_2
+        variant=appear | source=appear_random
+
+  CLIP: Breakdance_Ending_3
+    animation : Breakdance_Ending_3
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__breakdance__dance_breakdance_ending__front__still__breakdance_ending_3
+        variant=at | source=at_position
+      - appear__standing__dance__breakdance__dance_breakdance_ending__front__still__breakdance_ending_3
+        variant=appear | source=appear_random
+
+── GROUP: dance_breakdance_flair | subCategory: breakdance
+
+  CLIP: Breakdance_Flair_1
+    animation : Breakdance_Flair_1
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__breakdance__dance_breakdance_flair__front__still__breakdance_flair_1
+        variant=at | source=at_position
+      - appear__standing__dance__breakdance__dance_breakdance_flair__front__still__breakdance_flair_1
+        variant=appear | source=appear_random
+
+  CLIP: Breakdance_Flair_2
+    animation : Breakdance_Flair_2
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__breakdance__dance_breakdance_flair__front__still__breakdance_flair_2
+        variant=at | source=at_position
+      - appear__standing__dance__breakdance__dance_breakdance_flair__front__still__breakdance_flair_2
+        variant=appear | source=appear_random
+
+  CLIP: Breakdance_Flair_3
+    animation : Breakdance_Flair_3
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__breakdance__dance_breakdance_flair__front__still__breakdance_flair_3
+        variant=at | source=at_position
+      - appear__standing__dance__breakdance__dance_breakdance_flair__front__still__breakdance_flair_3
+        variant=appear | source=appear_random
+
+── GROUP: dance_breakdance_freeze | subCategory: breakdance
+
+  CLIP: Breakdance_Freeze_1
+    animation : Breakdance_Freeze_1
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__breakdance__dance_breakdance_freeze__front__still__breakdance_freeze_1
+        variant=at | source=at_position
+      - appear__standing__dance__breakdance__dance_breakdance_freeze__front__still__breakdance_freeze_1
+        variant=appear | source=appear_random
+
+  CLIP: Breakdance_Freeze_2
+    animation : Breakdance_Freeze_2
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__breakdance__dance_breakdance_freeze__front__still__breakdance_freeze_2
+        variant=at | source=at_position
+      - appear__standing__dance__breakdance__dance_breakdance_freeze__front__still__breakdance_freeze_2
+        variant=appear | source=appear_random
+
+  CLIP: Breakdance_Freeze_3
+    animation : Breakdance_Freeze_3
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__breakdance__dance_breakdance_freeze__front__still__breakdance_freeze_3
+        variant=at | source=at_position
+      - appear__standing__dance__breakdance__dance_breakdance_freeze__front__still__breakdance_freeze_3
+        variant=appear | source=appear_random
+
+  CLIP: Breakdance_Freeze_4
+    animation : Breakdance_Freeze_4
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__breakdance__dance_breakdance_freeze__front__still__breakdance_freeze_4
+        variant=at | source=at_position
+      - appear__standing__dance__breakdance__dance_breakdance_freeze__front__still__breakdance_freeze_4
+        variant=appear | source=appear_random
+
+── GROUP: dance_breakdance_uprock | subCategory: breakdance
+
+  CLIP: Breakdance_Uprock_01_Start
+    animation : Breakdance_Uprock_01_Start
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__breakdance__dance_breakdance_uprock__front__still__breakdance_uprock_01_start
+        variant=at | source=at_position
+      - appear__standing__dance__breakdance__dance_breakdance_uprock__front__still__breakdance_uprock_01_start
+        variant=appear | source=appear_random
+
+  CLIP: Breakdance_Uprock_02_Middle
+    animation : Breakdance_Uprock_02_Middle
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__breakdance__dance_breakdance_uprock__front__still__breakdance_uprock_02_middle
+        variant=at | source=at_position
+      - appear__standing__dance__breakdance__dance_breakdance_uprock__front__still__breakdance_uprock_02_middle
+        variant=appear | source=appear_random
+
+  CLIP: Breakdance_Uprock_03_End
+    animation : Breakdance_Uprock_03_End
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__breakdance__dance_breakdance_uprock__front__still__breakdance_uprock_03_end
+        variant=at | source=at_position
+      - appear__standing__dance__breakdance__dance_breakdance_uprock__front__still__breakdance_uprock_03_end
+        variant=appear | source=appear_random
+
+── GROUP: dance_breakdance_1990 | subCategory: breakdance
+
+  CLIP: Breakdance_1990
+    animation : Breakdance_1990
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__breakdance__dance_breakdance_1990__front__still__breakdance_1990
+        variant=at | source=at_position
+      - appear__standing__dance__breakdance__dance_breakdance_1990__front__still__breakdance_1990
+        variant=appear | source=appear_random
+
+  CLIP: Breakdance_1990_2
+    animation : Breakdance_1990_2
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__breakdance__dance_breakdance_1990__front__still__breakdance_1990_2
+        variant=at | source=at_position
+      - appear__standing__dance__breakdance__dance_breakdance_1990__front__still__breakdance_1990_2
+        variant=appear | source=appear_random
+
+  CLIP: Breakdance_1990_3
+    animation : Breakdance_1990_3
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__breakdance__dance_breakdance_1990__front__still__breakdance_1990_3
+        variant=at | source=at_position
+      - appear__standing__dance__breakdance__dance_breakdance_1990__front__still__breakdance_1990_3
+        variant=appear | source=appear_random
+
+── GROUP: dance_brooklyn_uprock | subCategory: uprock
+
+  CLIP: Brooklyn_Uprock_Dance_1
+    animation : Brooklyn_Uprock_Dance_1
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__uprock__dance_brooklyn_uprock__front__still__brooklyn_uprock_dance_1
+        variant=at | source=at_position
+      - appear__standing__dance__uprock__dance_brooklyn_uprock__front__still__brooklyn_uprock_dance_1
+        variant=appear | source=appear_random
+
+  CLIP: Brooklyn_Uprock_Dance_2
+    animation : Brooklyn_Uprock_Dance_2
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__uprock__dance_brooklyn_uprock__front__still__brooklyn_uprock_dance_2
+        variant=at | source=at_position
+      - appear__standing__dance__uprock__dance_brooklyn_uprock__front__still__brooklyn_uprock_dance_2
+        variant=appear | source=appear_random
+
+  CLIP: Brooklyn_Uprock_Dance_3
+    animation : Brooklyn_Uprock_Dance_3
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__uprock__dance_brooklyn_uprock__front__still__brooklyn_uprock_dance_3
+        variant=at | source=at_position
+      - appear__standing__dance__uprock__dance_brooklyn_uprock__front__still__brooklyn_uprock_dance_3
+        variant=appear | source=appear_random
+
+  CLIP: Brooklyn_Uprock_Dance_4
+    animation : Brooklyn_Uprock_Dance_4
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__uprock__dance_brooklyn_uprock__front__still__brooklyn_uprock_dance_4
+        variant=at | source=at_position
+      - appear__standing__dance__uprock__dance_brooklyn_uprock__front__still__brooklyn_uprock_dance_4
+        variant=appear | source=appear_random
+
+  CLIP: Brooklyn_Uprock_Dance_5
+    animation : Brooklyn_Uprock_Dance_5
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__uprock__dance_brooklyn_uprock__front__still__brooklyn_uprock_dance_5
+        variant=at | source=at_position
+      - appear__standing__dance__uprock__dance_brooklyn_uprock__front__still__brooklyn_uprock_dance_5
+        variant=appear | source=appear_random
+
+── GROUP: dance_bboy_hiphop | subCategory: uprock
+
+  CLIP: Bboy_Hip_Hop_Move_1
+    animation : Bboy_Hip_Hop_Move_1
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__uprock__dance_bboy_hiphop__front__still__bboy_hip_hop_move_1
+        variant=at | source=at_position
+      - appear__standing__dance__uprock__dance_bboy_hiphop__front__still__bboy_hip_hop_move_1
+        variant=appear | source=appear_random
+
+  CLIP: Bboy_Hip_Hop_Move_2
+    animation : Bboy_Hip_Hop_Move_2
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__uprock__dance_bboy_hiphop__front__still__bboy_hip_hop_move_2
+        variant=at | source=at_position
+      - appear__standing__dance__uprock__dance_bboy_hiphop__front__still__bboy_hip_hop_move_2
+        variant=appear | source=appear_random
+
+── GROUP: dance_bboy_uprock | subCategory: uprock
+
+  CLIP: Bboy_Uprock_01_Start
+    animation : Bboy_Uprock_01_Start
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__uprock__dance_bboy_uprock__front__still__bboy_uprock_01_start
+        variant=at | source=at_position
+      - appear__standing__dance__uprock__dance_bboy_uprock__front__still__bboy_uprock_01_start
+        variant=appear | source=appear_random
+
+  CLIP: Bboy_Uprock_02_Main
+    animation : Bboy_Uprock_02_Main
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__uprock__dance_bboy_uprock__front__still__bboy_uprock_02_main
+        variant=at | source=at_position
+      - appear__standing__dance__uprock__dance_bboy_uprock__front__still__bboy_uprock_02_main
+        variant=appear | source=appear_random
+
+── GROUP: dance_hip_hop | subCategory: hip_hop
+
+  CLIP: Booty_Hip_Hop_Dance
+    animation : Booty_Hip_Hop_Dance
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__hip_hop__dance_hip_hop__front__still__booty_hip_hop_dance
+        variant=at | source=at_position
+      - appear__standing__dance__hip_hop__dance_hip_hop__front__still__booty_hip_hop_dance
+        variant=appear | source=appear_random
+
+  CLIP: Hip_Hop_Dance_1
+    animation : Hip_Hop_Dance_1
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__hip_hop__dance_hip_hop__front__still__hip_hop_dance_1
+        variant=at | source=at_position
+      - appear__standing__dance__hip_hop__dance_hip_hop__front__still__hip_hop_dance_1
+        variant=appear | source=appear_random
+
+  CLIP: Hip_Hop_Dance_2
+    animation : Hip_Hop_Dance_2
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__hip_hop__dance_hip_hop__front__still__hip_hop_dance_2
+        variant=at | source=at_position
+      - appear__standing__dance__hip_hop__dance_hip_hop__front__still__hip_hop_dance_2
+        variant=appear | source=appear_random
+
+  CLIP: Hip_Hop_Dance_3
+    animation : Hip_Hop_Dance_3
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__hip_hop__dance_hip_hop__front__still__hip_hop_dance_3
+        variant=at | source=at_position
+      - appear__standing__dance__hip_hop__dance_hip_hop__front__still__hip_hop_dance_3
+        variant=appear | source=appear_random
+
+  CLIP: Hip_Hop_Dance_4
+    animation : Hip_Hop_Dance_4
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__hip_hop__dance_hip_hop__front__still__hip_hop_dance_4
+        variant=at | source=at_position
+      - appear__standing__dance__hip_hop__dance_hip_hop__front__still__hip_hop_dance_4
+        variant=appear | source=appear_random
+
+  CLIP: Hip_Hop_Dance_5
+    animation : Hip_Hop_Dance_5
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__hip_hop__dance_hip_hop__front__still__hip_hop_dance_5
+        variant=at | source=at_position
+      - appear__standing__dance__hip_hop__dance_hip_hop__front__still__hip_hop_dance_5
+        variant=appear | source=appear_random
+
+  CLIP: Hip_Hop_Dance_6
+    animation : Hip_Hop_Dance_6
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__hip_hop__dance_hip_hop__front__still__hip_hop_dance_6
+        variant=at | source=at_position
+      - appear__standing__dance__hip_hop__dance_hip_hop__front__still__hip_hop_dance_6
+        variant=appear | source=appear_random
+
+  CLIP: Hip_Hop_Dance_7
+    animation : Hip_Hop_Dance_7
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__hip_hop__dance_hip_hop__front__still__hip_hop_dance_7
+        variant=at | source=at_position
+      - appear__standing__dance__hip_hop__dance_hip_hop__front__still__hip_hop_dance_7
+        variant=appear | source=appear_random
+
+  CLIP: Hip_Hop_Dance_8
+    animation : Hip_Hop_Dance_8
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__hip_hop__dance_hip_hop__front__still__hip_hop_dance_8
+        variant=at | source=at_position
+      - appear__standing__dance__hip_hop__dance_hip_hop__front__still__hip_hop_dance_8
+        variant=appear | source=appear_random
+
+  CLIP: Hip_Hop_Dance_9
+    animation : Hip_Hop_Dance_9
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__hip_hop__dance_hip_hop__front__still__hip_hop_dance_9
+        variant=at | source=at_position
+      - appear__standing__dance__hip_hop__dance_hip_hop__front__still__hip_hop_dance_9
+        variant=appear | source=appear_random
+
+  CLIP: Hip_Hop_Dance_10
+    animation : Hip_Hop_Dance_10
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__hip_hop__dance_hip_hop__front__still__hip_hop_dance_10
+        variant=at | source=at_position
+      - appear__standing__dance__hip_hop__dance_hip_hop__front__still__hip_hop_dance_10
+        variant=appear | source=appear_random
+
+  CLIP: Hip_Hop_Dance_11
+    animation : Hip_Hop_Dance_11
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__hip_hop__dance_hip_hop__front__still__hip_hop_dance_11
+        variant=at | source=at_position
+      - appear__standing__dance__hip_hop__dance_hip_hop__front__still__hip_hop_dance_11
+        variant=appear | source=appear_random
+
+  CLIP: Hip_Hop_Dance_12
+    animation : Hip_Hop_Dance_12
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__hip_hop__dance_hip_hop__front__still__hip_hop_dance_12
+        variant=at | source=at_position
+      - appear__standing__dance__hip_hop__dance_hip_hop__front__still__hip_hop_dance_12
+        variant=appear | source=appear_random
+
+  CLIP: Hip_Hop_Dance_13
+    animation : Hip_Hop_Dance_13
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__hip_hop__dance_hip_hop__front__still__hip_hop_dance_13
+        variant=at | source=at_position
+      - appear__standing__dance__hip_hop__dance_hip_hop__front__still__hip_hop_dance_13
+        variant=appear | source=appear_random
+
+  CLIP: Hip_Hop_Dance_14
+    animation : Hip_Hop_Dance_14
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__hip_hop__dance_hip_hop__front__still__hip_hop_dance_14
+        variant=at | source=at_position
+      - appear__standing__dance__hip_hop__dance_hip_hop__front__still__hip_hop_dance_14
+        variant=appear | source=appear_random
+
+  CLIP: Hip_Hop_Dance_15
+    animation : Hip_Hop_Dance_15
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__hip_hop__dance_hip_hop__front__still__hip_hop_dance_15
+        variant=at | source=at_position
+      - appear__standing__dance__hip_hop__dance_hip_hop__front__still__hip_hop_dance_15
+        variant=appear | source=appear_random
+
+  CLIP: Hip_Hop_Dance_16
+    animation : Hip_Hop_Dance_16
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__hip_hop__dance_hip_hop__front__still__hip_hop_dance_16
+        variant=at | source=at_position
+      - appear__standing__dance__hip_hop__dance_hip_hop__front__still__hip_hop_dance_16
+        variant=appear | source=appear_random
+
+  CLIP: Hip_Hop_Dance_17
+    animation : Hip_Hop_Dance_17
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__hip_hop__dance_hip_hop__front__still__hip_hop_dance_17
+        variant=at | source=at_position
+      - appear__standing__dance__hip_hop__dance_hip_hop__front__still__hip_hop_dance_17
+        variant=appear | source=appear_random
+
+  CLIP: Hip_Hop_Dance_18
+    animation : Hip_Hop_Dance_18
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__hip_hop__dance_hip_hop__front__still__hip_hop_dance_18
+        variant=at | source=at_position
+      - appear__standing__dance__hip_hop__dance_hip_hop__front__still__hip_hop_dance_18
+        variant=appear | source=appear_random
+
+  CLIP: Locking_Hip_Hop_Dance
+    animation : Locking_Hip_Hop_Dance
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__hip_hop__dance_hip_hop__front__still__locking_hip_hop_dance
+        variant=at | source=at_position
+      - appear__standing__dance__hip_hop__dance_hip_hop__front__still__locking_hip_hop_dance
+        variant=appear | source=appear_random
+
+  CLIP: Robot_Hip_Hop_Dance
+    animation : Robot_Hip_Hop_Dance
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__hip_hop__dance_hip_hop__front__still__robot_hip_hop_dance
+        variant=at | source=at_position
+      - appear__standing__dance__hip_hop__dance_hip_hop__front__still__robot_hip_hop_dance
+        variant=appear | source=appear_random
+
+  CLIP: Slide_Hip_Hop_Dance
+    animation : Slide_Hip_Hop_Dance
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__hip_hop__dance_hip_hop__front__still__slide_hip_hop_dance
+        variant=at | source=at_position
+      - appear__standing__dance__hip_hop__dance_hip_hop__front__still__slide_hip_hop_dance
+        variant=appear | source=appear_random
+
+  CLIP: Snake_Hip_Hop_Dance
+    animation : Snake_Hip_Hop_Dance
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__hip_hop__dance_hip_hop__front__still__snake_hip_hop_dance
+        variant=at | source=at_position
+      - appear__standing__dance__hip_hop__dance_hip_hop__front__still__snake_hip_hop_dance
+        variant=appear | source=appear_random
+
+  CLIP: Step_Hip_Hop_Dance
+    animation : Step_Hip_Hop_Dance
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__hip_hop__dance_hip_hop__front__still__step_hip_hop_dance
+        variant=at | source=at_position
+      - appear__standing__dance__hip_hop__dance_hip_hop__front__still__step_hip_hop_dance
+        variant=appear | source=appear_random
+
+  CLIP: Tut_Hip_Hop_Dance_1
+    animation : Tut_Hip_Hop_Dance_1
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__hip_hop__dance_hip_hop__front__still__tut_hip_hop_dance_1
+        variant=at | source=at_position
+      - appear__standing__dance__hip_hop__dance_hip_hop__front__still__tut_hip_hop_dance_1
+        variant=appear | source=appear_random
+
+  CLIP: Tut_Hip_Hop_Dance_2
+    animation : Tut_Hip_Hop_Dance_2
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__hip_hop__dance_hip_hop__front__still__tut_hip_hop_dance_2
+        variant=at | source=at_position
+      - appear__standing__dance__hip_hop__dance_hip_hop__front__still__tut_hip_hop_dance_2
+        variant=appear | source=appear_random
+
+  CLIP: Wave_Hip_Hop_Dance_1
+    animation : Wave_Hip_Hop_Dance_1
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__hip_hop__dance_hip_hop__front__still__wave_hip_hop_dance_1
+        variant=at | source=at_position
+      - appear__standing__dance__hip_hop__dance_hip_hop__front__still__wave_hip_hop_dance_1
+        variant=appear | source=appear_random
+
+  CLIP: Wave_Hip_Hop_Dance_2
+    animation : Wave_Hip_Hop_Dance_2
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__hip_hop__dance_hip_hop__front__still__wave_hip_hop_dance_2
+        variant=at | source=at_position
+      - appear__standing__dance__hip_hop__dance_hip_hop__front__still__wave_hip_hop_dance_2
+        variant=appear | source=appear_random
+
+  CLIP: Wave_Hip_Hop_Dance_3
+    animation : Wave_Hip_Hop_Dance_3
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__hip_hop__dance_hip_hop__front__still__wave_hip_hop_dance_3
+        variant=at | source=at_position
+      - appear__standing__dance__hip_hop__dance_hip_hop__front__still__wave_hip_hop_dance_3
+        variant=appear | source=appear_random
+
+── GROUP: dance_rumba | subCategory: latin
+
+  CLIP: Rumba_Dance
+    animation : Rumba_Dance
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__latin__dance_rumba__front__still__rumba_dance
+        variant=at | source=at_position
+      - appear__standing__dance__latin__dance_rumba__front__still__rumba_dance
+        variant=appear | source=appear_random
+
+── GROUP: dance_salsa | subCategory: latin
+
+  CLIP: Salsa_Dance_1
+    animation : Salsa_Dance_1
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__latin__dance_salsa__front__still__salsa_dance_1
+        variant=at | source=at_position
+      - appear__standing__dance__latin__dance_salsa__front__still__salsa_dance_1
+        variant=appear | source=appear_random
+
+  CLIP: Salsa_Dance_2
+    animation : Salsa_Dance_2
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__latin__dance_salsa__front__still__salsa_dance_2
+        variant=at | source=at_position
+      - appear__standing__dance__latin__dance_salsa__front__still__salsa_dance_2
+        variant=appear | source=appear_random
+
+  CLIP: Salsa_Dance_3
+    animation : Salsa_Dance_3
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__latin__dance_salsa__front__still__salsa_dance_3
+        variant=at | source=at_position
+      - appear__standing__dance__latin__dance_salsa__front__still__salsa_dance_3
+        variant=appear | source=appear_random
+
+  CLIP: Salsa_Dance_4
+    animation : Salsa_Dance_4
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__latin__dance_salsa__front__still__salsa_dance_4
+        variant=at | source=at_position
+      - appear__standing__dance__latin__dance_salsa__front__still__salsa_dance_4
+        variant=appear | source=appear_random
+
+  CLIP: Salsa_Dance_5
+    animation : Salsa_Dance_5
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__latin__dance_salsa__front__still__salsa_dance_5
+        variant=at | source=at_position
+      - appear__standing__dance__latin__dance_salsa__front__still__salsa_dance_5
+        variant=appear | source=appear_random
+
+  CLIP: Salsa_Dance_6
+    animation : Salsa_Dance_6
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__latin__dance_salsa__front__still__salsa_dance_6
+        variant=at | source=at_position
+      - appear__standing__dance__latin__dance_salsa__front__still__salsa_dance_6
+        variant=appear | source=appear_random
+
+  CLIP: Salsa_Dance_7
+    animation : Salsa_Dance_7
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__latin__dance_salsa__front__still__salsa_dance_7
+        variant=at | source=at_position
+      - appear__standing__dance__latin__dance_salsa__front__still__salsa_dance_7
+        variant=appear | source=appear_random
+
+  CLIP: Salsa_Dance_8
+    animation : Salsa_Dance_8
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__latin__dance_salsa__front__still__salsa_dance_8
+        variant=at | source=at_position
+      - appear__standing__dance__latin__dance_salsa__front__still__salsa_dance_8
+        variant=appear | source=appear_random
+
+  CLIP: Salsa_Dance_9
+    animation : Salsa_Dance_9
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__latin__dance_salsa__front__still__salsa_dance_9
+        variant=at | source=at_position
+      - appear__standing__dance__latin__dance_salsa__front__still__salsa_dance_9
+        variant=appear | source=appear_random
+
+  CLIP: Salsa_Dance_10
+    animation : Salsa_Dance_10
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__latin__dance_salsa__front__still__salsa_dance_10
+        variant=at | source=at_position
+      - appear__standing__dance__latin__dance_salsa__front__still__salsa_dance_10
+        variant=appear | source=appear_random
+
+── GROUP: dance_samba | subCategory: latin
+
+  CLIP: Samba_Dance_1
+    animation : Samba_Dance_1
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__latin__dance_samba__front__still__samba_dance_1
+        variant=at | source=at_position
+      - appear__standing__dance__latin__dance_samba__front__still__samba_dance_1
+        variant=appear | source=appear_random
+
+  CLIP: Samba_Dance_2
+    animation : Samba_Dance_2
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__latin__dance_samba__front__still__samba_dance_2
+        variant=at | source=at_position
+      - appear__standing__dance__latin__dance_samba__front__still__samba_dance_2
+        variant=appear | source=appear_random
+
+  CLIP: Samba_Dance_3
+    animation : Samba_Dance_3
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__latin__dance_samba__front__still__samba_dance_3
+        variant=at | source=at_position
+      - appear__standing__dance__latin__dance_samba__front__still__samba_dance_3
+        variant=appear | source=appear_random
+
+  CLIP: Samba_Dance_4
+    animation : Samba_Dance_4
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__latin__dance_samba__front__still__samba_dance_4
+        variant=at | source=at_position
+      - appear__standing__dance__latin__dance_samba__front__still__samba_dance_4
+        variant=appear | source=appear_random
+
+  CLIP: Samba_Dance_5
+    animation : Samba_Dance_5
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__latin__dance_samba__front__still__samba_dance_5
+        variant=at | source=at_position
+      - appear__standing__dance__latin__dance_samba__front__still__samba_dance_5
+        variant=appear | source=appear_random
+
+  CLIP: Samba_Dance_6
+    animation : Samba_Dance_6
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__latin__dance_samba__front__still__samba_dance_6
+        variant=at | source=at_position
+      - appear__standing__dance__latin__dance_samba__front__still__samba_dance_6
+        variant=appear | source=appear_random
+
+  CLIP: Samba_Dance_7
+    animation : Samba_Dance_7
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__latin__dance_samba__front__still__samba_dance_7
+        variant=at | source=at_position
+      - appear__standing__dance__latin__dance_samba__front__still__samba_dance_7
+        variant=appear | source=appear_random
+
+  CLIP: Samba_Dance_8
+    animation : Samba_Dance_8
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__latin__dance_samba__front__still__samba_dance_8
+        variant=at | source=at_position
+      - appear__standing__dance__latin__dance_samba__front__still__samba_dance_8
+        variant=appear | source=appear_random
+
+── GROUP: dance_classic | subCategory: classic
+
+  CLIP: Chicken_Dance
+    animation : Chicken_Dance
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__classic__dance_classic__front__still__chicken_dance
+        variant=at | source=at_position
+      - appear__standing__dance__classic__dance_classic__front__still__chicken_dance
+        variant=appear | source=appear_random
+
+── GROUP: dance_novelty | subCategory: novelty
+
+  CLIP: Gangnam_Dance
+    animation : Gangnam_Dance
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__novelty__dance_novelty__front__still__gangnam_dance
+        variant=at | source=at_position
+      - appear__standing__dance__novelty__dance_novelty__front__still__gangnam_dance
+        variant=appear | source=appear_random
+
+── GROUP: dance_classic | subCategory: classic
+
+  CLIP: Macarena_Dance
+    animation : Macarena_Dance
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__classic__dance_classic__front__still__macarena_dance
+        variant=at | source=at_position
+      - appear__standing__dance__classic__dance_classic__front__still__macarena_dance
+        variant=appear | source=appear_random
+
+  CLIP: Moonwalk_Dance
+    animation : Moonwalk_Dance
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__classic__dance_classic__front__still__moonwalk_dance
+        variant=at | source=at_position
+      - appear__standing__dance__classic__dance_classic__front__still__moonwalk_dance
+        variant=appear | source=appear_random
+
+── GROUP: dance_novelty | subCategory: novelty
+
+  CLIP: Shopping_Cart_Dance
+    animation : Shopping_Cart_Dance
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__novelty__dance_novelty__front__still__shopping_cart_dance
+        variant=at | source=at_position
+      - appear__standing__dance__novelty__dance_novelty__front__still__shopping_cart_dance
+        variant=appear | source=appear_random
+
+  CLIP: Silly_Dance_1
+    animation : Silly_Dance_1
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__novelty__dance_novelty__front__still__silly_dance_1
+        variant=at | source=at_position
+      - appear__standing__dance__novelty__dance_novelty__front__still__silly_dance_1
+        variant=appear | source=appear_random
+
+  CLIP: Silly_Dance_2
+    animation : Silly_Dance_2
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__novelty__dance_novelty__front__still__silly_dance_2
+        variant=at | source=at_position
+      - appear__standing__dance__novelty__dance_novelty__front__still__silly_dance_2
+        variant=appear | source=appear_random
+
+── GROUP: dance_classic | subCategory: classic
+
+  CLIP: Twist_Dance
+    animation : Twist_Dance
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__classic__dance_classic__front__still__twist_dance
+        variant=at | source=at_position
+      - appear__standing__dance__classic__dance_classic__front__still__twist_dance
+        variant=appear | source=appear_random
+
+── GROUP: dance_novelty | subCategory: novelty
+
+  CLIP: YMCA_Dance
+    animation : YMCA_Dance
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__novelty__dance_novelty__front__still__ymca_dance
+        variant=at | source=at_position
+      - appear__standing__dance__novelty__dance_novelty__front__still__ymca_dance
+        variant=appear | source=appear_random
+
+  CLIP: Hokey_Pokey_Dance
+    animation : Hokey_Pokey_Dance
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__novelty__dance_novelty__front__still__hokey_pokey_dance
+        variant=at | source=at_position
+      - appear__standing__dance__novelty__dance_novelty__front__still__hokey_pokey_dance
+        variant=appear | source=appear_random
+
+── GROUP: dance_classic | subCategory: classic
+
+  CLIP: Can_Can_Dance
+    animation : Can_Can_Dance
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__classic__dance_classic__front__still__can_can_dance
+        variant=at | source=at_position
+      - appear__standing__dance__classic__dance_classic__front__still__can_can_dance
+        variant=appear | source=appear_random
+
+── GROUP: dance_house | subCategory: house
+
+  CLIP: House_Dance_1
+    animation : House_Dance_1
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__house__dance_house__front__still__house_dance_1
+        variant=at | source=at_position
+      - appear__standing__dance__house__dance_house__front__still__house_dance_1
+        variant=appear | source=appear_random
+
+  CLIP: House_Dance_2
+    animation : House_Dance_2
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__house__dance_house__front__still__house_dance_2
+        variant=at | source=at_position
+      - appear__standing__dance__house__dance_house__front__still__house_dance_2
+        variant=appear | source=appear_random
+
+  CLIP: House_Dance_3
+    animation : House_Dance_3
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__house__dance_house__front__still__house_dance_3
+        variant=at | source=at_position
+      - appear__standing__dance__house__dance_house__front__still__house_dance_3
+        variant=appear | source=appear_random
+
+── GROUP: dance_jazz | subCategory: jazz
+
+  CLIP: Jazz_Dance_1
+    animation : Jazz_Dance_1
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__jazz__dance_jazz__front__still__jazz_dance_1
+        variant=at | source=at_position
+      - appear__standing__dance__jazz__dance_jazz__front__still__jazz_dance_1
+        variant=appear | source=appear_random
+
+  CLIP: Jazz_Dance_2
+    animation : Jazz_Dance_2
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__jazz__dance_jazz__front__still__jazz_dance_2
+        variant=at | source=at_position
+      - appear__standing__dance__jazz__dance_jazz__front__still__jazz_dance_2
+        variant=appear | source=appear_random
+
+  CLIP: Jazz_Dance_3
+    animation : Jazz_Dance_3
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__jazz__dance_jazz__front__still__jazz_dance_3
+        variant=at | source=at_position
+      - appear__standing__dance__jazz__dance_jazz__front__still__jazz_dance_3
+        variant=appear | source=appear_random
+
+  CLIP: Jazz_Dance_4
+    animation : Jazz_Dance_4
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__jazz__dance_jazz__front__still__jazz_dance_4
+        variant=at | source=at_position
+      - appear__standing__dance__jazz__dance_jazz__front__still__jazz_dance_4
+        variant=appear | source=appear_random
+
+  CLIP: Jazz_Dance_5
+    animation : Jazz_Dance_5
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__jazz__dance_jazz__front__still__jazz_dance_5
+        variant=at | source=at_position
+      - appear__standing__dance__jazz__dance_jazz__front__still__jazz_dance_5
+        variant=appear | source=appear_random
+
+── GROUP: dance_belly | subCategory: belly
+
+  CLIP: Belly_Dance_1
+    animation : Belly_Dance_1
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__belly__dance_belly__front__still__belly_dance_1
+        variant=at | source=at_position
+      - appear__standing__dance__belly__dance_belly__front__still__belly_dance_1
+        variant=appear | source=appear_random
+
+  CLIP: Belly_Dance_2
+    animation : Belly_Dance_2
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__belly__dance_belly__front__still__belly_dance_2
+        variant=at | source=at_position
+      - appear__standing__dance__belly__dance_belly__front__still__belly_dance_2
+        variant=appear | source=appear_random
+
+── GROUP: dance_swing | subCategory: swing
+
+  CLIP: Swing_Dance_1
+    animation : Swing_Dance_1
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__swing__dance_swing__front__still__swing_dance_1
+        variant=at | source=at_position
+      - appear__standing__dance__swing__dance_swing__front__still__swing_dance_1
+        variant=appear | source=appear_random
+
+  CLIP: Swing_Dance_2
+    animation : Swing_Dance_2
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__swing__dance_swing__front__still__swing_dance_2
+        variant=at | source=at_position
+      - appear__standing__dance__swing__dance_swing__front__still__swing_dance_2
+        variant=appear | source=appear_random
+
+  CLIP: Swing_Dance_3
+    animation : Swing_Dance_3
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__swing__dance_swing__front__still__swing_dance_3
+        variant=at | source=at_position
+      - appear__standing__dance__swing__dance_swing__front__still__swing_dance_3
+        variant=appear | source=appear_random
+
+  CLIP: Swing_Dance_4
+    animation : Swing_Dance_4
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__swing__dance_swing__front__still__swing_dance_4
+        variant=at | source=at_position
+      - appear__standing__dance__swing__dance_swing__front__still__swing_dance_4
+        variant=appear | source=appear_random
+
+  CLIP: Swing_Dance_5
+    animation : Swing_Dance_5
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__swing__dance_swing__front__still__swing_dance_5
+        variant=at | source=at_position
+      - appear__standing__dance__swing__dance_swing__front__still__swing_dance_5
+        variant=appear | source=appear_random
+
+── GROUP: dance_horror | subCategory: horror
+
+  CLIP: Creepy_Dance_Intro
+    animation : Creepy_Dance_Intro
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__horror__dance_horror__front__still__creepy_dance_intro
+        variant=at | source=at_position
+      - appear__standing__dance__horror__dance_horror__front__still__creepy_dance_intro
+        variant=appear | source=appear_random
+
+  CLIP: Eerie_Horror_Dance
+    animation : Eerie_Horror_Dance
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__horror__dance_horror__front__still__eerie_horror_dance
+        variant=at | source=at_position
+      - appear__standing__dance__horror__dance_horror__front__still__eerie_horror_dance
+        variant=appear | source=appear_random
+
+  CLIP: Intense_Horror_Dance
+    animation : Intense_Horror_Dance
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__horror__dance_horror__front__still__intense_horror_dance
+        variant=at | source=at_position
+      - appear__standing__dance__horror__dance_horror__front__still__intense_horror_dance
+        variant=appear | source=appear_random
+
+  CLIP: Dark_Dance_Finale
+    animation : Dark_Dance_Finale
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__horror__dance_horror__front__still__dark_dance_finale
+        variant=at | source=at_position
+      - appear__standing__dance__horror__dance_horror__front__still__dark_dance_finale
+        variant=appear | source=appear_random
+
+── GROUP: dance_acrobatic | subCategory: acrobatic
+
+  CLIP: Butterfly_Twirl
+    animation : Butterfly_Twirl
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__acrobatic__dance_acrobatic__front__still__butterfly_twirl
+        variant=at | source=at_position
+      - appear__standing__dance__acrobatic__dance_acrobatic__front__still__butterfly_twirl
+        variant=appear | source=appear_random
+
+── GROUP: dance_excited | subCategory: acrobatic
+
+  CLIP: Excited_Dancing_And_Pointing_With_Both_Index_Fingers
+    animation : Excited_Dancing_And_Pointing_With_Both_Index_Fingers
+    face      : front
+    motion    : still
+    rotation  : 0°
+    variants  :
+      - at__standing__dance__acrobatic__dance_excited__front__still__excited_dancing_and_pointing_with_both_index_fingers
+        variant=at | source=at_position
+      - appear__standing__dance__acrobatic__dance_excited__front__still__excited_dancing_and_pointing_with_both_index_fingers
+        variant=appear | source=appear_random
+
+═══════════════════════════════════════════════════════════════
+SUMMARY
+═══════════════════════════════════════════════════════════════
+
+  Total behaviours : 218
+  Total clips      : 109
+  Routines         : 1
+  Singles          : 108
+
+  By group:
+    dance_breakdance_footwork        2
+    dance_breakdance_ready           6
+    dance_breakdance_ending          6
+    dance_breakdance_flair           6
+    dance_breakdance_freeze          8
+    dance_breakdance_uprock          6
+    dance_breakdance_1990            6
+    dance_brooklyn_uprock            10
+    dance_bboy_hiphop                4
+    dance_bboy_uprock                4
+    dance_hip_hop                    58
+    dance_rumba                      2
+    dance_salsa                      20
+    dance_samba                      16
+    dance_classic                    10
+    dance_novelty                    12
+    dance_house                      6
+    dance_jazz                       10
+    dance_belly                      4
+    dance_swing                      10
+    dance_horror                     8
+    dance_acrobatic                  2
+    dance_excited                    2
+
+  By face:
+    front          218
+
+  By motion:
+    still      218
+
+  By subCategory:
+    breakdance     40
+    uprock         18
+    hip_hop        58
+    latin          38
+    classic        10
+    novelty        12
+    house          6
+    jazz           10
+    belly          4
+    swing          10
+    horror         8
+    acrobatic      4

@@ -1,0 +1,480 @@
+# Transition_behaviour.txt
+# ---------------------------------------------------------------------------
+# PACK        : Transition_behaviour
+# GENERATED   : 54 behaviours
+# ID FORMAT   : <variant>__<stateStart>__<stateEnd>__<category>__<subCategory>__<group>__<face>__<motion>__<clip>__<position>
+# FACE VALUES : front | front_right | right | back_right | back | back_left | left | front_left
+# MOTION      : still (in place) | moving (translates across screen)
+# POSITIONS   : none (default) | head_right_legs_left | head_left_legs_right | legs_toward_head_away
+# VARIANT     : at (no teleport) | appear (teleport_random xs [-13,-10,-5,0,5,10,13])
+# SOURCE      : at_position | appear_random
+# SETTLE CLIP : per stateEnd — standing→Standing_Idle_Breathing | sitting→Sitting_Idle_1 | lying→Lying_On_Back_Idle
+# ---------------------------------------------------------------------------
+
+
+═══════════════════════════════════════════════════════════════
+GROUP: transition_sit_stand
+  category=transition | subCategory=sit_stand
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Standing_To_Sitting
+    animation  : Standing_To_Sitting
+    stateStart : standing
+    stateEnd   : sitting
+    position   : none
+    face       : front
+    motion     : still
+    rotation   : 0°
+    settle     : Sitting_Idle_1
+    variants   :
+      - at__standing__sitting__transition__sit_stand__transition_sit_stand__front__still__standing_to_sitting__none
+        variant=at | source=at_position | steps=animate(Standing_To_Sitting, once) → animate(Sitting_Idle_1, loop)
+      - appear__standing__sitting__transition__sit_stand__transition_sit_stand__front__still__standing_to_sitting__none
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_To_Sitting, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Standing_To_Sitting_And_Drinking
+    animation  : Standing_To_Sitting_And_Drinking
+    stateStart : standing
+    stateEnd   : sitting
+    position   : none
+    face       : front
+    motion     : still
+    rotation   : 0°
+    settle     : Sitting_Idle_1
+    variants   :
+      - at__standing__sitting__transition__sit_stand__transition_sit_stand__front__still__standing_to_sitting_and_drinking__none
+        variant=at | source=at_position | steps=animate(Standing_To_Sitting_And_Drinking, once) → animate(Sitting_Idle_1, loop)
+      - appear__standing__sitting__transition__sit_stand__transition_sit_stand__front__still__standing_to_sitting_and_drinking__none
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_To_Sitting_And_Drinking, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_To_Standing
+    animation  : Sitting_To_Standing
+    stateStart : sitting
+    stateEnd   : standing
+    position   : none
+    face       : front
+    motion     : still
+    rotation   : 0°
+    settle     : Standing_Idle_Breathing
+    variants   :
+      - at__sitting__standing__transition__sit_stand__transition_sit_stand__front__still__sitting_to_standing__none
+        variant=at | source=at_position | steps=animate(Sitting_To_Standing, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__sitting__standing__transition__sit_stand__transition_sit_stand__front__still__sitting_to_standing__none
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sitting_To_Standing, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Standing_Up_From_Chair
+    animation  : Standing_Up_From_Chair
+    stateStart : sitting
+    stateEnd   : standing
+    position   : none
+    face       : front
+    motion     : still
+    rotation   : 0°
+    settle     : Standing_Idle_Breathing
+    variants   :
+      - at__sitting__standing__transition__sit_stand__transition_sit_stand__front__still__standing_up_from_chair__none
+        variant=at | source=at_position | steps=animate(Standing_Up_From_Chair, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__sitting__standing__transition__sit_stand__transition_sit_stand__front__still__standing_up_from_chair__none
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Up_From_Chair, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: transition_lie_down
+  category=transition | subCategory=lie_stand
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Lying_Down_And_Falling_Asleep
+    animation  : Lying_Down_And_Falling_Asleep
+    stateStart : standing
+    stateEnd   : lying
+    position   : head_right_legs_left
+    face       : left
+    motion     : still
+    rotation   : -90°
+    settle     : Lying_On_Back_Idle
+    variants   :
+      - at__standing__lying__transition__lie_stand__transition_lie_down__left__still__lying_down_and_falling_asleep__head_right_legs_left
+        variant=at | source=at_position | steps=rotate(-90°) → animate(Lying_Down_And_Falling_Asleep, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__standing__lying__transition__lie_stand__transition_lie_down__left__still__lying_down_and_falling_asleep__head_right_legs_left
+        variant=appear | source=appear_random | steps=teleport_random → rotate(-90°) → animate(Lying_Down_And_Falling_Asleep, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_Down_And_Falling_Asleep
+    animation  : Lying_Down_And_Falling_Asleep
+    stateStart : standing
+    stateEnd   : lying
+    position   : head_left_legs_right
+    face       : right
+    motion     : still
+    rotation   : 90°
+    settle     : Lying_On_Back_Idle
+    variants   :
+      - at__standing__lying__transition__lie_stand__transition_lie_down__right__still__lying_down_and_falling_asleep__head_left_legs_right
+        variant=at | source=at_position | steps=rotate(90°) → animate(Lying_Down_And_Falling_Asleep, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__standing__lying__transition__lie_stand__transition_lie_down__right__still__lying_down_and_falling_asleep__head_left_legs_right
+        variant=appear | source=appear_random | steps=teleport_random → rotate(90°) → animate(Lying_Down_And_Falling_Asleep, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_Down_And_Falling_Asleep
+    animation  : Lying_Down_And_Falling_Asleep
+    stateStart : standing
+    stateEnd   : lying
+    position   : legs_toward_head_away
+    face       : back
+    motion     : still
+    rotation   : 180°
+    settle     : Lying_On_Back_Idle
+    variants   :
+      - at__standing__lying__transition__lie_stand__transition_lie_down__back__still__lying_down_and_falling_asleep__legs_toward_head_away
+        variant=at | source=at_position | steps=rotate(180°) → animate(Lying_Down_And_Falling_Asleep, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__standing__lying__transition__lie_stand__transition_lie_down__back__still__lying_down_and_falling_asleep__legs_toward_head_away
+        variant=appear | source=appear_random | steps=teleport_random → rotate(180°) → animate(Lying_Down_And_Falling_Asleep, once) → animate(Lying_On_Back_Idle, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: transition_wake_up
+  category=transition | subCategory=lie_stand
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Waking_Up_From_Unconsciousness
+    animation  : Waking_Up_From_Unconsciousness
+    stateStart : lying
+    stateEnd   : standing
+    position   : head_right_legs_left
+    face       : left
+    motion     : still
+    rotation   : -90°
+    settle     : Standing_Idle_Breathing
+    variants   :
+      - at__lying__standing__transition__lie_stand__transition_wake_up__left__still__waking_up_from_unconsciousness__head_right_legs_left
+        variant=at | source=at_position | steps=rotate(-90°) → animate(Waking_Up_From_Unconsciousness, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__lying__standing__transition__lie_stand__transition_wake_up__left__still__waking_up_from_unconsciousness__head_right_legs_left
+        variant=appear | source=appear_random | steps=teleport_random → rotate(-90°) → animate(Waking_Up_From_Unconsciousness, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Waking_Up_From_Unconsciousness
+    animation  : Waking_Up_From_Unconsciousness
+    stateStart : lying
+    stateEnd   : standing
+    position   : head_left_legs_right
+    face       : right
+    motion     : still
+    rotation   : 90°
+    settle     : Standing_Idle_Breathing
+    variants   :
+      - at__lying__standing__transition__lie_stand__transition_wake_up__right__still__waking_up_from_unconsciousness__head_left_legs_right
+        variant=at | source=at_position | steps=rotate(90°) → animate(Waking_Up_From_Unconsciousness, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__lying__standing__transition__lie_stand__transition_wake_up__right__still__waking_up_from_unconsciousness__head_left_legs_right
+        variant=appear | source=appear_random | steps=teleport_random → rotate(90°) → animate(Waking_Up_From_Unconsciousness, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Waking_Up_From_Unconsciousness
+    animation  : Waking_Up_From_Unconsciousness
+    stateStart : lying
+    stateEnd   : standing
+    position   : legs_toward_head_away
+    face       : back
+    motion     : still
+    rotation   : 180°
+    settle     : Standing_Idle_Breathing
+    variants   :
+      - at__lying__standing__transition__lie_stand__transition_wake_up__back__still__waking_up_from_unconsciousness__legs_toward_head_away
+        variant=at | source=at_position | steps=rotate(180°) → animate(Waking_Up_From_Unconsciousness, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__lying__standing__transition__lie_stand__transition_wake_up__back__still__waking_up_from_unconsciousness__legs_toward_head_away
+        variant=appear | source=appear_random | steps=teleport_random → rotate(180°) → animate(Waking_Up_From_Unconsciousness, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Waking_Up_From_Unconsciousness_2
+    animation  : Waking_Up_From_Unconsciousness_2
+    stateStart : lying
+    stateEnd   : standing
+    position   : head_right_legs_left
+    face       : left
+    motion     : still
+    rotation   : -90°
+    settle     : Standing_Idle_Breathing
+    variants   :
+      - at__lying__standing__transition__lie_stand__transition_wake_up__left__still__waking_up_from_unconsciousness_2__head_right_legs_left
+        variant=at | source=at_position | steps=rotate(-90°) → animate(Waking_Up_From_Unconsciousness_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__lying__standing__transition__lie_stand__transition_wake_up__left__still__waking_up_from_unconsciousness_2__head_right_legs_left
+        variant=appear | source=appear_random | steps=teleport_random → rotate(-90°) → animate(Waking_Up_From_Unconsciousness_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Waking_Up_From_Unconsciousness_2
+    animation  : Waking_Up_From_Unconsciousness_2
+    stateStart : lying
+    stateEnd   : standing
+    position   : head_left_legs_right
+    face       : right
+    motion     : still
+    rotation   : 90°
+    settle     : Standing_Idle_Breathing
+    variants   :
+      - at__lying__standing__transition__lie_stand__transition_wake_up__right__still__waking_up_from_unconsciousness_2__head_left_legs_right
+        variant=at | source=at_position | steps=rotate(90°) → animate(Waking_Up_From_Unconsciousness_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__lying__standing__transition__lie_stand__transition_wake_up__right__still__waking_up_from_unconsciousness_2__head_left_legs_right
+        variant=appear | source=appear_random | steps=teleport_random → rotate(90°) → animate(Waking_Up_From_Unconsciousness_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Waking_Up_From_Unconsciousness_2
+    animation  : Waking_Up_From_Unconsciousness_2
+    stateStart : lying
+    stateEnd   : standing
+    position   : legs_toward_head_away
+    face       : back
+    motion     : still
+    rotation   : 180°
+    settle     : Standing_Idle_Breathing
+    variants   :
+      - at__lying__standing__transition__lie_stand__transition_wake_up__back__still__waking_up_from_unconsciousness_2__legs_toward_head_away
+        variant=at | source=at_position | steps=rotate(180°) → animate(Waking_Up_From_Unconsciousness_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__lying__standing__transition__lie_stand__transition_wake_up__back__still__waking_up_from_unconsciousness_2__legs_toward_head_away
+        variant=appear | source=appear_random | steps=teleport_random → rotate(180°) → animate(Waking_Up_From_Unconsciousness_2, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: transition_get_up
+  category=transition | subCategory=lie_stand
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Getting_Up_From_Prone_Position_Into_Guard
+    animation  : Getting_Up_From_Prone_Position_Into_Guard
+    stateStart : lying
+    stateEnd   : standing
+    position   : head_right_legs_left
+    face       : left
+    motion     : still
+    rotation   : -90°
+    settle     : Standing_Idle_Breathing
+    variants   :
+      - at__lying__standing__transition__lie_stand__transition_get_up__left__still__getting_up_from_prone_position_into_guard__head_right_legs_left
+        variant=at | source=at_position | steps=rotate(-90°) → animate(Getting_Up_From_Prone_Position_Into_Guard, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__lying__standing__transition__lie_stand__transition_get_up__left__still__getting_up_from_prone_position_into_guard__head_right_legs_left
+        variant=appear | source=appear_random | steps=teleport_random → rotate(-90°) → animate(Getting_Up_From_Prone_Position_Into_Guard, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Getting_Up_From_Prone_Position_Into_Guard
+    animation  : Getting_Up_From_Prone_Position_Into_Guard
+    stateStart : lying
+    stateEnd   : standing
+    position   : head_left_legs_right
+    face       : right
+    motion     : still
+    rotation   : 90°
+    settle     : Standing_Idle_Breathing
+    variants   :
+      - at__lying__standing__transition__lie_stand__transition_get_up__right__still__getting_up_from_prone_position_into_guard__head_left_legs_right
+        variant=at | source=at_position | steps=rotate(90°) → animate(Getting_Up_From_Prone_Position_Into_Guard, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__lying__standing__transition__lie_stand__transition_get_up__right__still__getting_up_from_prone_position_into_guard__head_left_legs_right
+        variant=appear | source=appear_random | steps=teleport_random → rotate(90°) → animate(Getting_Up_From_Prone_Position_Into_Guard, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Getting_Up_From_Prone_Position_Into_Guard
+    animation  : Getting_Up_From_Prone_Position_Into_Guard
+    stateStart : lying
+    stateEnd   : standing
+    position   : legs_toward_head_away
+    face       : back
+    motion     : still
+    rotation   : 180°
+    settle     : Standing_Idle_Breathing
+    variants   :
+      - at__lying__standing__transition__lie_stand__transition_get_up__back__still__getting_up_from_prone_position_into_guard__legs_toward_head_away
+        variant=at | source=at_position | steps=rotate(180°) → animate(Getting_Up_From_Prone_Position_Into_Guard, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__lying__standing__transition__lie_stand__transition_get_up__back__still__getting_up_from_prone_position_into_guard__legs_toward_head_away
+        variant=appear | source=appear_random | steps=teleport_random → rotate(180°) → animate(Getting_Up_From_Prone_Position_Into_Guard, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Getting_Up_From_Supine_Position_Into_Guard
+    animation  : Getting_Up_From_Supine_Position_Into_Guard
+    stateStart : lying
+    stateEnd   : standing
+    position   : head_right_legs_left
+    face       : left
+    motion     : still
+    rotation   : -90°
+    settle     : Standing_Idle_Breathing
+    variants   :
+      - at__lying__standing__transition__lie_stand__transition_get_up__left__still__getting_up_from_supine_position_into_guard__head_right_legs_left
+        variant=at | source=at_position | steps=rotate(-90°) → animate(Getting_Up_From_Supine_Position_Into_Guard, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__lying__standing__transition__lie_stand__transition_get_up__left__still__getting_up_from_supine_position_into_guard__head_right_legs_left
+        variant=appear | source=appear_random | steps=teleport_random → rotate(-90°) → animate(Getting_Up_From_Supine_Position_Into_Guard, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Getting_Up_From_Supine_Position_Into_Guard
+    animation  : Getting_Up_From_Supine_Position_Into_Guard
+    stateStart : lying
+    stateEnd   : standing
+    position   : head_left_legs_right
+    face       : right
+    motion     : still
+    rotation   : 90°
+    settle     : Standing_Idle_Breathing
+    variants   :
+      - at__lying__standing__transition__lie_stand__transition_get_up__right__still__getting_up_from_supine_position_into_guard__head_left_legs_right
+        variant=at | source=at_position | steps=rotate(90°) → animate(Getting_Up_From_Supine_Position_Into_Guard, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__lying__standing__transition__lie_stand__transition_get_up__right__still__getting_up_from_supine_position_into_guard__head_left_legs_right
+        variant=appear | source=appear_random | steps=teleport_random → rotate(90°) → animate(Getting_Up_From_Supine_Position_Into_Guard, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Getting_Up_From_Supine_Position_Into_Guard
+    animation  : Getting_Up_From_Supine_Position_Into_Guard
+    stateStart : lying
+    stateEnd   : standing
+    position   : legs_toward_head_away
+    face       : back
+    motion     : still
+    rotation   : 180°
+    settle     : Standing_Idle_Breathing
+    variants   :
+      - at__lying__standing__transition__lie_stand__transition_get_up__back__still__getting_up_from_supine_position_into_guard__legs_toward_head_away
+        variant=at | source=at_position | steps=rotate(180°) → animate(Getting_Up_From_Supine_Position_Into_Guard, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__lying__standing__transition__lie_stand__transition_get_up__back__still__getting_up_from_supine_position_into_guard__legs_toward_head_away
+        variant=appear | source=appear_random | steps=teleport_random → rotate(180°) → animate(Getting_Up_From_Supine_Position_Into_Guard, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Kip_Up_From_Ground
+    animation  : Kip_Up_From_Ground
+    stateStart : lying
+    stateEnd   : standing
+    position   : head_right_legs_left
+    face       : left
+    motion     : still
+    rotation   : -90°
+    settle     : Standing_Idle_Breathing
+    variants   :
+      - at__lying__standing__transition__lie_stand__transition_get_up__left__still__kip_up_from_ground__head_right_legs_left
+        variant=at | source=at_position | steps=rotate(-90°) → animate(Kip_Up_From_Ground, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__lying__standing__transition__lie_stand__transition_get_up__left__still__kip_up_from_ground__head_right_legs_left
+        variant=appear | source=appear_random | steps=teleport_random → rotate(-90°) → animate(Kip_Up_From_Ground, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Kip_Up_From_Ground
+    animation  : Kip_Up_From_Ground
+    stateStart : lying
+    stateEnd   : standing
+    position   : head_left_legs_right
+    face       : right
+    motion     : still
+    rotation   : 90°
+    settle     : Standing_Idle_Breathing
+    variants   :
+      - at__lying__standing__transition__lie_stand__transition_get_up__right__still__kip_up_from_ground__head_left_legs_right
+        variant=at | source=at_position | steps=rotate(90°) → animate(Kip_Up_From_Ground, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__lying__standing__transition__lie_stand__transition_get_up__right__still__kip_up_from_ground__head_left_legs_right
+        variant=appear | source=appear_random | steps=teleport_random → rotate(90°) → animate(Kip_Up_From_Ground, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Kip_Up_From_Ground
+    animation  : Kip_Up_From_Ground
+    stateStart : lying
+    stateEnd   : standing
+    position   : legs_toward_head_away
+    face       : back
+    motion     : still
+    rotation   : 180°
+    settle     : Standing_Idle_Breathing
+    variants   :
+      - at__lying__standing__transition__lie_stand__transition_get_up__back__still__kip_up_from_ground__legs_toward_head_away
+        variant=at | source=at_position | steps=rotate(180°) → animate(Kip_Up_From_Ground, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__lying__standing__transition__lie_stand__transition_get_up__back__still__kip_up_from_ground__legs_toward_head_away
+        variant=appear | source=appear_random | steps=teleport_random → rotate(180°) → animate(Kip_Up_From_Ground, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Rising_From_Floor_3
+    animation  : Rising_From_Floor_3
+    stateStart : lying
+    stateEnd   : standing
+    position   : head_right_legs_left
+    face       : left
+    motion     : still
+    rotation   : -90°
+    settle     : Standing_Idle_Breathing
+    variants   :
+      - at__lying__standing__transition__lie_stand__transition_get_up__left__still__rising_from_floor_3__head_right_legs_left
+        variant=at | source=at_position | steps=rotate(-90°) → animate(Rising_From_Floor_3, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__lying__standing__transition__lie_stand__transition_get_up__left__still__rising_from_floor_3__head_right_legs_left
+        variant=appear | source=appear_random | steps=teleport_random → rotate(-90°) → animate(Rising_From_Floor_3, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Rising_From_Floor_3
+    animation  : Rising_From_Floor_3
+    stateStart : lying
+    stateEnd   : standing
+    position   : head_left_legs_right
+    face       : right
+    motion     : still
+    rotation   : 90°
+    settle     : Standing_Idle_Breathing
+    variants   :
+      - at__lying__standing__transition__lie_stand__transition_get_up__right__still__rising_from_floor_3__head_left_legs_right
+        variant=at | source=at_position | steps=rotate(90°) → animate(Rising_From_Floor_3, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__lying__standing__transition__lie_stand__transition_get_up__right__still__rising_from_floor_3__head_left_legs_right
+        variant=appear | source=appear_random | steps=teleport_random → rotate(90°) → animate(Rising_From_Floor_3, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Rising_From_Floor_3
+    animation  : Rising_From_Floor_3
+    stateStart : lying
+    stateEnd   : standing
+    position   : legs_toward_head_away
+    face       : back
+    motion     : still
+    rotation   : 180°
+    settle     : Standing_Idle_Breathing
+    variants   :
+      - at__lying__standing__transition__lie_stand__transition_get_up__back__still__rising_from_floor_3__legs_toward_head_away
+        variant=at | source=at_position | steps=rotate(180°) → animate(Rising_From_Floor_3, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__lying__standing__transition__lie_stand__transition_get_up__back__still__rising_from_floor_3__legs_toward_head_away
+        variant=appear | source=appear_random | steps=teleport_random → rotate(180°) → animate(Rising_From_Floor_3, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: transition_turn
+  category=transition | subCategory=turn
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Chill_Turning_Left
+    animation  : Chill_Turning_Left
+    stateStart : standing
+    stateEnd   : standing
+    position   : none
+    face       : front
+    motion     : still
+    rotation   : 0°
+    settle     : Standing_Idle_Breathing
+    variants   :
+      - at__standing__standing__transition__turn__transition_turn__front__still__chill_turning_left__none
+        variant=at | source=at_position | steps=animate(Chill_Turning_Left, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__standing__transition__turn__transition_turn__front__still__chill_turning_left__none
+        variant=appear | source=appear_random | steps=teleport_random → animate(Chill_Turning_Left, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Chill_Turning_Right
+    animation  : Chill_Turning_Right
+    stateStart : standing
+    stateEnd   : standing
+    position   : none
+    face       : front
+    motion     : still
+    rotation   : 0°
+    settle     : Standing_Idle_Breathing
+    variants   :
+      - at__standing__standing__transition__turn__transition_turn__front__still__chill_turning_right__none
+        variant=at | source=at_position | steps=animate(Chill_Turning_Right, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__standing__transition__turn__transition_turn__front__still__chill_turning_right__none
+        variant=appear | source=appear_random | steps=teleport_random → animate(Chill_Turning_Right, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+SUMMARY
+═══════════════════════════════════════════════════════════════
+
+  Total behaviours : 54
+
+  By group:
+    transition_sit_stand       8
+    transition_lie_down        6
+    transition_wake_up         12
+    transition_get_up          24
+    transition_turn            4
+
+  By state transition:
+    standing → sitting       4
+    sitting → standing       4
+    standing → lying         6
+    lying → standing         36
+    standing → standing      4
+
+  By position:
+    none                     12
+    head_right_legs_left     14
+    head_left_legs_right     14
+    legs_toward_head_away    14
+
+  By face:
+    front          12
+    left           14
+    right          14
+    back           14
+
+  By motion:
+    still          54
+
+  Category: transition

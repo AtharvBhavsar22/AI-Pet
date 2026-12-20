@@ -1,0 +1,549 @@
+{
+  "defaultBehaviour": "at__standing__hanging__hop__hanging_hop__right__moving__hanging_hopping_right__left_edge",
+  "behaviours": [
+    {
+      "id": "at__standing__hanging__hop__hanging_hop__right__moving__hanging_hopping_right__left_edge",
+      "name": "[standing | hanging | hop | hanging_hop | right | moving] Hanging Hopping Right — left → right, across to edge",
+      "state": "standing",
+      "category": "hanging",
+      "subCategory": "hop",
+      "group": "hanging_hop",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
+      "source": "hanging_move",
+      "direction": "left_to_right",
+      "hangY": 7,
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -19,
+            "y": 7,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Hanging_Hopping_Right",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 19,
+                "y": 7,
+                "z": 0
+              },
+              "movement": "walking",
+              "speed": 3
+            },
+            {
+              "type": "rotate",
+              "y": 180
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "at__standing__hanging__hop__hanging_hop__left__moving__hanging_hopping_left__right_edge",
+      "name": "[standing | hanging | hop | hanging_hop | left | moving] Hanging Hopping Left — right → left, across to edge",
+      "state": "standing",
+      "category": "hanging",
+      "subCategory": "hop",
+      "group": "hanging_hop",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
+      "source": "hanging_move",
+      "direction": "right_to_left",
+      "hangY": 5,
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 19,
+            "y": 5,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Hanging_Hopping_Left",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -19,
+                "y": 5,
+                "z": 0
+              },
+              "movement": "walking",
+              "speed": 3
+            },
+            {
+              "type": "rotate",
+              "y": 180
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "at__standing__hanging__shift__hanging_shift__right__moving__hanging_shifting_right__left_edge",
+      "name": "[standing | hanging | shift | hanging_shift | right | moving] Hanging Shifting Right — left → right, across to edge",
+      "state": "standing",
+      "category": "hanging",
+      "subCategory": "shift",
+      "group": "hanging_shift",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
+      "source": "hanging_move",
+      "direction": "left_to_right",
+      "hangY": 6,
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -19,
+            "y": 6,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Hanging_Shifting_Right",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 19,
+                "y": 6,
+                "z": 0
+              },
+              "movement": "walking",
+              "speed": 3
+            },
+            {
+              "type": "rotate",
+              "y": 180
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "at__standing__hanging__shift__hanging_shift__left__moving__hanging_shifting_left__right_edge",
+      "name": "[standing | hanging | shift | hanging_shift | left | moving] Hanging Shifting Left — right → left, across to edge",
+      "state": "standing",
+      "category": "hanging",
+      "subCategory": "shift",
+      "group": "hanging_shift",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
+      "source": "hanging_move",
+      "direction": "right_to_left",
+      "hangY": 9,
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 19,
+            "y": 9,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Hanging_Shifting_Left",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -19,
+                "y": 9,
+                "z": 0
+              },
+              "movement": "walking",
+              "speed": 3
+            },
+            {
+              "type": "rotate",
+              "y": 180
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "at__standing__hanging__hop__hanging_hop_drop__right__moving__hanging_hopping_right__left_9",
+      "name": "[standing | hanging | hop | hanging_hop_drop | right | moving] Hanging Hopping Right — left → right, stop 9 @ y=8 → drop → land → idle",
+      "state": "standing",
+      "category": "hanging",
+      "subCategory": "hop",
+      "group": "hanging_hop_drop",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
+      "source": "hanging_drop",
+      "direction": "left_to_right",
+      "stopX": 9,
+      "hangY": 8,
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -19,
+            "y": 8,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Hanging_Hopping_Right",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 9,
+                "y": 8,
+                "z": 0
+              },
+              "movement": "walking",
+              "speed": 3
+            },
+            {
+              "type": "rotate",
+              "y": 180
+            }
+          ]
+        },
+        {
+          "type": "teleport",
+          "to": {
+            "x": 9,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "animate",
+          "animation": "Releasing_Ledge_And_Landing_On_Floor",
+          "fill": "hold",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__hanging__hop__hanging_hop_drop__left__moving__hanging_hopping_left__right_neg9",
+      "name": "[standing | hanging | hop | hanging_hop_drop | left | moving] Hanging Hopping Left — right → left, stop -9 @ y=7 → drop → land → idle",
+      "state": "standing",
+      "category": "hanging",
+      "subCategory": "hop",
+      "group": "hanging_hop_drop",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
+      "source": "hanging_drop",
+      "direction": "right_to_left",
+      "stopX": -9,
+      "hangY": 7,
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 19,
+            "y": 7,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Hanging_Hopping_Left",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -9,
+                "y": 7,
+                "z": 0
+              },
+              "movement": "walking",
+              "speed": 3
+            },
+            {
+              "type": "rotate",
+              "y": 180
+            }
+          ]
+        },
+        {
+          "type": "teleport",
+          "to": {
+            "x": -9,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "animate",
+          "animation": "Releasing_Ledge_And_Landing_On_Floor",
+          "fill": "hold",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__hanging__shift__hanging_shift_drop__right__moving__hanging_shifting_right__left_neg9",
+      "name": "[standing | hanging | shift | hanging_shift_drop | right | moving] Hanging Shifting Right — left → right, stop -9 @ y=10 → drop → land → idle",
+      "state": "standing",
+      "category": "hanging",
+      "subCategory": "shift",
+      "group": "hanging_shift_drop",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
+      "source": "hanging_drop",
+      "direction": "left_to_right",
+      "stopX": -9,
+      "hangY": 10,
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -19,
+            "y": 10,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Hanging_Shifting_Right",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -9,
+                "y": 10,
+                "z": 0
+              },
+              "movement": "walking",
+              "speed": 3
+            },
+            {
+              "type": "rotate",
+              "y": 180
+            }
+          ]
+        },
+        {
+          "type": "teleport",
+          "to": {
+            "x": -9,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "animate",
+          "animation": "Releasing_Ledge_And_Landing_On_Floor",
+          "fill": "hold",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__hanging__shift__hanging_shift_drop__left__moving__hanging_shifting_left__right_10",
+      "name": "[standing | hanging | shift | hanging_shift_drop | left | moving] Hanging Shifting Left — right → left, stop 10 @ y=10 → drop → land → idle",
+      "state": "standing",
+      "category": "hanging",
+      "subCategory": "shift",
+      "group": "hanging_shift_drop",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
+      "source": "hanging_drop",
+      "direction": "right_to_left",
+      "stopX": 10,
+      "hangY": 10,
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 19,
+            "y": 10,
+            "z": 0
+          }
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Hanging_Shifting_Left",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 10,
+                "y": 10,
+                "z": 0
+              },
+              "movement": "walking",
+              "speed": 3
+            },
+            {
+              "type": "rotate",
+              "y": 180
+            }
+          ]
+        },
+        {
+          "type": "teleport",
+          "to": {
+            "x": 10,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "animate",
+          "animation": "Releasing_Ledge_And_Landing_On_Floor",
+          "fill": "hold",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    }
+  ]
+}

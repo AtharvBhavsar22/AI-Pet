@@ -1,0 +1,1124 @@
+# Communication_behaviour.txt
+# ---------------------------------------------------------------------------
+# PACK        : Communication_behaviour
+# GENERATED   : 152 behaviours
+# CLIPS       : 76 clips × (at_position + appear_random)
+# ID FORMAT   : <variant>__<state>__<category>__<subCategory>__<group>__<face>__<motion>__<clip>
+# FACE VALUES : front (0°)
+# MOTION      : still (in place) | moving (translates across screen)
+# VARIANT     : at (no teleport) | appear (teleport_random xs [-13,-10,-5,0,5,10,13])
+# SOURCE      : at_position | appear_random
+# SETTLE CLIPS: standing → Standing_Idle_Breathing | sitting → Sitting_Idle_1 | lying → Lying_On_Back_Idle
+# SKIP_DUPLICATES: false
+# ---------------------------------------------------------------------------
+
+
+═══════════════════════════════════════════════════════════════
+GROUP: communication_acknowledgement
+  state=standing | category=communication | subCategory=acknowledgement
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Acknowledging_With_Head_Nod
+    animation : Acknowledging_With_Head_Nod
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__acknowledgement__communication_acknowledgement__front__still__acknowledging_with_head_nod
+        variant=at | source=at_position | steps=animate(Acknowledging_With_Head_Nod, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__acknowledgement__communication_acknowledgement__front__still__acknowledging_with_head_nod
+        variant=appear | source=appear_random | steps=teleport_random → animate(Acknowledging_With_Head_Nod, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: communication_agreement
+  state=standing | category=communication | subCategory=agreement
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Agreeing_Casually_With_Gesture
+    animation : Agreeing_Casually_With_Gesture
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__agreement__communication_agreement__front__still__agreeing_casually_with_gesture
+        variant=at | source=at_position | steps=animate(Agreeing_Casually_With_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__agreement__communication_agreement__front__still__agreeing_casually_with_gesture
+        variant=appear | source=appear_random | steps=teleport_random → animate(Agreeing_Casually_With_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Agreeing_With_Head_Nod
+    animation : Agreeing_With_Head_Nod
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__agreement__communication_agreement__front__still__agreeing_with_head_nod
+        variant=at | source=at_position | steps=animate(Agreeing_With_Head_Nod, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__agreement__communication_agreement__front__still__agreeing_with_head_nod
+        variant=appear | source=appear_random | steps=teleport_random → animate(Agreeing_With_Head_Nod, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Agreeing_With_Long_Head_Nod
+    animation : Agreeing_With_Long_Head_Nod
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__agreement__communication_agreement__front__still__agreeing_with_long_head_nod
+        variant=at | source=at_position | steps=animate(Agreeing_With_Long_Head_Nod, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__agreement__communication_agreement__front__still__agreeing_with_long_head_nod
+        variant=appear | source=appear_random | steps=teleport_random → animate(Agreeing_With_Long_Head_Nod, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Agreeing_With_Strong_Head_Nod
+    animation : Agreeing_With_Strong_Head_Nod
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__agreement__communication_agreement__front__still__agreeing_with_strong_head_nod
+        variant=at | source=at_position | steps=animate(Agreeing_With_Strong_Head_Nod, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__agreement__communication_agreement__front__still__agreeing_with_strong_head_nod
+        variant=appear | source=appear_random | steps=teleport_random → animate(Agreeing_With_Strong_Head_Nod, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: communication_disagreement
+  state=standing | category=communication | subCategory=disagreement
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Saying_No_With_Index_Finger
+    animation : Saying_No_With_Index_Finger
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__disagreement__communication_disagreement__front__still__saying_no_with_index_finger
+        variant=at | source=at_position | steps=animate(Saying_No_With_Index_Finger, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__disagreement__communication_disagreement__front__still__saying_no_with_index_finger
+        variant=appear | source=appear_random | steps=teleport_random → animate(Saying_No_With_Index_Finger, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Shaking_Head_No
+    animation : Shaking_Head_No
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__disagreement__communication_disagreement__front__still__shaking_head_no
+        variant=at | source=at_position | steps=animate(Shaking_Head_No, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__disagreement__communication_disagreement__front__still__shaking_head_no
+        variant=appear | source=appear_random | steps=teleport_random → animate(Shaking_Head_No, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Sitting_Disapproval_Gesture_With_Index_Finger
+    animation : Sitting_Disapproval_Gesture_With_Index_Finger
+    state     : sitting
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__communication__disagreement__communication_disagreement__front__still__sitting_disapproval_gesture_with_index_finger
+        variant=at | source=at_position | steps=animate(Sitting_Disapproval_Gesture_With_Index_Finger, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__communication__disagreement__communication_disagreement__front__still__sitting_disapproval_gesture_with_index_finger
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sitting_Disapproval_Gesture_With_Index_Finger, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_Disbelief_Gesture_1
+    animation : Sitting_Disbelief_Gesture_1
+    state     : sitting
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__communication__disagreement__communication_disagreement__front__still__sitting_disbelief_gesture_1
+        variant=at | source=at_position | steps=animate(Sitting_Disbelief_Gesture_1, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__communication__disagreement__communication_disagreement__front__still__sitting_disbelief_gesture_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sitting_Disbelief_Gesture_1, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_Disbelief_Gesture_2
+    animation : Sitting_Disbelief_Gesture_2
+    state     : sitting
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__communication__disagreement__communication_disagreement__front__still__sitting_disbelief_gesture_2
+        variant=at | source=at_position | steps=animate(Sitting_Disbelief_Gesture_2, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__communication__disagreement__communication_disagreement__front__still__sitting_disbelief_gesture_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sitting_Disbelief_Gesture_2, once) → animate(Sitting_Idle_1, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: communication_uncertainty
+  state=standing | category=communication | subCategory=uncertainty
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Expressing_Uncertainty_With_Head_Gesture
+    animation : Expressing_Uncertainty_With_Head_Gesture
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__uncertainty__communication_uncertainty__front__still__expressing_uncertainty_with_head_gesture
+        variant=at | source=at_position | steps=animate(Expressing_Uncertainty_With_Head_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__uncertainty__communication_uncertainty__front__still__expressing_uncertainty_with_head_gesture
+        variant=appear | source=appear_random | steps=teleport_random → animate(Expressing_Uncertainty_With_Head_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Expressing_Uncertainty_With_Head_Movement
+    animation : Expressing_Uncertainty_With_Head_Movement
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__uncertainty__communication_uncertainty__front__still__expressing_uncertainty_with_head_movement
+        variant=at | source=at_position | steps=animate(Expressing_Uncertainty_With_Head_Movement, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__uncertainty__communication_uncertainty__front__still__expressing_uncertainty_with_head_movement
+        variant=appear | source=appear_random | steps=teleport_random → animate(Expressing_Uncertainty_With_Head_Movement, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: communication_thoughtful
+  state=standing | category=communication | subCategory=thoughtful
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Thinking_Gesture
+    animation : Thinking_Gesture
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__thoughtful__communication_thoughtful__front__still__thinking_gesture
+        variant=at | source=at_position | steps=animate(Thinking_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__thoughtful__communication_thoughtful__front__still__thinking_gesture
+        variant=appear | source=appear_random | steps=teleport_random → animate(Thinking_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Thoughtful_Head_Nod
+    animation : Thoughtful_Head_Nod
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__thoughtful__communication_thoughtful__front__still__thoughtful_head_nod
+        variant=at | source=at_position | steps=animate(Thoughtful_Head_Nod, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__thoughtful__communication_thoughtful__front__still__thoughtful_head_nod
+        variant=appear | source=appear_random | steps=teleport_random → animate(Thoughtful_Head_Nod, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: communication_sarcasm
+  state=standing | category=communication | subCategory=sarcasm
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Sarcastic_Head_Nod
+    animation : Sarcastic_Head_Nod
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__sarcasm__communication_sarcasm__front__still__sarcastic_head_nod
+        variant=at | source=at_position | steps=animate(Sarcastic_Head_Nod, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__sarcasm__communication_sarcasm__front__still__sarcastic_head_nod
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sarcastic_Head_Nod, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: communication_talking
+  state=standing | category=communication | subCategory=talking
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Talking_With_Both_Hands_Open_Gestures
+    animation : Talking_With_Both_Hands_Open_Gestures
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__talking__communication_talking__front__still__talking_with_both_hands_open_gestures
+        variant=at | source=at_position | steps=animate(Talking_With_Both_Hands_Open_Gestures, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__talking__communication_talking__front__still__talking_with_both_hands_open_gestures
+        variant=appear | source=appear_random | steps=teleport_random → animate(Talking_With_Both_Hands_Open_Gestures, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Talking_With_One_Hand_Gestures
+    animation : Talking_With_One_Hand_Gestures
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__talking__communication_talking__front__still__talking_with_one_hand_gestures
+        variant=at | source=at_position | steps=animate(Talking_With_One_Hand_Gestures, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__talking__communication_talking__front__still__talking_with_one_hand_gestures
+        variant=appear | source=appear_random | steps=teleport_random → animate(Talking_With_One_Hand_Gestures, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Talking_With_Simple_Arguing_Gestures_1
+    animation : Talking_With_Simple_Arguing_Gestures_1
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__talking__communication_talking__front__still__talking_with_simple_arguing_gestures_1
+        variant=at | source=at_position | steps=animate(Talking_With_Simple_Arguing_Gestures_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__talking__communication_talking__front__still__talking_with_simple_arguing_gestures_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Talking_With_Simple_Arguing_Gestures_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Talking_With_Simple_Arguing_Gestures_2
+    animation : Talking_With_Simple_Arguing_Gestures_2
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__talking__communication_talking__front__still__talking_with_simple_arguing_gestures_2
+        variant=at | source=at_position | steps=animate(Talking_With_Simple_Arguing_Gestures_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__talking__communication_talking__front__still__talking_with_simple_arguing_gestures_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Talking_With_Simple_Arguing_Gestures_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Talking_With_Simple_Arguing_Gestures_3
+    animation : Talking_With_Simple_Arguing_Gestures_3
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__talking__communication_talking__front__still__talking_with_simple_arguing_gestures_3
+        variant=at | source=at_position | steps=animate(Talking_With_Simple_Arguing_Gestures_3, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__talking__communication_talking__front__still__talking_with_simple_arguing_gestures_3
+        variant=appear | source=appear_random | steps=teleport_random → animate(Talking_With_Simple_Arguing_Gestures_3, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: communication_dismissal
+  state=standing | category=communication | subCategory=dismissal
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Casually_Dismissing_Someone_With_Gesture
+    animation : Casually_Dismissing_Someone_With_Gesture
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__dismissal__communication_dismissal__front__still__casually_dismissing_someone_with_gesture
+        variant=at | source=at_position | steps=animate(Casually_Dismissing_Someone_With_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__dismissal__communication_dismissal__front__still__casually_dismissing_someone_with_gesture
+        variant=appear | source=appear_random | steps=teleport_random → animate(Casually_Dismissing_Someone_With_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Dismissing_Someone_With_Gesture
+    animation : Dismissing_Someone_With_Gesture
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__dismissal__communication_dismissal__front__still__dismissing_someone_with_gesture
+        variant=at | source=at_position | steps=animate(Dismissing_Someone_With_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__dismissal__communication_dismissal__front__still__dismissing_someone_with_gesture
+        variant=appear | source=appear_random | steps=teleport_random → animate(Dismissing_Someone_With_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: communication_pointing
+  state=standing | category=communication | subCategory=pointing
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Casually_Standing_And_Pointing_At_Viewer
+    animation : Casually_Standing_And_Pointing_At_Viewer
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__pointing__communication_pointing__front__still__casually_standing_and_pointing_at_viewer
+        variant=at | source=at_position | steps=animate(Casually_Standing_And_Pointing_At_Viewer, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__pointing__communication_pointing__front__still__casually_standing_and_pointing_at_viewer
+        variant=appear | source=appear_random | steps=teleport_random → animate(Casually_Standing_And_Pointing_At_Viewer, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Standing_And_Pointing_At_Viewer
+    animation : Standing_And_Pointing_At_Viewer
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__pointing__communication_pointing__front__still__standing_and_pointing_at_viewer
+        variant=at | source=at_position | steps=animate(Standing_And_Pointing_At_Viewer, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__pointing__communication_pointing__front__still__standing_and_pointing_at_viewer
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_And_Pointing_At_Viewer, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Sitting_And_Pointing_At_Something
+    animation : Sitting_And_Pointing_At_Something
+    state     : sitting
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__communication__pointing__communication_pointing__front__still__sitting_and_pointing_at_something
+        variant=at | source=at_position | steps=animate(Sitting_And_Pointing_At_Something, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__communication__pointing__communication_pointing__front__still__sitting_and_pointing_at_something
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sitting_And_Pointing_At_Something, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_And_Pointing_At_Viewer
+    animation : Sitting_And_Pointing_At_Viewer
+    state     : sitting
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__communication__pointing__communication_pointing__front__still__sitting_and_pointing_at_viewer
+        variant=at | source=at_position | steps=animate(Sitting_And_Pointing_At_Viewer, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__communication__pointing__communication_pointing__front__still__sitting_and_pointing_at_viewer
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sitting_And_Pointing_At_Viewer, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Pointing_Backward_With_Thumb
+    animation : Pointing_Backward_With_Thumb
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__pointing__communication_pointing__front__still__pointing_backward_with_thumb
+        variant=at | source=at_position | steps=animate(Pointing_Backward_With_Thumb, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__pointing__communication_pointing__front__still__pointing_backward_with_thumb
+        variant=appear | source=appear_random | steps=teleport_random → animate(Pointing_Backward_With_Thumb, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Angry_Listening_And_Pointing_At_Viewer
+    animation : Angry_Listening_And_Pointing_At_Viewer
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__pointing__communication_pointing__front__still__angry_listening_and_pointing_at_viewer
+        variant=at | source=at_position | steps=animate(Angry_Listening_And_Pointing_At_Viewer, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__pointing__communication_pointing__front__still__angry_listening_and_pointing_at_viewer
+        variant=appear | source=appear_random | steps=teleport_random → animate(Angry_Listening_And_Pointing_At_Viewer, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Angry_Pointing_Finger_At_Viewer
+    animation : Angry_Pointing_Finger_At_Viewer
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__pointing__communication_pointing__front__still__angry_pointing_finger_at_viewer
+        variant=at | source=at_position | steps=animate(Angry_Pointing_Finger_At_Viewer, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__pointing__communication_pointing__front__still__angry_pointing_finger_at_viewer
+        variant=appear | source=appear_random | steps=teleport_random → animate(Angry_Pointing_Finger_At_Viewer, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: communication_beckoning
+  state=standing | category=communication | subCategory=beckoning
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Beckoning_Someone_To_Come_Here
+    animation : Beckoning_Someone_To_Come_Here
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__beckoning__communication_beckoning__front__still__beckoning_someone_to_come_here
+        variant=at | source=at_position | steps=animate(Beckoning_Someone_To_Come_Here, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__beckoning__communication_beckoning__front__still__beckoning_someone_to_come_here
+        variant=appear | source=appear_random | steps=teleport_random → animate(Beckoning_Someone_To_Come_Here, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: communication_greeting
+  state=standing | category=communication | subCategory=greeting
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Casual_Bow
+    animation : Casual_Bow
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__greeting__communication_greeting__front__still__casual_bow
+        variant=at | source=at_position | steps=animate(Casual_Bow, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__greeting__communication_greeting__front__still__casual_bow
+        variant=appear | source=appear_random | steps=teleport_random → animate(Casual_Bow, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Formal_Head_Bow
+    animation : Formal_Head_Bow
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__greeting__communication_greeting__front__still__formal_head_bow
+        variant=at | source=at_position | steps=animate(Formal_Head_Bow, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__greeting__communication_greeting__front__still__formal_head_bow
+        variant=appear | source=appear_random | steps=teleport_random → animate(Formal_Head_Bow, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Formal_Handshake
+    animation : Formal_Handshake
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__greeting__communication_greeting__front__still__formal_handshake
+        variant=at | source=at_position | steps=animate(Formal_Handshake, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__greeting__communication_greeting__front__still__formal_handshake
+        variant=appear | source=appear_random | steps=teleport_random → animate(Formal_Handshake, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Friendly_Handshake
+    animation : Friendly_Handshake
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__greeting__communication_greeting__front__still__friendly_handshake
+        variant=at | source=at_position | steps=animate(Friendly_Handshake, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__greeting__communication_greeting__front__still__friendly_handshake
+        variant=appear | source=appear_random | steps=teleport_random → animate(Friendly_Handshake, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Leaning_Waving_Hello_With_Hand_On_Hip
+    animation : Leaning_Waving_Hello_With_Hand_On_Hip
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__greeting__communication_greeting__front__still__leaning_waving_hello_with_hand_on_hip
+        variant=at | source=at_position | steps=animate(Leaning_Waving_Hello_With_Hand_On_Hip, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__greeting__communication_greeting__front__still__leaning_waving_hello_with_hand_on_hip
+        variant=appear | source=appear_random | steps=teleport_random → animate(Leaning_Waving_Hello_With_Hand_On_Hip, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Salute
+    animation : Salute
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__greeting__communication_greeting__front__still__salute
+        variant=at | source=at_position | steps=animate(Salute, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__greeting__communication_greeting__front__still__salute
+        variant=appear | source=appear_random | steps=teleport_random → animate(Salute, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Two_Handed_Waving_Hello
+    animation : Two_Handed_Waving_Hello
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__greeting__communication_greeting__front__still__two_handed_waving_hello
+        variant=at | source=at_position | steps=animate(Two_Handed_Waving_Hello, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__greeting__communication_greeting__front__still__two_handed_waving_hello
+        variant=appear | source=appear_random | steps=teleport_random → animate(Two_Handed_Waving_Hello, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Waving_Hello_1
+    animation : Waving_Hello_1
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__greeting__communication_greeting__front__still__waving_hello_1
+        variant=at | source=at_position | steps=animate(Waving_Hello_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__greeting__communication_greeting__front__still__waving_hello_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Waving_Hello_1, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: communication_taunting
+  state=standing | category=communication | subCategory=taunting
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Taunting_Butt_Slap_Gesture
+    animation : Taunting_Butt_Slap_Gesture
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__taunting__communication_taunting__front__still__taunting_butt_slap_gesture
+        variant=at | source=at_position | steps=animate(Taunting_Butt_Slap_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__taunting__communication_taunting__front__still__taunting_butt_slap_gesture
+        variant=appear | source=appear_random | steps=teleport_random → animate(Taunting_Butt_Slap_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Taunting_Come_On_Gesture
+    animation : Taunting_Come_On_Gesture
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__taunting__communication_taunting__front__still__taunting_come_on_gesture
+        variant=at | source=at_position | steps=animate(Taunting_Come_On_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__taunting__communication_taunting__front__still__taunting_come_on_gesture
+        variant=appear | source=appear_random | steps=teleport_random → animate(Taunting_Come_On_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Taunting_Pointing_At_Watch
+    animation : Taunting_Pointing_At_Watch
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__taunting__communication_taunting__front__still__taunting_pointing_at_watch
+        variant=at | source=at_position | steps=animate(Taunting_Pointing_At_Watch, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__taunting__communication_taunting__front__still__taunting_pointing_at_watch
+        variant=appear | source=appear_random | steps=teleport_random → animate(Taunting_Pointing_At_Watch, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Taunting_Self_Praise
+    animation : Taunting_Self_Praise
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__taunting__communication_taunting__front__still__taunting_self_praise
+        variant=at | source=at_position | steps=animate(Taunting_Self_Praise, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__taunting__communication_taunting__front__still__taunting_self_praise
+        variant=appear | source=appear_random | steps=teleport_random → animate(Taunting_Self_Praise, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: communication_sitting
+  state=sitting | category=communication | subCategory=sitting_gesture
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Sitting_And_Talking
+    animation : Sitting_And_Talking
+    state     : sitting
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__communication__sitting_gesture__communication_sitting__front__still__sitting_and_talking
+        variant=at | source=at_position | steps=animate(Sitting_And_Talking, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__communication__sitting_gesture__communication_sitting__front__still__sitting_and_talking
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sitting_And_Talking, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_Cross_Legged_And_Talking
+    animation : Sitting_Cross_Legged_And_Talking
+    state     : sitting
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__communication__sitting_gesture__communication_sitting__front__still__sitting_cross_legged_and_talking
+        variant=at | source=at_position | steps=animate(Sitting_Cross_Legged_And_Talking, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__communication__sitting_gesture__communication_sitting__front__still__sitting_cross_legged_and_talking
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sitting_Cross_Legged_And_Talking, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_Thumbs_Up_Gesture
+    animation : Sitting_Thumbs_Up_Gesture
+    state     : sitting
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__communication__sitting_gesture__communication_sitting__front__still__sitting_thumbs_up_gesture
+        variant=at | source=at_position | steps=animate(Sitting_Thumbs_Up_Gesture, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__communication__sitting_gesture__communication_sitting__front__still__sitting_thumbs_up_gesture
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sitting_Thumbs_Up_Gesture, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_Victory_Gesture
+    animation : Sitting_Victory_Gesture
+    state     : sitting
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__communication__sitting_gesture__communication_sitting__front__still__sitting_victory_gesture
+        variant=at | source=at_position | steps=animate(Sitting_Victory_Gesture, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__communication__sitting_gesture__communication_sitting__front__still__sitting_victory_gesture
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sitting_Victory_Gesture, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_Excited_Fist_Pump_Gesture
+    animation : Sitting_Excited_Fist_Pump_Gesture
+    state     : sitting
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__communication__sitting_gesture__communication_sitting__front__still__sitting_excited_fist_pump_gesture
+        variant=at | source=at_position | steps=animate(Sitting_Excited_Fist_Pump_Gesture, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__communication__sitting_gesture__communication_sitting__front__still__sitting_excited_fist_pump_gesture
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sitting_Excited_Fist_Pump_Gesture, once) → animate(Sitting_Idle_1, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: communication_lying
+  state=lying | category=communication | subCategory=lying_gesture
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Lying_Down_Hand_Gesture
+    animation : Lying_Down_Hand_Gesture
+    state     : lying
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Lying_On_Back_Idle
+    variants  :
+      - at__lying__communication__lying_gesture__communication_lying__front__still__lying_down_hand_gesture
+        variant=at | source=at_position | steps=animate(Lying_Down_Hand_Gesture, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__communication__lying_gesture__communication_lying__front__still__lying_down_hand_gesture
+        variant=appear | source=appear_random | steps=teleport_random → animate(Lying_Down_Hand_Gesture, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_Down_Head_Nodding
+    animation : Lying_Down_Head_Nodding
+    state     : lying
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Lying_On_Back_Idle
+    variants  :
+      - at__lying__communication__lying_gesture__communication_lying__front__still__lying_down_head_nodding
+        variant=at | source=at_position | steps=animate(Lying_Down_Head_Nodding, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__communication__lying_gesture__communication_lying__front__still__lying_down_head_nodding
+        variant=appear | source=appear_random | steps=teleport_random → animate(Lying_Down_Head_Nodding, once) → animate(Lying_On_Back_Idle, loop)
+
+  CLIP: Lying_Down_Shaking_Head
+    animation : Lying_Down_Shaking_Head
+    state     : lying
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Lying_On_Back_Idle
+    variants  :
+      - at__lying__communication__lying_gesture__communication_lying__front__still__lying_down_shaking_head
+        variant=at | source=at_position | steps=animate(Lying_Down_Shaking_Head, once) → animate(Lying_On_Back_Idle, loop)
+      - appear__lying__communication__lying_gesture__communication_lying__front__still__lying_down_shaking_head
+        variant=appear | source=appear_random | steps=teleport_random → animate(Lying_Down_Shaking_Head, once) → animate(Lying_On_Back_Idle, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: communication_phone
+  state=standing | category=communication | subCategory=phone_talk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Walking_Around_While_Talking_On_Phone_1
+    animation : Walking_Around_While_Talking_On_Phone_1
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__phone_talk__communication_phone__front__still__walking_around_while_talking_on_phone_1
+        variant=at | source=at_position | steps=animate(Walking_Around_While_Talking_On_Phone_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__phone_talk__communication_phone__front__still__walking_around_while_talking_on_phone_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Walking_Around_While_Talking_On_Phone_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Walking_Around_While_Talking_On_Phone_2
+    animation : Walking_Around_While_Talking_On_Phone_2
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__phone_talk__communication_phone__front__still__walking_around_while_talking_on_phone_2
+        variant=at | source=at_position | steps=animate(Walking_Around_While_Talking_On_Phone_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__phone_talk__communication_phone__front__still__walking_around_while_talking_on_phone_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Walking_Around_While_Talking_On_Phone_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Walking_Around_While_Talking_On_Phone_3
+    animation : Walking_Around_While_Talking_On_Phone_3
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__phone_talk__communication_phone__front__still__walking_around_while_talking_on_phone_3
+        variant=at | source=at_position | steps=animate(Walking_Around_While_Talking_On_Phone_3, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__phone_talk__communication_phone__front__still__walking_around_while_talking_on_phone_3
+        variant=appear | source=appear_random | steps=teleport_random → animate(Walking_Around_While_Talking_On_Phone_3, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Walking_Around_While_Talking_On_Phone_4
+    animation : Walking_Around_While_Talking_On_Phone_4
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__phone_talk__communication_phone__front__still__walking_around_while_talking_on_phone_4
+        variant=at | source=at_position | steps=animate(Walking_Around_While_Talking_On_Phone_4, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__phone_talk__communication_phone__front__still__walking_around_while_talking_on_phone_4
+        variant=appear | source=appear_random | steps=teleport_random → animate(Walking_Around_While_Talking_On_Phone_4, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: communication_emotion
+  state=standing | category=communication | subCategory=emotion_gesture
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Annoyed_Head_Nodding
+    animation : Annoyed_Head_Nodding
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__emotion_gesture__communication_emotion__front__still__annoyed_head_nodding
+        variant=at | source=at_position | steps=animate(Annoyed_Head_Nodding, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__emotion_gesture__communication_emotion__front__still__annoyed_head_nodding
+        variant=appear | source=appear_random | steps=teleport_random → animate(Annoyed_Head_Nodding, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Arguing_Aggressively_While_Talking_On_Phone
+    animation : Arguing_Aggressively_While_Talking_On_Phone
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__emotion_gesture__communication_emotion__front__still__arguing_aggressively_while_talking_on_phone
+        variant=at | source=at_position | steps=animate(Arguing_Aggressively_While_Talking_On_Phone, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__emotion_gesture__communication_emotion__front__still__arguing_aggressively_while_talking_on_phone
+        variant=appear | source=appear_random | steps=teleport_random → animate(Arguing_Aggressively_While_Talking_On_Phone, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Bashful_Gesture
+    animation : Bashful_Gesture
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__emotion_gesture__communication_emotion__front__still__bashful_gesture
+        variant=at | source=at_position | steps=animate(Bashful_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__emotion_gesture__communication_emotion__front__still__bashful_gesture
+        variant=appear | source=appear_random | steps=teleport_random → animate(Bashful_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Blowing_A_Kiss
+    animation : Blowing_A_Kiss
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__emotion_gesture__communication_emotion__front__still__blowing_a_kiss
+        variant=at | source=at_position | steps=animate(Blowing_A_Kiss, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__emotion_gesture__communication_emotion__front__still__blowing_a_kiss
+        variant=appear | source=appear_random | steps=teleport_random → animate(Blowing_A_Kiss, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Cocky_Confident_Gesture
+    animation : Cocky_Confident_Gesture
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__emotion_gesture__communication_emotion__front__still__cocky_confident_gesture
+        variant=at | source=at_position | steps=animate(Cocky_Confident_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__emotion_gesture__communication_emotion__front__still__cocky_confident_gesture
+        variant=appear | source=appear_random | steps=teleport_random → animate(Cocky_Confident_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Crazy_Gesture
+    animation : Crazy_Gesture
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__emotion_gesture__communication_emotion__front__still__crazy_gesture
+        variant=at | source=at_position | steps=animate(Crazy_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__emotion_gesture__communication_emotion__front__still__crazy_gesture
+        variant=appear | source=appear_random | steps=teleport_random → animate(Crazy_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Excited_Dancing_And_Pointing_With_Both_Index_Fingers
+    animation : Excited_Dancing_And_Pointing_With_Both_Index_Fingers
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__emotion_gesture__communication_emotion__front__still__excited_dancing_and_pointing_with_both_index_fingers
+        variant=at | source=at_position | steps=animate(Excited_Dancing_And_Pointing_With_Both_Index_Fingers, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__emotion_gesture__communication_emotion__front__still__excited_dancing_and_pointing_with_both_index_fingers
+        variant=appear | source=appear_random | steps=teleport_random → animate(Excited_Dancing_And_Pointing_With_Both_Index_Fingers, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Expressing_Gratitude_Gesture
+    animation : Expressing_Gratitude_Gesture
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__emotion_gesture__communication_emotion__front__still__expressing_gratitude_gesture
+        variant=at | source=at_position | steps=animate(Expressing_Gratitude_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__emotion_gesture__communication_emotion__front__still__expressing_gratitude_gesture
+        variant=appear | source=appear_random | steps=teleport_random → animate(Expressing_Gratitude_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Extremely_Excited_Yes_Gesture
+    animation : Extremely_Excited_Yes_Gesture
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__emotion_gesture__communication_emotion__front__still__extremely_excited_yes_gesture
+        variant=at | source=at_position | steps=animate(Extremely_Excited_Yes_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__emotion_gesture__communication_emotion__front__still__extremely_excited_yes_gesture
+        variant=appear | source=appear_random | steps=teleport_random → animate(Extremely_Excited_Yes_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Loser_Gesture
+    animation : Loser_Gesture
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__emotion_gesture__communication_emotion__front__still__loser_gesture
+        variant=at | source=at_position | steps=animate(Loser_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__emotion_gesture__communication_emotion__front__still__loser_gesture
+        variant=appear | source=appear_random | steps=teleport_random → animate(Loser_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Rejection_Gesture
+    animation : Rejection_Gesture
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__emotion_gesture__communication_emotion__front__still__rejection_gesture
+        variant=at | source=at_position | steps=animate(Rejection_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__emotion_gesture__communication_emotion__front__still__rejection_gesture
+        variant=appear | source=appear_random | steps=teleport_random → animate(Rejection_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Standing_Frustrated_Arguing
+    animation : Standing_Frustrated_Arguing
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__emotion_gesture__communication_emotion__front__still__standing_frustrated_arguing
+        variant=at | source=at_position | steps=animate(Standing_Frustrated_Arguing, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__emotion_gesture__communication_emotion__front__still__standing_frustrated_arguing
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Frustrated_Arguing, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Standing_Mild_Arguing
+    animation : Standing_Mild_Arguing
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__emotion_gesture__communication_emotion__front__still__standing_mild_arguing
+        variant=at | source=at_position | steps=animate(Standing_Mild_Arguing, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__emotion_gesture__communication_emotion__front__still__standing_mild_arguing
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Mild_Arguing, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Threatening_Gesture_Furious
+    animation : Threatening_Gesture_Furious
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__emotion_gesture__communication_emotion__front__still__threatening_gesture_furious
+        variant=at | source=at_position | steps=animate(Threatening_Gesture_Furious, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__emotion_gesture__communication_emotion__front__still__threatening_gesture_furious
+        variant=appear | source=appear_random | steps=teleport_random → animate(Threatening_Gesture_Furious, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Threatening_Gesture_Smooth
+    animation : Threatening_Gesture_Smooth
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__emotion_gesture__communication_emotion__front__still__threatening_gesture_smooth
+        variant=at | source=at_position | steps=animate(Threatening_Gesture_Smooth, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__emotion_gesture__communication_emotion__front__still__threatening_gesture_smooth
+        variant=appear | source=appear_random | steps=teleport_random → animate(Threatening_Gesture_Smooth, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Whatever_Gesture
+    animation : Whatever_Gesture
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__emotion_gesture__communication_emotion__front__still__whatever_gesture
+        variant=at | source=at_position | steps=animate(Whatever_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__emotion_gesture__communication_emotion__front__still__whatever_gesture
+        variant=appear | source=appear_random | steps=teleport_random → animate(Whatever_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Whispering_A_Secret
+    animation : Whispering_A_Secret
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__emotion_gesture__communication_emotion__front__still__whispering_a_secret
+        variant=at | source=at_position | steps=animate(Whispering_A_Secret, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__emotion_gesture__communication_emotion__front__still__whispering_a_secret
+        variant=appear | source=appear_random | steps=teleport_random → animate(Whispering_A_Secret, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Wiping_Sweat_Gesture
+    animation : Wiping_Sweat_Gesture
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__emotion_gesture__communication_emotion__front__still__wiping_sweat_gesture
+        variant=at | source=at_position | steps=animate(Wiping_Sweat_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__emotion_gesture__communication_emotion__front__still__wiping_sweat_gesture
+        variant=appear | source=appear_random | steps=teleport_random → animate(Wiping_Sweat_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Yawning_Gesture
+    animation : Yawning_Gesture
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__emotion_gesture__communication_emotion__front__still__yawning_gesture
+        variant=at | source=at_position | steps=animate(Yawning_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__emotion_gesture__communication_emotion__front__still__yawning_gesture
+        variant=appear | source=appear_random | steps=teleport_random → animate(Yawning_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: communication_other
+  state=standing | category=communication | subCategory=other_gesture
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Elbow_Stretching
+    animation : Elbow_Stretching
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__other_gesture__communication_other__front__still__elbow_stretching
+        variant=at | source=at_position | steps=animate(Elbow_Stretching, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__other_gesture__communication_other__front__still__elbow_stretching
+        variant=appear | source=appear_random | steps=teleport_random → animate(Elbow_Stretching, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Looking_Away_Gesture
+    animation : Looking_Away_Gesture
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__other_gesture__communication_other__front__still__looking_away_gesture
+        variant=at | source=at_position | steps=animate(Looking_Away_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__other_gesture__communication_other__front__still__looking_away_gesture
+        variant=appear | source=appear_random | steps=teleport_random → animate(Looking_Away_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Standing_Weight_Shifting_With_Gesture
+    animation : Standing_Weight_Shifting_With_Gesture
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__communication__other_gesture__communication_other__front__still__standing_weight_shifting_with_gesture
+        variant=at | source=at_position | steps=animate(Standing_Weight_Shifting_With_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__communication__other_gesture__communication_other__front__still__standing_weight_shifting_with_gesture
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Weight_Shifting_With_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+SUMMARY
+═══════════════════════════════════════════════════════════════
+
+  Total behaviours : 152
+  Total clips      : 76
+
+  By state:
+    standing   126
+    sitting    20
+    lying      6
+
+  By face:
+    front      152
+
+  By motion:
+    still      152
+
+  By subCategory:
+    acknowledgement      2
+    agreement            8
+    disagreement         10
+    uncertainty          4
+    thoughtful           4
+    sarcasm              2
+    talking              10
+    dismissal            4
+    pointing             14
+    beckoning            2
+    greeting             16
+    taunting             8
+    sitting_gesture      10
+    lying_gesture        6
+    phone_talk           8
+    emotion_gesture      38
+    other_gesture        6

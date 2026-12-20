@@ -1,153 +1,1248 @@
 # Entry_running_behaviour.txt
-# Generated behaviours per clip — 120 behaviours, 15 clips
-# Format: <clip> — <N> behaviours
+# ---------------------------------------------------------------------------
+# PACK        : Entry_running_behaviour
+# GENERATED   : 120 entry-running behaviours
+# CLIPS       : 15 clips × 4 stops × 2 directions
+# ID FORMAT   : <variant>__<state>__<category>__<subCategory>__<group>__<face>__<motion>__<clip>__<direction>_<stop>
+# FACE VALUES : right (from left) | left (from right)
+# MOTION      : moving (translates across screen)
+# SOURCE      : entry
+# START EDGE  : left=-18 | right=18
+# STOP POINTS : left=[-13,-10,-5,0] | right=[13,10,5,0]
+# IDLE SETTLE : Standing_Idle_Breathing
+# ---------------------------------------------------------------------------
 
-Jogging — 8
-  entry_running_jogging_left_to_-13
-  entry_running_jogging_left_to_-10
-  entry_running_jogging_left_to_-5
-  entry_running_jogging_left_to_0
-  entry_running_jogging_right_to_13
-  entry_running_jogging_right_to_10
-  entry_running_jogging_right_to_5
-  entry_running_jogging_right_to_0
 
-Running_1 — 8
-  entry_running_running_1_left_to_-13
-  entry_running_running_1_left_to_-10
-  entry_running_running_1_left_to_-5
-  entry_running_running_1_left_to_0
-  entry_running_running_1_right_to_13
-  entry_running_running_1_right_to_10
-  entry_running_running_1_right_to_5
-  entry_running_running_1_right_to_0
+═══════════════════════════════════════════════════════════════
+SUBCATEGORY: move_left
+  state=standing | category=running | group=running_entry | face=right | motion=moving
+═══════════════════════════════════════════════════════════════
 
-Running_2 — 8
-  entry_running_running_2_left_to_-13
-  entry_running_running_2_left_to_-10
-  entry_running_running_2_left_to_-5
-  entry_running_running_2_left_to_0
-  entry_running_running_2_right_to_13
-  entry_running_running_2_right_to_10
-  entry_running_running_2_right_to_5
-  entry_running_running_2_right_to_0
+  CLIP: at__standing__running__move_left__running_entry__right__moving__jogging__left_neg13
+    clip      : jogging
+    direction : left
+    stopX     : -13
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
 
-Running_Fast — 8
-  entry_running_running_fast_left_to_-13
-  entry_running_running_fast_left_to_-10
-  entry_running_running_fast_left_to_-5
-  entry_running_running_fast_left_to_0
-  entry_running_running_fast_right_to_13
-  entry_running_running_fast_right_to_10
-  entry_running_running_fast_right_to_5
-  entry_running_running_fast_right_to_0
+  CLIP: at__standing__running__move_left__running_entry__right__moving__jogging__left_neg10
+    clip      : jogging
+    direction : left
+    stopX     : -10
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
 
-Running_Forward_In_A_Hurry — 8
-  entry_running_running_forward_in_a_hurry_left_to_-13
-  entry_running_running_forward_in_a_hurry_left_to_-10
-  entry_running_running_forward_in_a_hurry_left_to_-5
-  entry_running_running_forward_in_a_hurry_left_to_0
-  entry_running_running_forward_in_a_hurry_right_to_13
-  entry_running_running_forward_in_a_hurry_right_to_10
-  entry_running_running_forward_in_a_hurry_right_to_5
-  entry_running_running_forward_in_a_hurry_right_to_0
+  CLIP: at__standing__running__move_left__running_entry__right__moving__jogging__left_neg5
+    clip      : jogging
+    direction : left
+    stopX     : -5
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
 
-Running_Forward_Playfully — 8
-  entry_running_running_forward_playfully_left_to_-13
-  entry_running_running_forward_playfully_left_to_-10
-  entry_running_running_forward_playfully_left_to_-5
-  entry_running_running_forward_playfully_left_to_0
-  entry_running_running_forward_playfully_right_to_13
-  entry_running_running_forward_playfully_right_to_10
-  entry_running_running_forward_playfully_right_to_5
-  entry_running_running_forward_playfully_right_to_0
+  CLIP: at__standing__running__move_left__running_entry__right__moving__jogging__left_0
+    clip      : jogging
+    direction : left
+    stopX     : 0
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
 
-Running_Forward_While_Aiming_Gun — 8
-  entry_running_running_forward_while_aiming_gun_left_to_-13
-  entry_running_running_forward_while_aiming_gun_left_to_-10
-  entry_running_running_forward_while_aiming_gun_left_to_-5
-  entry_running_running_forward_while_aiming_gun_left_to_0
-  entry_running_running_forward_while_aiming_gun_right_to_13
-  entry_running_running_forward_while_aiming_gun_right_to_10
-  entry_running_running_forward_while_aiming_gun_right_to_5
-  entry_running_running_forward_while_aiming_gun_right_to_0
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_1__left_neg13
+    clip      : running_1
+    direction : left
+    stopX     : -13
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
 
-Running_Forward_While_Holding_Slippers — 8
-  entry_running_running_forward_while_holding_slippers_left_to_-13
-  entry_running_running_forward_while_holding_slippers_left_to_-10
-  entry_running_running_forward_while_holding_slippers_left_to_-5
-  entry_running_running_forward_while_holding_slippers_left_to_0
-  entry_running_running_forward_while_holding_slippers_right_to_13
-  entry_running_running_forward_while_holding_slippers_right_to_10
-  entry_running_running_forward_while_holding_slippers_right_to_5
-  entry_running_running_forward_while_holding_slippers_right_to_0
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_1__left_neg10
+    clip      : running_1
+    direction : left
+    stopX     : -10
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
 
-Running_Leaning_Forward_With_Arms_Extended_Backward — 8
-  entry_running_running_leaning_forward_with_arms_extended_backward_left_to_-13
-  entry_running_running_leaning_forward_with_arms_extended_backward_left_to_-10
-  entry_running_running_leaning_forward_with_arms_extended_backward_left_to_-5
-  entry_running_running_leaning_forward_with_arms_extended_backward_left_to_0
-  entry_running_running_leaning_forward_with_arms_extended_backward_right_to_13
-  entry_running_running_leaning_forward_with_arms_extended_backward_right_to_10
-  entry_running_running_leaning_forward_with_arms_extended_backward_right_to_5
-  entry_running_running_leaning_forward_with_arms_extended_backward_right_to_0
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_1__left_neg5
+    clip      : running_1
+    direction : left
+    stopX     : -5
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
 
-Running_Medium — 8
-  entry_running_running_medium_left_to_-13
-  entry_running_running_medium_left_to_-10
-  entry_running_running_medium_left_to_-5
-  entry_running_running_medium_left_to_0
-  entry_running_running_medium_right_to_13
-  entry_running_running_medium_right_to_10
-  entry_running_running_medium_right_to_5
-  entry_running_running_medium_right_to_0
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_1__left_0
+    clip      : running_1
+    direction : left
+    stopX     : 0
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
 
-Running_Slow — 8
-  entry_running_running_slow_left_to_-13
-  entry_running_running_slow_left_to_-10
-  entry_running_running_slow_left_to_-5
-  entry_running_running_slow_left_to_0
-  entry_running_running_slow_right_to_13
-  entry_running_running_slow_right_to_10
-  entry_running_running_slow_right_to_5
-  entry_running_running_slow_right_to_0
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_2__left_neg13
+    clip      : running_2
+    direction : left
+    stopX     : -13
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
 
-Running_Standard — 8
-  entry_running_running_standard_left_to_-13
-  entry_running_running_standard_left_to_-10
-  entry_running_running_standard_left_to_-5
-  entry_running_running_standard_left_to_0
-  entry_running_running_standard_right_to_13
-  entry_running_running_standard_right_to_10
-  entry_running_running_standard_right_to_5
-  entry_running_running_standard_right_to_0
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_2__left_neg10
+    clip      : running_2
+    direction : left
+    stopX     : -10
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
 
-Running_While_Hiding_Something_With_Both_Hands — 8
-  entry_running_running_while_hiding_something_with_both_hands_left_to_-13
-  entry_running_running_while_hiding_something_with_both_hands_left_to_-10
-  entry_running_running_while_hiding_something_with_both_hands_left_to_-5
-  entry_running_running_while_hiding_something_with_both_hands_left_to_0
-  entry_running_running_while_hiding_something_with_both_hands_right_to_13
-  entry_running_running_while_hiding_something_with_both_hands_right_to_10
-  entry_running_running_while_hiding_something_with_both_hands_right_to_5
-  entry_running_running_while_hiding_something_with_both_hands_right_to_0
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_2__left_neg5
+    clip      : running_2
+    direction : left
+    stopX     : -5
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
 
-Running_With_Open_Hands — 8
-  entry_running_running_with_open_hands_left_to_-13
-  entry_running_running_with_open_hands_left_to_-10
-  entry_running_running_with_open_hands_left_to_-5
-  entry_running_running_with_open_hands_left_to_0
-  entry_running_running_with_open_hands_right_to_13
-  entry_running_running_with_open_hands_right_to_10
-  entry_running_running_with_open_hands_right_to_5
-  entry_running_running_with_open_hands_right_to_0
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_2__left_0
+    clip      : running_2
+    direction : left
+    stopX     : 0
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
 
-Sprinting_Forward_While_Holding_Gun — 8
-  entry_running_sprinting_forward_while_holding_gun_left_to_-13
-  entry_running_sprinting_forward_while_holding_gun_left_to_-10
-  entry_running_sprinting_forward_while_holding_gun_left_to_-5
-  entry_running_sprinting_forward_while_holding_gun_left_to_0
-  entry_running_sprinting_forward_while_holding_gun_right_to_13
-  entry_running_sprinting_forward_while_holding_gun_right_to_10
-  entry_running_sprinting_forward_while_holding_gun_right_to_5
-  entry_running_sprinting_forward_while_holding_gun_right_to_0
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_fast__left_neg13
+    clip      : running_fast
+    direction : left
+    stopX     : -13
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_fast__left_neg10
+    clip      : running_fast
+    direction : left
+    stopX     : -10
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_fast__left_neg5
+    clip      : running_fast
+    direction : left
+    stopX     : -5
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_fast__left_0
+    clip      : running_fast
+    direction : left
+    stopX     : 0
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_forward_in_a_hurry__left_neg13
+    clip      : running_forward_in_a_hurry
+    direction : left
+    stopX     : -13
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_forward_in_a_hurry__left_neg10
+    clip      : running_forward_in_a_hurry
+    direction : left
+    stopX     : -10
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_forward_in_a_hurry__left_neg5
+    clip      : running_forward_in_a_hurry
+    direction : left
+    stopX     : -5
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_forward_in_a_hurry__left_0
+    clip      : running_forward_in_a_hurry
+    direction : left
+    stopX     : 0
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_forward_playfully__left_neg13
+    clip      : running_forward_playfully
+    direction : left
+    stopX     : -13
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_forward_playfully__left_neg10
+    clip      : running_forward_playfully
+    direction : left
+    stopX     : -10
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_forward_playfully__left_neg5
+    clip      : running_forward_playfully
+    direction : left
+    stopX     : -5
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_forward_playfully__left_0
+    clip      : running_forward_playfully
+    direction : left
+    stopX     : 0
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_forward_while_aiming_gun__left_neg13
+    clip      : running_forward_while_aiming_gun
+    direction : left
+    stopX     : -13
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_forward_while_aiming_gun__left_neg10
+    clip      : running_forward_while_aiming_gun
+    direction : left
+    stopX     : -10
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_forward_while_aiming_gun__left_neg5
+    clip      : running_forward_while_aiming_gun
+    direction : left
+    stopX     : -5
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_forward_while_aiming_gun__left_0
+    clip      : running_forward_while_aiming_gun
+    direction : left
+    stopX     : 0
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_forward_while_holding_slippers__left_neg13
+    clip      : running_forward_while_holding_slippers
+    direction : left
+    stopX     : -13
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_forward_while_holding_slippers__left_neg10
+    clip      : running_forward_while_holding_slippers
+    direction : left
+    stopX     : -10
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_forward_while_holding_slippers__left_neg5
+    clip      : running_forward_while_holding_slippers
+    direction : left
+    stopX     : -5
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_forward_while_holding_slippers__left_0
+    clip      : running_forward_while_holding_slippers
+    direction : left
+    stopX     : 0
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_leaning_forward_with_arms_extended_backward__left_neg13
+    clip      : running_leaning_forward_with_arms_extended_backward
+    direction : left
+    stopX     : -13
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_leaning_forward_with_arms_extended_backward__left_neg10
+    clip      : running_leaning_forward_with_arms_extended_backward
+    direction : left
+    stopX     : -10
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_leaning_forward_with_arms_extended_backward__left_neg5
+    clip      : running_leaning_forward_with_arms_extended_backward
+    direction : left
+    stopX     : -5
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_leaning_forward_with_arms_extended_backward__left_0
+    clip      : running_leaning_forward_with_arms_extended_backward
+    direction : left
+    stopX     : 0
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_medium__left_neg13
+    clip      : running_medium
+    direction : left
+    stopX     : -13
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_medium__left_neg10
+    clip      : running_medium
+    direction : left
+    stopX     : -10
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_medium__left_neg5
+    clip      : running_medium
+    direction : left
+    stopX     : -5
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_medium__left_0
+    clip      : running_medium
+    direction : left
+    stopX     : 0
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_slow__left_neg13
+    clip      : running_slow
+    direction : left
+    stopX     : -13
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_slow__left_neg10
+    clip      : running_slow
+    direction : left
+    stopX     : -10
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_slow__left_neg5
+    clip      : running_slow
+    direction : left
+    stopX     : -5
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_slow__left_0
+    clip      : running_slow
+    direction : left
+    stopX     : 0
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_standard__left_neg13
+    clip      : running_standard
+    direction : left
+    stopX     : -13
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_standard__left_neg10
+    clip      : running_standard
+    direction : left
+    stopX     : -10
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_standard__left_neg5
+    clip      : running_standard
+    direction : left
+    stopX     : -5
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_standard__left_0
+    clip      : running_standard
+    direction : left
+    stopX     : 0
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_while_hiding_something_with_both_hands__left_neg13
+    clip      : running_while_hiding_something_with_both_hands
+    direction : left
+    stopX     : -13
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_while_hiding_something_with_both_hands__left_neg10
+    clip      : running_while_hiding_something_with_both_hands
+    direction : left
+    stopX     : -10
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_while_hiding_something_with_both_hands__left_neg5
+    clip      : running_while_hiding_something_with_both_hands
+    direction : left
+    stopX     : -5
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_while_hiding_something_with_both_hands__left_0
+    clip      : running_while_hiding_something_with_both_hands
+    direction : left
+    stopX     : 0
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_with_open_hands__left_neg13
+    clip      : running_with_open_hands
+    direction : left
+    stopX     : -13
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_with_open_hands__left_neg10
+    clip      : running_with_open_hands
+    direction : left
+    stopX     : -10
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_with_open_hands__left_neg5
+    clip      : running_with_open_hands
+    direction : left
+    stopX     : -5
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__running_with_open_hands__left_0
+    clip      : running_with_open_hands
+    direction : left
+    stopX     : 0
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__sprinting_forward_while_holding_gun__left_neg13
+    clip      : sprinting_forward_while_holding_gun
+    direction : left
+    stopX     : -13
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__sprinting_forward_while_holding_gun__left_neg10
+    clip      : sprinting_forward_while_holding_gun
+    direction : left
+    stopX     : -10
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__sprinting_forward_while_holding_gun__left_neg5
+    clip      : sprinting_forward_while_holding_gun
+    direction : left
+    stopX     : -5
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_left__running_entry__right__moving__sprinting_forward_while_holding_gun__left_0
+    clip      : sprinting_forward_while_holding_gun
+    direction : left
+    stopX     : 0
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    source    : entry
+    steps     : 5
+
+═══════════════════════════════════════════════════════════════
+SUBCATEGORY: move_right
+  state=standing | category=running | group=running_entry | face=left | motion=moving
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__jogging__right_13
+    clip      : jogging
+    direction : right
+    stopX     : 13
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__jogging__right_10
+    clip      : jogging
+    direction : right
+    stopX     : 10
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__jogging__right_5
+    clip      : jogging
+    direction : right
+    stopX     : 5
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__jogging__right_0
+    clip      : jogging
+    direction : right
+    stopX     : 0
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_1__right_13
+    clip      : running_1
+    direction : right
+    stopX     : 13
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_1__right_10
+    clip      : running_1
+    direction : right
+    stopX     : 10
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_1__right_5
+    clip      : running_1
+    direction : right
+    stopX     : 5
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_1__right_0
+    clip      : running_1
+    direction : right
+    stopX     : 0
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_2__right_13
+    clip      : running_2
+    direction : right
+    stopX     : 13
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_2__right_10
+    clip      : running_2
+    direction : right
+    stopX     : 10
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_2__right_5
+    clip      : running_2
+    direction : right
+    stopX     : 5
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_2__right_0
+    clip      : running_2
+    direction : right
+    stopX     : 0
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_fast__right_13
+    clip      : running_fast
+    direction : right
+    stopX     : 13
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_fast__right_10
+    clip      : running_fast
+    direction : right
+    stopX     : 10
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_fast__right_5
+    clip      : running_fast
+    direction : right
+    stopX     : 5
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_fast__right_0
+    clip      : running_fast
+    direction : right
+    stopX     : 0
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_forward_in_a_hurry__right_13
+    clip      : running_forward_in_a_hurry
+    direction : right
+    stopX     : 13
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_forward_in_a_hurry__right_10
+    clip      : running_forward_in_a_hurry
+    direction : right
+    stopX     : 10
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_forward_in_a_hurry__right_5
+    clip      : running_forward_in_a_hurry
+    direction : right
+    stopX     : 5
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_forward_in_a_hurry__right_0
+    clip      : running_forward_in_a_hurry
+    direction : right
+    stopX     : 0
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_forward_playfully__right_13
+    clip      : running_forward_playfully
+    direction : right
+    stopX     : 13
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_forward_playfully__right_10
+    clip      : running_forward_playfully
+    direction : right
+    stopX     : 10
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_forward_playfully__right_5
+    clip      : running_forward_playfully
+    direction : right
+    stopX     : 5
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_forward_playfully__right_0
+    clip      : running_forward_playfully
+    direction : right
+    stopX     : 0
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_forward_while_aiming_gun__right_13
+    clip      : running_forward_while_aiming_gun
+    direction : right
+    stopX     : 13
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_forward_while_aiming_gun__right_10
+    clip      : running_forward_while_aiming_gun
+    direction : right
+    stopX     : 10
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_forward_while_aiming_gun__right_5
+    clip      : running_forward_while_aiming_gun
+    direction : right
+    stopX     : 5
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_forward_while_aiming_gun__right_0
+    clip      : running_forward_while_aiming_gun
+    direction : right
+    stopX     : 0
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_forward_while_holding_slippers__right_13
+    clip      : running_forward_while_holding_slippers
+    direction : right
+    stopX     : 13
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_forward_while_holding_slippers__right_10
+    clip      : running_forward_while_holding_slippers
+    direction : right
+    stopX     : 10
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_forward_while_holding_slippers__right_5
+    clip      : running_forward_while_holding_slippers
+    direction : right
+    stopX     : 5
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_forward_while_holding_slippers__right_0
+    clip      : running_forward_while_holding_slippers
+    direction : right
+    stopX     : 0
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_leaning_forward_with_arms_extended_backward__right_13
+    clip      : running_leaning_forward_with_arms_extended_backward
+    direction : right
+    stopX     : 13
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_leaning_forward_with_arms_extended_backward__right_10
+    clip      : running_leaning_forward_with_arms_extended_backward
+    direction : right
+    stopX     : 10
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_leaning_forward_with_arms_extended_backward__right_5
+    clip      : running_leaning_forward_with_arms_extended_backward
+    direction : right
+    stopX     : 5
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_leaning_forward_with_arms_extended_backward__right_0
+    clip      : running_leaning_forward_with_arms_extended_backward
+    direction : right
+    stopX     : 0
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_medium__right_13
+    clip      : running_medium
+    direction : right
+    stopX     : 13
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_medium__right_10
+    clip      : running_medium
+    direction : right
+    stopX     : 10
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_medium__right_5
+    clip      : running_medium
+    direction : right
+    stopX     : 5
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_medium__right_0
+    clip      : running_medium
+    direction : right
+    stopX     : 0
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_slow__right_13
+    clip      : running_slow
+    direction : right
+    stopX     : 13
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_slow__right_10
+    clip      : running_slow
+    direction : right
+    stopX     : 10
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_slow__right_5
+    clip      : running_slow
+    direction : right
+    stopX     : 5
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_slow__right_0
+    clip      : running_slow
+    direction : right
+    stopX     : 0
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_standard__right_13
+    clip      : running_standard
+    direction : right
+    stopX     : 13
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_standard__right_10
+    clip      : running_standard
+    direction : right
+    stopX     : 10
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_standard__right_5
+    clip      : running_standard
+    direction : right
+    stopX     : 5
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_standard__right_0
+    clip      : running_standard
+    direction : right
+    stopX     : 0
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_while_hiding_something_with_both_hands__right_13
+    clip      : running_while_hiding_something_with_both_hands
+    direction : right
+    stopX     : 13
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_while_hiding_something_with_both_hands__right_10
+    clip      : running_while_hiding_something_with_both_hands
+    direction : right
+    stopX     : 10
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_while_hiding_something_with_both_hands__right_5
+    clip      : running_while_hiding_something_with_both_hands
+    direction : right
+    stopX     : 5
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_while_hiding_something_with_both_hands__right_0
+    clip      : running_while_hiding_something_with_both_hands
+    direction : right
+    stopX     : 0
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_with_open_hands__right_13
+    clip      : running_with_open_hands
+    direction : right
+    stopX     : 13
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_with_open_hands__right_10
+    clip      : running_with_open_hands
+    direction : right
+    stopX     : 10
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_with_open_hands__right_5
+    clip      : running_with_open_hands
+    direction : right
+    stopX     : 5
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__running_with_open_hands__right_0
+    clip      : running_with_open_hands
+    direction : right
+    stopX     : 0
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__sprinting_forward_while_holding_gun__right_13
+    clip      : sprinting_forward_while_holding_gun
+    direction : right
+    stopX     : 13
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__sprinting_forward_while_holding_gun__right_10
+    clip      : sprinting_forward_while_holding_gun
+    direction : right
+    stopX     : 10
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__sprinting_forward_while_holding_gun__right_5
+    clip      : sprinting_forward_while_holding_gun
+    direction : right
+    stopX     : 5
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+  CLIP: at__standing__running__move_right__running_entry__left__moving__sprinting_forward_while_holding_gun__right_0
+    clip      : sprinting_forward_while_holding_gun
+    direction : right
+    stopX     : 0
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    source    : entry
+    steps     : 5
+
+═══════════════════════════════════════════════════════════════
+SUMMARY
+═══════════════════════════════════════════════════════════════
+
+  Total behaviours : 120
+  Total clips      : 15
+
+  By subCategory:
+    move_left      60
+    move_right     60
+
+  By face:
+    right          60
+    left           60
+
+  By motion:
+    moving         120
+
+  By direction:
+    left           60
+    right          60
+
+  Idle settle clip: Standing_Idle_Breathing

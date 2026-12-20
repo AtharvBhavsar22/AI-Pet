@@ -1,0 +1,941 @@
+{
+  "defaultBehaviour": "at__standing__attention__fidget__attention_fidget__front__still__searching_pockets",
+  "behaviours": [
+    {
+      "id": "at__standing__attention__fidget__attention_fidget__front__still__searching_pockets",
+      "name": "[standing | attention | fidget | attention_fidget | front | still] Searching Pockets (at current position)",
+      "state": "standing",
+      "category": "attention",
+      "subCategory": "fidget",
+      "group": "attention_fidget",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Searching_Pockets",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__attention__fidget__attention_fidget__front__still__searching_pockets",
+      "name": "[standing | attention | fidget | attention_fidget | front | still] Searching Pockets (appear at random x)",
+      "state": "standing",
+      "category": "attention",
+      "subCategory": "fidget",
+      "group": "attention_fidget",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Searching_Pockets",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__attention__fidget__attention_fidget__front__still__standing_checking_floor",
+      "name": "[standing | attention | fidget | attention_fidget | front | still] Standing Checking Floor (at current position)",
+      "state": "standing",
+      "category": "attention",
+      "subCategory": "fidget",
+      "group": "attention_fidget",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Standing_Checking_Floor",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__attention__fidget__attention_fidget__front__still__standing_checking_floor",
+      "name": "[standing | attention | fidget | attention_fidget | front | still] Standing Checking Floor (appear at random x)",
+      "state": "standing",
+      "category": "attention",
+      "subCategory": "fidget",
+      "group": "attention_fidget",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Checking_Floor",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__attention__look__attention_look__front__still__looking_downward",
+      "name": "[standing | attention | look | attention_look | front | still] Looking Downward (at current position)",
+      "state": "standing",
+      "category": "attention",
+      "subCategory": "look",
+      "group": "attention_look",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Looking_Downward",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__attention__look__attention_look__front__still__looking_downward",
+      "name": "[standing | attention | look | attention_look | front | still] Looking Downward (appear at random x)",
+      "state": "standing",
+      "category": "attention",
+      "subCategory": "look",
+      "group": "attention_look",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Looking_Downward",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__attention__look__attention_look__front__still__looking_away_gesture",
+      "name": "[standing | attention | look | attention_look | front | still] Looking Away Gesture (at current position)",
+      "state": "standing",
+      "category": "attention",
+      "subCategory": "look",
+      "group": "attention_look",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Looking_Away_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__attention__look__attention_look__front__still__looking_away_gesture",
+      "name": "[standing | attention | look | attention_look | front | still] Looking Away Gesture (appear at random x)",
+      "state": "standing",
+      "category": "attention",
+      "subCategory": "look",
+      "group": "attention_look",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Looking_Away_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__attention__look__attention_look__front__still__looking_back_over_shoulder",
+      "name": "[standing | attention | look | attention_look | front | still] Looking Back Over Shoulder (at current position)",
+      "state": "standing",
+      "category": "attention",
+      "subCategory": "look",
+      "group": "attention_look",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Looking_Back_Over_Shoulder",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__attention__look__attention_look__front__still__looking_back_over_shoulder",
+      "name": "[standing | attention | look | attention_look | front | still] Looking Back Over Shoulder (appear at random x)",
+      "state": "standing",
+      "category": "attention",
+      "subCategory": "look",
+      "group": "attention_look",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Looking_Back_Over_Shoulder",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__attention__look__attention_look__front__still__suddenly_looking_back_in_shock",
+      "name": "[standing | attention | look | attention_look | front | still] Suddenly Looking Back In Shock (at current position)",
+      "state": "standing",
+      "category": "attention",
+      "subCategory": "look",
+      "group": "attention_look",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Suddenly_Looking_Back_In_Shock",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__attention__look__attention_look__front__still__suddenly_looking_back_in_shock",
+      "name": "[standing | attention | look | attention_look | front | still] Suddenly Looking Back In Shock (appear at random x)",
+      "state": "standing",
+      "category": "attention",
+      "subCategory": "look",
+      "group": "attention_look",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Suddenly_Looking_Back_In_Shock",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__attention__self__attention_self__front__still__examining_himself_1",
+      "name": "[standing | attention | self | attention_self | front | still] Examining Himself 1 (at current position)",
+      "state": "standing",
+      "category": "attention",
+      "subCategory": "self",
+      "group": "attention_self",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Examining_Himself_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__attention__self__attention_self__front__still__examining_himself_1",
+      "name": "[standing | attention | self | attention_self | front | still] Examining Himself 1 (appear at random x)",
+      "state": "standing",
+      "category": "attention",
+      "subCategory": "self",
+      "group": "attention_self",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Examining_Himself_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__attention__self__attention_self__front__still__examining_himself_2",
+      "name": "[standing | attention | self | attention_self | front | still] Examining Himself 2 (at current position)",
+      "state": "standing",
+      "category": "attention",
+      "subCategory": "self",
+      "group": "attention_self",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Examining_Himself_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__attention__self__attention_self__front__still__examining_himself_2",
+      "name": "[standing | attention | self | attention_self | front | still] Examining Himself 2 (appear at random x)",
+      "state": "standing",
+      "category": "attention",
+      "subCategory": "self",
+      "group": "attention_self",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Examining_Himself_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__attention__scan__attention_scan__front__still__rapidly_looking_around_with_head",
+      "name": "[standing | attention | scan | attention_scan | front | still] Rapidly Looking Around With Head (at current position)",
+      "state": "standing",
+      "category": "attention",
+      "subCategory": "scan",
+      "group": "attention_scan",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Rapidly_Looking_Around_With_Head",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__attention__scan__attention_scan__front__still__rapidly_looking_around_with_head",
+      "name": "[standing | attention | scan | attention_scan | front | still] Rapidly Looking Around With Head (appear at random x)",
+      "state": "standing",
+      "category": "attention",
+      "subCategory": "scan",
+      "group": "attention_scan",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Rapidly_Looking_Around_With_Head",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__attention__scan__attention_scan__front__still__standing_alert_idle_looking_around_and_observing",
+      "name": "[standing | attention | scan | attention_scan | front | still] Standing Alert Idle Looking Around And Observing (at current position)",
+      "state": "standing",
+      "category": "attention",
+      "subCategory": "scan",
+      "group": "attention_scan",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Standing_Alert_Idle_Looking_Around_And_Observing",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__attention__scan__attention_scan__front__still__standing_alert_idle_looking_around_and_observing",
+      "name": "[standing | attention | scan | attention_scan | front | still] Standing Alert Idle Looking Around And Observing (appear at random x)",
+      "state": "standing",
+      "category": "attention",
+      "subCategory": "scan",
+      "group": "attention_scan",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Alert_Idle_Looking_Around_And_Observing",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__attention__scan__attention_scan__front__still__standing_looking_around_to_alert",
+      "name": "[standing | attention | scan | attention_scan | front | still] Standing Looking Around To Alert (at current position)",
+      "state": "standing",
+      "category": "attention",
+      "subCategory": "scan",
+      "group": "attention_scan",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Standing_Looking_Around_To_Alert",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__attention__scan__attention_scan__front__still__standing_looking_around_to_alert",
+      "name": "[standing | attention | scan | attention_scan | front | still] Standing Looking Around To Alert (appear at random x)",
+      "state": "standing",
+      "category": "attention",
+      "subCategory": "scan",
+      "group": "attention_scan",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Looking_Around_To_Alert",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__sitting__attention__scan__attention_scan__front__still__sitting_and_looking_around_1",
+      "name": "[sitting | attention | scan | attention_scan | front | still] Sitting And Looking Around 1 (at current position)",
+      "state": "sitting",
+      "category": "attention",
+      "subCategory": "scan",
+      "group": "attention_scan",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Sitting_And_Looking_Around_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__sitting__attention__scan__attention_scan__front__still__sitting_and_looking_around_1",
+      "name": "[sitting | attention | scan | attention_scan | front | still] Sitting And Looking Around 1 (appear at random x)",
+      "state": "sitting",
+      "category": "attention",
+      "subCategory": "scan",
+      "group": "attention_scan",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_And_Looking_Around_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__sitting__attention__scan__attention_scan__front__still__sitting_and_looking_around_2",
+      "name": "[sitting | attention | scan | attention_scan | front | still] Sitting And Looking Around 2 (at current position)",
+      "state": "sitting",
+      "category": "attention",
+      "subCategory": "scan",
+      "group": "attention_scan",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Sitting_And_Looking_Around_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__sitting__attention__scan__attention_scan__front__still__sitting_and_looking_around_2",
+      "name": "[sitting | attention | scan | attention_scan | front | still] Sitting And Looking Around 2 (appear at random x)",
+      "state": "sitting",
+      "category": "attention",
+      "subCategory": "scan",
+      "group": "attention_scan",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_And_Looking_Around_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    }
+  ]
+}

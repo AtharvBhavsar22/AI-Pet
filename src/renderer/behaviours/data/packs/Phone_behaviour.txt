@@ -1,0 +1,215 @@
+# Phone_behaviour.txt
+# ---------------------------------------------------------------------------
+# PACK        : Phone_behaviour
+# GENERATED   : 30 behaviours
+# CLIPS       : 7 clips — 3 texting + 4 walking
+# ID FORMAT   : <variant>__<state>__<category>__<subCategory>__<group>__<face>__<motion>__<clip>__<orientation>
+# FACE VALUES : front | right | left (derived from rotation)
+# MOTION      : still (in place) | moving (translates across screen)
+# ORIENTATION : camera (0°) | right (90°) | left (-90°)
+# VARIANT     : at (no teleport) | appear (teleport_random xs [-13,-10,-5,0,5,10,13])
+# SOURCE      : at_position | appear_random
+# IDLE SETTLE : Standing_Idle_Breathing
+# ---------------------------------------------------------------------------
+
+
+═══════════════════════════════════════════════════════════════
+TEXTING / ARGUING (facing camera only)
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Texting_On_Phone_1
+    animation   : Texting_On_Phone_1
+    face        : front
+    motion      : still
+    rotation    : 0°
+    orientation : camera
+    variants    :
+      - at__standing__daily__phone__daily_phone__front__still__texting_on_phone_1__camera
+        variant=at | source=at_position | steps=animate(Texting_On_Phone_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Texting_On_Phone_1
+    animation   : Texting_On_Phone_1
+    face        : front
+    motion      : still
+    rotation    : 0°
+    orientation : camera
+    variants    :
+      - appear__standing__daily__phone__daily_phone__front__still__texting_on_phone_1__camera
+        variant=appear | source=appear_random | steps=teleport_random → animate(Texting_On_Phone_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Texting_On_Phone_2
+    animation   : Texting_On_Phone_2
+    face        : front
+    motion      : still
+    rotation    : 0°
+    orientation : camera
+    variants    :
+      - at__standing__daily__phone__daily_phone__front__still__texting_on_phone_2__camera
+        variant=at | source=at_position | steps=animate(Texting_On_Phone_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Texting_On_Phone_2
+    animation   : Texting_On_Phone_2
+    face        : front
+    motion      : still
+    rotation    : 0°
+    orientation : camera
+    variants    :
+      - appear__standing__daily__phone__daily_phone__front__still__texting_on_phone_2__camera
+        variant=appear | source=appear_random | steps=teleport_random → animate(Texting_On_Phone_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Arguing_Aggressively_While_Talking_On_Phone
+    animation   : Arguing_Aggressively_While_Talking_On_Phone
+    face        : front
+    motion      : still
+    rotation    : 0°
+    orientation : camera
+    variants    :
+      - at__standing__daily__phone__daily_phone__front__still__arguing_aggressively_while_talking_on_phone__camera
+        variant=at | source=at_position | steps=animate(Arguing_Aggressively_While_Talking_On_Phone, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Arguing_Aggressively_While_Talking_On_Phone
+    animation   : Arguing_Aggressively_While_Talking_On_Phone
+    face        : front
+    motion      : still
+    rotation    : 0°
+    orientation : camera
+    variants    :
+      - appear__standing__daily__phone__daily_phone__front__still__arguing_aggressively_while_talking_on_phone__camera
+        variant=appear | source=appear_random | steps=teleport_random → animate(Arguing_Aggressively_While_Talking_On_Phone, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+WALKING ON PHONE (3 orientations × 2 variants)
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Walking_Around_While_Talking_On_Phone_1
+    ORIENTATION: camera
+      animation   : Walking_Around_While_Talking_On_Phone_1
+      face        : front
+      motion      : still
+      rotation    : 0°
+      variants    :
+        - at__standing__daily__phone__daily_phone__front__still__walking_around_while_talking_on_phone_1__camera
+          variant=at | source=at_position | steps=animate(Walking_Around_While_Talking_On_Phone_1, once) → animate(Standing_Idle_Breathing, loop)
+    ORIENTATION: right
+      animation   : Walking_Around_While_Talking_On_Phone_1
+      face        : right
+      motion      : still
+      rotation    : 90°
+      variants    :
+        - at__standing__daily__phone__daily_phone__right__still__walking_around_while_talking_on_phone_1__right
+          variant=at | source=at_position | steps=rotate(90°) → animate(Walking_Around_While_Talking_On_Phone_1, once) → animate(Standing_Idle_Breathing, loop)
+    ORIENTATION: left
+      animation   : Walking_Around_While_Talking_On_Phone_1
+      face        : left
+      motion      : still
+      rotation    : -90°
+      variants    :
+        - at__standing__daily__phone__daily_phone__left__still__walking_around_while_talking_on_phone_1__left
+          variant=at | source=at_position | steps=rotate(-90°) → animate(Walking_Around_While_Talking_On_Phone_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Walking_Around_While_Talking_On_Phone_2
+    ORIENTATION: camera
+      animation   : Walking_Around_While_Talking_On_Phone_2
+      face        : front
+      motion      : still
+      rotation    : 0°
+      variants    :
+        - at__standing__daily__phone__daily_phone__front__still__walking_around_while_talking_on_phone_2__camera
+          variant=at | source=at_position | steps=animate(Walking_Around_While_Talking_On_Phone_2, once) → animate(Standing_Idle_Breathing, loop)
+    ORIENTATION: right
+      animation   : Walking_Around_While_Talking_On_Phone_2
+      face        : right
+      motion      : still
+      rotation    : 90°
+      variants    :
+        - at__standing__daily__phone__daily_phone__right__still__walking_around_while_talking_on_phone_2__right
+          variant=at | source=at_position | steps=rotate(90°) → animate(Walking_Around_While_Talking_On_Phone_2, once) → animate(Standing_Idle_Breathing, loop)
+    ORIENTATION: left
+      animation   : Walking_Around_While_Talking_On_Phone_2
+      face        : left
+      motion      : still
+      rotation    : -90°
+      variants    :
+        - at__standing__daily__phone__daily_phone__left__still__walking_around_while_talking_on_phone_2__left
+          variant=at | source=at_position | steps=rotate(-90°) → animate(Walking_Around_While_Talking_On_Phone_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Walking_Around_While_Talking_On_Phone_3
+    ORIENTATION: camera
+      animation   : Walking_Around_While_Talking_On_Phone_3
+      face        : front
+      motion      : still
+      rotation    : 0°
+      variants    :
+        - at__standing__daily__phone__daily_phone__front__still__walking_around_while_talking_on_phone_3__camera
+          variant=at | source=at_position | steps=animate(Walking_Around_While_Talking_On_Phone_3, once) → animate(Standing_Idle_Breathing, loop)
+    ORIENTATION: right
+      animation   : Walking_Around_While_Talking_On_Phone_3
+      face        : right
+      motion      : still
+      rotation    : 90°
+      variants    :
+        - at__standing__daily__phone__daily_phone__right__still__walking_around_while_talking_on_phone_3__right
+          variant=at | source=at_position | steps=rotate(90°) → animate(Walking_Around_While_Talking_On_Phone_3, once) → animate(Standing_Idle_Breathing, loop)
+    ORIENTATION: left
+      animation   : Walking_Around_While_Talking_On_Phone_3
+      face        : left
+      motion      : still
+      rotation    : -90°
+      variants    :
+        - at__standing__daily__phone__daily_phone__left__still__walking_around_while_talking_on_phone_3__left
+          variant=at | source=at_position | steps=rotate(-90°) → animate(Walking_Around_While_Talking_On_Phone_3, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Walking_Around_While_Talking_On_Phone_4
+    ORIENTATION: camera
+      animation   : Walking_Around_While_Talking_On_Phone_4
+      face        : front
+      motion      : still
+      rotation    : 0°
+      variants    :
+        - at__standing__daily__phone__daily_phone__front__still__walking_around_while_talking_on_phone_4__camera
+          variant=at | source=at_position | steps=animate(Walking_Around_While_Talking_On_Phone_4, once) → animate(Standing_Idle_Breathing, loop)
+    ORIENTATION: right
+      animation   : Walking_Around_While_Talking_On_Phone_4
+      face        : right
+      motion      : still
+      rotation    : 90°
+      variants    :
+        - at__standing__daily__phone__daily_phone__right__still__walking_around_while_talking_on_phone_4__right
+          variant=at | source=at_position | steps=rotate(90°) → animate(Walking_Around_While_Talking_On_Phone_4, once) → animate(Standing_Idle_Breathing, loop)
+    ORIENTATION: left
+      animation   : Walking_Around_While_Talking_On_Phone_4
+      face        : left
+      motion      : still
+      rotation    : -90°
+      variants    :
+        - at__standing__daily__phone__daily_phone__left__still__walking_around_while_talking_on_phone_4__left
+          variant=at | source=at_position | steps=rotate(-90°) → animate(Walking_Around_While_Talking_On_Phone_4, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+SUMMARY
+═══════════════════════════════════════════════════════════════
+
+  Total behaviours : 30
+  Total clips      : 7
+
+  By face:
+    front          14
+    right          8
+    left           8
+
+  By motion:
+    still          30
+
+  By orientation:
+    camera         14
+    right          8
+    left           8
+
+  By source:
+    at_position      15
+    appear_random    15
+
+  By state: standing
+  By category: daily
+  By subCategory: phone
+  Idle settle clip: Standing_Idle_Breathing

@@ -1,10 +1,16 @@
 {
-  "defaultBehaviour": "at_emotion_angry_fist_banging",
+  "defaultBehaviour": "at__sitting__emotion__anger__anger__front__still__angry_fist_banging",
   "behaviours": [
     {
-      "id": "at_emotion_angry_fist_banging",
-      "name": "Angry Fist Banging (at current position)",
+      "id": "at__sitting__emotion__anger__anger__front__still__angry_fist_banging",
+      "name": "[sitting | emotion | anger | anger | front | still] Angry Fist Banging (at current position)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -16,7 +22,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -25,9 +31,15 @@
       ]
     },
     {
-      "id": "appear_emotion_angry_fist_banging",
-      "name": "Angry Fist Banging (appear at random x)",
+      "id": "appear__sitting__emotion__anger__anger__front__still__angry_fist_banging",
+      "name": "[sitting | emotion | anger | anger | front | still] Angry Fist Banging (appear at random x)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -53,7 +65,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -62,9 +74,15 @@
       ]
     },
     {
-      "id": "at_emotion_angry_fist_shaking_inward",
-      "name": "Angry Fist Shaking Inward (at current position)",
+      "id": "at__standing__emotion__anger__anger__front__still__angry_fist_shaking_inward",
+      "name": "[standing | emotion | anger | anger | front | still] Angry Fist Shaking Inward (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -85,9 +103,15 @@
       ]
     },
     {
-      "id": "appear_emotion_angry_fist_shaking_inward",
-      "name": "Angry Fist Shaking Inward (appear at random x)",
+      "id": "appear__standing__emotion__anger__anger__front__still__angry_fist_shaking_inward",
+      "name": "[standing | emotion | anger | anger | front | still] Angry Fist Shaking Inward (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -122,9 +146,15 @@
       ]
     },
     {
-      "id": "at_emotion_angry_fist_slam",
-      "name": "Angry Fist Slam (at current position)",
+      "id": "at__standing__emotion__anger__anger__front__still__angry_fist_slam",
+      "name": "[standing | emotion | anger | anger | front | still] Angry Fist Slam (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -145,9 +175,15 @@
       ]
     },
     {
-      "id": "appear_emotion_angry_fist_slam",
-      "name": "Angry Fist Slam (appear at random x)",
+      "id": "appear__standing__emotion__anger__anger__front__still__angry_fist_slam",
+      "name": "[standing | emotion | anger | anger | front | still] Angry Fist Slam (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -182,9 +218,15 @@
       ]
     },
     {
-      "id": "at_emotion_angry_listening_and_pointing_at_viewer",
-      "name": "Angry Listening And Pointing At Viewer (at current position)",
+      "id": "at__sitting__emotion__anger__anger__front__still__angry_listening_and_pointing_at_viewer",
+      "name": "[sitting | emotion | anger | anger | front | still] Angry Listening And Pointing At Viewer (at current position)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -196,7 +238,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -205,9 +247,15 @@
       ]
     },
     {
-      "id": "appear_emotion_angry_listening_and_pointing_at_viewer",
-      "name": "Angry Listening And Pointing At Viewer (appear at random x)",
+      "id": "appear__sitting__emotion__anger__anger__front__still__angry_listening_and_pointing_at_viewer",
+      "name": "[sitting | emotion | anger | anger | front | still] Angry Listening And Pointing At Viewer (appear at random x)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -233,7 +281,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -242,9 +290,15 @@
       ]
     },
     {
-      "id": "at_emotion_angry_pointing_finger_at_viewer",
-      "name": "Angry Pointing Finger At Viewer (at current position)",
+      "id": "at__standing__emotion__anger__anger__front__still__angry_pointing_finger_at_viewer",
+      "name": "[standing | emotion | anger | anger | front | still] Angry Pointing Finger At Viewer (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -265,9 +319,15 @@
       ]
     },
     {
-      "id": "appear_emotion_angry_pointing_finger_at_viewer",
-      "name": "Angry Pointing Finger At Viewer (appear at random x)",
+      "id": "appear__standing__emotion__anger__anger__front__still__angry_pointing_finger_at_viewer",
+      "name": "[standing | emotion | anger | anger | front | still] Angry Pointing Finger At Viewer (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -302,9 +362,15 @@
       ]
     },
     {
-      "id": "at_emotion_angry_stance_holding_rod",
-      "name": "Angry Stance Holding Rod (at current position)",
+      "id": "at__standing__emotion__anger__anger__front__still__angry_stance_holding_rod",
+      "name": "[standing | emotion | anger | anger | front | still] Angry Stance Holding Rod (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -325,9 +391,15 @@
       ]
     },
     {
-      "id": "appear_emotion_angry_stance_holding_rod",
-      "name": "Angry Stance Holding Rod (appear at random x)",
+      "id": "appear__standing__emotion__anger__anger__front__still__angry_stance_holding_rod",
+      "name": "[standing | emotion | anger | anger | front | still] Angry Stance Holding Rod (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -362,9 +434,15 @@
       ]
     },
     {
-      "id": "at_emotion_angry_stance_with_crossed_arms",
-      "name": "Angry Stance With Crossed Arms (at current position)",
+      "id": "at__standing__emotion__anger__anger__front__still__angry_stance_with_crossed_arms",
+      "name": "[standing | emotion | anger | anger | front | still] Angry Stance With Crossed Arms (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -385,9 +463,15 @@
       ]
     },
     {
-      "id": "appear_emotion_angry_stance_with_crossed_arms",
-      "name": "Angry Stance With Crossed Arms (appear at random x)",
+      "id": "appear__standing__emotion__anger__anger__front__still__angry_stance_with_crossed_arms",
+      "name": "[standing | emotion | anger | anger | front | still] Angry Stance With Crossed Arms (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -422,9 +506,15 @@
       ]
     },
     {
-      "id": "at_emotion_annoyed_head_nodding",
-      "name": "Annoyed Head Nodding (at current position)",
+      "id": "at__standing__emotion__anger__anger__front__still__annoyed_head_nodding",
+      "name": "[standing | emotion | anger | anger | front | still] Annoyed Head Nodding (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -445,9 +535,15 @@
       ]
     },
     {
-      "id": "appear_emotion_annoyed_head_nodding",
-      "name": "Annoyed Head Nodding (appear at random x)",
+      "id": "appear__standing__emotion__anger__anger__front__still__annoyed_head_nodding",
+      "name": "[standing | emotion | anger | anger | front | still] Annoyed Head Nodding (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -482,9 +578,15 @@
       ]
     },
     {
-      "id": "at_emotion_arguing_aggressively_while_talking_on_phone",
-      "name": "Arguing Aggressively While Talking On Phone (at current position)",
+      "id": "at__standing__emotion__anger__anger__front__still__arguing_aggressively_while_talking_on_phone",
+      "name": "[standing | emotion | anger | anger | front | still] Arguing Aggressively While Talking On Phone (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -505,9 +607,15 @@
       ]
     },
     {
-      "id": "appear_emotion_arguing_aggressively_while_talking_on_phone",
-      "name": "Arguing Aggressively While Talking On Phone (appear at random x)",
+      "id": "appear__standing__emotion__anger__anger__front__still__arguing_aggressively_while_talking_on_phone",
+      "name": "[standing | emotion | anger | anger | front | still] Arguing Aggressively While Talking On Phone (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -542,9 +650,15 @@
       ]
     },
     {
-      "id": "at_emotion_extremely_frustrated_idle",
-      "name": "Extremely Frustrated Idle (at current position)",
+      "id": "at__standing__emotion__anger__anger__front__still__extremely_frustrated_idle",
+      "name": "[standing | emotion | anger | anger | front | still] Extremely Frustrated Idle (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -565,9 +679,15 @@
       ]
     },
     {
-      "id": "appear_emotion_extremely_frustrated_idle",
-      "name": "Extremely Frustrated Idle (appear at random x)",
+      "id": "appear__standing__emotion__anger__anger__front__still__extremely_frustrated_idle",
+      "name": "[standing | emotion | anger | anger | front | still] Extremely Frustrated Idle (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -602,9 +722,15 @@
       ]
     },
     {
-      "id": "at_emotion_frustrated_idle",
-      "name": "Frustrated Idle (at current position)",
+      "id": "at__standing__emotion__anger__anger__front__still__frustrated_idle",
+      "name": "[standing | emotion | anger | anger | front | still] Frustrated Idle (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -625,9 +751,15 @@
       ]
     },
     {
-      "id": "appear_emotion_frustrated_idle",
-      "name": "Frustrated Idle (appear at random x)",
+      "id": "appear__standing__emotion__anger__anger__front__still__frustrated_idle",
+      "name": "[standing | emotion | anger | anger | front | still] Frustrated Idle (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -662,9 +794,15 @@
       ]
     },
     {
-      "id": "at_emotion_mild_angry_fist_shaking_inward",
-      "name": "Mild Angry Fist Shaking Inward (at current position)",
+      "id": "at__standing__emotion__anger__anger__front__still__mild_angry_fist_shaking_inward",
+      "name": "[standing | emotion | anger | anger | front | still] Mild Angry Fist Shaking Inward (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -685,9 +823,15 @@
       ]
     },
     {
-      "id": "appear_emotion_mild_angry_fist_shaking_inward",
-      "name": "Mild Angry Fist Shaking Inward (appear at random x)",
+      "id": "appear__standing__emotion__anger__anger__front__still__mild_angry_fist_shaking_inward",
+      "name": "[standing | emotion | anger | anger | front | still] Mild Angry Fist Shaking Inward (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -722,9 +866,15 @@
       ]
     },
     {
-      "id": "at_emotion_more_frustrated_idle",
-      "name": "More Frustrated Idle (at current position)",
+      "id": "at__standing__emotion__anger__anger__front__still__more_frustrated_idle",
+      "name": "[standing | emotion | anger | anger | front | still] More Frustrated Idle (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -745,9 +895,15 @@
       ]
     },
     {
-      "id": "appear_emotion_more_frustrated_idle",
-      "name": "More Frustrated Idle (appear at random x)",
+      "id": "appear__standing__emotion__anger__anger__front__still__more_frustrated_idle",
+      "name": "[standing | emotion | anger | anger | front | still] More Frustrated Idle (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -782,9 +938,15 @@
       ]
     },
     {
-      "id": "at_emotion_sitting_and_yelling",
-      "name": "Sitting And Yelling (at current position)",
+      "id": "at__sitting__emotion__anger__anger__front__still__sitting_and_yelling",
+      "name": "[sitting | emotion | anger | anger | front | still] Sitting And Yelling (at current position)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -796,7 +958,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -805,9 +967,15 @@
       ]
     },
     {
-      "id": "appear_emotion_sitting_and_yelling",
-      "name": "Sitting And Yelling (appear at random x)",
+      "id": "appear__sitting__emotion__anger__anger__front__still__sitting_and_yelling",
+      "name": "[sitting | emotion | anger | anger | front | still] Sitting And Yelling (appear at random x)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -833,7 +1001,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -842,9 +1010,15 @@
       ]
     },
     {
-      "id": "at_emotion_standing_aggressive_chest_thumping",
-      "name": "Standing Aggressive Chest Thumping (at current position)",
+      "id": "at__standing__emotion__anger__anger__front__still__standing_aggressive_chest_thumping",
+      "name": "[standing | emotion | anger | anger | front | still] Standing Aggressive Chest Thumping (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -865,9 +1039,15 @@
       ]
     },
     {
-      "id": "appear_emotion_standing_aggressive_chest_thumping",
-      "name": "Standing Aggressive Chest Thumping (appear at random x)",
+      "id": "appear__standing__emotion__anger__anger__front__still__standing_aggressive_chest_thumping",
+      "name": "[standing | emotion | anger | anger | front | still] Standing Aggressive Chest Thumping (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -902,9 +1082,15 @@
       ]
     },
     {
-      "id": "at_emotion_standing_frustrated_arguing",
-      "name": "Standing Frustrated Arguing (at current position)",
+      "id": "at__standing__emotion__anger__anger__front__still__standing_frustrated_arguing",
+      "name": "[standing | emotion | anger | anger | front | still] Standing Frustrated Arguing (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -925,9 +1111,15 @@
       ]
     },
     {
-      "id": "appear_emotion_standing_frustrated_arguing",
-      "name": "Standing Frustrated Arguing (appear at random x)",
+      "id": "appear__standing__emotion__anger__anger__front__still__standing_frustrated_arguing",
+      "name": "[standing | emotion | anger | anger | front | still] Standing Frustrated Arguing (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -962,9 +1154,15 @@
       ]
     },
     {
-      "id": "at_emotion_standing_furious_roar",
-      "name": "Standing Furious Roar (at current position)",
+      "id": "at__standing__emotion__anger__anger__front__still__standing_furious_roar",
+      "name": "[standing | emotion | anger | anger | front | still] Standing Furious Roar (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -985,9 +1183,15 @@
       ]
     },
     {
-      "id": "appear_emotion_standing_furious_roar",
-      "name": "Standing Furious Roar (appear at random x)",
+      "id": "appear__standing__emotion__anger__anger__front__still__standing_furious_roar",
+      "name": "[standing | emotion | anger | anger | front | still] Standing Furious Roar (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -1022,9 +1226,15 @@
       ]
     },
     {
-      "id": "at_emotion_standing_loud_battle_roar",
-      "name": "Standing Loud Battle Roar (at current position)",
+      "id": "at__standing__emotion__anger__anger__front__still__standing_loud_battle_roar",
+      "name": "[standing | emotion | anger | anger | front | still] Standing Loud Battle Roar (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -1045,9 +1255,15 @@
       ]
     },
     {
-      "id": "appear_emotion_standing_loud_battle_roar",
-      "name": "Standing Loud Battle Roar (appear at random x)",
+      "id": "appear__standing__emotion__anger__anger__front__still__standing_loud_battle_roar",
+      "name": "[standing | emotion | anger | anger | front | still] Standing Loud Battle Roar (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -1082,9 +1298,15 @@
       ]
     },
     {
-      "id": "at_emotion_standing_mild_arguing",
-      "name": "Standing Mild Arguing (at current position)",
+      "id": "at__standing__emotion__anger__anger__front__still__standing_mild_arguing",
+      "name": "[standing | emotion | anger | anger | front | still] Standing Mild Arguing (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -1105,9 +1327,15 @@
       ]
     },
     {
-      "id": "appear_emotion_standing_mild_arguing",
-      "name": "Standing Mild Arguing (appear at random x)",
+      "id": "appear__standing__emotion__anger__anger__front__still__standing_mild_arguing",
+      "name": "[standing | emotion | anger | anger | front | still] Standing Mild Arguing (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -1142,9 +1370,15 @@
       ]
     },
     {
-      "id": "at_emotion_talking_with_simple_arguing_gestures_1",
-      "name": "Talking With Simple Arguing Gestures 1 (at current position)",
+      "id": "at__standing__emotion__anger__anger__front__still__talking_with_simple_arguing_gestures_1",
+      "name": "[standing | emotion | anger | anger | front | still] Talking With Simple Arguing Gestures 1 (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -1165,9 +1399,15 @@
       ]
     },
     {
-      "id": "appear_emotion_talking_with_simple_arguing_gestures_1",
-      "name": "Talking With Simple Arguing Gestures 1 (appear at random x)",
+      "id": "appear__standing__emotion__anger__anger__front__still__talking_with_simple_arguing_gestures_1",
+      "name": "[standing | emotion | anger | anger | front | still] Talking With Simple Arguing Gestures 1 (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -1202,9 +1442,15 @@
       ]
     },
     {
-      "id": "at_emotion_talking_with_simple_arguing_gestures_2",
-      "name": "Talking With Simple Arguing Gestures 2 (at current position)",
+      "id": "at__standing__emotion__anger__anger__front__still__talking_with_simple_arguing_gestures_2",
+      "name": "[standing | emotion | anger | anger | front | still] Talking With Simple Arguing Gestures 2 (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -1225,9 +1471,15 @@
       ]
     },
     {
-      "id": "appear_emotion_talking_with_simple_arguing_gestures_2",
-      "name": "Talking With Simple Arguing Gestures 2 (appear at random x)",
+      "id": "appear__standing__emotion__anger__anger__front__still__talking_with_simple_arguing_gestures_2",
+      "name": "[standing | emotion | anger | anger | front | still] Talking With Simple Arguing Gestures 2 (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -1262,9 +1514,15 @@
       ]
     },
     {
-      "id": "at_emotion_talking_with_simple_arguing_gestures_3",
-      "name": "Talking With Simple Arguing Gestures 3 (at current position)",
+      "id": "at__standing__emotion__anger__anger__front__still__talking_with_simple_arguing_gestures_3",
+      "name": "[standing | emotion | anger | anger | front | still] Talking With Simple Arguing Gestures 3 (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -1285,9 +1543,15 @@
       ]
     },
     {
-      "id": "appear_emotion_talking_with_simple_arguing_gestures_3",
-      "name": "Talking With Simple Arguing Gestures 3 (appear at random x)",
+      "id": "appear__standing__emotion__anger__anger__front__still__talking_with_simple_arguing_gestures_3",
+      "name": "[standing | emotion | anger | anger | front | still] Talking With Simple Arguing Gestures 3 (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -1322,9 +1586,15 @@
       ]
     },
     {
-      "id": "at_emotion_threatening_gesture_furious",
-      "name": "Threatening Gesture Furious (at current position)",
+      "id": "at__standing__emotion__anger__anger__front__still__threatening_gesture_furious",
+      "name": "[standing | emotion | anger | anger | front | still] Threatening Gesture Furious (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -1345,9 +1615,15 @@
       ]
     },
     {
-      "id": "appear_emotion_threatening_gesture_furious",
-      "name": "Threatening Gesture Furious (appear at random x)",
+      "id": "appear__standing__emotion__anger__anger__front__still__threatening_gesture_furious",
+      "name": "[standing | emotion | anger | anger | front | still] Threatening Gesture Furious (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -1382,9 +1658,15 @@
       ]
     },
     {
-      "id": "at_emotion_threatening_gesture_smooth",
-      "name": "Threatening Gesture Smooth (at current position)",
+      "id": "at__standing__emotion__anger__anger__front__still__threatening_gesture_smooth",
+      "name": "[standing | emotion | anger | anger | front | still] Threatening Gesture Smooth (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -1405,9 +1687,15 @@
       ]
     },
     {
-      "id": "appear_emotion_threatening_gesture_smooth",
-      "name": "Threatening Gesture Smooth (appear at random x)",
+      "id": "appear__standing__emotion__anger__anger__front__still__threatening_gesture_smooth",
+      "name": "[standing | emotion | anger | anger | front | still] Threatening Gesture Smooth (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -1442,9 +1730,15 @@
       ]
     },
     {
-      "id": "at_emotion_walking_furious_and_angry",
-      "name": "Walking Furious And Angry (at current position)",
+      "id": "at__standing__emotion__anger__anger__front__still__walking_furious_and_angry",
+      "name": "[standing | emotion | anger | anger | front | still] Walking Furious And Angry (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -1465,9 +1759,15 @@
       ]
     },
     {
-      "id": "appear_emotion_walking_furious_and_angry",
-      "name": "Walking Furious And Angry (appear at random x)",
+      "id": "appear__standing__emotion__anger__anger__front__still__walking_furious_and_angry",
+      "name": "[standing | emotion | anger | anger | front | still] Walking Furious And Angry (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -1502,9 +1802,15 @@
       ]
     },
     {
-      "id": "at_emotion_yelling_in_frustration",
-      "name": "Yelling In Frustration (at current position)",
+      "id": "at__standing__emotion__anger__anger__front__still__yelling_in_frustration",
+      "name": "[standing | emotion | anger | anger | front | still] Yelling In Frustration (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -1525,9 +1831,15 @@
       ]
     },
     {
-      "id": "appear_emotion_yelling_in_frustration",
-      "name": "Yelling In Frustration (appear at random x)",
+      "id": "appear__standing__emotion__anger__anger__front__still__yelling_in_frustration",
+      "name": "[standing | emotion | anger | anger | front | still] Yelling In Frustration (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -1562,9 +1874,15 @@
       ]
     },
     {
-      "id": "at_emotion_yelling_with_force",
-      "name": "Yelling With Force (at current position)",
+      "id": "at__standing__emotion__anger__anger__front__still__yelling_with_force",
+      "name": "[standing | emotion | anger | anger | front | still] Yelling With Force (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -1585,9 +1903,15 @@
       ]
     },
     {
-      "id": "appear_emotion_yelling_with_force",
-      "name": "Yelling With Force (appear at random x)",
+      "id": "appear__standing__emotion__anger__anger__front__still__yelling_with_force",
+      "name": "[standing | emotion | anger | anger | front | still] Yelling With Force (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "anger",
+      "group": "anger",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -1622,9 +1946,15 @@
       ]
     },
     {
-      "id": "at_emotion_crying",
-      "name": "Crying (at current position)",
+      "id": "at__standing__emotion__sadness__sadness__front__still__crying",
+      "name": "[standing | emotion | sadness | sadness | front | still] Crying (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "sadness",
+      "group": "sadness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -1645,9 +1975,15 @@
       ]
     },
     {
-      "id": "appear_emotion_crying",
-      "name": "Crying (appear at random x)",
+      "id": "appear__standing__emotion__sadness__sadness__front__still__crying",
+      "name": "[standing | emotion | sadness | sadness | front | still] Crying (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "sadness",
+      "group": "sadness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -1682,9 +2018,15 @@
       ]
     },
     {
-      "id": "at_emotion_defeated_1",
-      "name": "Defeated 1 (at current position)",
+      "id": "at__standing__emotion__sadness__sadness__front__still__defeated_1",
+      "name": "[standing | emotion | sadness | sadness | front | still] Defeated 1 (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "sadness",
+      "group": "sadness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -1705,9 +2047,15 @@
       ]
     },
     {
-      "id": "appear_emotion_defeated_1",
-      "name": "Defeated 1 (appear at random x)",
+      "id": "appear__standing__emotion__sadness__sadness__front__still__defeated_1",
+      "name": "[standing | emotion | sadness | sadness | front | still] Defeated 1 (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "sadness",
+      "group": "sadness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -1742,9 +2090,15 @@
       ]
     },
     {
-      "id": "at_emotion_defeated_2",
-      "name": "Defeated 2 (at current position)",
+      "id": "at__standing__emotion__sadness__sadness__front__still__defeated_2",
+      "name": "[standing | emotion | sadness | sadness | front | still] Defeated 2 (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "sadness",
+      "group": "sadness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -1765,9 +2119,15 @@
       ]
     },
     {
-      "id": "appear_emotion_defeated_2",
-      "name": "Defeated 2 (appear at random x)",
+      "id": "appear__standing__emotion__sadness__sadness__front__still__defeated_2",
+      "name": "[standing | emotion | sadness | sadness | front | still] Defeated 2 (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "sadness",
+      "group": "sadness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -1802,9 +2162,15 @@
       ]
     },
     {
-      "id": "at_emotion_disappointed",
-      "name": "Disappointed (at current position)",
+      "id": "at__standing__emotion__sadness__sadness__front__still__disappointed",
+      "name": "[standing | emotion | sadness | sadness | front | still] Disappointed (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "sadness",
+      "group": "sadness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -1825,9 +2191,15 @@
       ]
     },
     {
-      "id": "appear_emotion_disappointed",
-      "name": "Disappointed (appear at random x)",
+      "id": "appear__standing__emotion__sadness__sadness__front__still__disappointed",
+      "name": "[standing | emotion | sadness | sadness | front | still] Disappointed (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "sadness",
+      "group": "sadness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -1862,9 +2234,15 @@
       ]
     },
     {
-      "id": "at_emotion_disappointed_head_shake",
-      "name": "Disappointed Head Shake (at current position)",
+      "id": "at__standing__emotion__sadness__sadness__front__still__disappointed_head_shake",
+      "name": "[standing | emotion | sadness | sadness | front | still] Disappointed Head Shake (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "sadness",
+      "group": "sadness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -1885,9 +2263,15 @@
       ]
     },
     {
-      "id": "appear_emotion_disappointed_head_shake",
-      "name": "Disappointed Head Shake (appear at random x)",
+      "id": "appear__standing__emotion__sadness__sadness__front__still__disappointed_head_shake",
+      "name": "[standing | emotion | sadness | sadness | front | still] Disappointed Head Shake (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "sadness",
+      "group": "sadness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -1922,9 +2306,15 @@
       ]
     },
     {
-      "id": "at_emotion_mild_sad_idle_1",
-      "name": "Mild Sad Idle 1 (at current position)",
+      "id": "at__standing__emotion__sadness__sadness__front__still__mild_sad_idle_1",
+      "name": "[standing | emotion | sadness | sadness | front | still] Mild Sad Idle 1 (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "sadness",
+      "group": "sadness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -1945,9 +2335,15 @@
       ]
     },
     {
-      "id": "appear_emotion_mild_sad_idle_1",
-      "name": "Mild Sad Idle 1 (appear at random x)",
+      "id": "appear__standing__emotion__sadness__sadness__front__still__mild_sad_idle_1",
+      "name": "[standing | emotion | sadness | sadness | front | still] Mild Sad Idle 1 (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "sadness",
+      "group": "sadness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -1982,9 +2378,15 @@
       ]
     },
     {
-      "id": "at_emotion_mild_sad_idle_2",
-      "name": "Mild Sad Idle 2 (at current position)",
+      "id": "at__standing__emotion__sadness__sadness__front__still__mild_sad_idle_2",
+      "name": "[standing | emotion | sadness | sadness | front | still] Mild Sad Idle 2 (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "sadness",
+      "group": "sadness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -2005,9 +2407,15 @@
       ]
     },
     {
-      "id": "appear_emotion_mild_sad_idle_2",
-      "name": "Mild Sad Idle 2 (appear at random x)",
+      "id": "appear__standing__emotion__sadness__sadness__front__still__mild_sad_idle_2",
+      "name": "[standing | emotion | sadness | sadness | front | still] Mild Sad Idle 2 (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "sadness",
+      "group": "sadness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -2042,9 +2450,15 @@
       ]
     },
     {
-      "id": "at_emotion_very_sad_idle",
-      "name": "Very Sad Idle (at current position)",
+      "id": "at__standing__emotion__sadness__sadness__front__still__very_sad_idle",
+      "name": "[standing | emotion | sadness | sadness | front | still] Very Sad Idle (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "sadness",
+      "group": "sadness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -2065,9 +2479,15 @@
       ]
     },
     {
-      "id": "appear_emotion_very_sad_idle",
-      "name": "Very Sad Idle (appear at random x)",
+      "id": "appear__standing__emotion__sadness__sadness__front__still__very_sad_idle",
+      "name": "[standing | emotion | sadness | sadness | front | still] Very Sad Idle (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "sadness",
+      "group": "sadness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -2102,9 +2522,15 @@
       ]
     },
     {
-      "id": "at_emotion_both_arms_cheering",
-      "name": "Both Arms Cheering (at current position)",
+      "id": "at__standing__emotion__happiness__happiness__front__still__both_arms_cheering",
+      "name": "[standing | emotion | happiness | happiness | front | still] Both Arms Cheering (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -2125,9 +2551,15 @@
       ]
     },
     {
-      "id": "appear_emotion_both_arms_cheering",
-      "name": "Both Arms Cheering (appear at random x)",
+      "id": "appear__standing__emotion__happiness__happiness__front__still__both_arms_cheering",
+      "name": "[standing | emotion | happiness | happiness | front | still] Both Arms Cheering (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -2162,9 +2594,15 @@
       ]
     },
     {
-      "id": "at_emotion_double_index_finger_celebration",
-      "name": "Double Index Finger Celebration (at current position)",
+      "id": "at__standing__emotion__happiness__happiness__front__still__double_index_finger_celebration",
+      "name": "[standing | emotion | happiness | happiness | front | still] Double Index Finger Celebration (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -2185,9 +2623,15 @@
       ]
     },
     {
-      "id": "appear_emotion_double_index_finger_celebration",
-      "name": "Double Index Finger Celebration (appear at random x)",
+      "id": "appear__standing__emotion__happiness__happiness__front__still__double_index_finger_celebration",
+      "name": "[standing | emotion | happiness | happiness | front | still] Double Index Finger Celebration (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -2222,9 +2666,15 @@
       ]
     },
     {
-      "id": "at_emotion_excited_dancing_and_pointing_with_both_index_fingers",
-      "name": "Excited Dancing And Pointing With Both Index Fingers (at current position)",
+      "id": "at__standing__emotion__happiness__happiness__front__still__excited_dancing_and_pointing_with_both_index_fingers",
+      "name": "[standing | emotion | happiness | happiness | front | still] Excited Dancing And Pointing With Both Index Fingers (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -2245,9 +2695,15 @@
       ]
     },
     {
-      "id": "appear_emotion_excited_dancing_and_pointing_with_both_index_fingers",
-      "name": "Excited Dancing And Pointing With Both Index Fingers (appear at random x)",
+      "id": "appear__standing__emotion__happiness__happiness__front__still__excited_dancing_and_pointing_with_both_index_fingers",
+      "name": "[standing | emotion | happiness | happiness | front | still] Excited Dancing And Pointing With Both Index Fingers (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -2282,9 +2738,15 @@
       ]
     },
     {
-      "id": "at_emotion_excited_small_jumps",
-      "name": "Excited Small Jumps (at current position)",
+      "id": "at__standing__emotion__happiness__happiness__front__still__excited_small_jumps",
+      "name": "[standing | emotion | happiness | happiness | front | still] Excited Small Jumps (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -2305,9 +2767,15 @@
       ]
     },
     {
-      "id": "appear_emotion_excited_small_jumps",
-      "name": "Excited Small Jumps (appear at random x)",
+      "id": "appear__standing__emotion__happiness__happiness__front__still__excited_small_jumps",
+      "name": "[standing | emotion | happiness | happiness | front | still] Excited Small Jumps (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -2342,9 +2810,15 @@
       ]
     },
     {
-      "id": "at_emotion_extremely_excited_yes_gesture",
-      "name": "Extremely Excited Yes Gesture (at current position)",
+      "id": "at__standing__emotion__happiness__happiness__front__still__extremely_excited_yes_gesture",
+      "name": "[standing | emotion | happiness | happiness | front | still] Extremely Excited Yes Gesture (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -2365,9 +2839,15 @@
       ]
     },
     {
-      "id": "appear_emotion_extremely_excited_yes_gesture",
-      "name": "Extremely Excited Yes Gesture (appear at random x)",
+      "id": "appear__standing__emotion__happiness__happiness__front__still__extremely_excited_yes_gesture",
+      "name": "[standing | emotion | happiness | happiness | front | still] Extremely Excited Yes Gesture (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -2402,9 +2882,15 @@
       ]
     },
     {
-      "id": "at_emotion_happy_idle_level_1",
-      "name": "Happy Idle Level 1 (at current position)",
+      "id": "at__standing__emotion__happiness__happiness__front__still__happy_idle_level_1",
+      "name": "[standing | emotion | happiness | happiness | front | still] Happy Idle Level 1 (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -2425,9 +2911,15 @@
       ]
     },
     {
-      "id": "appear_emotion_happy_idle_level_1",
-      "name": "Happy Idle Level 1 (appear at random x)",
+      "id": "appear__standing__emotion__happiness__happiness__front__still__happy_idle_level_1",
+      "name": "[standing | emotion | happiness | happiness | front | still] Happy Idle Level 1 (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -2462,9 +2954,15 @@
       ]
     },
     {
-      "id": "at_emotion_happy_idle_level_2",
-      "name": "Happy Idle Level 2 (at current position)",
+      "id": "at__standing__emotion__happiness__happiness__front__still__happy_idle_level_2",
+      "name": "[standing | emotion | happiness | happiness | front | still] Happy Idle Level 2 (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -2485,9 +2983,15 @@
       ]
     },
     {
-      "id": "appear_emotion_happy_idle_level_2",
-      "name": "Happy Idle Level 2 (appear at random x)",
+      "id": "appear__standing__emotion__happiness__happiness__front__still__happy_idle_level_2",
+      "name": "[standing | emotion | happiness | happiness | front | still] Happy Idle Level 2 (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -2522,9 +3026,15 @@
       ]
     },
     {
-      "id": "at_emotion_happy_idle_level_3",
-      "name": "Happy Idle Level 3 (at current position)",
+      "id": "at__standing__emotion__happiness__happiness__front__still__happy_idle_level_3",
+      "name": "[standing | emotion | happiness | happiness | front | still] Happy Idle Level 3 (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -2545,9 +3055,15 @@
       ]
     },
     {
-      "id": "appear_emotion_happy_idle_level_3",
-      "name": "Happy Idle Level 3 (appear at random x)",
+      "id": "appear__standing__emotion__happiness__happiness__front__still__happy_idle_level_3",
+      "name": "[standing | emotion | happiness | happiness | front | still] Happy Idle Level 3 (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -2582,9 +3098,15 @@
       ]
     },
     {
-      "id": "at_emotion_jumping_hooray",
-      "name": "Jumping Hooray (at current position)",
+      "id": "at__standing__emotion__happiness__happiness__front__still__jumping_hooray",
+      "name": "[standing | emotion | happiness | happiness | front | still] Jumping Hooray (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -2605,9 +3127,15 @@
       ]
     },
     {
-      "id": "appear_emotion_jumping_hooray",
-      "name": "Jumping Hooray (appear at random x)",
+      "id": "appear__standing__emotion__happiness__happiness__front__still__jumping_hooray",
+      "name": "[standing | emotion | happiness | happiness | front | still] Jumping Hooray (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -2642,9 +3170,15 @@
       ]
     },
     {
-      "id": "at_emotion_jumping_one_hand_up",
-      "name": "Jumping One Hand Up (at current position)",
+      "id": "at__standing__emotion__happiness__happiness__front__still__jumping_one_hand_up",
+      "name": "[standing | emotion | happiness | happiness | front | still] Jumping One Hand Up (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -2665,9 +3199,15 @@
       ]
     },
     {
-      "id": "appear_emotion_jumping_one_hand_up",
-      "name": "Jumping One Hand Up (appear at random x)",
+      "id": "appear__standing__emotion__happiness__happiness__front__still__jumping_one_hand_up",
+      "name": "[standing | emotion | happiness | happiness | front | still] Jumping One Hand Up (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -2702,9 +3242,15 @@
       ]
     },
     {
-      "id": "at_emotion_laughing",
-      "name": "Laughing (at current position)",
+      "id": "at__standing__emotion__happiness__happiness__front__still__laughing",
+      "name": "[standing | emotion | happiness | happiness | front | still] Laughing (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -2725,9 +3271,15 @@
       ]
     },
     {
-      "id": "appear_emotion_laughing",
-      "name": "Laughing (appear at random x)",
+      "id": "appear__standing__emotion__happiness__happiness__front__still__laughing",
+      "name": "[standing | emotion | happiness | happiness | front | still] Laughing (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -2762,9 +3314,15 @@
       ]
     },
     {
-      "id": "at_emotion_peace_sign_celebration",
-      "name": "Peace Sign Celebration (at current position)",
+      "id": "at__standing__emotion__happiness__happiness__front__still__peace_sign_celebration",
+      "name": "[standing | emotion | happiness | happiness | front | still] Peace Sign Celebration (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -2785,9 +3343,15 @@
       ]
     },
     {
-      "id": "appear_emotion_peace_sign_celebration",
-      "name": "Peace Sign Celebration (appear at random x)",
+      "id": "appear__standing__emotion__happiness__happiness__front__still__peace_sign_celebration",
+      "name": "[standing | emotion | happiness | happiness | front | still] Peace Sign Celebration (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -2822,9 +3386,15 @@
       ]
     },
     {
-      "id": "at_emotion_sitting_and_laughing",
-      "name": "Sitting And Laughing (at current position)",
+      "id": "at__sitting__emotion__happiness__happiness__front__still__sitting_and_laughing",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Sitting And Laughing (at current position)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -2836,7 +3406,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -2845,9 +3415,15 @@
       ]
     },
     {
-      "id": "appear_emotion_sitting_and_laughing",
-      "name": "Sitting And Laughing (appear at random x)",
+      "id": "appear__sitting__emotion__happiness__happiness__front__still__sitting_and_laughing",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Sitting And Laughing (appear at random x)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -2873,7 +3449,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -2882,9 +3458,15 @@
       ]
     },
     {
-      "id": "at_emotion_sitting_cheering_level_1",
-      "name": "Sitting Cheering Level 1 (at current position)",
+      "id": "at__sitting__emotion__happiness__happiness__front__still__sitting_cheering_level_1",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Sitting Cheering Level 1 (at current position)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -2896,7 +3478,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -2905,9 +3487,15 @@
       ]
     },
     {
-      "id": "appear_emotion_sitting_cheering_level_1",
-      "name": "Sitting Cheering Level 1 (appear at random x)",
+      "id": "appear__sitting__emotion__happiness__happiness__front__still__sitting_cheering_level_1",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Sitting Cheering Level 1 (appear at random x)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -2933,7 +3521,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -2942,9 +3530,15 @@
       ]
     },
     {
-      "id": "at_emotion_sitting_cheering_level_2",
-      "name": "Sitting Cheering Level 2 (at current position)",
+      "id": "at__sitting__emotion__happiness__happiness__front__still__sitting_cheering_level_2",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Sitting Cheering Level 2 (at current position)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -2956,7 +3550,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -2965,9 +3559,15 @@
       ]
     },
     {
-      "id": "appear_emotion_sitting_cheering_level_2",
-      "name": "Sitting Cheering Level 2 (appear at random x)",
+      "id": "appear__sitting__emotion__happiness__happiness__front__still__sitting_cheering_level_2",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Sitting Cheering Level 2 (appear at random x)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -2993,7 +3593,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -3002,9 +3602,15 @@
       ]
     },
     {
-      "id": "at_emotion_sitting_cheering_level_3",
-      "name": "Sitting Cheering Level 3 (at current position)",
+      "id": "at__sitting__emotion__happiness__happiness__front__still__sitting_cheering_level_3",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Sitting Cheering Level 3 (at current position)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -3016,7 +3622,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -3025,9 +3631,15 @@
       ]
     },
     {
-      "id": "appear_emotion_sitting_cheering_level_3",
-      "name": "Sitting Cheering Level 3 (appear at random x)",
+      "id": "appear__sitting__emotion__happiness__happiness__front__still__sitting_cheering_level_3",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Sitting Cheering Level 3 (appear at random x)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -3053,7 +3665,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -3062,9 +3674,15 @@
       ]
     },
     {
-      "id": "at_emotion_sitting_clapping",
-      "name": "Sitting Clapping (at current position)",
+      "id": "at__sitting__emotion__happiness__happiness__front__still__sitting_clapping",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Sitting Clapping (at current position)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -3076,7 +3694,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -3085,9 +3703,15 @@
       ]
     },
     {
-      "id": "appear_emotion_sitting_clapping",
-      "name": "Sitting Clapping (appear at random x)",
+      "id": "appear__sitting__emotion__happiness__happiness__front__still__sitting_clapping",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Sitting Clapping (appear at random x)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -3113,7 +3737,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -3122,9 +3746,15 @@
       ]
     },
     {
-      "id": "at_emotion_sitting_excited_fist_pump_gesture",
-      "name": "Sitting Excited Fist Pump Gesture (at current position)",
+      "id": "at__sitting__emotion__happiness__happiness__front__still__sitting_excited_fist_pump_gesture",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Sitting Excited Fist Pump Gesture (at current position)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -3136,7 +3766,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -3145,9 +3775,15 @@
       ]
     },
     {
-      "id": "appear_emotion_sitting_excited_fist_pump_gesture",
-      "name": "Sitting Excited Fist Pump Gesture (appear at random x)",
+      "id": "appear__sitting__emotion__happiness__happiness__front__still__sitting_excited_fist_pump_gesture",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Sitting Excited Fist Pump Gesture (appear at random x)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -3173,7 +3809,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -3182,9 +3818,15 @@
       ]
     },
     {
-      "id": "at_emotion_sitting_fast_clapping",
-      "name": "Sitting Fast Clapping (at current position)",
+      "id": "at__sitting__emotion__happiness__happiness__front__still__sitting_fast_clapping",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Sitting Fast Clapping (at current position)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -3196,7 +3838,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -3205,9 +3847,15 @@
       ]
     },
     {
-      "id": "appear_emotion_sitting_fast_clapping",
-      "name": "Sitting Fast Clapping (appear at random x)",
+      "id": "appear__sitting__emotion__happiness__happiness__front__still__sitting_fast_clapping",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Sitting Fast Clapping (appear at random x)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -3233,7 +3881,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -3242,9 +3890,15 @@
       ]
     },
     {
-      "id": "at_emotion_sitting_fast_clapping_with_hands_raised",
-      "name": "Sitting Fast Clapping With Hands Raised (at current position)",
+      "id": "at__sitting__emotion__happiness__happiness__front__still__sitting_fast_clapping_with_hands_raised",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Sitting Fast Clapping With Hands Raised (at current position)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -3256,7 +3910,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -3265,9 +3919,15 @@
       ]
     },
     {
-      "id": "appear_emotion_sitting_fast_clapping_with_hands_raised",
-      "name": "Sitting Fast Clapping With Hands Raised (appear at random x)",
+      "id": "appear__sitting__emotion__happiness__happiness__front__still__sitting_fast_clapping_with_hands_raised",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Sitting Fast Clapping With Hands Raised (appear at random x)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -3293,7 +3953,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -3302,9 +3962,15 @@
       ]
     },
     {
-      "id": "at_emotion_sitting_intense_yes_fist_pump",
-      "name": "Sitting Intense Yes Fist Pump (at current position)",
+      "id": "at__sitting__emotion__happiness__happiness__front__still__sitting_intense_yes_fist_pump",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Sitting Intense Yes Fist Pump (at current position)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -3316,7 +3982,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -3325,9 +3991,15 @@
       ]
     },
     {
-      "id": "appear_emotion_sitting_intense_yes_fist_pump",
-      "name": "Sitting Intense Yes Fist Pump (appear at random x)",
+      "id": "appear__sitting__emotion__happiness__happiness__front__still__sitting_intense_yes_fist_pump",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Sitting Intense Yes Fist Pump (appear at random x)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -3353,7 +4025,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -3362,9 +4034,15 @@
       ]
     },
     {
-      "id": "at_emotion_sitting_slow_clapping",
-      "name": "Sitting Slow Clapping (at current position)",
+      "id": "at__sitting__emotion__happiness__happiness__front__still__sitting_slow_clapping",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Sitting Slow Clapping (at current position)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -3376,7 +4054,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -3385,9 +4063,15 @@
       ]
     },
     {
-      "id": "appear_emotion_sitting_slow_clapping",
-      "name": "Sitting Slow Clapping (appear at random x)",
+      "id": "appear__sitting__emotion__happiness__happiness__front__still__sitting_slow_clapping",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Sitting Slow Clapping (appear at random x)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -3413,7 +4097,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -3422,9 +4106,15 @@
       ]
     },
     {
-      "id": "at_emotion_sitting_slow_clapping_with_hands_raised",
-      "name": "Sitting Slow Clapping With Hands Raised (at current position)",
+      "id": "at__sitting__emotion__happiness__happiness__front__still__sitting_slow_clapping_with_hands_raised",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Sitting Slow Clapping With Hands Raised (at current position)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -3436,7 +4126,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -3445,9 +4135,15 @@
       ]
     },
     {
-      "id": "appear_emotion_sitting_slow_clapping_with_hands_raised",
-      "name": "Sitting Slow Clapping With Hands Raised (appear at random x)",
+      "id": "appear__sitting__emotion__happiness__happiness__front__still__sitting_slow_clapping_with_hands_raised",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Sitting Slow Clapping With Hands Raised (appear at random x)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -3473,7 +4169,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -3482,9 +4178,15 @@
       ]
     },
     {
-      "id": "at_emotion_sitting_yes_fist_pump",
-      "name": "Sitting Yes Fist Pump (at current position)",
+      "id": "at__sitting__emotion__happiness__happiness__front__still__sitting_yes_fist_pump",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Sitting Yes Fist Pump (at current position)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -3496,7 +4198,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -3505,9 +4207,15 @@
       ]
     },
     {
-      "id": "appear_emotion_sitting_yes_fist_pump",
-      "name": "Sitting Yes Fist Pump (appear at random x)",
+      "id": "appear__sitting__emotion__happiness__happiness__front__still__sitting_yes_fist_pump",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Sitting Yes Fist Pump (appear at random x)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -3533,7 +4241,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -3542,9 +4250,15 @@
       ]
     },
     {
-      "id": "at_emotion_standing_clapping",
-      "name": "Standing Clapping (at current position)",
+      "id": "at__standing__emotion__happiness__happiness__front__still__standing_clapping",
+      "name": "[standing | emotion | happiness | happiness | front | still] Standing Clapping (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -3565,9 +4279,15 @@
       ]
     },
     {
-      "id": "appear_emotion_standing_clapping",
-      "name": "Standing Clapping (appear at random x)",
+      "id": "appear__standing__emotion__happiness__happiness__front__still__standing_clapping",
+      "name": "[standing | emotion | happiness | happiness | front | still] Standing Clapping (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -3602,9 +4322,15 @@
       ]
     },
     {
-      "id": "at_emotion_standing_clapping_4",
-      "name": "Standing Clapping 4 (at current position)",
+      "id": "at__sitting__emotion__happiness__happiness__front__still__standing_clapping_4",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Standing Clapping 4 (at current position)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -3616,7 +4342,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -3625,9 +4351,15 @@
       ]
     },
     {
-      "id": "appear_emotion_standing_clapping_4",
-      "name": "Standing Clapping 4 (appear at random x)",
+      "id": "appear__sitting__emotion__happiness__happiness__front__still__standing_clapping_4",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Standing Clapping 4 (appear at random x)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -3653,7 +4385,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -3662,9 +4394,15 @@
       ]
     },
     {
-      "id": "at_emotion_standing_fist_pump_1",
-      "name": "Standing Fist Pump 1 (at current position)",
+      "id": "at__sitting__emotion__happiness__happiness__front__still__standing_fist_pump_1",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Standing Fist Pump 1 (at current position)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -3676,7 +4414,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -3685,9 +4423,15 @@
       ]
     },
     {
-      "id": "appear_emotion_standing_fist_pump_1",
-      "name": "Standing Fist Pump 1 (appear at random x)",
+      "id": "appear__sitting__emotion__happiness__happiness__front__still__standing_fist_pump_1",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Standing Fist Pump 1 (appear at random x)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -3713,7 +4457,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -3722,9 +4466,15 @@
       ]
     },
     {
-      "id": "at_emotion_standing_yes_fist_pump",
-      "name": "Standing Yes Fist Pump (at current position)",
+      "id": "at__standing__emotion__happiness__happiness__front__still__standing_yes_fist_pump",
+      "name": "[standing | emotion | happiness | happiness | front | still] Standing Yes Fist Pump (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -3745,9 +4495,15 @@
       ]
     },
     {
-      "id": "appear_emotion_standing_yes_fist_pump",
-      "name": "Standing Yes Fist Pump (appear at random x)",
+      "id": "appear__standing__emotion__happiness__happiness__front__still__standing_yes_fist_pump",
+      "name": "[standing | emotion | happiness | happiness | front | still] Standing Yes Fist Pump (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -3782,9 +4538,15 @@
       ]
     },
     {
-      "id": "at_emotion_standing_up_from_chair_and_appreciative_clapping",
-      "name": "Standing Up From Chair And Appreciative Clapping (at current position)",
+      "id": "at__sitting__emotion__happiness__happiness__front__still__standing_up_from_chair_and_appreciative_clapping",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Standing Up From Chair And Appreciative Clapping (at current position)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -3796,7 +4558,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -3805,9 +4567,15 @@
       ]
     },
     {
-      "id": "appear_emotion_standing_up_from_chair_and_appreciative_clapping",
-      "name": "Standing Up From Chair And Appreciative Clapping (appear at random x)",
+      "id": "appear__sitting__emotion__happiness__happiness__front__still__standing_up_from_chair_and_appreciative_clapping",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Standing Up From Chair And Appreciative Clapping (appear at random x)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -3833,7 +4601,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -3842,9 +4610,15 @@
       ]
     },
     {
-      "id": "at_emotion_standing_up_from_chair_and_clapping",
-      "name": "Standing Up From Chair And Clapping (at current position)",
+      "id": "at__sitting__emotion__happiness__happiness__front__still__standing_up_from_chair_and_clapping",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Standing Up From Chair And Clapping (at current position)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -3856,7 +4630,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -3865,9 +4639,15 @@
       ]
     },
     {
-      "id": "appear_emotion_standing_up_from_chair_and_clapping",
-      "name": "Standing Up From Chair And Clapping (appear at random x)",
+      "id": "appear__sitting__emotion__happiness__happiness__front__still__standing_up_from_chair_and_clapping",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Standing Up From Chair And Clapping (appear at random x)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -3893,7 +4673,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -3902,9 +4682,15 @@
       ]
     },
     {
-      "id": "at_emotion_standing_up_from_chair_and_clapping_high",
-      "name": "Standing Up From Chair And Clapping High (at current position)",
+      "id": "at__sitting__emotion__happiness__happiness__front__still__standing_up_from_chair_and_clapping_high",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Standing Up From Chair And Clapping High (at current position)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -3916,7 +4702,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -3925,9 +4711,15 @@
       ]
     },
     {
-      "id": "appear_emotion_standing_up_from_chair_and_clapping_high",
-      "name": "Standing Up From Chair And Clapping High (appear at random x)",
+      "id": "appear__sitting__emotion__happiness__happiness__front__still__standing_up_from_chair_and_clapping_high",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Standing Up From Chair And Clapping High (appear at random x)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -3953,7 +4745,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -3962,9 +4754,15 @@
       ]
     },
     {
-      "id": "at_emotion_standing_up_from_chair_and_clapping_with_fast_repeated_claps",
-      "name": "Standing Up From Chair And Clapping With Fast Repeated Claps (at current position)",
+      "id": "at__sitting__emotion__happiness__happiness__front__still__standing_up_from_chair_and_clapping_with_fast_repeated_claps",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Standing Up From Chair And Clapping With Fast Repeated Claps (at current position)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -3976,7 +4774,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -3985,9 +4783,15 @@
       ]
     },
     {
-      "id": "appear_emotion_standing_up_from_chair_and_clapping_with_fast_repeated_claps",
-      "name": "Standing Up From Chair And Clapping With Fast Repeated Claps (appear at random x)",
+      "id": "appear__sitting__emotion__happiness__happiness__front__still__standing_up_from_chair_and_clapping_with_fast_repeated_claps",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Standing Up From Chair And Clapping With Fast Repeated Claps (appear at random x)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -4013,7 +4817,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -4022,9 +4826,15 @@
       ]
     },
     {
-      "id": "at_emotion_standing_up_from_chair_and_clapping_with_wide_arm_movements",
-      "name": "Standing Up From Chair And Clapping With Wide Arm Movements (at current position)",
+      "id": "at__sitting__emotion__happiness__happiness__front__still__standing_up_from_chair_and_clapping_with_wide_arm_movements",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Standing Up From Chair And Clapping With Wide Arm Movements (at current position)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -4036,7 +4846,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -4045,9 +4855,15 @@
       ]
     },
     {
-      "id": "appear_emotion_standing_up_from_chair_and_clapping_with_wide_arm_movements",
-      "name": "Standing Up From Chair And Clapping With Wide Arm Movements (appear at random x)",
+      "id": "appear__sitting__emotion__happiness__happiness__front__still__standing_up_from_chair_and_clapping_with_wide_arm_movements",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Standing Up From Chair And Clapping With Wide Arm Movements (appear at random x)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -4073,7 +4889,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -4082,9 +4898,15 @@
       ]
     },
     {
-      "id": "at_emotion_standing_up_from_chair_and_intense_yes_fist_pump",
-      "name": "Standing Up From Chair And Intense Yes Fist Pump (at current position)",
+      "id": "at__sitting__emotion__happiness__happiness__front__still__standing_up_from_chair_and_intense_yes_fist_pump",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Standing Up From Chair And Intense Yes Fist Pump (at current position)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -4096,7 +4918,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -4105,9 +4927,15 @@
       ]
     },
     {
-      "id": "appear_emotion_standing_up_from_chair_and_intense_yes_fist_pump",
-      "name": "Standing Up From Chair And Intense Yes Fist Pump (appear at random x)",
+      "id": "appear__sitting__emotion__happiness__happiness__front__still__standing_up_from_chair_and_intense_yes_fist_pump",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Standing Up From Chair And Intense Yes Fist Pump (appear at random x)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -4133,7 +4961,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -4142,9 +4970,15 @@
       ]
     },
     {
-      "id": "at_emotion_standing_up_from_chair_and_yes_fist_pump",
-      "name": "Standing Up From Chair And Yes Fist Pump (at current position)",
+      "id": "at__sitting__emotion__happiness__happiness__front__still__standing_up_from_chair_and_yes_fist_pump",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Standing Up From Chair And Yes Fist Pump (at current position)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -4156,7 +4990,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -4165,9 +4999,15 @@
       ]
     },
     {
-      "id": "appear_emotion_standing_up_from_chair_and_yes_fist_pump",
-      "name": "Standing Up From Chair And Yes Fist Pump (appear at random x)",
+      "id": "appear__sitting__emotion__happiness__happiness__front__still__standing_up_from_chair_and_yes_fist_pump",
+      "name": "[sitting | emotion | happiness | happiness | front | still] Standing Up From Chair And Yes Fist Pump (appear at random x)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "happiness",
+      "group": "happiness",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -4193,7 +5033,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -4202,69 +5042,15 @@
       ]
     },
     {
-      "id": "at_emotion_fearful_backward_running",
-      "name": "Fearful Backward Running (at current position)",
+      "id": "at__standing__emotion__fear__fear__front__still__terrified_reaction",
+      "name": "[standing | emotion | fear | fear | front | still] Terrified Reaction (at current position)",
+      "state": "standing",
       "category": "emotion",
-      "source": "at_position",
-      "steps": [
-        {
-          "type": "animate",
-          "animation": "Fearful_Backward_Running",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "appear_emotion_fearful_backward_running",
-      "name": "Fearful Backward Running (appear at random x)",
-      "category": "emotion",
-      "source": "appear_random",
-      "steps": [
-        {
-          "type": "teleport_random",
-          "xs": [
-            -13,
-            -10,
-            -5,
-            0,
-            5,
-            10,
-            13
-          ],
-          "y": 0,
-          "z": 0
-        },
-        {
-          "type": "animate",
-          "animation": "Fearful_Backward_Running",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "at_emotion_terrified_reaction",
-      "name": "Terrified Reaction (at current position)",
-      "category": "emotion",
+      "subCategory": "fear",
+      "group": "fear",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -4285,9 +5071,15 @@
       ]
     },
     {
-      "id": "appear_emotion_terrified_reaction",
-      "name": "Terrified Reaction (appear at random x)",
+      "id": "appear__standing__emotion__fear__fear__front__still__terrified_reaction",
+      "name": "[standing | emotion | fear | fear | front | still] Terrified Reaction (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "fear",
+      "group": "fear",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -4322,9 +5114,15 @@
       ]
     },
     {
-      "id": "at_emotion_relieved_sigh",
-      "name": "Relieved Sigh (at current position)",
+      "id": "at__standing__emotion__relief__relief__front__still__relieved_sigh",
+      "name": "[standing | emotion | relief | relief | front | still] Relieved Sigh (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "relief",
+      "group": "relief",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -4345,9 +5143,15 @@
       ]
     },
     {
-      "id": "appear_emotion_relieved_sigh",
-      "name": "Relieved Sigh (appear at random x)",
+      "id": "appear__standing__emotion__relief__relief__front__still__relieved_sigh",
+      "name": "[standing | emotion | relief | relief | front | still] Relieved Sigh (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "relief",
+      "group": "relief",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -4382,9 +5186,15 @@
       ]
     },
     {
-      "id": "at_emotion_bored_idle",
-      "name": "Bored Idle (at current position)",
+      "id": "at__standing__emotion__boredom__boredom__front__still__bored_idle",
+      "name": "[standing | emotion | boredom | boredom | front | still] Bored Idle (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "boredom",
+      "group": "boredom",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -4405,9 +5215,15 @@
       ]
     },
     {
-      "id": "appear_emotion_bored_idle",
-      "name": "Bored Idle (appear at random x)",
+      "id": "appear__standing__emotion__boredom__boredom__front__still__bored_idle",
+      "name": "[standing | emotion | boredom | boredom | front | still] Bored Idle (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "boredom",
+      "group": "boredom",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -4442,9 +5258,15 @@
       ]
     },
     {
-      "id": "at_emotion_cocky_confident_gesture",
-      "name": "Cocky Confident Gesture (at current position)",
+      "id": "at__standing__emotion__confidence__confidence__front__still__cocky_confident_gesture",
+      "name": "[standing | emotion | confidence | confidence | front | still] Cocky Confident Gesture (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "confidence",
+      "group": "confidence",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -4465,9 +5287,15 @@
       ]
     },
     {
-      "id": "appear_emotion_cocky_confident_gesture",
-      "name": "Cocky Confident Gesture (appear at random x)",
+      "id": "appear__standing__emotion__confidence__confidence__front__still__cocky_confident_gesture",
+      "name": "[standing | emotion | confidence | confidence | front | still] Cocky Confident Gesture (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "confidence",
+      "group": "confidence",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -4502,9 +5330,15 @@
       ]
     },
     {
-      "id": "at_emotion_loser_gesture",
-      "name": "Loser Gesture (at current position)",
+      "id": "at__standing__emotion__confidence__confidence__front__still__loser_gesture",
+      "name": "[standing | emotion | confidence | confidence | front | still] Loser Gesture (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "confidence",
+      "group": "confidence",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -4525,9 +5359,15 @@
       ]
     },
     {
-      "id": "appear_emotion_loser_gesture",
-      "name": "Loser Gesture (appear at random x)",
+      "id": "appear__standing__emotion__confidence__confidence__front__still__loser_gesture",
+      "name": "[standing | emotion | confidence | confidence | front | still] Loser Gesture (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "confidence",
+      "group": "confidence",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -4562,9 +5402,15 @@
       ]
     },
     {
-      "id": "at_emotion_sitting_gangster_style",
-      "name": "Sitting Gangster Style (at current position)",
+      "id": "at__sitting__emotion__confidence__confidence__front__still__sitting_gangster_style",
+      "name": "[sitting | emotion | confidence | confidence | front | still] Sitting Gangster Style (at current position)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "confidence",
+      "group": "confidence",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -4576,7 +5422,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -4585,9 +5431,15 @@
       ]
     },
     {
-      "id": "appear_emotion_sitting_gangster_style",
-      "name": "Sitting Gangster Style (appear at random x)",
+      "id": "appear__sitting__emotion__confidence__confidence__front__still__sitting_gangster_style",
+      "name": "[sitting | emotion | confidence | confidence | front | still] Sitting Gangster Style (appear at random x)",
+      "state": "sitting",
       "category": "emotion",
+      "subCategory": "confidence",
+      "group": "confidence",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -4613,7 +5465,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -4622,129 +5474,15 @@
       ]
     },
     {
-      "id": "at_emotion_walking_gentleman",
-      "name": "Walking Gentleman (at current position)",
+      "id": "at__standing__emotion__bashful__bashful__front__still__bashful_gesture",
+      "name": "[standing | emotion | bashful | bashful | front | still] Bashful Gesture (at current position)",
+      "state": "standing",
       "category": "emotion",
-      "source": "at_position",
-      "steps": [
-        {
-          "type": "animate",
-          "animation": "Walking_Gentleman",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "appear_emotion_walking_gentleman",
-      "name": "Walking Gentleman (appear at random x)",
-      "category": "emotion",
-      "source": "appear_random",
-      "steps": [
-        {
-          "type": "teleport_random",
-          "xs": [
-            -13,
-            -10,
-            -5,
-            0,
-            5,
-            10,
-            13
-          ],
-          "y": 0,
-          "z": 0
-        },
-        {
-          "type": "animate",
-          "animation": "Walking_Gentleman",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "at_emotion_walking_with_attitude",
-      "name": "Walking With Attitude (at current position)",
-      "category": "emotion",
-      "source": "at_position",
-      "steps": [
-        {
-          "type": "animate",
-          "animation": "Walking_With_Attitude",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "appear_emotion_walking_with_attitude",
-      "name": "Walking With Attitude (appear at random x)",
-      "category": "emotion",
-      "source": "appear_random",
-      "steps": [
-        {
-          "type": "teleport_random",
-          "xs": [
-            -13,
-            -10,
-            -5,
-            0,
-            5,
-            10,
-            13
-          ],
-          "y": 0,
-          "z": 0
-        },
-        {
-          "type": "animate",
-          "animation": "Walking_With_Attitude",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "at_emotion_bashful_gesture",
-      "name": "Bashful Gesture (at current position)",
-      "category": "emotion",
+      "subCategory": "bashful",
+      "group": "bashful",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -4765,9 +5503,15 @@
       ]
     },
     {
-      "id": "appear_emotion_bashful_gesture",
-      "name": "Bashful Gesture (appear at random x)",
+      "id": "appear__standing__emotion__bashful__bashful__front__still__bashful_gesture",
+      "name": "[standing | emotion | bashful | bashful | front | still] Bashful Gesture (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "bashful",
+      "group": "bashful",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -4802,9 +5546,15 @@
       ]
     },
     {
-      "id": "at_emotion_crazy_gesture",
-      "name": "Crazy Gesture (at current position)",
+      "id": "at__standing__emotion__playful__playful__front__still__crazy_gesture",
+      "name": "[standing | emotion | playful | playful | front | still] Crazy Gesture (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "playful",
+      "group": "playful",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -4825,9 +5575,15 @@
       ]
     },
     {
-      "id": "appear_emotion_crazy_gesture",
-      "name": "Crazy Gesture (appear at random x)",
+      "id": "appear__standing__emotion__playful__playful__front__still__crazy_gesture",
+      "name": "[standing | emotion | playful | playful | front | still] Crazy Gesture (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "playful",
+      "group": "playful",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -4862,9 +5618,15 @@
       ]
     },
     {
-      "id": "at_emotion_whatever_gesture",
-      "name": "Whatever Gesture (at current position)",
+      "id": "at__standing__emotion__playful__playful__front__still__whatever_gesture",
+      "name": "[standing | emotion | playful | playful | front | still] Whatever Gesture (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "playful",
+      "group": "playful",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -4885,9 +5647,15 @@
       ]
     },
     {
-      "id": "appear_emotion_whatever_gesture",
-      "name": "Whatever Gesture (appear at random x)",
+      "id": "appear__standing__emotion__playful__playful__front__still__whatever_gesture",
+      "name": "[standing | emotion | playful | playful | front | still] Whatever Gesture (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "playful",
+      "group": "playful",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -4922,9 +5690,15 @@
       ]
     },
     {
-      "id": "at_emotion_blowing_a_kiss",
-      "name": "Blowing A Kiss (at current position)",
+      "id": "at__standing__emotion__extra__extra__front__still__blowing_a_kiss",
+      "name": "[standing | emotion | extra | extra | front | still] Blowing A Kiss (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "extra",
+      "group": "extra",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -4945,9 +5719,15 @@
       ]
     },
     {
-      "id": "appear_emotion_blowing_a_kiss",
-      "name": "Blowing A Kiss (appear at random x)",
+      "id": "appear__standing__emotion__extra__extra__front__still__blowing_a_kiss",
+      "name": "[standing | emotion | extra | extra | front | still] Blowing A Kiss (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "extra",
+      "group": "extra",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -4982,9 +5762,15 @@
       ]
     },
     {
-      "id": "at_emotion_expressing_gratitude_gesture",
-      "name": "Expressing Gratitude Gesture (at current position)",
+      "id": "at__standing__emotion__extra__extra__front__still__expressing_gratitude_gesture",
+      "name": "[standing | emotion | extra | extra | front | still] Expressing Gratitude Gesture (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "extra",
+      "group": "extra",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -5005,9 +5791,15 @@
       ]
     },
     {
-      "id": "appear_emotion_expressing_gratitude_gesture",
-      "name": "Expressing Gratitude Gesture (appear at random x)",
+      "id": "appear__standing__emotion__extra__extra__front__still__expressing_gratitude_gesture",
+      "name": "[standing | emotion | extra | extra | front | still] Expressing Gratitude Gesture (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "extra",
+      "group": "extra",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -5042,9 +5834,15 @@
       ]
     },
     {
-      "id": "at_emotion_rejection_gesture",
-      "name": "Rejection Gesture (at current position)",
+      "id": "at__standing__emotion__extra__extra__front__still__rejection_gesture",
+      "name": "[standing | emotion | extra | extra | front | still] Rejection Gesture (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "extra",
+      "group": "extra",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -5065,9 +5863,15 @@
       ]
     },
     {
-      "id": "appear_emotion_rejection_gesture",
-      "name": "Rejection Gesture (appear at random x)",
+      "id": "appear__standing__emotion__extra__extra__front__still__rejection_gesture",
+      "name": "[standing | emotion | extra | extra | front | still] Rejection Gesture (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "extra",
+      "group": "extra",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -5102,9 +5906,15 @@
       ]
     },
     {
-      "id": "at_emotion_taunting_self_praise",
-      "name": "Taunting Self Praise (at current position)",
+      "id": "at__standing__emotion__extra__extra__front__still__taunting_self_praise",
+      "name": "[standing | emotion | extra | extra | front | still] Taunting Self Praise (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "extra",
+      "group": "extra",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -5125,9 +5935,15 @@
       ]
     },
     {
-      "id": "appear_emotion_taunting_self_praise",
-      "name": "Taunting Self Praise (appear at random x)",
+      "id": "appear__standing__emotion__extra__extra__front__still__taunting_self_praise",
+      "name": "[standing | emotion | extra | extra | front | still] Taunting Self Praise (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "extra",
+      "group": "extra",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -5162,9 +5978,15 @@
       ]
     },
     {
-      "id": "at_emotion_whispering_a_secret",
-      "name": "Whispering A Secret (at current position)",
+      "id": "at__standing__emotion__extra__extra__front__still__whispering_a_secret",
+      "name": "[standing | emotion | extra | extra | front | still] Whispering A Secret (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "extra",
+      "group": "extra",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -5185,9 +6007,15 @@
       ]
     },
     {
-      "id": "appear_emotion_whispering_a_secret",
-      "name": "Whispering A Secret (appear at random x)",
+      "id": "appear__standing__emotion__extra__extra__front__still__whispering_a_secret",
+      "name": "[standing | emotion | extra | extra | front | still] Whispering A Secret (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "extra",
+      "group": "extra",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -5222,9 +6050,15 @@
       ]
     },
     {
-      "id": "at_emotion_yawning_gesture",
-      "name": "Yawning Gesture (at current position)",
+      "id": "at__standing__emotion__extra__extra__front__still__yawning_gesture",
+      "name": "[standing | emotion | extra | extra | front | still] Yawning Gesture (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "extra",
+      "group": "extra",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -5245,9 +6079,15 @@
       ]
     },
     {
-      "id": "appear_emotion_yawning_gesture",
-      "name": "Yawning Gesture (appear at random x)",
+      "id": "appear__standing__emotion__extra__extra__front__still__yawning_gesture",
+      "name": "[standing | emotion | extra | extra | front | still] Yawning Gesture (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "extra",
+      "group": "extra",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -5282,9 +6122,15 @@
       ]
     },
     {
-      "id": "at_emotion_wiping_sweat_gesture",
-      "name": "Wiping Sweat Gesture (at current position)",
+      "id": "at__standing__emotion__extra__extra__front__still__wiping_sweat_gesture",
+      "name": "[standing | emotion | extra | extra | front | still] Wiping Sweat Gesture (at current position)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "extra",
+      "group": "extra",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -5305,9 +6151,15 @@
       ]
     },
     {
-      "id": "appear_emotion_wiping_sweat_gesture",
-      "name": "Wiping Sweat Gesture (appear at random x)",
+      "id": "appear__standing__emotion__extra__extra__front__still__wiping_sweat_gesture",
+      "name": "[standing | emotion | extra | extra | front | still] Wiping Sweat Gesture (appear at random x)",
+      "state": "standing",
       "category": "emotion",
+      "subCategory": "extra",
+      "group": "extra",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {

@@ -1,0 +1,4018 @@
+# Walk_all_behaviour.txt
+# ---------------------------------------------------------------------------
+# PACK        : Walk_all_behaviour
+# GENERATED   : 342 behaviours
+# CLIPS       : 18 walking clips × 19 patterns
+# ID FORMAT   : <variant>__<state>__<category>__<subCategory>__<group>__<face>__<motion>__<clip>__<sourceSuffix>
+# FACE        : facing direction (front | front_right | right | back_right | back | back_left | left | front_left)
+# MOTION      : still (in place) | moving (translates across screen)
+# VARIANT     : at (no appear_random — walk patterns are single-variant)
+# SOURCE      : entry | across | across_back | halfway | from_current | home
+# EDGE        : ±19 (across) | STOP_EDGE ±18 (entry)
+# ENTRY STOPS : left=[-13,-10,-5,0] | right=[13,10,5,0]
+# HALFWAY     : 2 random stops per direction (-13..13, avoid 0)
+# IDLE SETTLE : Standing_Idle_Breathing
+# ---------------------------------------------------------------------------
+
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_entry
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_chill__entry_from_left_stop_neg13
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Chill, loop) + move→(x=-13, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_chill__entry_from_left_stop_neg10
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Chill, loop) + move→(x=-10, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_chill__entry_from_left_stop_neg5
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Chill, loop) + move→(x=-5, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_chill__entry_from_left_stop_0
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Chill, loop) + move→(x=0, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_chill__entry_from_right_stop_13
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Chill, loop) + move→(x=13, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_chill__entry_from_right_stop_10
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Chill, loop) + move→(x=10, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_chill__entry_from_right_stop_5
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Chill, loop) + move→(x=5, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_chill__entry_from_right_stop_0
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Chill, loop) + move→(x=0, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_across
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_across__left__moving__walking_chill__across_right_to_left
+    source    : across
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 2
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Chill, loop) + move→(x=-19, speed=3))
+
+  CLIP: at__standing__walking__walk__walking_across__right__moving__walking_chill__across_left_to_right
+    source    : across
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 2
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Chill, loop) + move→(x=19, speed=3))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_across_back
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_across_back__left__moving__walking_chill__across_back_right_to_left
+    source    : across_back
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 4
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Chill, loop) + move→(x=-19, speed=3)) → rotate(y=180°) → parallel(animate(Walking_Chill, loop) + move→(x=19, speed=3))
+
+  CLIP: at__standing__walking__walk__walking_across_back__right__moving__walking_chill__across_back_left_to_right
+    source    : across_back
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 4
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Chill, loop) + move→(x=19, speed=3)) → rotate(y=180°) → parallel(animate(Walking_Chill, loop) + move→(x=-19, speed=3))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_halfway
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_halfway__right__moving__walking_chill__halfway_from_left_stop_13
+    source    : halfway
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Chill, loop) + move→(x=13, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__right__moving__walking_chill__halfway_from_left_stop_neg5
+    source    : halfway
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Chill, loop) + move→(x=-5, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__left__moving__walking_chill__halfway_from_right_stop_neg13
+    source    : halfway
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Chill, loop) + move→(x=-13, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__left__moving__walking_chill__halfway_from_right_stop_neg4
+    source    : halfway
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Chill, loop) + move→(x=-4, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_from_current
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_from_current__right__moving__walking_chill__from_current_to_right
+    source    : from_current
+    direction : to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 1
+
+    step-seq  : parallel(animate(Walking_Chill, loop) + move→(x=19, speed=3))
+
+  CLIP: at__standing__walking__walk__walking_from_current__left__moving__walking_chill__from_current_to_left
+    source    : from_current
+    direction : to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 1
+
+    step-seq  : parallel(animate(Walking_Chill, loop) + move→(x=-19, speed=3))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_home
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_home__front__moving__walking_chill__home
+    source    : home
+    direction : to_center
+    face      : front
+    motion    : moving
+    rotation  : 0°
+    steps     : 4
+
+    step-seq  : parallel(animate(Walking_Chill, loop) + move→(x=0, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_entry
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_furious_and_angry__entry_from_left_stop_neg13
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Furious_And_Angry, loop) + move→(x=-13, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_furious_and_angry__entry_from_left_stop_neg10
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Furious_And_Angry, loop) + move→(x=-10, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_furious_and_angry__entry_from_left_stop_neg5
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Furious_And_Angry, loop) + move→(x=-5, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_furious_and_angry__entry_from_left_stop_0
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Furious_And_Angry, loop) + move→(x=0, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_furious_and_angry__entry_from_right_stop_13
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Furious_And_Angry, loop) + move→(x=13, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_furious_and_angry__entry_from_right_stop_10
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Furious_And_Angry, loop) + move→(x=10, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_furious_and_angry__entry_from_right_stop_5
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Furious_And_Angry, loop) + move→(x=5, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_furious_and_angry__entry_from_right_stop_0
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Furious_And_Angry, loop) + move→(x=0, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_across
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_across__left__moving__walking_furious_and_angry__across_right_to_left
+    source    : across
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 2
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Furious_And_Angry, loop) + move→(x=-19, speed=4))
+
+  CLIP: at__standing__walking__walk__walking_across__right__moving__walking_furious_and_angry__across_left_to_right
+    source    : across
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 2
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Furious_And_Angry, loop) + move→(x=19, speed=4))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_across_back
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_across_back__left__moving__walking_furious_and_angry__across_back_right_to_left
+    source    : across_back
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 4
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Furious_And_Angry, loop) + move→(x=-19, speed=4)) → rotate(y=180°) → parallel(animate(Walking_Furious_And_Angry, loop) + move→(x=19, speed=4))
+
+  CLIP: at__standing__walking__walk__walking_across_back__right__moving__walking_furious_and_angry__across_back_left_to_right
+    source    : across_back
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 4
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Furious_And_Angry, loop) + move→(x=19, speed=4)) → rotate(y=180°) → parallel(animate(Walking_Furious_And_Angry, loop) + move→(x=-19, speed=4))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_halfway
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_halfway__right__moving__walking_furious_and_angry__halfway_from_left_stop_8
+    source    : halfway
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Furious_And_Angry, loop) + move→(x=8, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__right__moving__walking_furious_and_angry__halfway_from_left_stop_6
+    source    : halfway
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Furious_And_Angry, loop) + move→(x=6, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__left__moving__walking_furious_and_angry__halfway_from_right_stop_7
+    source    : halfway
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Furious_And_Angry, loop) + move→(x=7, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__left__moving__walking_furious_and_angry__halfway_from_right_stop_9
+    source    : halfway
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Furious_And_Angry, loop) + move→(x=9, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_from_current
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_from_current__right__moving__walking_furious_and_angry__from_current_to_right
+    source    : from_current
+    direction : to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 1
+
+    step-seq  : parallel(animate(Walking_Furious_And_Angry, loop) + move→(x=19, speed=4))
+
+  CLIP: at__standing__walking__walk__walking_from_current__left__moving__walking_furious_and_angry__from_current_to_left
+    source    : from_current
+    direction : to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 1
+
+    step-seq  : parallel(animate(Walking_Furious_And_Angry, loop) + move→(x=-19, speed=4))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_home
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_home__front__moving__walking_furious_and_angry__home
+    source    : home
+    direction : to_center
+    face      : front
+    motion    : moving
+    rotation  : 0°
+    steps     : 4
+
+    step-seq  : parallel(animate(Walking_Furious_And_Angry, loop) + move→(x=0, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_entry
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_gentleman__entry_from_left_stop_neg13
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Gentleman, loop) + move→(x=-13, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_gentleman__entry_from_left_stop_neg10
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Gentleman, loop) + move→(x=-10, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_gentleman__entry_from_left_stop_neg5
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Gentleman, loop) + move→(x=-5, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_gentleman__entry_from_left_stop_0
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Gentleman, loop) + move→(x=0, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_gentleman__entry_from_right_stop_13
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Gentleman, loop) + move→(x=13, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_gentleman__entry_from_right_stop_10
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Gentleman, loop) + move→(x=10, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_gentleman__entry_from_right_stop_5
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Gentleman, loop) + move→(x=5, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_gentleman__entry_from_right_stop_0
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Gentleman, loop) + move→(x=0, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_across
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_across__left__moving__walking_gentleman__across_right_to_left
+    source    : across
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 2
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Gentleman, loop) + move→(x=-19, speed=3))
+
+  CLIP: at__standing__walking__walk__walking_across__right__moving__walking_gentleman__across_left_to_right
+    source    : across
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 2
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Gentleman, loop) + move→(x=19, speed=3))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_across_back
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_across_back__left__moving__walking_gentleman__across_back_right_to_left
+    source    : across_back
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 4
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Gentleman, loop) + move→(x=-19, speed=3)) → rotate(y=180°) → parallel(animate(Walking_Gentleman, loop) + move→(x=19, speed=3))
+
+  CLIP: at__standing__walking__walk__walking_across_back__right__moving__walking_gentleman__across_back_left_to_right
+    source    : across_back
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 4
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Gentleman, loop) + move→(x=19, speed=3)) → rotate(y=180°) → parallel(animate(Walking_Gentleman, loop) + move→(x=-19, speed=3))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_halfway
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_halfway__right__moving__walking_gentleman__halfway_from_left_stop_neg13
+    source    : halfway
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Gentleman, loop) + move→(x=-13, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__right__moving__walking_gentleman__halfway_from_left_stop_neg9
+    source    : halfway
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Gentleman, loop) + move→(x=-9, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__left__moving__walking_gentleman__halfway_from_right_stop_neg2
+    source    : halfway
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Gentleman, loop) + move→(x=-2, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__left__moving__walking_gentleman__halfway_from_right_stop_11
+    source    : halfway
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Gentleman, loop) + move→(x=11, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_from_current
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_from_current__right__moving__walking_gentleman__from_current_to_right
+    source    : from_current
+    direction : to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 1
+
+    step-seq  : parallel(animate(Walking_Gentleman, loop) + move→(x=19, speed=3))
+
+  CLIP: at__standing__walking__walk__walking_from_current__left__moving__walking_gentleman__from_current_to_left
+    source    : from_current
+    direction : to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 1
+
+    step-seq  : parallel(animate(Walking_Gentleman, loop) + move→(x=-19, speed=3))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_home
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_home__front__moving__walking_gentleman__home
+    source    : home
+    direction : to_center
+    face      : front
+    motion    : moving
+    rotation  : 0°
+    steps     : 4
+
+    step-seq  : parallel(animate(Walking_Gentleman, loop) + move→(x=0, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_entry
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_holding_object_with_both_hands__entry_from_left_stop_neg13
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Holding_Object_With_Both_Hands, loop) + move→(x=-13, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_holding_object_with_both_hands__entry_from_left_stop_neg10
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Holding_Object_With_Both_Hands, loop) + move→(x=-10, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_holding_object_with_both_hands__entry_from_left_stop_neg5
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Holding_Object_With_Both_Hands, loop) + move→(x=-5, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_holding_object_with_both_hands__entry_from_left_stop_0
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Holding_Object_With_Both_Hands, loop) + move→(x=0, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_holding_object_with_both_hands__entry_from_right_stop_13
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Holding_Object_With_Both_Hands, loop) + move→(x=13, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_holding_object_with_both_hands__entry_from_right_stop_10
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Holding_Object_With_Both_Hands, loop) + move→(x=10, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_holding_object_with_both_hands__entry_from_right_stop_5
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Holding_Object_With_Both_Hands, loop) + move→(x=5, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_holding_object_with_both_hands__entry_from_right_stop_0
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Holding_Object_With_Both_Hands, loop) + move→(x=0, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_across
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_across__left__moving__walking_holding_object_with_both_hands__across_right_to_left
+    source    : across
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 2
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Holding_Object_With_Both_Hands, loop) + move→(x=-19, speed=4))
+
+  CLIP: at__standing__walking__walk__walking_across__right__moving__walking_holding_object_with_both_hands__across_left_to_right
+    source    : across
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 2
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Holding_Object_With_Both_Hands, loop) + move→(x=19, speed=4))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_across_back
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_across_back__left__moving__walking_holding_object_with_both_hands__across_back_right_to_left
+    source    : across_back
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 4
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Holding_Object_With_Both_Hands, loop) + move→(x=-19, speed=4)) → rotate(y=180°) → parallel(animate(Walking_Holding_Object_With_Both_Hands, loop) + move→(x=19, speed=4))
+
+  CLIP: at__standing__walking__walk__walking_across_back__right__moving__walking_holding_object_with_both_hands__across_back_left_to_right
+    source    : across_back
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 4
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Holding_Object_With_Both_Hands, loop) + move→(x=19, speed=4)) → rotate(y=180°) → parallel(animate(Walking_Holding_Object_With_Both_Hands, loop) + move→(x=-19, speed=4))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_halfway
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_halfway__right__moving__walking_holding_object_with_both_hands__halfway_from_left_stop_neg8
+    source    : halfway
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Holding_Object_With_Both_Hands, loop) + move→(x=-8, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__right__moving__walking_holding_object_with_both_hands__halfway_from_left_stop_2
+    source    : halfway
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Holding_Object_With_Both_Hands, loop) + move→(x=2, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__left__moving__walking_holding_object_with_both_hands__halfway_from_right_stop_1
+    source    : halfway
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Holding_Object_With_Both_Hands, loop) + move→(x=1, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__left__moving__walking_holding_object_with_both_hands__halfway_from_right_stop_neg13
+    source    : halfway
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Holding_Object_With_Both_Hands, loop) + move→(x=-13, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_from_current
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_from_current__right__moving__walking_holding_object_with_both_hands__from_current_to_right
+    source    : from_current
+    direction : to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 1
+
+    step-seq  : parallel(animate(Walking_Holding_Object_With_Both_Hands, loop) + move→(x=19, speed=4))
+
+  CLIP: at__standing__walking__walk__walking_from_current__left__moving__walking_holding_object_with_both_hands__from_current_to_left
+    source    : from_current
+    direction : to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 1
+
+    step-seq  : parallel(animate(Walking_Holding_Object_With_Both_Hands, loop) + move→(x=-19, speed=4))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_home
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_home__front__moving__walking_holding_object_with_both_hands__home
+    source    : home
+    direction : to_center
+    face      : front
+    motion    : moving
+    rotation  : 0°
+    steps     : 4
+
+    step-seq  : parallel(animate(Walking_Holding_Object_With_Both_Hands, loop) + move→(x=0, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_entry
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_in_boxing_guard__entry_from_left_stop_neg13
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_In_Boxing_Guard, loop) + move→(x=-13, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_in_boxing_guard__entry_from_left_stop_neg10
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_In_Boxing_Guard, loop) + move→(x=-10, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_in_boxing_guard__entry_from_left_stop_neg5
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_In_Boxing_Guard, loop) + move→(x=-5, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_in_boxing_guard__entry_from_left_stop_0
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_In_Boxing_Guard, loop) + move→(x=0, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_in_boxing_guard__entry_from_right_stop_13
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_In_Boxing_Guard, loop) + move→(x=13, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_in_boxing_guard__entry_from_right_stop_10
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_In_Boxing_Guard, loop) + move→(x=10, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_in_boxing_guard__entry_from_right_stop_5
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_In_Boxing_Guard, loop) + move→(x=5, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_in_boxing_guard__entry_from_right_stop_0
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_In_Boxing_Guard, loop) + move→(x=0, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_across
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_across__left__moving__walking_in_boxing_guard__across_right_to_left
+    source    : across
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 2
+
+    step-seq  : teleport(19) → parallel(animate(Walking_In_Boxing_Guard, loop) + move→(x=-19, speed=4))
+
+  CLIP: at__standing__walking__walk__walking_across__right__moving__walking_in_boxing_guard__across_left_to_right
+    source    : across
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 2
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_In_Boxing_Guard, loop) + move→(x=19, speed=4))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_across_back
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_across_back__left__moving__walking_in_boxing_guard__across_back_right_to_left
+    source    : across_back
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 4
+
+    step-seq  : teleport(19) → parallel(animate(Walking_In_Boxing_Guard, loop) + move→(x=-19, speed=4)) → rotate(y=180°) → parallel(animate(Walking_In_Boxing_Guard, loop) + move→(x=19, speed=4))
+
+  CLIP: at__standing__walking__walk__walking_across_back__right__moving__walking_in_boxing_guard__across_back_left_to_right
+    source    : across_back
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 4
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_In_Boxing_Guard, loop) + move→(x=19, speed=4)) → rotate(y=180°) → parallel(animate(Walking_In_Boxing_Guard, loop) + move→(x=-19, speed=4))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_halfway
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_halfway__right__moving__walking_in_boxing_guard__halfway_from_left_stop_neg10
+    source    : halfway
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_In_Boxing_Guard, loop) + move→(x=-10, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__right__moving__walking_in_boxing_guard__halfway_from_left_stop_1
+    source    : halfway
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_In_Boxing_Guard, loop) + move→(x=1, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__left__moving__walking_in_boxing_guard__halfway_from_right_stop_neg12
+    source    : halfway
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(19) → parallel(animate(Walking_In_Boxing_Guard, loop) + move→(x=-12, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__left__moving__walking_in_boxing_guard__halfway_from_right_stop_neg5
+    source    : halfway
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(19) → parallel(animate(Walking_In_Boxing_Guard, loop) + move→(x=-5, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_from_current
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_from_current__right__moving__walking_in_boxing_guard__from_current_to_right
+    source    : from_current
+    direction : to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 1
+
+    step-seq  : parallel(animate(Walking_In_Boxing_Guard, loop) + move→(x=19, speed=4))
+
+  CLIP: at__standing__walking__walk__walking_from_current__left__moving__walking_in_boxing_guard__from_current_to_left
+    source    : from_current
+    direction : to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 1
+
+    step-seq  : parallel(animate(Walking_In_Boxing_Guard, loop) + move→(x=-19, speed=4))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_home
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_home__front__moving__walking_in_boxing_guard__home
+    source    : home
+    direction : to_center
+    face      : front
+    motion    : moving
+    rotation  : 0°
+    steps     : 4
+
+    step-seq  : parallel(animate(Walking_In_Boxing_Guard, loop) + move→(x=0, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_entry
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_less_unconscious__entry_from_left_stop_neg13
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Less_Unconscious, loop) + move→(x=-13, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_less_unconscious__entry_from_left_stop_neg10
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Less_Unconscious, loop) + move→(x=-10, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_less_unconscious__entry_from_left_stop_neg5
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Less_Unconscious, loop) + move→(x=-5, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_less_unconscious__entry_from_left_stop_0
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Less_Unconscious, loop) + move→(x=0, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_less_unconscious__entry_from_right_stop_13
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Less_Unconscious, loop) + move→(x=13, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_less_unconscious__entry_from_right_stop_10
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Less_Unconscious, loop) + move→(x=10, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_less_unconscious__entry_from_right_stop_5
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Less_Unconscious, loop) + move→(x=5, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_less_unconscious__entry_from_right_stop_0
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Less_Unconscious, loop) + move→(x=0, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_across
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_across__left__moving__walking_less_unconscious__across_right_to_left
+    source    : across
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 2
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Less_Unconscious, loop) + move→(x=-19, speed=2.5))
+
+  CLIP: at__standing__walking__walk__walking_across__right__moving__walking_less_unconscious__across_left_to_right
+    source    : across
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 2
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Less_Unconscious, loop) + move→(x=19, speed=2.5))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_across_back
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_across_back__left__moving__walking_less_unconscious__across_back_right_to_left
+    source    : across_back
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 4
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Less_Unconscious, loop) + move→(x=-19, speed=2.5)) → rotate(y=180°) → parallel(animate(Walking_Less_Unconscious, loop) + move→(x=19, speed=2.5))
+
+  CLIP: at__standing__walking__walk__walking_across_back__right__moving__walking_less_unconscious__across_back_left_to_right
+    source    : across_back
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 4
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Less_Unconscious, loop) + move→(x=19, speed=2.5)) → rotate(y=180°) → parallel(animate(Walking_Less_Unconscious, loop) + move→(x=-19, speed=2.5))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_halfway
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_halfway__right__moving__walking_less_unconscious__halfway_from_left_stop_4
+    source    : halfway
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Less_Unconscious, loop) + move→(x=4, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__right__moving__walking_less_unconscious__halfway_from_left_stop_8
+    source    : halfway
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Less_Unconscious, loop) + move→(x=8, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__left__moving__walking_less_unconscious__halfway_from_right_stop_neg3
+    source    : halfway
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Less_Unconscious, loop) + move→(x=-3, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__left__moving__walking_less_unconscious__halfway_from_right_stop_13
+    source    : halfway
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Less_Unconscious, loop) + move→(x=13, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_from_current
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_from_current__right__moving__walking_less_unconscious__from_current_to_right
+    source    : from_current
+    direction : to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 1
+
+    step-seq  : parallel(animate(Walking_Less_Unconscious, loop) + move→(x=19, speed=2.5))
+
+  CLIP: at__standing__walking__walk__walking_from_current__left__moving__walking_less_unconscious__from_current_to_left
+    source    : from_current
+    direction : to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 1
+
+    step-seq  : parallel(animate(Walking_Less_Unconscious, loop) + move→(x=-19, speed=2.5))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_home
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_home__front__moving__walking_less_unconscious__home
+    source    : home
+    direction : to_center
+    face      : front
+    motion    : moving
+    rotation  : 0°
+    steps     : 4
+
+    step-seq  : parallel(animate(Walking_Less_Unconscious, loop) + move→(x=0, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_entry
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_more_unconscious__entry_from_left_stop_neg13
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_More_Unconscious, loop) + move→(x=-13, speed=2)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_more_unconscious__entry_from_left_stop_neg10
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_More_Unconscious, loop) + move→(x=-10, speed=2)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_more_unconscious__entry_from_left_stop_neg5
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_More_Unconscious, loop) + move→(x=-5, speed=2)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_more_unconscious__entry_from_left_stop_0
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_More_Unconscious, loop) + move→(x=0, speed=2)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_more_unconscious__entry_from_right_stop_13
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_More_Unconscious, loop) + move→(x=13, speed=2)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_more_unconscious__entry_from_right_stop_10
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_More_Unconscious, loop) + move→(x=10, speed=2)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_more_unconscious__entry_from_right_stop_5
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_More_Unconscious, loop) + move→(x=5, speed=2)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_more_unconscious__entry_from_right_stop_0
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_More_Unconscious, loop) + move→(x=0, speed=2)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_across
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_across__left__moving__walking_more_unconscious__across_right_to_left
+    source    : across
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 2
+
+    step-seq  : teleport(19) → parallel(animate(Walking_More_Unconscious, loop) + move→(x=-19, speed=2))
+
+  CLIP: at__standing__walking__walk__walking_across__right__moving__walking_more_unconscious__across_left_to_right
+    source    : across
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 2
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_More_Unconscious, loop) + move→(x=19, speed=2))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_across_back
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_across_back__left__moving__walking_more_unconscious__across_back_right_to_left
+    source    : across_back
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 4
+
+    step-seq  : teleport(19) → parallel(animate(Walking_More_Unconscious, loop) + move→(x=-19, speed=2)) → rotate(y=180°) → parallel(animate(Walking_More_Unconscious, loop) + move→(x=19, speed=2))
+
+  CLIP: at__standing__walking__walk__walking_across_back__right__moving__walking_more_unconscious__across_back_left_to_right
+    source    : across_back
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 4
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_More_Unconscious, loop) + move→(x=19, speed=2)) → rotate(y=180°) → parallel(animate(Walking_More_Unconscious, loop) + move→(x=-19, speed=2))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_halfway
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_halfway__right__moving__walking_more_unconscious__halfway_from_left_stop_8
+    source    : halfway
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_More_Unconscious, loop) + move→(x=8, speed=2)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__right__moving__walking_more_unconscious__halfway_from_left_stop_6
+    source    : halfway
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_More_Unconscious, loop) + move→(x=6, speed=2)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__left__moving__walking_more_unconscious__halfway_from_right_stop_neg13
+    source    : halfway
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(19) → parallel(animate(Walking_More_Unconscious, loop) + move→(x=-13, speed=2)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__left__moving__walking_more_unconscious__halfway_from_right_stop_9
+    source    : halfway
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(19) → parallel(animate(Walking_More_Unconscious, loop) + move→(x=9, speed=2)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_from_current
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_from_current__right__moving__walking_more_unconscious__from_current_to_right
+    source    : from_current
+    direction : to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 1
+
+    step-seq  : parallel(animate(Walking_More_Unconscious, loop) + move→(x=19, speed=2))
+
+  CLIP: at__standing__walking__walk__walking_from_current__left__moving__walking_more_unconscious__from_current_to_left
+    source    : from_current
+    direction : to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 1
+
+    step-seq  : parallel(animate(Walking_More_Unconscious, loop) + move→(x=-19, speed=2))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_home
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_home__front__moving__walking_more_unconscious__home
+    source    : home
+    direction : to_center
+    face      : front
+    motion    : moving
+    rotation  : 0°
+    steps     : 4
+
+    step-seq  : parallel(animate(Walking_More_Unconscious, loop) + move→(x=0, speed=2)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_entry
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_normal__entry_from_left_stop_neg13
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Normal, loop) + move→(x=-13, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_normal__entry_from_left_stop_neg10
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Normal, loop) + move→(x=-10, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_normal__entry_from_left_stop_neg5
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Normal, loop) + move→(x=-5, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_normal__entry_from_left_stop_0
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Normal, loop) + move→(x=0, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_normal__entry_from_right_stop_13
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Normal, loop) + move→(x=13, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_normal__entry_from_right_stop_10
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Normal, loop) + move→(x=10, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_normal__entry_from_right_stop_5
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Normal, loop) + move→(x=5, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_normal__entry_from_right_stop_0
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Normal, loop) + move→(x=0, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_across
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_across__left__moving__walking_normal__across_right_to_left
+    source    : across
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 2
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Normal, loop) + move→(x=-19, speed=4))
+
+  CLIP: at__standing__walking__walk__walking_across__right__moving__walking_normal__across_left_to_right
+    source    : across
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 2
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Normal, loop) + move→(x=19, speed=4))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_across_back
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_across_back__left__moving__walking_normal__across_back_right_to_left
+    source    : across_back
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 4
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Normal, loop) + move→(x=-19, speed=4)) → rotate(y=180°) → parallel(animate(Walking_Normal, loop) + move→(x=19, speed=4))
+
+  CLIP: at__standing__walking__walk__walking_across_back__right__moving__walking_normal__across_back_left_to_right
+    source    : across_back
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 4
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Normal, loop) + move→(x=19, speed=4)) → rotate(y=180°) → parallel(animate(Walking_Normal, loop) + move→(x=-19, speed=4))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_halfway
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_halfway__right__moving__walking_normal__halfway_from_left_stop_neg2
+    source    : halfway
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Normal, loop) + move→(x=-2, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__right__moving__walking_normal__halfway_from_left_stop_neg6
+    source    : halfway
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Normal, loop) + move→(x=-6, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__left__moving__walking_normal__halfway_from_right_stop_neg7
+    source    : halfway
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Normal, loop) + move→(x=-7, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__left__moving__walking_normal__halfway_from_right_stop_neg5
+    source    : halfway
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Normal, loop) + move→(x=-5, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_from_current
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_from_current__right__moving__walking_normal__from_current_to_right
+    source    : from_current
+    direction : to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 1
+
+    step-seq  : parallel(animate(Walking_Normal, loop) + move→(x=19, speed=4))
+
+  CLIP: at__standing__walking__walk__walking_from_current__left__moving__walking_normal__from_current_to_left
+    source    : from_current
+    direction : to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 1
+
+    step-seq  : parallel(animate(Walking_Normal, loop) + move→(x=-19, speed=4))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_home
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_home__front__moving__walking_normal__home
+    source    : home
+    direction : to_center
+    face      : front
+    motion    : moving
+    rotation  : 0°
+    steps     : 4
+
+    step-seq  : parallel(animate(Walking_Normal, loop) + move→(x=0, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_entry
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_sideways_in_boxing_guard_1__entry_from_left_stop_neg13
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Sideways_In_Boxing_Guard_1, loop) + move→(x=-13, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_sideways_in_boxing_guard_1__entry_from_left_stop_neg10
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Sideways_In_Boxing_Guard_1, loop) + move→(x=-10, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_sideways_in_boxing_guard_1__entry_from_left_stop_neg5
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Sideways_In_Boxing_Guard_1, loop) + move→(x=-5, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_sideways_in_boxing_guard_1__entry_from_left_stop_0
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Sideways_In_Boxing_Guard_1, loop) + move→(x=0, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_sideways_in_boxing_guard_1__entry_from_right_stop_13
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Sideways_In_Boxing_Guard_1, loop) + move→(x=13, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_sideways_in_boxing_guard_1__entry_from_right_stop_10
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Sideways_In_Boxing_Guard_1, loop) + move→(x=10, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_sideways_in_boxing_guard_1__entry_from_right_stop_5
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Sideways_In_Boxing_Guard_1, loop) + move→(x=5, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_sideways_in_boxing_guard_1__entry_from_right_stop_0
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Sideways_In_Boxing_Guard_1, loop) + move→(x=0, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_across
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_across__left__moving__walking_sideways_in_boxing_guard_1__across_right_to_left
+    source    : across
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 2
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Sideways_In_Boxing_Guard_1, loop) + move→(x=-19, speed=4))
+
+  CLIP: at__standing__walking__walk__walking_across__right__moving__walking_sideways_in_boxing_guard_1__across_left_to_right
+    source    : across
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 2
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Sideways_In_Boxing_Guard_1, loop) + move→(x=19, speed=4))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_across_back
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_across_back__left__moving__walking_sideways_in_boxing_guard_1__across_back_right_to_left
+    source    : across_back
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 4
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Sideways_In_Boxing_Guard_1, loop) + move→(x=-19, speed=4)) → rotate(y=180°) → parallel(animate(Walking_Sideways_In_Boxing_Guard_1, loop) + move→(x=19, speed=4))
+
+  CLIP: at__standing__walking__walk__walking_across_back__right__moving__walking_sideways_in_boxing_guard_1__across_back_left_to_right
+    source    : across_back
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 4
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Sideways_In_Boxing_Guard_1, loop) + move→(x=19, speed=4)) → rotate(y=180°) → parallel(animate(Walking_Sideways_In_Boxing_Guard_1, loop) + move→(x=-19, speed=4))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_halfway
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_halfway__right__moving__walking_sideways_in_boxing_guard_1__halfway_from_left_stop_13
+    source    : halfway
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Sideways_In_Boxing_Guard_1, loop) + move→(x=13, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__right__moving__walking_sideways_in_boxing_guard_1__halfway_from_left_stop_6
+    source    : halfway
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Sideways_In_Boxing_Guard_1, loop) + move→(x=6, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__left__moving__walking_sideways_in_boxing_guard_1__halfway_from_right_stop_3
+    source    : halfway
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Sideways_In_Boxing_Guard_1, loop) + move→(x=3, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__left__moving__walking_sideways_in_boxing_guard_1__halfway_from_right_stop_neg11
+    source    : halfway
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Sideways_In_Boxing_Guard_1, loop) + move→(x=-11, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_from_current
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_from_current__right__moving__walking_sideways_in_boxing_guard_1__from_current_to_right
+    source    : from_current
+    direction : to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 1
+
+    step-seq  : parallel(animate(Walking_Sideways_In_Boxing_Guard_1, loop) + move→(x=19, speed=4))
+
+  CLIP: at__standing__walking__walk__walking_from_current__left__moving__walking_sideways_in_boxing_guard_1__from_current_to_left
+    source    : from_current
+    direction : to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 1
+
+    step-seq  : parallel(animate(Walking_Sideways_In_Boxing_Guard_1, loop) + move→(x=-19, speed=4))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_home
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_home__front__moving__walking_sideways_in_boxing_guard_1__home
+    source    : home
+    direction : to_center
+    face      : front
+    motion    : moving
+    rotation  : 0°
+    steps     : 4
+
+    step-seq  : parallel(animate(Walking_Sideways_In_Boxing_Guard_1, loop) + move→(x=0, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_entry
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_sideways_in_boxing_guard_2__entry_from_left_stop_neg13
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Sideways_In_Boxing_Guard_2, loop) + move→(x=-13, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_sideways_in_boxing_guard_2__entry_from_left_stop_neg10
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Sideways_In_Boxing_Guard_2, loop) + move→(x=-10, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_sideways_in_boxing_guard_2__entry_from_left_stop_neg5
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Sideways_In_Boxing_Guard_2, loop) + move→(x=-5, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_sideways_in_boxing_guard_2__entry_from_left_stop_0
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Sideways_In_Boxing_Guard_2, loop) + move→(x=0, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_sideways_in_boxing_guard_2__entry_from_right_stop_13
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Sideways_In_Boxing_Guard_2, loop) + move→(x=13, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_sideways_in_boxing_guard_2__entry_from_right_stop_10
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Sideways_In_Boxing_Guard_2, loop) + move→(x=10, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_sideways_in_boxing_guard_2__entry_from_right_stop_5
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Sideways_In_Boxing_Guard_2, loop) + move→(x=5, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_sideways_in_boxing_guard_2__entry_from_right_stop_0
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Sideways_In_Boxing_Guard_2, loop) + move→(x=0, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_across
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_across__left__moving__walking_sideways_in_boxing_guard_2__across_right_to_left
+    source    : across
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 2
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Sideways_In_Boxing_Guard_2, loop) + move→(x=-19, speed=4))
+
+  CLIP: at__standing__walking__walk__walking_across__right__moving__walking_sideways_in_boxing_guard_2__across_left_to_right
+    source    : across
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 2
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Sideways_In_Boxing_Guard_2, loop) + move→(x=19, speed=4))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_across_back
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_across_back__left__moving__walking_sideways_in_boxing_guard_2__across_back_right_to_left
+    source    : across_back
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 4
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Sideways_In_Boxing_Guard_2, loop) + move→(x=-19, speed=4)) → rotate(y=180°) → parallel(animate(Walking_Sideways_In_Boxing_Guard_2, loop) + move→(x=19, speed=4))
+
+  CLIP: at__standing__walking__walk__walking_across_back__right__moving__walking_sideways_in_boxing_guard_2__across_back_left_to_right
+    source    : across_back
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 4
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Sideways_In_Boxing_Guard_2, loop) + move→(x=19, speed=4)) → rotate(y=180°) → parallel(animate(Walking_Sideways_In_Boxing_Guard_2, loop) + move→(x=-19, speed=4))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_halfway
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_halfway__right__moving__walking_sideways_in_boxing_guard_2__halfway_from_left_stop_9
+    source    : halfway
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Sideways_In_Boxing_Guard_2, loop) + move→(x=9, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__right__moving__walking_sideways_in_boxing_guard_2__halfway_from_left_stop_neg5
+    source    : halfway
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Sideways_In_Boxing_Guard_2, loop) + move→(x=-5, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__left__moving__walking_sideways_in_boxing_guard_2__halfway_from_right_stop_12
+    source    : halfway
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Sideways_In_Boxing_Guard_2, loop) + move→(x=12, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__left__moving__walking_sideways_in_boxing_guard_2__halfway_from_right_stop_7
+    source    : halfway
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Sideways_In_Boxing_Guard_2, loop) + move→(x=7, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_from_current
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_from_current__right__moving__walking_sideways_in_boxing_guard_2__from_current_to_right
+    source    : from_current
+    direction : to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 1
+
+    step-seq  : parallel(animate(Walking_Sideways_In_Boxing_Guard_2, loop) + move→(x=19, speed=4))
+
+  CLIP: at__standing__walking__walk__walking_from_current__left__moving__walking_sideways_in_boxing_guard_2__from_current_to_left
+    source    : from_current
+    direction : to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 1
+
+    step-seq  : parallel(animate(Walking_Sideways_In_Boxing_Guard_2, loop) + move→(x=-19, speed=4))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_home
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_home__front__moving__walking_sideways_in_boxing_guard_2__home
+    source    : home
+    direction : to_center
+    face      : front
+    motion    : moving
+    rotation  : 0°
+    steps     : 4
+
+    step-seq  : parallel(animate(Walking_Sideways_In_Boxing_Guard_2, loop) + move→(x=0, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_entry
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_sneaking__entry_from_left_stop_neg13
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Sneaking, loop) + move→(x=-13, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_sneaking__entry_from_left_stop_neg10
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Sneaking, loop) + move→(x=-10, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_sneaking__entry_from_left_stop_neg5
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Sneaking, loop) + move→(x=-5, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_sneaking__entry_from_left_stop_0
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Sneaking, loop) + move→(x=0, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_sneaking__entry_from_right_stop_13
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Sneaking, loop) + move→(x=13, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_sneaking__entry_from_right_stop_10
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Sneaking, loop) + move→(x=10, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_sneaking__entry_from_right_stop_5
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Sneaking, loop) + move→(x=5, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_sneaking__entry_from_right_stop_0
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Sneaking, loop) + move→(x=0, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_across
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_across__left__moving__walking_sneaking__across_right_to_left
+    source    : across
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 2
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Sneaking, loop) + move→(x=-19, speed=2.5))
+
+  CLIP: at__standing__walking__walk__walking_across__right__moving__walking_sneaking__across_left_to_right
+    source    : across
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 2
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Sneaking, loop) + move→(x=19, speed=2.5))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_across_back
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_across_back__left__moving__walking_sneaking__across_back_right_to_left
+    source    : across_back
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 4
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Sneaking, loop) + move→(x=-19, speed=2.5)) → rotate(y=180°) → parallel(animate(Walking_Sneaking, loop) + move→(x=19, speed=2.5))
+
+  CLIP: at__standing__walking__walk__walking_across_back__right__moving__walking_sneaking__across_back_left_to_right
+    source    : across_back
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 4
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Sneaking, loop) + move→(x=19, speed=2.5)) → rotate(y=180°) → parallel(animate(Walking_Sneaking, loop) + move→(x=-19, speed=2.5))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_halfway
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_halfway__right__moving__walking_sneaking__halfway_from_left_stop_neg8
+    source    : halfway
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Sneaking, loop) + move→(x=-8, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__right__moving__walking_sneaking__halfway_from_left_stop_1
+    source    : halfway
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Sneaking, loop) + move→(x=1, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__left__moving__walking_sneaking__halfway_from_right_stop_neg6
+    source    : halfway
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Sneaking, loop) + move→(x=-6, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__left__moving__walking_sneaking__halfway_from_right_stop_neg10
+    source    : halfway
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Sneaking, loop) + move→(x=-10, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_from_current
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_from_current__right__moving__walking_sneaking__from_current_to_right
+    source    : from_current
+    direction : to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 1
+
+    step-seq  : parallel(animate(Walking_Sneaking, loop) + move→(x=19, speed=2.5))
+
+  CLIP: at__standing__walking__walk__walking_from_current__left__moving__walking_sneaking__from_current_to_left
+    source    : from_current
+    direction : to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 1
+
+    step-seq  : parallel(animate(Walking_Sneaking, loop) + move→(x=-19, speed=2.5))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_home
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_home__front__moving__walking_sneaking__home
+    source    : home
+    direction : to_center
+    face      : front
+    motion    : moving
+    rotation  : 0°
+    steps     : 4
+
+    step-seq  : parallel(animate(Walking_Sneaking, loop) + move→(x=0, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_entry
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_standard__entry_from_left_stop_neg13
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Standard, loop) + move→(x=-13, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_standard__entry_from_left_stop_neg10
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Standard, loop) + move→(x=-10, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_standard__entry_from_left_stop_neg5
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Standard, loop) + move→(x=-5, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_standard__entry_from_left_stop_0
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Standard, loop) + move→(x=0, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_standard__entry_from_right_stop_13
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Standard, loop) + move→(x=13, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_standard__entry_from_right_stop_10
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Standard, loop) + move→(x=10, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_standard__entry_from_right_stop_5
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Standard, loop) + move→(x=5, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_standard__entry_from_right_stop_0
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Standard, loop) + move→(x=0, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_across
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_across__left__moving__walking_standard__across_right_to_left
+    source    : across
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 2
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Standard, loop) + move→(x=-19, speed=4))
+
+  CLIP: at__standing__walking__walk__walking_across__right__moving__walking_standard__across_left_to_right
+    source    : across
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 2
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Standard, loop) + move→(x=19, speed=4))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_across_back
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_across_back__left__moving__walking_standard__across_back_right_to_left
+    source    : across_back
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 4
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Standard, loop) + move→(x=-19, speed=4)) → rotate(y=180°) → parallel(animate(Walking_Standard, loop) + move→(x=19, speed=4))
+
+  CLIP: at__standing__walking__walk__walking_across_back__right__moving__walking_standard__across_back_left_to_right
+    source    : across_back
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 4
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Standard, loop) + move→(x=19, speed=4)) → rotate(y=180°) → parallel(animate(Walking_Standard, loop) + move→(x=-19, speed=4))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_halfway
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_halfway__right__moving__walking_standard__halfway_from_left_stop_13
+    source    : halfway
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Standard, loop) + move→(x=13, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__right__moving__walking_standard__halfway_from_left_stop_2
+    source    : halfway
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Standard, loop) + move→(x=2, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__left__moving__walking_standard__halfway_from_right_stop_6
+    source    : halfway
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Standard, loop) + move→(x=6, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__left__moving__walking_standard__halfway_from_right_stop_neg11
+    source    : halfway
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Standard, loop) + move→(x=-11, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_from_current
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_from_current__right__moving__walking_standard__from_current_to_right
+    source    : from_current
+    direction : to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 1
+
+    step-seq  : parallel(animate(Walking_Standard, loop) + move→(x=19, speed=4))
+
+  CLIP: at__standing__walking__walk__walking_from_current__left__moving__walking_standard__from_current_to_left
+    source    : from_current
+    direction : to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 1
+
+    step-seq  : parallel(animate(Walking_Standard, loop) + move→(x=-19, speed=4))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_home
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_home__front__moving__walking_standard__home
+    source    : home
+    direction : to_center
+    face      : front
+    motion    : moving
+    rotation  : 0°
+    steps     : 4
+
+    step-seq  : parallel(animate(Walking_Standard, loop) + move→(x=0, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_entry
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_stealth_1__entry_from_left_stop_neg13
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Stealth_1, loop) + move→(x=-13, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_stealth_1__entry_from_left_stop_neg10
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Stealth_1, loop) + move→(x=-10, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_stealth_1__entry_from_left_stop_neg5
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Stealth_1, loop) + move→(x=-5, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_stealth_1__entry_from_left_stop_0
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Stealth_1, loop) + move→(x=0, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_stealth_1__entry_from_right_stop_13
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Stealth_1, loop) + move→(x=13, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_stealth_1__entry_from_right_stop_10
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Stealth_1, loop) + move→(x=10, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_stealth_1__entry_from_right_stop_5
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Stealth_1, loop) + move→(x=5, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_stealth_1__entry_from_right_stop_0
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Stealth_1, loop) + move→(x=0, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_across
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_across__left__moving__walking_stealth_1__across_right_to_left
+    source    : across
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 2
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Stealth_1, loop) + move→(x=-19, speed=3))
+
+  CLIP: at__standing__walking__walk__walking_across__right__moving__walking_stealth_1__across_left_to_right
+    source    : across
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 2
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Stealth_1, loop) + move→(x=19, speed=3))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_across_back
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_across_back__left__moving__walking_stealth_1__across_back_right_to_left
+    source    : across_back
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 4
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Stealth_1, loop) + move→(x=-19, speed=3)) → rotate(y=180°) → parallel(animate(Walking_Stealth_1, loop) + move→(x=19, speed=3))
+
+  CLIP: at__standing__walking__walk__walking_across_back__right__moving__walking_stealth_1__across_back_left_to_right
+    source    : across_back
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 4
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Stealth_1, loop) + move→(x=19, speed=3)) → rotate(y=180°) → parallel(animate(Walking_Stealth_1, loop) + move→(x=-19, speed=3))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_halfway
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_halfway__right__moving__walking_stealth_1__halfway_from_left_stop_neg1
+    source    : halfway
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Stealth_1, loop) + move→(x=-1, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__right__moving__walking_stealth_1__halfway_from_left_stop_9
+    source    : halfway
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Stealth_1, loop) + move→(x=9, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__left__moving__walking_stealth_1__halfway_from_right_stop_neg6
+    source    : halfway
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Stealth_1, loop) + move→(x=-6, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__left__moving__walking_stealth_1__halfway_from_right_stop_13
+    source    : halfway
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Stealth_1, loop) + move→(x=13, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_from_current
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_from_current__right__moving__walking_stealth_1__from_current_to_right
+    source    : from_current
+    direction : to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 1
+
+    step-seq  : parallel(animate(Walking_Stealth_1, loop) + move→(x=19, speed=3))
+
+  CLIP: at__standing__walking__walk__walking_from_current__left__moving__walking_stealth_1__from_current_to_left
+    source    : from_current
+    direction : to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 1
+
+    step-seq  : parallel(animate(Walking_Stealth_1, loop) + move→(x=-19, speed=3))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_home
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_home__front__moving__walking_stealth_1__home
+    source    : home
+    direction : to_center
+    face      : front
+    motion    : moving
+    rotation  : 0°
+    steps     : 4
+
+    step-seq  : parallel(animate(Walking_Stealth_1, loop) + move→(x=0, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_entry
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_stealth_2__entry_from_left_stop_neg13
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Stealth_2, loop) + move→(x=-13, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_stealth_2__entry_from_left_stop_neg10
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Stealth_2, loop) + move→(x=-10, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_stealth_2__entry_from_left_stop_neg5
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Stealth_2, loop) + move→(x=-5, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_stealth_2__entry_from_left_stop_0
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Stealth_2, loop) + move→(x=0, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_stealth_2__entry_from_right_stop_13
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Stealth_2, loop) + move→(x=13, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_stealth_2__entry_from_right_stop_10
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Stealth_2, loop) + move→(x=10, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_stealth_2__entry_from_right_stop_5
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Stealth_2, loop) + move→(x=5, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_stealth_2__entry_from_right_stop_0
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Stealth_2, loop) + move→(x=0, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_across
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_across__left__moving__walking_stealth_2__across_right_to_left
+    source    : across
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 2
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Stealth_2, loop) + move→(x=-19, speed=3))
+
+  CLIP: at__standing__walking__walk__walking_across__right__moving__walking_stealth_2__across_left_to_right
+    source    : across
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 2
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Stealth_2, loop) + move→(x=19, speed=3))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_across_back
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_across_back__left__moving__walking_stealth_2__across_back_right_to_left
+    source    : across_back
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 4
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Stealth_2, loop) + move→(x=-19, speed=3)) → rotate(y=180°) → parallel(animate(Walking_Stealth_2, loop) + move→(x=19, speed=3))
+
+  CLIP: at__standing__walking__walk__walking_across_back__right__moving__walking_stealth_2__across_back_left_to_right
+    source    : across_back
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 4
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Stealth_2, loop) + move→(x=19, speed=3)) → rotate(y=180°) → parallel(animate(Walking_Stealth_2, loop) + move→(x=-19, speed=3))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_halfway
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_halfway__right__moving__walking_stealth_2__halfway_from_left_stop_neg1
+    source    : halfway
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Stealth_2, loop) + move→(x=-1, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__right__moving__walking_stealth_2__halfway_from_left_stop_neg4
+    source    : halfway
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Stealth_2, loop) + move→(x=-4, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__left__moving__walking_stealth_2__halfway_from_right_stop_neg8
+    source    : halfway
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Stealth_2, loop) + move→(x=-8, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__left__moving__walking_stealth_2__halfway_from_right_stop_11
+    source    : halfway
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Stealth_2, loop) + move→(x=11, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_from_current
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_from_current__right__moving__walking_stealth_2__from_current_to_right
+    source    : from_current
+    direction : to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 1
+
+    step-seq  : parallel(animate(Walking_Stealth_2, loop) + move→(x=19, speed=3))
+
+  CLIP: at__standing__walking__walk__walking_from_current__left__moving__walking_stealth_2__from_current_to_left
+    source    : from_current
+    direction : to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 1
+
+    step-seq  : parallel(animate(Walking_Stealth_2, loop) + move→(x=-19, speed=3))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_home
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_home__front__moving__walking_stealth_2__home
+    source    : home
+    direction : to_center
+    face      : front
+    motion    : moving
+    rotation  : 0°
+    steps     : 4
+
+    step-seq  : parallel(animate(Walking_Stealth_2, loop) + move→(x=0, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_entry
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_stealth_aiming_gun__entry_from_left_stop_neg13
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Stealth_Aiming_Gun, loop) + move→(x=-13, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_stealth_aiming_gun__entry_from_left_stop_neg10
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Stealth_Aiming_Gun, loop) + move→(x=-10, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_stealth_aiming_gun__entry_from_left_stop_neg5
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Stealth_Aiming_Gun, loop) + move→(x=-5, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_stealth_aiming_gun__entry_from_left_stop_0
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Stealth_Aiming_Gun, loop) + move→(x=0, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_stealth_aiming_gun__entry_from_right_stop_13
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Stealth_Aiming_Gun, loop) + move→(x=13, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_stealth_aiming_gun__entry_from_right_stop_10
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Stealth_Aiming_Gun, loop) + move→(x=10, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_stealth_aiming_gun__entry_from_right_stop_5
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Stealth_Aiming_Gun, loop) + move→(x=5, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_stealth_aiming_gun__entry_from_right_stop_0
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Stealth_Aiming_Gun, loop) + move→(x=0, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_across
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_across__left__moving__walking_stealth_aiming_gun__across_right_to_left
+    source    : across
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 2
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Stealth_Aiming_Gun, loop) + move→(x=-19, speed=3))
+
+  CLIP: at__standing__walking__walk__walking_across__right__moving__walking_stealth_aiming_gun__across_left_to_right
+    source    : across
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 2
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Stealth_Aiming_Gun, loop) + move→(x=19, speed=3))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_across_back
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_across_back__left__moving__walking_stealth_aiming_gun__across_back_right_to_left
+    source    : across_back
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 4
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Stealth_Aiming_Gun, loop) + move→(x=-19, speed=3)) → rotate(y=180°) → parallel(animate(Walking_Stealth_Aiming_Gun, loop) + move→(x=19, speed=3))
+
+  CLIP: at__standing__walking__walk__walking_across_back__right__moving__walking_stealth_aiming_gun__across_back_left_to_right
+    source    : across_back
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 4
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Stealth_Aiming_Gun, loop) + move→(x=19, speed=3)) → rotate(y=180°) → parallel(animate(Walking_Stealth_Aiming_Gun, loop) + move→(x=-19, speed=3))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_halfway
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_halfway__right__moving__walking_stealth_aiming_gun__halfway_from_left_stop_neg2
+    source    : halfway
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Stealth_Aiming_Gun, loop) + move→(x=-2, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__right__moving__walking_stealth_aiming_gun__halfway_from_left_stop_5
+    source    : halfway
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Stealth_Aiming_Gun, loop) + move→(x=5, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__left__moving__walking_stealth_aiming_gun__halfway_from_right_stop_3
+    source    : halfway
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Stealth_Aiming_Gun, loop) + move→(x=3, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__left__moving__walking_stealth_aiming_gun__halfway_from_right_stop_6
+    source    : halfway
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Stealth_Aiming_Gun, loop) + move→(x=6, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_from_current
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_from_current__right__moving__walking_stealth_aiming_gun__from_current_to_right
+    source    : from_current
+    direction : to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 1
+
+    step-seq  : parallel(animate(Walking_Stealth_Aiming_Gun, loop) + move→(x=19, speed=3))
+
+  CLIP: at__standing__walking__walk__walking_from_current__left__moving__walking_stealth_aiming_gun__from_current_to_left
+    source    : from_current
+    direction : to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 1
+
+    step-seq  : parallel(animate(Walking_Stealth_Aiming_Gun, loop) + move→(x=-19, speed=3))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_home
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_home__front__moving__walking_stealth_aiming_gun__home
+    source    : home
+    direction : to_center
+    face      : front
+    motion    : moving
+    rotation  : 0°
+    steps     : 4
+
+    step-seq  : parallel(animate(Walking_Stealth_Aiming_Gun, loop) + move→(x=0, speed=3)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_entry
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_stealth_aiming_gun_slow__entry_from_left_stop_neg13
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Stealth_Aiming_Gun_Slow, loop) + move→(x=-13, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_stealth_aiming_gun_slow__entry_from_left_stop_neg10
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Stealth_Aiming_Gun_Slow, loop) + move→(x=-10, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_stealth_aiming_gun_slow__entry_from_left_stop_neg5
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Stealth_Aiming_Gun_Slow, loop) + move→(x=-5, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_stealth_aiming_gun_slow__entry_from_left_stop_0
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_Stealth_Aiming_Gun_Slow, loop) + move→(x=0, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_stealth_aiming_gun_slow__entry_from_right_stop_13
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Stealth_Aiming_Gun_Slow, loop) + move→(x=13, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_stealth_aiming_gun_slow__entry_from_right_stop_10
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Stealth_Aiming_Gun_Slow, loop) + move→(x=10, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_stealth_aiming_gun_slow__entry_from_right_stop_5
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Stealth_Aiming_Gun_Slow, loop) + move→(x=5, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_stealth_aiming_gun_slow__entry_from_right_stop_0
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_Stealth_Aiming_Gun_Slow, loop) + move→(x=0, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_across
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_across__left__moving__walking_stealth_aiming_gun_slow__across_right_to_left
+    source    : across
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 2
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Stealth_Aiming_Gun_Slow, loop) + move→(x=-19, speed=2.5))
+
+  CLIP: at__standing__walking__walk__walking_across__right__moving__walking_stealth_aiming_gun_slow__across_left_to_right
+    source    : across
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 2
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Stealth_Aiming_Gun_Slow, loop) + move→(x=19, speed=2.5))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_across_back
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_across_back__left__moving__walking_stealth_aiming_gun_slow__across_back_right_to_left
+    source    : across_back
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 4
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Stealth_Aiming_Gun_Slow, loop) + move→(x=-19, speed=2.5)) → rotate(y=180°) → parallel(animate(Walking_Stealth_Aiming_Gun_Slow, loop) + move→(x=19, speed=2.5))
+
+  CLIP: at__standing__walking__walk__walking_across_back__right__moving__walking_stealth_aiming_gun_slow__across_back_left_to_right
+    source    : across_back
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 4
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Stealth_Aiming_Gun_Slow, loop) + move→(x=19, speed=2.5)) → rotate(y=180°) → parallel(animate(Walking_Stealth_Aiming_Gun_Slow, loop) + move→(x=-19, speed=2.5))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_halfway
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_halfway__right__moving__walking_stealth_aiming_gun_slow__halfway_from_left_stop_9
+    source    : halfway
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Stealth_Aiming_Gun_Slow, loop) + move→(x=9, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__right__moving__walking_stealth_aiming_gun_slow__halfway_from_left_stop_5
+    source    : halfway
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_Stealth_Aiming_Gun_Slow, loop) + move→(x=5, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__left__moving__walking_stealth_aiming_gun_slow__halfway_from_right_stop_4
+    source    : halfway
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Stealth_Aiming_Gun_Slow, loop) + move→(x=4, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__left__moving__walking_stealth_aiming_gun_slow__halfway_from_right_stop_neg6
+    source    : halfway
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(19) → parallel(animate(Walking_Stealth_Aiming_Gun_Slow, loop) + move→(x=-6, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_from_current
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_from_current__right__moving__walking_stealth_aiming_gun_slow__from_current_to_right
+    source    : from_current
+    direction : to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 1
+
+    step-seq  : parallel(animate(Walking_Stealth_Aiming_Gun_Slow, loop) + move→(x=19, speed=2.5))
+
+  CLIP: at__standing__walking__walk__walking_from_current__left__moving__walking_stealth_aiming_gun_slow__from_current_to_left
+    source    : from_current
+    direction : to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 1
+
+    step-seq  : parallel(animate(Walking_Stealth_Aiming_Gun_Slow, loop) + move→(x=-19, speed=2.5))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_home
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_home__front__moving__walking_stealth_aiming_gun_slow__home
+    source    : home
+    direction : to_center
+    face      : front
+    motion    : moving
+    rotation  : 0°
+    steps     : 4
+
+    step-seq  : parallel(animate(Walking_Stealth_Aiming_Gun_Slow, loop) + move→(x=0, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_entry
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_with_attitude__entry_from_left_stop_neg13
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_With_Attitude, loop) + move→(x=-13, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_with_attitude__entry_from_left_stop_neg10
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_With_Attitude, loop) + move→(x=-10, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_with_attitude__entry_from_left_stop_neg5
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_With_Attitude, loop) + move→(x=-5, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_with_attitude__entry_from_left_stop_0
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_With_Attitude, loop) + move→(x=0, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_with_attitude__entry_from_right_stop_13
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_With_Attitude, loop) + move→(x=13, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_with_attitude__entry_from_right_stop_10
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_With_Attitude, loop) + move→(x=10, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_with_attitude__entry_from_right_stop_5
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_With_Attitude, loop) + move→(x=5, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_with_attitude__entry_from_right_stop_0
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_With_Attitude, loop) + move→(x=0, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_across
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_across__left__moving__walking_with_attitude__across_right_to_left
+    source    : across
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 2
+
+    step-seq  : teleport(19) → parallel(animate(Walking_With_Attitude, loop) + move→(x=-19, speed=4))
+
+  CLIP: at__standing__walking__walk__walking_across__right__moving__walking_with_attitude__across_left_to_right
+    source    : across
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 2
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_With_Attitude, loop) + move→(x=19, speed=4))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_across_back
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_across_back__left__moving__walking_with_attitude__across_back_right_to_left
+    source    : across_back
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 4
+
+    step-seq  : teleport(19) → parallel(animate(Walking_With_Attitude, loop) + move→(x=-19, speed=4)) → rotate(y=180°) → parallel(animate(Walking_With_Attitude, loop) + move→(x=19, speed=4))
+
+  CLIP: at__standing__walking__walk__walking_across_back__right__moving__walking_with_attitude__across_back_left_to_right
+    source    : across_back
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 4
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_With_Attitude, loop) + move→(x=19, speed=4)) → rotate(y=180°) → parallel(animate(Walking_With_Attitude, loop) + move→(x=-19, speed=4))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_halfway
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_halfway__right__moving__walking_with_attitude__halfway_from_left_stop_2
+    source    : halfway
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_With_Attitude, loop) + move→(x=2, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__right__moving__walking_with_attitude__halfway_from_left_stop_12
+    source    : halfway
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_With_Attitude, loop) + move→(x=12, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__left__moving__walking_with_attitude__halfway_from_right_stop_11
+    source    : halfway
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(19) → parallel(animate(Walking_With_Attitude, loop) + move→(x=11, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__left__moving__walking_with_attitude__halfway_from_right_stop_5
+    source    : halfway
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(19) → parallel(animate(Walking_With_Attitude, loop) + move→(x=5, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_from_current
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_from_current__right__moving__walking_with_attitude__from_current_to_right
+    source    : from_current
+    direction : to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 1
+
+    step-seq  : parallel(animate(Walking_With_Attitude, loop) + move→(x=19, speed=4))
+
+  CLIP: at__standing__walking__walk__walking_from_current__left__moving__walking_with_attitude__from_current_to_left
+    source    : from_current
+    direction : to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 1
+
+    step-seq  : parallel(animate(Walking_With_Attitude, loop) + move→(x=-19, speed=4))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_home
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_home__front__moving__walking_with_attitude__home
+    source    : home
+    direction : to_center
+    face      : front
+    motion    : moving
+    rotation  : 0°
+    steps     : 4
+
+    step-seq  : parallel(animate(Walking_With_Attitude, loop) + move→(x=0, speed=4)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_entry
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_with_one_leg_injured__entry_from_left_stop_neg13
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_With_One_Leg_Injured, loop) + move→(x=-13, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_with_one_leg_injured__entry_from_left_stop_neg10
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_With_One_Leg_Injured, loop) + move→(x=-10, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_with_one_leg_injured__entry_from_left_stop_neg5
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_With_One_Leg_Injured, loop) + move→(x=-5, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__right__moving__walking_with_one_leg_injured__entry_from_left_stop_0
+    source    : entry
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-18) → parallel(animate(Walking_With_One_Leg_Injured, loop) + move→(x=0, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_with_one_leg_injured__entry_from_right_stop_13
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_With_One_Leg_Injured, loop) + move→(x=13, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_with_one_leg_injured__entry_from_right_stop_10
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_With_One_Leg_Injured, loop) + move→(x=10, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_with_one_leg_injured__entry_from_right_stop_5
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_With_One_Leg_Injured, loop) + move→(x=5, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_entry__left__moving__walking_with_one_leg_injured__entry_from_right_stop_0
+    source    : entry
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(18) → parallel(animate(Walking_With_One_Leg_Injured, loop) + move→(x=0, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_across
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_across__left__moving__walking_with_one_leg_injured__across_right_to_left
+    source    : across
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 2
+
+    step-seq  : teleport(19) → parallel(animate(Walking_With_One_Leg_Injured, loop) + move→(x=-19, speed=2.5))
+
+  CLIP: at__standing__walking__walk__walking_across__right__moving__walking_with_one_leg_injured__across_left_to_right
+    source    : across
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 2
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_With_One_Leg_Injured, loop) + move→(x=19, speed=2.5))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_across_back
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_across_back__left__moving__walking_with_one_leg_injured__across_back_right_to_left
+    source    : across_back
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 4
+
+    step-seq  : teleport(19) → parallel(animate(Walking_With_One_Leg_Injured, loop) + move→(x=-19, speed=2.5)) → rotate(y=180°) → parallel(animate(Walking_With_One_Leg_Injured, loop) + move→(x=19, speed=2.5))
+
+  CLIP: at__standing__walking__walk__walking_across_back__right__moving__walking_with_one_leg_injured__across_back_left_to_right
+    source    : across_back
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 4
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_With_One_Leg_Injured, loop) + move→(x=19, speed=2.5)) → rotate(y=180°) → parallel(animate(Walking_With_One_Leg_Injured, loop) + move→(x=-19, speed=2.5))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_halfway
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_halfway__right__moving__walking_with_one_leg_injured__halfway_from_left_stop_neg5
+    source    : halfway
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_With_One_Leg_Injured, loop) + move→(x=-5, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__right__moving__walking_with_one_leg_injured__halfway_from_left_stop_1
+    source    : halfway
+    direction : left_to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 5
+
+    step-seq  : teleport(-19) → parallel(animate(Walking_With_One_Leg_Injured, loop) + move→(x=1, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__left__moving__walking_with_one_leg_injured__halfway_from_right_stop_11
+    source    : halfway
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(19) → parallel(animate(Walking_With_One_Leg_Injured, loop) + move→(x=11, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: at__standing__walking__walk__walking_halfway__left__moving__walking_with_one_leg_injured__halfway_from_right_stop_8
+    source    : halfway
+    direction : right_to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 5
+
+    step-seq  : teleport(19) → parallel(animate(Walking_With_One_Leg_Injured, loop) + move→(x=8, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_from_current
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_from_current__right__moving__walking_with_one_leg_injured__from_current_to_right
+    source    : from_current
+    direction : to_right
+    face      : right
+    motion    : moving
+    rotation  : 90°
+    steps     : 1
+
+    step-seq  : parallel(animate(Walking_With_One_Leg_Injured, loop) + move→(x=19, speed=2.5))
+
+  CLIP: at__standing__walking__walk__walking_from_current__left__moving__walking_with_one_leg_injured__from_current_to_left
+    source    : from_current
+    direction : to_left
+    face      : left
+    motion    : moving
+    rotation  : -90°
+    steps     : 1
+
+    step-seq  : parallel(animate(Walking_With_One_Leg_Injured, loop) + move→(x=-19, speed=2.5))
+
+═══════════════════════════════════════════════════════════════
+GROUP: walking_home
+  state=standing | category=walking | subCategory=walk
+═══════════════════════════════════════════════════════════════
+
+  CLIP: at__standing__walking__walk__walking_home__front__moving__walking_with_one_leg_injured__home
+    source    : home
+    direction : to_center
+    face      : front
+    motion    : moving
+    rotation  : 0°
+    steps     : 4
+
+    step-seq  : parallel(animate(Walking_With_One_Leg_Injured, loop) + move→(x=0, speed=2.5)) → animate(Standing_Idle_Breathing, loop dur=0.35s) → rotate(y=0°) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+SUMMARY
+═══════════════════════════════════════════════════════════════
+
+  Total clips      : 18
+  Total behaviours : 342
+
+  By group:
+    walking_entry              144
+    walking_across             36
+    walking_across_back        36
+    walking_halfway            72
+    walking_from_current       36
+    walking_home               18
+
+  By face:
+    right          162
+    left           162
+    front          18
+
+  By motion:
+    moving         342
+
+  By source:
+    entry            144
+    across           36
+    across_back      36
+    halfway          72
+    from_current     36
+    home             18
+
+  By direction:
+    left_to_right    144
+    right_to_left    144
+    to_right         18
+    to_left          18
+    to_center        18
+
+  By state: standing
+  By category: walking
+  By subCategory: walk

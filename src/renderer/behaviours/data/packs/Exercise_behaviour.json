@@ -1,10 +1,16 @@
 {
-  "defaultBehaviour": "at_exercise_barbell_shoulder_squat_exercise",
+  "defaultBehaviour": "at__standing__exercise__strength__exercise_barbell_shoulder_squat__front__still__barbell_shoulder_squat_exercise",
   "behaviours": [
     {
-      "id": "at_exercise_barbell_shoulder_squat_exercise",
-      "name": "Barbell Shoulder Squat Exercise (at current position)",
+      "id": "at__standing__exercise__strength__exercise_barbell_shoulder_squat__front__still__barbell_shoulder_squat_exercise",
+      "name": "[standing | exercise | strength | exercise_barbell_shoulder_squat | front | still] Barbell Shoulder Squat Exercise (at current position)",
+      "state": "standing",
       "category": "exercise",
+      "subCategory": "strength",
+      "group": "exercise_barbell_shoulder_squat",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -25,9 +31,15 @@
       ]
     },
     {
-      "id": "appear_exercise_barbell_shoulder_squat_exercise",
-      "name": "Barbell Shoulder Squat Exercise (appear at random x)",
+      "id": "appear__standing__exercise__strength__exercise_barbell_shoulder_squat__front__still__barbell_shoulder_squat_exercise",
+      "name": "[standing | exercise | strength | exercise_barbell_shoulder_squat | front | still] Barbell Shoulder Squat Exercise (appear at random x)",
+      "state": "standing",
       "category": "exercise",
+      "subCategory": "strength",
+      "group": "exercise_barbell_shoulder_squat",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -62,9 +74,15 @@
       ]
     },
     {
-      "id": "at_exercise_bicep_curl",
-      "name": "Bicep Curl (at current position)",
+      "id": "at__standing__exercise__strength__exercise_bicep_curl__front__still__bicep_curl",
+      "name": "[standing | exercise | strength | exercise_bicep_curl | front | still] Bicep Curl (at current position)",
+      "state": "standing",
       "category": "exercise",
+      "subCategory": "strength",
+      "group": "exercise_bicep_curl",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -85,9 +103,15 @@
       ]
     },
     {
-      "id": "appear_exercise_bicep_curl",
-      "name": "Bicep Curl (appear at random x)",
+      "id": "appear__standing__exercise__strength__exercise_bicep_curl__front__still__bicep_curl",
+      "name": "[standing | exercise | strength | exercise_bicep_curl | front | still] Bicep Curl (appear at random x)",
+      "state": "standing",
       "category": "exercise",
+      "subCategory": "strength",
+      "group": "exercise_bicep_curl",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -122,9 +146,15 @@
       ]
     },
     {
-      "id": "at_exercise_bicycle_crunch",
-      "name": "Bicycle Crunch (at current position)",
+      "id": "at__standing__exercise__core__exercise_bicycle_crunch__front__still__bicycle_crunch",
+      "name": "[standing | exercise | core | exercise_bicycle_crunch | front | still] Bicycle Crunch (at current position)",
+      "state": "standing",
       "category": "exercise",
+      "subCategory": "core",
+      "group": "exercise_bicycle_crunch",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -145,9 +175,15 @@
       ]
     },
     {
-      "id": "appear_exercise_bicycle_crunch",
-      "name": "Bicycle Crunch (appear at random x)",
+      "id": "appear__standing__exercise__core__exercise_bicycle_crunch__front__still__bicycle_crunch",
+      "name": "[standing | exercise | core | exercise_bicycle_crunch | front | still] Bicycle Crunch (appear at random x)",
+      "state": "standing",
       "category": "exercise",
+      "subCategory": "core",
+      "group": "exercise_bicycle_crunch",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -182,9 +218,15 @@
       ]
     },
     {
-      "id": "at_exercise_boxing_speed_bag_training",
-      "name": "Boxing Speed Bag Training (at current position)",
+      "id": "at__standing__exercise__boxing__exercise_boxing_speed_bag__front__still__boxing_speed_bag_training",
+      "name": "[standing | exercise | boxing | exercise_boxing_speed_bag | front | still] Boxing Speed Bag Training (at current position)",
+      "state": "standing",
       "category": "exercise",
+      "subCategory": "boxing",
+      "group": "exercise_boxing_speed_bag",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -205,9 +247,15 @@
       ]
     },
     {
-      "id": "appear_exercise_boxing_speed_bag_training",
-      "name": "Boxing Speed Bag Training (appear at random x)",
+      "id": "appear__standing__exercise__boxing__exercise_boxing_speed_bag__front__still__boxing_speed_bag_training",
+      "name": "[standing | exercise | boxing | exercise_boxing_speed_bag | front | still] Boxing Speed Bag Training (appear at random x)",
+      "state": "standing",
       "category": "exercise",
+      "subCategory": "boxing",
+      "group": "exercise_boxing_speed_bag",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -242,9 +290,15 @@
       ]
     },
     {
-      "id": "at_exercise_circle_crunch",
-      "name": "Circle Crunch (at current position)",
+      "id": "at__standing__exercise__core__exercise_circle_crunch__front__still__circle_crunch",
+      "name": "[standing | exercise | core | exercise_circle_crunch | front | still] Circle Crunch (at current position)",
+      "state": "standing",
       "category": "exercise",
+      "subCategory": "core",
+      "group": "exercise_circle_crunch",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -265,9 +319,15 @@
       ]
     },
     {
-      "id": "appear_exercise_circle_crunch",
-      "name": "Circle Crunch (appear at random x)",
+      "id": "appear__standing__exercise__core__exercise_circle_crunch__front__still__circle_crunch",
+      "name": "[standing | exercise | core | exercise_circle_crunch | front | still] Circle Crunch (appear at random x)",
+      "state": "standing",
       "category": "exercise",
+      "subCategory": "core",
+      "group": "exercise_circle_crunch",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -302,9 +362,15 @@
       ]
     },
     {
-      "id": "at_exercise_clean_and_jerk",
-      "name": "Clean And Jerk (at current position)",
+      "id": "at__standing__exercise__strength__exercise_clean_and_jerk__front__still__clean_and_jerk",
+      "name": "[standing | exercise | strength | exercise_clean_and_jerk | front | still] Clean And Jerk (at current position)",
+      "state": "standing",
       "category": "exercise",
+      "subCategory": "strength",
+      "group": "exercise_clean_and_jerk",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -325,9 +391,15 @@
       ]
     },
     {
-      "id": "appear_exercise_clean_and_jerk",
-      "name": "Clean And Jerk (appear at random x)",
+      "id": "appear__standing__exercise__strength__exercise_clean_and_jerk__front__still__clean_and_jerk",
+      "name": "[standing | exercise | strength | exercise_clean_and_jerk | front | still] Clean And Jerk (appear at random x)",
+      "state": "standing",
       "category": "exercise",
+      "subCategory": "strength",
+      "group": "exercise_clean_and_jerk",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -362,9 +434,15 @@
       ]
     },
     {
-      "id": "at_exercise_dumbbell_front_raises",
-      "name": "Dumbbell Front Raises (at current position)",
+      "id": "at__standing__exercise__strength__exercise_dumbbell_front_raises__front__still__dumbbell_front_raises",
+      "name": "[standing | exercise | strength | exercise_dumbbell_front_raises | front | still] Dumbbell Front Raises (at current position)",
+      "state": "standing",
       "category": "exercise",
+      "subCategory": "strength",
+      "group": "exercise_dumbbell_front_raises",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -385,9 +463,15 @@
       ]
     },
     {
-      "id": "appear_exercise_dumbbell_front_raises",
-      "name": "Dumbbell Front Raises (appear at random x)",
+      "id": "appear__standing__exercise__strength__exercise_dumbbell_front_raises__front__still__dumbbell_front_raises",
+      "name": "[standing | exercise | strength | exercise_dumbbell_front_raises | front | still] Dumbbell Front Raises (appear at random x)",
+      "state": "standing",
       "category": "exercise",
+      "subCategory": "strength",
+      "group": "exercise_dumbbell_front_raises",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -422,9 +506,15 @@
       ]
     },
     {
-      "id": "at_exercise_explosive_push_up",
-      "name": "Explosive Push Up (at current position)",
+      "id": "at__standing__exercise__strength__exercise_explosive_push_up__front__still__explosive_push_up",
+      "name": "[standing | exercise | strength | exercise_explosive_push_up | front | still] Explosive Push Up (at current position)",
+      "state": "standing",
       "category": "exercise",
+      "subCategory": "strength",
+      "group": "exercise_explosive_push_up",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -445,9 +535,15 @@
       ]
     },
     {
-      "id": "appear_exercise_explosive_push_up",
-      "name": "Explosive Push Up (appear at random x)",
+      "id": "appear__standing__exercise__strength__exercise_explosive_push_up__front__still__explosive_push_up",
+      "name": "[standing | exercise | strength | exercise_explosive_push_up | front | still] Explosive Push Up (appear at random x)",
+      "state": "standing",
       "category": "exercise",
+      "subCategory": "strength",
+      "group": "exercise_explosive_push_up",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -482,9 +578,15 @@
       ]
     },
     {
-      "id": "at_exercise_neck_stretching",
-      "name": "Neck Stretching (at current position)",
+      "id": "at__standing__exercise__stretch__exercise_neck_stretching__front__still__neck_stretching",
+      "name": "[standing | exercise | stretch | exercise_neck_stretching | front | still] Neck Stretching (at current position)",
+      "state": "standing",
       "category": "exercise",
+      "subCategory": "stretch",
+      "group": "exercise_neck_stretching",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -505,9 +607,15 @@
       ]
     },
     {
-      "id": "appear_exercise_neck_stretching",
-      "name": "Neck Stretching (appear at random x)",
+      "id": "appear__standing__exercise__stretch__exercise_neck_stretching__front__still__neck_stretching",
+      "name": "[standing | exercise | stretch | exercise_neck_stretching | front | still] Neck Stretching (appear at random x)",
+      "state": "standing",
       "category": "exercise",
+      "subCategory": "stretch",
+      "group": "exercise_neck_stretching",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -542,9 +650,15 @@
       ]
     },
     {
-      "id": "at_exercise_push_up_03_return_to_standing",
-      "name": "Push Up 03 Return To Standing (at current position)",
+      "id": "at__standing__exercise__strength__exercise_push_up_return__front__still__push_up_03_return_to_standing",
+      "name": "[standing | exercise | strength | exercise_push_up_return | front | still] Push Up 03 Return To Standing (at current position)",
+      "state": "standing",
       "category": "exercise",
+      "subCategory": "strength",
+      "group": "exercise_push_up_return",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -565,9 +679,15 @@
       ]
     },
     {
-      "id": "appear_exercise_push_up_03_return_to_standing",
-      "name": "Push Up 03 Return To Standing (appear at random x)",
+      "id": "appear__standing__exercise__strength__exercise_push_up_return__front__still__push_up_03_return_to_standing",
+      "name": "[standing | exercise | strength | exercise_push_up_return | front | still] Push Up 03 Return To Standing (appear at random x)",
+      "state": "standing",
       "category": "exercise",
+      "subCategory": "strength",
+      "group": "exercise_push_up_return",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -602,9 +722,15 @@
       ]
     },
     {
-      "id": "at_exercise_squat_bent_arms_2",
-      "name": "Squat Bent Arms 2 (at current position)",
+      "id": "at__standing__exercise__strength__exercise_squat_bent_arms__front__still__squat_bent_arms_2",
+      "name": "[standing | exercise | strength | exercise_squat_bent_arms | front | still] Squat Bent Arms 2 (at current position)",
+      "state": "standing",
       "category": "exercise",
+      "subCategory": "strength",
+      "group": "exercise_squat_bent_arms",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -625,9 +751,15 @@
       ]
     },
     {
-      "id": "appear_exercise_squat_bent_arms_2",
-      "name": "Squat Bent Arms 2 (appear at random x)",
+      "id": "appear__standing__exercise__strength__exercise_squat_bent_arms__front__still__squat_bent_arms_2",
+      "name": "[standing | exercise | strength | exercise_squat_bent_arms | front | still] Squat Bent Arms 2 (appear at random x)",
+      "state": "standing",
       "category": "exercise",
+      "subCategory": "strength",
+      "group": "exercise_squat_bent_arms",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -662,9 +794,15 @@
       ]
     },
     {
-      "id": "at_exercise_squat_hands_raised_1",
-      "name": "Squat Hands Raised 1 (at current position)",
+      "id": "at__standing__exercise__strength__exercise_squat_hands_raised__front__still__squat_hands_raised_1",
+      "name": "[standing | exercise | strength | exercise_squat_hands_raised | front | still] Squat Hands Raised 1 (at current position)",
+      "state": "standing",
       "category": "exercise",
+      "subCategory": "strength",
+      "group": "exercise_squat_hands_raised",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -685,9 +823,15 @@
       ]
     },
     {
-      "id": "appear_exercise_squat_hands_raised_1",
-      "name": "Squat Hands Raised 1 (appear at random x)",
+      "id": "appear__standing__exercise__strength__exercise_squat_hands_raised__front__still__squat_hands_raised_1",
+      "name": "[standing | exercise | strength | exercise_squat_hands_raised | front | still] Squat Hands Raised 1 (appear at random x)",
+      "state": "standing",
       "category": "exercise",
+      "subCategory": "strength",
+      "group": "exercise_squat_hands_raised",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -722,9 +866,15 @@
       ]
     },
     {
-      "id": "at_exercise_warming_up",
-      "name": "Warming Up (at current position)",
+      "id": "at__standing__exercise__warmup__exercise_warming_up__front__still__warming_up",
+      "name": "[standing | exercise | warmup | exercise_warming_up | front | still] Warming Up (at current position)",
+      "state": "standing",
       "category": "exercise",
+      "subCategory": "warmup",
+      "group": "exercise_warming_up",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -745,9 +895,15 @@
       ]
     },
     {
-      "id": "appear_exercise_warming_up",
-      "name": "Warming Up (appear at random x)",
+      "id": "appear__standing__exercise__warmup__exercise_warming_up__front__still__warming_up",
+      "name": "[standing | exercise | warmup | exercise_warming_up | front | still] Warming Up (appear at random x)",
+      "state": "standing",
       "category": "exercise",
+      "subCategory": "warmup",
+      "group": "exercise_warming_up",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -767,6 +923,806 @@
         {
           "type": "animate",
           "animation": "Warming_Up",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__exercise__strength__routine_barbell_snatch__front__still__barbell_snatch",
+      "name": "[standing | exercise | strength | routine_barbell_snatch | front | still] barbell snatch (at current position)",
+      "state": "standing",
+      "category": "exercise",
+      "subCategory": "strength",
+      "group": "routine_barbell_snatch",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Barbell_Snatch_01_Start",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Barbell_Snatch_02_Middle",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Barbell_Snatch_03_End",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__exercise__strength__routine_barbell_snatch__front__still__barbell_snatch",
+      "name": "[standing | exercise | strength | routine_barbell_snatch | front | still] barbell snatch (appear at random x)",
+      "state": "standing",
+      "category": "exercise",
+      "subCategory": "strength",
+      "group": "routine_barbell_snatch",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Barbell_Snatch_01_Start",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Barbell_Snatch_02_Middle",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Barbell_Snatch_03_End",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__exercise__cardio__routine_burpee__front__still__burpee",
+      "name": "[standing | exercise | cardio | routine_burpee | front | still] burpee (at current position)",
+      "state": "standing",
+      "category": "exercise",
+      "subCategory": "cardio",
+      "group": "routine_burpee",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Burpee_01_Starting_Position",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Burpee_02_Exercise",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Burpee_03_Finishing_Position",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__exercise__cardio__routine_burpee__front__still__burpee",
+      "name": "[standing | exercise | cardio | routine_burpee | front | still] burpee (appear at random x)",
+      "state": "standing",
+      "category": "exercise",
+      "subCategory": "cardio",
+      "group": "routine_burpee",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Burpee_01_Starting_Position",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Burpee_02_Exercise",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Burpee_03_Finishing_Position",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__exercise__cardio__routine_jumping_jacks__front__still__jumping_jacks",
+      "name": "[standing | exercise | cardio | routine_jumping_jacks | front | still] jumping jacks (at current position)",
+      "state": "standing",
+      "category": "exercise",
+      "subCategory": "cardio",
+      "group": "routine_jumping_jacks",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Jumping_Jacks_01_Start",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Jumping_Jacks_02_Exercise",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Jumping_Jacks_03_Stop",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__exercise__cardio__routine_jumping_jacks__front__still__jumping_jacks",
+      "name": "[standing | exercise | cardio | routine_jumping_jacks | front | still] jumping jacks (appear at random x)",
+      "state": "standing",
+      "category": "exercise",
+      "subCategory": "cardio",
+      "group": "routine_jumping_jacks",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Jumping_Jacks_01_Start",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Jumping_Jacks_02_Exercise",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Jumping_Jacks_03_Stop",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__exercise__strength__routine_overhead_squat__front__still__overhead_squat",
+      "name": "[standing | exercise | strength | routine_overhead_squat | front | still] overhead squat (at current position)",
+      "state": "standing",
+      "category": "exercise",
+      "subCategory": "strength",
+      "group": "routine_overhead_squat",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Overhead_Squat_01_Start",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Overhead_Squat_02_Exercise",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Overhead_Squat_03_End",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__exercise__strength__routine_overhead_squat__front__still__overhead_squat",
+      "name": "[standing | exercise | strength | routine_overhead_squat | front | still] overhead squat (appear at random x)",
+      "state": "standing",
+      "category": "exercise",
+      "subCategory": "strength",
+      "group": "routine_overhead_squat",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Overhead_Squat_01_Start",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Overhead_Squat_02_Exercise",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Overhead_Squat_03_End",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__exercise__core__routine_plank__front__still__plank",
+      "name": "[standing | exercise | core | routine_plank | front | still] plank (at current position)",
+      "state": "standing",
+      "category": "exercise",
+      "subCategory": "core",
+      "group": "routine_plank",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Plank_01_Start",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Plank_02_Hold",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Plank_03_End",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__exercise__core__routine_plank__front__still__plank",
+      "name": "[standing | exercise | core | routine_plank | front | still] plank (appear at random x)",
+      "state": "standing",
+      "category": "exercise",
+      "subCategory": "core",
+      "group": "routine_plank",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Plank_01_Start",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Plank_02_Hold",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Plank_03_End",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__exercise__strength__routine_pushups__front__still__pushups",
+      "name": "[standing | exercise | strength | routine_pushups | front | still] pushups (at current position)",
+      "state": "standing",
+      "category": "exercise",
+      "subCategory": "strength",
+      "group": "routine_pushups",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Push_Up_01_Get_Down",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Push_Up_02_Exercise",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Push_Up_03_Return_To_Standing",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__exercise__strength__routine_pushups__front__still__pushups",
+      "name": "[standing | exercise | strength | routine_pushups | front | still] pushups (appear at random x)",
+      "state": "standing",
+      "category": "exercise",
+      "subCategory": "strength",
+      "group": "routine_pushups",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Push_Up_01_Get_Down",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Push_Up_02_Exercise",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Push_Up_03_Return_To_Standing",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__exercise__core__routine_sit_ups__front__still__sit_ups",
+      "name": "[standing | exercise | core | routine_sit_ups | front | still] sit ups (at current position)",
+      "state": "standing",
+      "category": "exercise",
+      "subCategory": "core",
+      "group": "routine_sit_ups",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Sit_Up_01_Get_Down",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sit_Up_02_Exercise",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sit_Up_03_Return_To_Standing",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__exercise__core__routine_sit_ups__front__still__sit_ups",
+      "name": "[standing | exercise | core | routine_sit_ups | front | still] sit ups (appear at random x)",
+      "state": "standing",
+      "category": "exercise",
+      "subCategory": "core",
+      "group": "routine_sit_ups",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Sit_Up_01_Get_Down",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sit_Up_02_Exercise",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sit_Up_03_Return_To_Standing",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__exercise__strength__routine_sumo_high_pull__front__still__sumo_high_pull",
+      "name": "[standing | exercise | strength | routine_sumo_high_pull | front | still] sumo high pull (at current position)",
+      "state": "standing",
+      "category": "exercise",
+      "subCategory": "strength",
+      "group": "routine_sumo_high_pull",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Sumo_High_Pull_01_Start",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sumo_High_Pull_02_Middle",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sumo_High_Pull_03_End",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__exercise__strength__routine_sumo_high_pull__front__still__sumo_high_pull",
+      "name": "[standing | exercise | strength | routine_sumo_high_pull | front | still] sumo high pull (appear at random x)",
+      "state": "standing",
+      "category": "exercise",
+      "subCategory": "strength",
+      "group": "routine_sumo_high_pull",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Sumo_High_Pull_01_Start",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sumo_High_Pull_02_Middle",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sumo_High_Pull_03_End",
           "fill": "once",
           "inPlace": true,
           "movement": "stationary"

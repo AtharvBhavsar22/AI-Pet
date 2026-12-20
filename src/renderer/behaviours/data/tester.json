@@ -1,367 +1,573 @@
 {
-  "defaultBehaviour": "at_sleeping_lying_down_sleeping_idle",
+  "defaultBehaviour": "test_climbing_1",
   "behaviours": [
     {
-      "id": "at_sleeping_lying_down_sleeping_idle",
-      "name": "Lying Down Sleeping Idle (at current position)",
-      "category": "sleeping",
-      "source": "at_position",
+      "id": "test_climbing_1",
+      "name": "TEST — Climbing 1",
+      "state": "standing",
+      "category": "climbing",
+      "subCategory": "climb",
+      "group": "test_climbing",
+      "source": "test",
       "steps": [
         {
           "type": "animate",
-          "animation": "Lying_Down_Sleeping_Idle",
-          "fill": "once",
+          "animation": "Climbing",
+          "fill": "loop",
+          "duration": 5,
           "inPlace": true,
           "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
         }
       ]
     },
     {
-      "id": "appear_sleeping_lying_down_sleeping_idle",
-      "name": "Lying Down Sleeping Idle (appear at random x)",
-      "category": "sleeping",
-      "source": "appear_random",
+      "id": "test_climbing_2",
+      "name": "TEST — Climbing 2",
+      "state": "standing",
+      "category": "climbing",
+      "subCategory": "climb",
+      "group": "test_climbing",
+      "source": "test",
       "steps": [
         {
-          "type": "teleport_random",
-          "xs": [-13, -10, -5, 0, 5, 10, 13],
-          "y": 0,
-          "z": 0
-        },
-        {
           "type": "animate",
-          "animation": "Lying_Down_Sleeping_Idle",
-          "fill": "once",
+          "animation": "Climbing_2",
+          "fill": "loop",
+          "duration": 5,
           "inPlace": true,
           "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
         }
       ]
     },
     {
-      "id": "at_sleeping_sleeping",
-      "name": "Sleeping (at current position)",
-      "category": "sleeping",
-      "source": "at_position",
+      "id": "test_climbing_3",
+      "name": "TEST — Climbing 3",
+      "state": "standing",
+      "category": "climbing",
+      "subCategory": "climb",
+      "group": "test_climbing",
+      "source": "test",
       "steps": [
         {
           "type": "animate",
-          "animation": "Sleeping",
-          "fill": "once",
+          "animation": "Climbing_3",
+          "fill": "loop",
+          "duration": 5,
           "inPlace": true,
           "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
         }
       ]
     },
     {
-      "id": "appear_sleeping_sleeping",
-      "name": "Sleeping (appear at random x)",
-      "category": "sleeping",
-      "source": "appear_random",
+      "id": "test_climbing_4",
+      "name": "TEST — Climbing 4",
+      "state": "standing",
+      "category": "climbing",
+      "subCategory": "climb",
+      "group": "test_climbing",
+      "source": "test",
       "steps": [
         {
-          "type": "teleport_random",
-          "xs": [-13, -10, -5, 0, 5, 10, 13],
-          "y": 0,
-          "z": 0
-        },
-        {
           "type": "animate",
-          "animation": "Sleeping",
-          "fill": "once",
+          "animation": "Climbing_4",
+          "fill": "loop",
+          "duration": 5,
           "inPlace": true,
           "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
         }
       ]
     },
     {
-      "id": "at_sleeping_sleeping_still_idle",
-      "name": "Sleeping Still Idle (at current position)",
-      "category": "sleeping",
-      "source": "at_position",
+      "id": "test_climbing_5",
+      "name": "TEST — Climbing 5",
+      "state": "standing",
+      "category": "climbing",
+      "subCategory": "climb",
+      "group": "test_climbing",
+      "source": "test",
       "steps": [
         {
           "type": "animate",
-          "animation": "Sleeping_Still_Idle",
-          "fill": "once",
+          "animation": "Climbing_5",
+          "fill": "loop",
+          "duration": 5,
           "inPlace": true,
           "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
         }
       ]
     },
     {
-      "id": "appear_sleeping_sleeping_still_idle",
-      "name": "Sleeping Still Idle (appear at random x)",
-      "category": "sleeping",
-      "source": "appear_random",
+      "id": "test_climbing_6",
+      "name": "TEST — Climbing 6",
+      "state": "standing",
+      "category": "climbing",
+      "subCategory": "climb",
+      "group": "test_climbing",
+      "source": "test",
       "steps": [
         {
-          "type": "teleport_random",
-          "xs": [-13, -10, -5, 0, 5, 10, 13],
-          "y": 0,
-          "z": 0
-        },
-        {
           "type": "animate",
-          "animation": "Sleeping_Still_Idle",
-          "fill": "once",
+          "animation": "Climbing_6",
+          "fill": "loop",
+          "duration": 5,
           "inPlace": true,
           "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
         }
       ]
     },
     {
-      "id": "at_sleeping_sleeping_with_hand_movement_1",
-      "name": "Sleeping With Hand Movement 1 (at current position)",
-      "category": "sleeping",
-      "source": "at_position",
+      "id": "test_climbing_a_rope",
+      "name": "TEST — Climbing A Rope",
+      "state": "standing",
+      "category": "climbing",
+      "subCategory": "rope",
+      "group": "test_climbing",
+      "source": "test",
       "steps": [
         {
           "type": "animate",
-          "animation": "Sleeping_With_Hand_Movement_1",
-          "fill": "once",
+          "animation": "Climbing_A_Rope",
+          "fill": "loop",
+          "duration": 5,
           "inPlace": true,
           "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
         }
       ]
     },
     {
-      "id": "appear_sleeping_sleeping_with_hand_movement_1",
-      "name": "Sleeping With Hand Movement 1 (appear at random x)",
-      "category": "sleeping",
-      "source": "appear_random",
+      "id": "test_climbing_a_rope_2",
+      "name": "TEST — Climbing A Rope 2",
+      "state": "standing",
+      "category": "climbing",
+      "subCategory": "rope",
+      "group": "test_climbing",
+      "source": "test",
       "steps": [
         {
-          "type": "teleport_random",
-          "xs": [-13, -10, -5, 0, 5, 10, 13],
-          "y": 0,
-          "z": 0
-        },
-        {
           "type": "animate",
-          "animation": "Sleeping_With_Hand_Movement_1",
-          "fill": "once",
+          "animation": "Climbing_A_Rope_2",
+          "fill": "loop",
+          "duration": 5,
           "inPlace": true,
           "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
         }
       ]
     },
     {
-      "id": "at_sleeping_sleeping_with_hand_movement_2",
-      "name": "Sleeping With Hand Movement 2 (at current position)",
-      "category": "sleeping",
-      "source": "at_position",
+      "id": "test_climbing_down",
+      "name": "TEST — Climbing Down",
+      "state": "standing",
+      "category": "climbing",
+      "subCategory": "climb",
+      "group": "test_climbing",
+      "source": "test",
       "steps": [
         {
           "type": "animate",
-          "animation": "Sleeping_With_Hand_Movement_2",
-          "fill": "once",
+          "animation": "Climbing_Down",
+          "fill": "loop",
+          "duration": 5,
           "inPlace": true,
           "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
         }
       ]
     },
     {
-      "id": "appear_sleeping_sleeping_with_hand_movement_2",
-      "name": "Sleeping With Hand Movement 2 (appear at random x)",
-      "category": "sleeping",
-      "source": "appear_random",
+      "id": "test_climbing_down_2",
+      "name": "TEST — Climbing Down 2",
+      "state": "standing",
+      "category": "climbing",
+      "subCategory": "climb",
+      "group": "test_climbing",
+      "source": "test",
       "steps": [
         {
-          "type": "teleport_random",
-          "xs": [-13, -10, -5, 0, 5, 10, 13],
-          "y": 0,
-          "z": 0
-        },
-        {
           "type": "animate",
-          "animation": "Sleeping_With_Hand_Movement_2",
-          "fill": "once",
+          "animation": "Climbing_Down_2",
+          "fill": "loop",
+          "duration": 5,
           "inPlace": true,
           "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
         }
       ]
     },
     {
-      "id": "at_sleeping_sleeping_with_head_movement",
-      "name": "Sleeping With Head Movement (at current position)",
-      "category": "sleeping",
-      "source": "at_position",
+      "id": "test_climbing_down_wall",
+      "name": "TEST — Climbing Down Wall",
+      "state": "standing",
+      "category": "climbing",
+      "subCategory": "wall",
+      "group": "test_climbing",
+      "source": "test",
       "steps": [
         {
           "type": "animate",
-          "animation": "Sleeping_With_Head_Movement",
-          "fill": "once",
+          "animation": "Climbing_Down_Wall",
+          "fill": "loop",
+          "duration": 5,
           "inPlace": true,
           "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
         }
       ]
     },
     {
-      "id": "appear_sleeping_sleeping_with_head_movement",
-      "name": "Sleeping With Head Movement (appear at random x)",
-      "category": "sleeping",
-      "source": "appear_random",
+      "id": "test_climbing_ladder",
+      "name": "TEST — Climbing Ladder",
+      "state": "standing",
+      "category": "climbing",
+      "subCategory": "ladder",
+      "group": "test_climbing",
+      "source": "test",
       "steps": [
         {
-          "type": "teleport_random",
-          "xs": [-13, -10, -5, 0, 5, 10, 13],
-          "y": 0,
-          "z": 0
-        },
-        {
           "type": "animate",
-          "animation": "Sleeping_With_Head_Movement",
-          "fill": "once",
+          "animation": "Climbing_Ladder",
+          "fill": "loop",
+          "duration": 5,
           "inPlace": true,
           "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
         }
       ]
     },
     {
-      "id": "at_sleeping_sleeping_with_slight_movement_idle",
-      "name": "Sleeping With Slight Movement Idle (at current position)",
-      "category": "sleeping",
-      "source": "at_position",
+      "id": "test_climbing_to_top",
+      "name": "TEST — Climbing To Top",
+      "state": "standing",
+      "category": "climbing",
+      "subCategory": "climb",
+      "group": "test_climbing",
+      "source": "test",
       "steps": [
         {
           "type": "animate",
-          "animation": "Sleeping_With_Slight_Movement_Idle",
-          "fill": "once",
+          "animation": "Climbing_To_Top",
+          "fill": "loop",
+          "duration": 5,
           "inPlace": true,
           "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
         }
       ]
     },
     {
-      "id": "appear_sleeping_sleeping_with_slight_movement_idle",
-      "name": "Sleeping With Slight Movement Idle (appear at random x)",
-      "category": "sleeping",
-      "source": "appear_random",
+      "id": "test_climbing_up_wall",
+      "name": "TEST — Climbing Up Wall",
+      "state": "standing",
+      "category": "climbing",
+      "subCategory": "wall",
+      "group": "test_climbing",
+      "source": "test",
       "steps": [
         {
-          "type": "teleport_random",
-          "xs": [-13, -10, -5, 0, 5, 10, 13],
-          "y": 0,
-          "z": 0
-        },
-        {
           "type": "animate",
-          "animation": "Sleeping_With_Slight_Movement_Idle",
-          "fill": "once",
+          "animation": "Climbing_Up_Wall",
+          "fill": "loop",
+          "duration": 5,
           "inPlace": true,
           "movement": "stationary"
-        },
+        }
+      ]
+    },
+    {
+      "id": "test_start_climbing_ladder",
+      "name": "TEST — Start Climbing Ladder",
+      "state": "standing",
+      "category": "climbing",
+      "subCategory": "ladder",
+      "group": "test_climbing",
+      "source": "test",
+      "steps": [
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Start_Climbing_Ladder",
           "fill": "loop",
+          "duration": 5,
           "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "test_rope_climb",
+      "name": "TEST — Rope Climb",
+      "state": "standing",
+      "category": "climbing",
+      "subCategory": "rope",
+      "group": "test_climbing",
+      "source": "test",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Rope_Climb",
+          "fill": "loop",
+          "duration": 5,
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "test_rope_swinging",
+      "name": "TEST — Rope Swinging",
+      "state": "standing",
+      "category": "climbing",
+      "subCategory": "rope",
+      "group": "test_climbing",
+      "source": "test",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Rope_Swinging",
+          "fill": "loop",
+          "duration": 5,
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "test_start_swinging",
+      "name": "TEST — Start Swinging",
+      "state": "standing",
+      "category": "climbing",
+      "subCategory": "swing",
+      "group": "test_climbing",
+      "source": "test",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Start_Swinging",
+          "fill": "loop",
+          "duration": 5,
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "test_swinging_1",
+      "name": "TEST — Swinging 1",
+      "state": "standing",
+      "category": "climbing",
+      "subCategory": "swing",
+      "group": "test_climbing",
+      "source": "test",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Swinging",
+          "fill": "loop",
+          "duration": 5,
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "test_swinging_2",
+      "name": "TEST — Swinging 2",
+      "state": "standing",
+      "category": "climbing",
+      "subCategory": "swing",
+      "group": "test_climbing",
+      "source": "test",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Swinging_2",
+          "fill": "loop",
+          "duration": 5,
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "test_swing_to_land_1",
+      "name": "TEST — Swing To Land 1",
+      "state": "standing",
+      "category": "climbing",
+      "subCategory": "land",
+      "group": "test_climbing",
+      "source": "test",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Swing_To_Land",
+          "fill": "loop",
+          "duration": 5,
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "test_swing_to_land_2",
+      "name": "TEST — Swing To Land 2",
+      "state": "standing",
+      "category": "climbing",
+      "subCategory": "land",
+      "group": "test_climbing",
+      "source": "test",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Swing_To_Land_2",
+          "fill": "loop",
+          "duration": 5,
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "test_swing_to_land_3",
+      "name": "TEST — Swing To Land 3",
+      "state": "standing",
+      "category": "climbing",
+      "subCategory": "land",
+      "group": "test_climbing",
+      "source": "test",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Swing_To_Land_3",
+          "fill": "loop",
+          "duration": 5,
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "test_swing_to_land_4",
+      "name": "TEST — Swing To Land 4",
+      "state": "standing",
+      "category": "climbing",
+      "subCategory": "land",
+      "group": "test_climbing",
+      "source": "test",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Swing_To_Land_4",
+          "fill": "loop",
+          "duration": 5,
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "test_swing_into_wall",
+      "name": "TEST — Swing Into Wall",
+      "state": "standing",
+      "category": "climbing",
+      "subCategory": "wall",
+      "group": "test_climbing",
+      "source": "test",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Swing_Into_Wall",
+          "fill": "loop",
+          "duration": 5,
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "test_wall_run_1",
+      "name": "TEST — Wall Run 1",
+      "state": "standing",
+      "category": "climbing",
+      "subCategory": "wall",
+      "group": "test_climbing",
+      "source": "test",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Wall_Run",
+          "fill": "loop",
+          "duration": 5,
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "test_wall_run_2",
+      "name": "TEST — Wall Run 2",
+      "state": "standing",
+      "category": "climbing",
+      "subCategory": "wall",
+      "group": "test_climbing",
+      "source": "test",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Wall_Run_2",
+          "fill": "loop",
+          "duration": 5,
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "test_diagonal_wall_run",
+      "name": "TEST — Diagonal Wall Run",
+      "state": "standing",
+      "category": "climbing",
+      "subCategory": "wall",
+      "group": "test_climbing",
+      "source": "test",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Diagonal_Wall_Run",
+          "fill": "loop",
+          "duration": 5,
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "test_sprint_to_wall_climb",
+      "name": "TEST — Sprint To Wall Climb",
+      "state": "standing",
+      "category": "climbing",
+      "subCategory": "wall",
+      "group": "test_climbing",
+      "source": "test",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Sprint_To_Wall_Climb",
+          "fill": "loop",
+          "duration": 5,
+          "inPlace": true,
+          "movement": "stationary"
+        }
+      ]
+    },
+    {
+      "id": "test_jump_from_wall",
+      "name": "TEST — Jump From Wall",
+      "state": "standing",
+      "category": "climbing",
+      "subCategory": "wall",
+      "group": "test_climbing",
+      "source": "test",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Jump_From_Wall",
+          "fill": "loop",
+          "duration": 5,
+          "inPlace": true,
+          "movement": "stationary"
         }
       ]
     }

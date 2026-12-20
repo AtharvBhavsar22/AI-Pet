@@ -1,0 +1,1179 @@
+{
+  "defaultBehaviour": "at__standing__daily__phone__daily_phone__front__still__texting_on_phone_1__camera",
+  "behaviours": [
+    {
+      "id": "at__standing__daily__phone__daily_phone__front__still__texting_on_phone_1__camera",
+      "name": "[standing | daily | phone | daily_phone | front | still] Texting On Phone 1 — facing camera (at current position)",
+      "state": "standing",
+      "category": "daily",
+      "subCategory": "phone",
+      "group": "daily_phone",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "orientation": "camera",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Texting_On_Phone_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__daily__phone__daily_phone__front__still__texting_on_phone_1__camera",
+      "name": "[standing | daily | phone | daily_phone | front | still] Texting On Phone 1 — facing camera (appear at random x)",
+      "state": "standing",
+      "category": "daily",
+      "subCategory": "phone",
+      "group": "daily_phone",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "orientation": "camera",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Texting_On_Phone_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__daily__phone__daily_phone__front__still__texting_on_phone_2__camera",
+      "name": "[standing | daily | phone | daily_phone | front | still] Texting On Phone 2 — facing camera (at current position)",
+      "state": "standing",
+      "category": "daily",
+      "subCategory": "phone",
+      "group": "daily_phone",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "orientation": "camera",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Texting_On_Phone_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__daily__phone__daily_phone__front__still__texting_on_phone_2__camera",
+      "name": "[standing | daily | phone | daily_phone | front | still] Texting On Phone 2 — facing camera (appear at random x)",
+      "state": "standing",
+      "category": "daily",
+      "subCategory": "phone",
+      "group": "daily_phone",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "orientation": "camera",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Texting_On_Phone_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__daily__phone__daily_phone__front__still__arguing_aggressively_while_talking_on_phone__camera",
+      "name": "[standing | daily | phone | daily_phone | front | still] Arguing Aggressively While Talking On Phone — facing camera (at current position)",
+      "state": "standing",
+      "category": "daily",
+      "subCategory": "phone",
+      "group": "daily_phone",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "orientation": "camera",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Arguing_Aggressively_While_Talking_On_Phone",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__daily__phone__daily_phone__front__still__arguing_aggressively_while_talking_on_phone__camera",
+      "name": "[standing | daily | phone | daily_phone | front | still] Arguing Aggressively While Talking On Phone — facing camera (appear at random x)",
+      "state": "standing",
+      "category": "daily",
+      "subCategory": "phone",
+      "group": "daily_phone",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "orientation": "camera",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Arguing_Aggressively_While_Talking_On_Phone",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__daily__phone__daily_phone__front__still__walking_around_while_talking_on_phone_1__camera",
+      "name": "[standing | daily | phone | daily_phone | front | still] Walking Around While Talking On Phone 1 — facing camera (at current position)",
+      "state": "standing",
+      "category": "daily",
+      "subCategory": "phone",
+      "group": "daily_phone",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "orientation": "camera",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Walking_Around_While_Talking_On_Phone_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__daily__phone__daily_phone__front__still__walking_around_while_talking_on_phone_1__camera",
+      "name": "[standing | daily | phone | daily_phone | front | still] Walking Around While Talking On Phone 1 — facing camera (appear at random x)",
+      "state": "standing",
+      "category": "daily",
+      "subCategory": "phone",
+      "group": "daily_phone",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "orientation": "camera",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Walking_Around_While_Talking_On_Phone_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__daily__phone__daily_phone__right__still__walking_around_while_talking_on_phone_1__right",
+      "name": "[standing | daily | phone | daily_phone | right | still] Walking Around While Talking On Phone 1 — facing right (at current position)",
+      "state": "standing",
+      "category": "daily",
+      "subCategory": "phone",
+      "group": "daily_phone",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
+      "source": "at_position",
+      "orientation": "right",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "animate",
+          "animation": "Walking_Around_While_Talking_On_Phone_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__daily__phone__daily_phone__right__still__walking_around_while_talking_on_phone_1__right",
+      "name": "[standing | daily | phone | daily_phone | right | still] Walking Around While Talking On Phone 1 — facing right (appear at random x)",
+      "state": "standing",
+      "category": "daily",
+      "subCategory": "phone",
+      "group": "daily_phone",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
+      "source": "appear_random",
+      "orientation": "right",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "animate",
+          "animation": "Walking_Around_While_Talking_On_Phone_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__daily__phone__daily_phone__left__still__walking_around_while_talking_on_phone_1__left",
+      "name": "[standing | daily | phone | daily_phone | left | still] Walking Around While Talking On Phone 1 — facing left (at current position)",
+      "state": "standing",
+      "category": "daily",
+      "subCategory": "phone",
+      "group": "daily_phone",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
+      "source": "at_position",
+      "orientation": "left",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "animate",
+          "animation": "Walking_Around_While_Talking_On_Phone_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__daily__phone__daily_phone__left__still__walking_around_while_talking_on_phone_1__left",
+      "name": "[standing | daily | phone | daily_phone | left | still] Walking Around While Talking On Phone 1 — facing left (appear at random x)",
+      "state": "standing",
+      "category": "daily",
+      "subCategory": "phone",
+      "group": "daily_phone",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
+      "source": "appear_random",
+      "orientation": "left",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "animate",
+          "animation": "Walking_Around_While_Talking_On_Phone_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__daily__phone__daily_phone__front__still__walking_around_while_talking_on_phone_2__camera",
+      "name": "[standing | daily | phone | daily_phone | front | still] Walking Around While Talking On Phone 2 — facing camera (at current position)",
+      "state": "standing",
+      "category": "daily",
+      "subCategory": "phone",
+      "group": "daily_phone",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "orientation": "camera",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Walking_Around_While_Talking_On_Phone_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__daily__phone__daily_phone__front__still__walking_around_while_talking_on_phone_2__camera",
+      "name": "[standing | daily | phone | daily_phone | front | still] Walking Around While Talking On Phone 2 — facing camera (appear at random x)",
+      "state": "standing",
+      "category": "daily",
+      "subCategory": "phone",
+      "group": "daily_phone",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "orientation": "camera",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Walking_Around_While_Talking_On_Phone_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__daily__phone__daily_phone__right__still__walking_around_while_talking_on_phone_2__right",
+      "name": "[standing | daily | phone | daily_phone | right | still] Walking Around While Talking On Phone 2 — facing right (at current position)",
+      "state": "standing",
+      "category": "daily",
+      "subCategory": "phone",
+      "group": "daily_phone",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
+      "source": "at_position",
+      "orientation": "right",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "animate",
+          "animation": "Walking_Around_While_Talking_On_Phone_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__daily__phone__daily_phone__right__still__walking_around_while_talking_on_phone_2__right",
+      "name": "[standing | daily | phone | daily_phone | right | still] Walking Around While Talking On Phone 2 — facing right (appear at random x)",
+      "state": "standing",
+      "category": "daily",
+      "subCategory": "phone",
+      "group": "daily_phone",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
+      "source": "appear_random",
+      "orientation": "right",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "animate",
+          "animation": "Walking_Around_While_Talking_On_Phone_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__daily__phone__daily_phone__left__still__walking_around_while_talking_on_phone_2__left",
+      "name": "[standing | daily | phone | daily_phone | left | still] Walking Around While Talking On Phone 2 — facing left (at current position)",
+      "state": "standing",
+      "category": "daily",
+      "subCategory": "phone",
+      "group": "daily_phone",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
+      "source": "at_position",
+      "orientation": "left",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "animate",
+          "animation": "Walking_Around_While_Talking_On_Phone_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__daily__phone__daily_phone__left__still__walking_around_while_talking_on_phone_2__left",
+      "name": "[standing | daily | phone | daily_phone | left | still] Walking Around While Talking On Phone 2 — facing left (appear at random x)",
+      "state": "standing",
+      "category": "daily",
+      "subCategory": "phone",
+      "group": "daily_phone",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
+      "source": "appear_random",
+      "orientation": "left",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "animate",
+          "animation": "Walking_Around_While_Talking_On_Phone_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__daily__phone__daily_phone__front__still__walking_around_while_talking_on_phone_3__camera",
+      "name": "[standing | daily | phone | daily_phone | front | still] Walking Around While Talking On Phone 3 — facing camera (at current position)",
+      "state": "standing",
+      "category": "daily",
+      "subCategory": "phone",
+      "group": "daily_phone",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "orientation": "camera",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Walking_Around_While_Talking_On_Phone_3",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__daily__phone__daily_phone__front__still__walking_around_while_talking_on_phone_3__camera",
+      "name": "[standing | daily | phone | daily_phone | front | still] Walking Around While Talking On Phone 3 — facing camera (appear at random x)",
+      "state": "standing",
+      "category": "daily",
+      "subCategory": "phone",
+      "group": "daily_phone",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "orientation": "camera",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Walking_Around_While_Talking_On_Phone_3",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__daily__phone__daily_phone__right__still__walking_around_while_talking_on_phone_3__right",
+      "name": "[standing | daily | phone | daily_phone | right | still] Walking Around While Talking On Phone 3 — facing right (at current position)",
+      "state": "standing",
+      "category": "daily",
+      "subCategory": "phone",
+      "group": "daily_phone",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
+      "source": "at_position",
+      "orientation": "right",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "animate",
+          "animation": "Walking_Around_While_Talking_On_Phone_3",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__daily__phone__daily_phone__right__still__walking_around_while_talking_on_phone_3__right",
+      "name": "[standing | daily | phone | daily_phone | right | still] Walking Around While Talking On Phone 3 — facing right (appear at random x)",
+      "state": "standing",
+      "category": "daily",
+      "subCategory": "phone",
+      "group": "daily_phone",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
+      "source": "appear_random",
+      "orientation": "right",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "animate",
+          "animation": "Walking_Around_While_Talking_On_Phone_3",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__daily__phone__daily_phone__left__still__walking_around_while_talking_on_phone_3__left",
+      "name": "[standing | daily | phone | daily_phone | left | still] Walking Around While Talking On Phone 3 — facing left (at current position)",
+      "state": "standing",
+      "category": "daily",
+      "subCategory": "phone",
+      "group": "daily_phone",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
+      "source": "at_position",
+      "orientation": "left",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "animate",
+          "animation": "Walking_Around_While_Talking_On_Phone_3",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__daily__phone__daily_phone__left__still__walking_around_while_talking_on_phone_3__left",
+      "name": "[standing | daily | phone | daily_phone | left | still] Walking Around While Talking On Phone 3 — facing left (appear at random x)",
+      "state": "standing",
+      "category": "daily",
+      "subCategory": "phone",
+      "group": "daily_phone",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
+      "source": "appear_random",
+      "orientation": "left",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "animate",
+          "animation": "Walking_Around_While_Talking_On_Phone_3",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__daily__phone__daily_phone__front__still__walking_around_while_talking_on_phone_4__camera",
+      "name": "[standing | daily | phone | daily_phone | front | still] Walking Around While Talking On Phone 4 — facing camera (at current position)",
+      "state": "standing",
+      "category": "daily",
+      "subCategory": "phone",
+      "group": "daily_phone",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "orientation": "camera",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Walking_Around_While_Talking_On_Phone_4",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__daily__phone__daily_phone__front__still__walking_around_while_talking_on_phone_4__camera",
+      "name": "[standing | daily | phone | daily_phone | front | still] Walking Around While Talking On Phone 4 — facing camera (appear at random x)",
+      "state": "standing",
+      "category": "daily",
+      "subCategory": "phone",
+      "group": "daily_phone",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "orientation": "camera",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Walking_Around_While_Talking_On_Phone_4",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__daily__phone__daily_phone__right__still__walking_around_while_talking_on_phone_4__right",
+      "name": "[standing | daily | phone | daily_phone | right | still] Walking Around While Talking On Phone 4 — facing right (at current position)",
+      "state": "standing",
+      "category": "daily",
+      "subCategory": "phone",
+      "group": "daily_phone",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
+      "source": "at_position",
+      "orientation": "right",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "animate",
+          "animation": "Walking_Around_While_Talking_On_Phone_4",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__daily__phone__daily_phone__right__still__walking_around_while_talking_on_phone_4__right",
+      "name": "[standing | daily | phone | daily_phone | right | still] Walking Around While Talking On Phone 4 — facing right (appear at random x)",
+      "state": "standing",
+      "category": "daily",
+      "subCategory": "phone",
+      "group": "daily_phone",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
+      "source": "appear_random",
+      "orientation": "right",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "animate",
+          "animation": "Walking_Around_While_Talking_On_Phone_4",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__daily__phone__daily_phone__left__still__walking_around_while_talking_on_phone_4__left",
+      "name": "[standing | daily | phone | daily_phone | left | still] Walking Around While Talking On Phone 4 — facing left (at current position)",
+      "state": "standing",
+      "category": "daily",
+      "subCategory": "phone",
+      "group": "daily_phone",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
+      "source": "at_position",
+      "orientation": "left",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "animate",
+          "animation": "Walking_Around_While_Talking_On_Phone_4",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__daily__phone__daily_phone__left__still__walking_around_while_talking_on_phone_4__left",
+      "name": "[standing | daily | phone | daily_phone | left | still] Walking Around While Talking On Phone 4 — facing left (appear at random x)",
+      "state": "standing",
+      "category": "daily",
+      "subCategory": "phone",
+      "group": "daily_phone",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
+      "source": "appear_random",
+      "orientation": "left",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "animate",
+          "animation": "Walking_Around_While_Talking_On_Phone_4",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    }
+  ]
+}

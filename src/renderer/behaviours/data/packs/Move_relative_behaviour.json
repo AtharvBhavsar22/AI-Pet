@@ -1,0 +1,2057 @@
+{
+  "defaultBehaviour": "at__standing__walking__normal__move_left__left__moving__walking_normal__left_2",
+  "behaviours": [
+    {
+      "id": "at__standing__walking__normal__move_left__left__moving__walking_normal__left_2",
+      "name": "[standing | walking | normal | move_left | left | moving] Walking Normal — move left 2 (from current position)",
+      "state": "standing",
+      "category": "walking",
+      "subCategory": "normal",
+      "group": "move_left",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
+      "source": "relative",
+      "direction": "left",
+      "distance": 2,
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Walking_Normal",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "relative": {
+                "dx": -2,
+                "dz": 0
+              },
+              "movement": "walking",
+              "speed": 4
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__walking__normal__move_left__left__moving__walking_normal__left_6",
+      "name": "[standing | walking | normal | move_left | left | moving] Walking Normal — move left 6 (from current position)",
+      "state": "standing",
+      "category": "walking",
+      "subCategory": "normal",
+      "group": "move_left",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
+      "source": "relative",
+      "direction": "left",
+      "distance": 6,
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Walking_Normal",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "relative": {
+                "dx": -6,
+                "dz": 0
+              },
+              "movement": "walking",
+              "speed": 4
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__walking__normal__move_right__right__moving__walking_normal__right_2",
+      "name": "[standing | walking | normal | move_right | right | moving] Walking Normal — move right 2 (from current position)",
+      "state": "standing",
+      "category": "walking",
+      "subCategory": "normal",
+      "group": "move_right",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
+      "source": "relative",
+      "direction": "right",
+      "distance": 2,
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Walking_Normal",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "relative": {
+                "dx": 2,
+                "dz": 0
+              },
+              "movement": "walking",
+              "speed": 4
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__walking__normal__move_right__right__moving__walking_normal__right_6",
+      "name": "[standing | walking | normal | move_right | right | moving] Walking Normal — move right 6 (from current position)",
+      "state": "standing",
+      "category": "walking",
+      "subCategory": "normal",
+      "group": "move_right",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
+      "source": "relative",
+      "direction": "right",
+      "distance": 6,
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Walking_Normal",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "relative": {
+                "dx": 6,
+                "dz": 0
+              },
+              "movement": "walking",
+              "speed": 4
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__walking__standard__move_left__left__moving__walking_standard__left_2",
+      "name": "[standing | walking | standard | move_left | left | moving] Walking Standard — move left 2 (from current position)",
+      "state": "standing",
+      "category": "walking",
+      "subCategory": "standard",
+      "group": "move_left",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
+      "source": "relative",
+      "direction": "left",
+      "distance": 2,
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Walking_Standard",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "relative": {
+                "dx": -2,
+                "dz": 0
+              },
+              "movement": "walking",
+              "speed": 4
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__walking__standard__move_left__left__moving__walking_standard__left_6",
+      "name": "[standing | walking | standard | move_left | left | moving] Walking Standard — move left 6 (from current position)",
+      "state": "standing",
+      "category": "walking",
+      "subCategory": "standard",
+      "group": "move_left",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
+      "source": "relative",
+      "direction": "left",
+      "distance": 6,
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Walking_Standard",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "relative": {
+                "dx": -6,
+                "dz": 0
+              },
+              "movement": "walking",
+              "speed": 4
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__walking__standard__move_right__right__moving__walking_standard__right_2",
+      "name": "[standing | walking | standard | move_right | right | moving] Walking Standard — move right 2 (from current position)",
+      "state": "standing",
+      "category": "walking",
+      "subCategory": "standard",
+      "group": "move_right",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
+      "source": "relative",
+      "direction": "right",
+      "distance": 2,
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Walking_Standard",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "relative": {
+                "dx": 2,
+                "dz": 0
+              },
+              "movement": "walking",
+              "speed": 4
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__walking__standard__move_right__right__moving__walking_standard__right_6",
+      "name": "[standing | walking | standard | move_right | right | moving] Walking Standard — move right 6 (from current position)",
+      "state": "standing",
+      "category": "walking",
+      "subCategory": "standard",
+      "group": "move_right",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
+      "source": "relative",
+      "direction": "right",
+      "distance": 6,
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Walking_Standard",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "relative": {
+                "dx": 6,
+                "dz": 0
+              },
+              "movement": "walking",
+              "speed": 4
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__walking__chill__move_left__left__moving__walking_chill__left_2",
+      "name": "[standing | walking | chill | move_left | left | moving] Walking Chill — move left 2 (from current position)",
+      "state": "standing",
+      "category": "walking",
+      "subCategory": "chill",
+      "group": "move_left",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
+      "source": "relative",
+      "direction": "left",
+      "distance": 2,
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Walking_Chill",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "relative": {
+                "dx": -2,
+                "dz": 0
+              },
+              "movement": "walking",
+              "speed": 3
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__walking__chill__move_left__left__moving__walking_chill__left_6",
+      "name": "[standing | walking | chill | move_left | left | moving] Walking Chill — move left 6 (from current position)",
+      "state": "standing",
+      "category": "walking",
+      "subCategory": "chill",
+      "group": "move_left",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
+      "source": "relative",
+      "direction": "left",
+      "distance": 6,
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Walking_Chill",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "relative": {
+                "dx": -6,
+                "dz": 0
+              },
+              "movement": "walking",
+              "speed": 3
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__walking__chill__move_right__right__moving__walking_chill__right_2",
+      "name": "[standing | walking | chill | move_right | right | moving] Walking Chill — move right 2 (from current position)",
+      "state": "standing",
+      "category": "walking",
+      "subCategory": "chill",
+      "group": "move_right",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
+      "source": "relative",
+      "direction": "right",
+      "distance": 2,
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Walking_Chill",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "relative": {
+                "dx": 2,
+                "dz": 0
+              },
+              "movement": "walking",
+              "speed": 3
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__walking__chill__move_right__right__moving__walking_chill__right_6",
+      "name": "[standing | walking | chill | move_right | right | moving] Walking Chill — move right 6 (from current position)",
+      "state": "standing",
+      "category": "walking",
+      "subCategory": "chill",
+      "group": "move_right",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
+      "source": "relative",
+      "direction": "right",
+      "distance": 6,
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Walking_Chill",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "relative": {
+                "dx": 6,
+                "dz": 0
+              },
+              "movement": "walking",
+              "speed": 3
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__walking__gentleman__move_left__left__moving__walking_gentleman__left_2",
+      "name": "[standing | walking | gentleman | move_left | left | moving] Walking Gentleman — move left 2 (from current position)",
+      "state": "standing",
+      "category": "walking",
+      "subCategory": "gentleman",
+      "group": "move_left",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
+      "source": "relative",
+      "direction": "left",
+      "distance": 2,
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Walking_Gentleman",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "relative": {
+                "dx": -2,
+                "dz": 0
+              },
+              "movement": "walking",
+              "speed": 3
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__walking__gentleman__move_left__left__moving__walking_gentleman__left_6",
+      "name": "[standing | walking | gentleman | move_left | left | moving] Walking Gentleman — move left 6 (from current position)",
+      "state": "standing",
+      "category": "walking",
+      "subCategory": "gentleman",
+      "group": "move_left",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
+      "source": "relative",
+      "direction": "left",
+      "distance": 6,
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Walking_Gentleman",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "relative": {
+                "dx": -6,
+                "dz": 0
+              },
+              "movement": "walking",
+              "speed": 3
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__walking__gentleman__move_right__right__moving__walking_gentleman__right_2",
+      "name": "[standing | walking | gentleman | move_right | right | moving] Walking Gentleman — move right 2 (from current position)",
+      "state": "standing",
+      "category": "walking",
+      "subCategory": "gentleman",
+      "group": "move_right",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
+      "source": "relative",
+      "direction": "right",
+      "distance": 2,
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Walking_Gentleman",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "relative": {
+                "dx": 2,
+                "dz": 0
+              },
+              "movement": "walking",
+              "speed": 3
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__walking__gentleman__move_right__right__moving__walking_gentleman__right_6",
+      "name": "[standing | walking | gentleman | move_right | right | moving] Walking Gentleman — move right 6 (from current position)",
+      "state": "standing",
+      "category": "walking",
+      "subCategory": "gentleman",
+      "group": "move_right",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
+      "source": "relative",
+      "direction": "right",
+      "distance": 6,
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Walking_Gentleman",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "relative": {
+                "dx": 6,
+                "dz": 0
+              },
+              "movement": "walking",
+              "speed": 3
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__walking__sneaking__move_left__left__moving__walking_sneaking__left_2",
+      "name": "[standing | walking | sneaking | move_left | left | moving] Walking Sneaking — move left 2 (from current position)",
+      "state": "standing",
+      "category": "walking",
+      "subCategory": "sneaking",
+      "group": "move_left",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
+      "source": "relative",
+      "direction": "left",
+      "distance": 2,
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Walking_Sneaking",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "relative": {
+                "dx": -2,
+                "dz": 0
+              },
+              "movement": "walking",
+              "speed": 2.5
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__walking__sneaking__move_left__left__moving__walking_sneaking__left_6",
+      "name": "[standing | walking | sneaking | move_left | left | moving] Walking Sneaking — move left 6 (from current position)",
+      "state": "standing",
+      "category": "walking",
+      "subCategory": "sneaking",
+      "group": "move_left",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
+      "source": "relative",
+      "direction": "left",
+      "distance": 6,
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Walking_Sneaking",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "relative": {
+                "dx": -6,
+                "dz": 0
+              },
+              "movement": "walking",
+              "speed": 2.5
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__walking__sneaking__move_right__right__moving__walking_sneaking__right_2",
+      "name": "[standing | walking | sneaking | move_right | right | moving] Walking Sneaking — move right 2 (from current position)",
+      "state": "standing",
+      "category": "walking",
+      "subCategory": "sneaking",
+      "group": "move_right",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
+      "source": "relative",
+      "direction": "right",
+      "distance": 2,
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Walking_Sneaking",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "relative": {
+                "dx": 2,
+                "dz": 0
+              },
+              "movement": "walking",
+              "speed": 2.5
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__walking__sneaking__move_right__right__moving__walking_sneaking__right_6",
+      "name": "[standing | walking | sneaking | move_right | right | moving] Walking Sneaking — move right 6 (from current position)",
+      "state": "standing",
+      "category": "walking",
+      "subCategory": "sneaking",
+      "group": "move_right",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
+      "source": "relative",
+      "direction": "right",
+      "distance": 6,
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Walking_Sneaking",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "relative": {
+                "dx": 6,
+                "dz": 0
+              },
+              "movement": "walking",
+              "speed": 2.5
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__running__jogging__move_left__left__moving__jogging__left_2",
+      "name": "[standing | running | jogging | move_left | left | moving] Jogging — move left 2 (from current position)",
+      "state": "standing",
+      "category": "running",
+      "subCategory": "jogging",
+      "group": "move_left",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
+      "source": "relative",
+      "direction": "left",
+      "distance": 2,
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Jogging",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "relative": {
+                "dx": -2,
+                "dz": 0
+              },
+              "movement": "running",
+              "speed": 6
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__running__jogging__move_left__left__moving__jogging__left_6",
+      "name": "[standing | running | jogging | move_left | left | moving] Jogging — move left 6 (from current position)",
+      "state": "standing",
+      "category": "running",
+      "subCategory": "jogging",
+      "group": "move_left",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
+      "source": "relative",
+      "direction": "left",
+      "distance": 6,
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Jogging",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "relative": {
+                "dx": -6,
+                "dz": 0
+              },
+              "movement": "running",
+              "speed": 6
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__running__jogging__move_right__right__moving__jogging__right_2",
+      "name": "[standing | running | jogging | move_right | right | moving] Jogging — move right 2 (from current position)",
+      "state": "standing",
+      "category": "running",
+      "subCategory": "jogging",
+      "group": "move_right",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
+      "source": "relative",
+      "direction": "right",
+      "distance": 2,
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Jogging",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "relative": {
+                "dx": 2,
+                "dz": 0
+              },
+              "movement": "running",
+              "speed": 6
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__running__jogging__move_right__right__moving__jogging__right_6",
+      "name": "[standing | running | jogging | move_right | right | moving] Jogging — move right 6 (from current position)",
+      "state": "standing",
+      "category": "running",
+      "subCategory": "jogging",
+      "group": "move_right",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
+      "source": "relative",
+      "direction": "right",
+      "distance": 6,
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Jogging",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "relative": {
+                "dx": 6,
+                "dz": 0
+              },
+              "movement": "running",
+              "speed": 6
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__running__1__move_left__left__moving__running_1__left_2",
+      "name": "[standing | running | 1 | move_left | left | moving] Running 1 — move left 2 (from current position)",
+      "state": "standing",
+      "category": "running",
+      "subCategory": "1",
+      "group": "move_left",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
+      "source": "relative",
+      "direction": "left",
+      "distance": 2,
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_1",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "relative": {
+                "dx": -2,
+                "dz": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__running__1__move_left__left__moving__running_1__left_6",
+      "name": "[standing | running | 1 | move_left | left | moving] Running 1 — move left 6 (from current position)",
+      "state": "standing",
+      "category": "running",
+      "subCategory": "1",
+      "group": "move_left",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
+      "source": "relative",
+      "direction": "left",
+      "distance": 6,
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_1",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "relative": {
+                "dx": -6,
+                "dz": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__running__1__move_right__right__moving__running_1__right_2",
+      "name": "[standing | running | 1 | move_right | right | moving] Running 1 — move right 2 (from current position)",
+      "state": "standing",
+      "category": "running",
+      "subCategory": "1",
+      "group": "move_right",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
+      "source": "relative",
+      "direction": "right",
+      "distance": 2,
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_1",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "relative": {
+                "dx": 2,
+                "dz": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__running__1__move_right__right__moving__running_1__right_6",
+      "name": "[standing | running | 1 | move_right | right | moving] Running 1 — move right 6 (from current position)",
+      "state": "standing",
+      "category": "running",
+      "subCategory": "1",
+      "group": "move_right",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
+      "source": "relative",
+      "direction": "right",
+      "distance": 6,
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_1",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "relative": {
+                "dx": 6,
+                "dz": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__running__fast__move_left__left__moving__running_fast__left_2",
+      "name": "[standing | running | fast | move_left | left | moving] Running Fast — move left 2 (from current position)",
+      "state": "standing",
+      "category": "running",
+      "subCategory": "fast",
+      "group": "move_left",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
+      "source": "relative",
+      "direction": "left",
+      "distance": 2,
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Fast",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "relative": {
+                "dx": -2,
+                "dz": 0
+              },
+              "movement": "running",
+              "speed": 12
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__running__fast__move_left__left__moving__running_fast__left_6",
+      "name": "[standing | running | fast | move_left | left | moving] Running Fast — move left 6 (from current position)",
+      "state": "standing",
+      "category": "running",
+      "subCategory": "fast",
+      "group": "move_left",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
+      "source": "relative",
+      "direction": "left",
+      "distance": 6,
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Fast",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "relative": {
+                "dx": -6,
+                "dz": 0
+              },
+              "movement": "running",
+              "speed": 12
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__running__fast__move_right__right__moving__running_fast__right_2",
+      "name": "[standing | running | fast | move_right | right | moving] Running Fast — move right 2 (from current position)",
+      "state": "standing",
+      "category": "running",
+      "subCategory": "fast",
+      "group": "move_right",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
+      "source": "relative",
+      "direction": "right",
+      "distance": 2,
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Fast",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "relative": {
+                "dx": 2,
+                "dz": 0
+              },
+              "movement": "running",
+              "speed": 12
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__running__fast__move_right__right__moving__running_fast__right_6",
+      "name": "[standing | running | fast | move_right | right | moving] Running Fast — move right 6 (from current position)",
+      "state": "standing",
+      "category": "running",
+      "subCategory": "fast",
+      "group": "move_right",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
+      "source": "relative",
+      "direction": "right",
+      "distance": 6,
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Fast",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "relative": {
+                "dx": 6,
+                "dz": 0
+              },
+              "movement": "running",
+              "speed": 12
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__running__standard__move_left__left__moving__running_standard__left_2",
+      "name": "[standing | running | standard | move_left | left | moving] Running Standard — move left 2 (from current position)",
+      "state": "standing",
+      "category": "running",
+      "subCategory": "standard",
+      "group": "move_left",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
+      "source": "relative",
+      "direction": "left",
+      "distance": 2,
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Standard",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "relative": {
+                "dx": -2,
+                "dz": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__running__standard__move_left__left__moving__running_standard__left_6",
+      "name": "[standing | running | standard | move_left | left | moving] Running Standard — move left 6 (from current position)",
+      "state": "standing",
+      "category": "running",
+      "subCategory": "standard",
+      "group": "move_left",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
+      "source": "relative",
+      "direction": "left",
+      "distance": 6,
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Standard",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "relative": {
+                "dx": -6,
+                "dz": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__running__standard__move_right__right__moving__running_standard__right_2",
+      "name": "[standing | running | standard | move_right | right | moving] Running Standard — move right 2 (from current position)",
+      "state": "standing",
+      "category": "running",
+      "subCategory": "standard",
+      "group": "move_right",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
+      "source": "relative",
+      "direction": "right",
+      "distance": 2,
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Standard",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "relative": {
+                "dx": 2,
+                "dz": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__running__standard__move_right__right__moving__running_standard__right_6",
+      "name": "[standing | running | standard | move_right | right | moving] Running Standard — move right 6 (from current position)",
+      "state": "standing",
+      "category": "running",
+      "subCategory": "standard",
+      "group": "move_right",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
+      "source": "relative",
+      "direction": "right",
+      "distance": 6,
+      "steps": [
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Running_Standard",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "relative": {
+                "dx": 6,
+                "dz": 0
+              },
+              "movement": "running",
+              "speed": 9
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0
+        }
+      ]
+    }
+  ]
+}

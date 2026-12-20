@@ -1,182 +1,1110 @@
 # Emotion_behaviour.txt
-# 178 emotion behaviours
-# 89 clips × (1 at_position + 1 appear_random)
+# ---------------------------------------------------------------------------
+# PACK        : Emotion_behaviour
+# GENERATED   : 172 behaviours
+# CLIPS       : 86 clips × (at_position + appear_random)
+# ID FORMAT   : <variant>__<state>__<category>__<subCategory>__<group>__<face>__<motion>__<clip>
+# FACE VALUES : front (0°)
+# MOTION      : still (in place) | moving (translates across screen)
+# VARIANT     : at (no teleport) | appear (teleport_random xs [-13,-10,-5,0,5,10,13])
+# SOURCE      : at_position | appear_random
+# SETTLE CLIPS: standing → Standing_Idle_Breathing | sitting → Sitting_Idle_1
+# ---------------------------------------------------------------------------
 
-at_emotion_angry_fist_banging
-appear_emotion_angry_fist_banging
-at_emotion_angry_fist_shaking_inward
-appear_emotion_angry_fist_shaking_inward
-at_emotion_angry_fist_slam
-appear_emotion_angry_fist_slam
-at_emotion_angry_listening_and_pointing_at_viewer
-appear_emotion_angry_listening_and_pointing_at_viewer
-at_emotion_angry_pointing_finger_at_viewer
-appear_emotion_angry_pointing_finger_at_viewer
-at_emotion_angry_stance_holding_rod
-appear_emotion_angry_stance_holding_rod
-at_emotion_angry_stance_with_crossed_arms
-appear_emotion_angry_stance_with_crossed_arms
-at_emotion_annoyed_head_nodding
-appear_emotion_annoyed_head_nodding
-at_emotion_arguing_aggressively_while_talking_on_phone
-appear_emotion_arguing_aggressively_while_talking_on_phone
-at_emotion_extremely_frustrated_idle
-appear_emotion_extremely_frustrated_idle
-at_emotion_frustrated_idle
-appear_emotion_frustrated_idle
-at_emotion_mild_angry_fist_shaking_inward
-appear_emotion_mild_angry_fist_shaking_inward
-at_emotion_more_frustrated_idle
-appear_emotion_more_frustrated_idle
-at_emotion_sitting_and_yelling
-appear_emotion_sitting_and_yelling
-at_emotion_standing_aggressive_chest_thumping
-appear_emotion_standing_aggressive_chest_thumping
-at_emotion_standing_frustrated_arguing
-appear_emotion_standing_frustrated_arguing
-at_emotion_standing_furious_roar
-appear_emotion_standing_furious_roar
-at_emotion_standing_loud_battle_roar
-appear_emotion_standing_loud_battle_roar
-at_emotion_standing_mild_arguing
-appear_emotion_standing_mild_arguing
-at_emotion_talking_with_simple_arguing_gestures_1
-appear_emotion_talking_with_simple_arguing_gestures_1
-at_emotion_talking_with_simple_arguing_gestures_2
-appear_emotion_talking_with_simple_arguing_gestures_2
-at_emotion_talking_with_simple_arguing_gestures_3
-appear_emotion_talking_with_simple_arguing_gestures_3
-at_emotion_threatening_gesture_furious
-appear_emotion_threatening_gesture_furious
-at_emotion_threatening_gesture_smooth
-appear_emotion_threatening_gesture_smooth
-at_emotion_walking_furious_and_angry
-appear_emotion_walking_furious_and_angry
-at_emotion_yelling_in_frustration
-appear_emotion_yelling_in_frustration
-at_emotion_yelling_with_force
-appear_emotion_yelling_with_force
-at_emotion_crying
-appear_emotion_crying
-at_emotion_defeated_1
-appear_emotion_defeated_1
-at_emotion_defeated_2
-appear_emotion_defeated_2
-at_emotion_disappointed
-appear_emotion_disappointed
-at_emotion_disappointed_head_shake
-appear_emotion_disappointed_head_shake
-at_emotion_mild_sad_idle_1
-appear_emotion_mild_sad_idle_1
-at_emotion_mild_sad_idle_2
-appear_emotion_mild_sad_idle_2
-at_emotion_very_sad_idle
-appear_emotion_very_sad_idle
-at_emotion_both_arms_cheering
-appear_emotion_both_arms_cheering
-at_emotion_double_index_finger_celebration
-appear_emotion_double_index_finger_celebration
-at_emotion_excited_dancing_and_pointing_with_both_index_fingers
-appear_emotion_excited_dancing_and_pointing_with_both_index_fingers
-at_emotion_excited_small_jumps
-appear_emotion_excited_small_jumps
-at_emotion_extremely_excited_yes_gesture
-appear_emotion_extremely_excited_yes_gesture
-at_emotion_happy_idle_level_1
-appear_emotion_happy_idle_level_1
-at_emotion_happy_idle_level_2
-appear_emotion_happy_idle_level_2
-at_emotion_happy_idle_level_3
-appear_emotion_happy_idle_level_3
-at_emotion_jumping_hooray
-appear_emotion_jumping_hooray
-at_emotion_jumping_one_hand_up
-appear_emotion_jumping_one_hand_up
-at_emotion_laughing
-appear_emotion_laughing
-at_emotion_peace_sign_celebration
-appear_emotion_peace_sign_celebration
-at_emotion_sitting_and_laughing
-appear_emotion_sitting_and_laughing
-at_emotion_sitting_cheering_level_1
-appear_emotion_sitting_cheering_level_1
-at_emotion_sitting_cheering_level_2
-appear_emotion_sitting_cheering_level_2
-at_emotion_sitting_cheering_level_3
-appear_emotion_sitting_cheering_level_3
-at_emotion_sitting_clapping
-appear_emotion_sitting_clapping
-at_emotion_sitting_excited_fist_pump_gesture
-appear_emotion_sitting_excited_fist_pump_gesture
-at_emotion_sitting_fast_clapping
-appear_emotion_sitting_fast_clapping
-at_emotion_sitting_fast_clapping_with_hands_raised
-appear_emotion_sitting_fast_clapping_with_hands_raised
-at_emotion_sitting_intense_yes_fist_pump
-appear_emotion_sitting_intense_yes_fist_pump
-at_emotion_sitting_slow_clapping
-appear_emotion_sitting_slow_clapping
-at_emotion_sitting_slow_clapping_with_hands_raised
-appear_emotion_sitting_slow_clapping_with_hands_raised
-at_emotion_sitting_yes_fist_pump
-appear_emotion_sitting_yes_fist_pump
-at_emotion_standing_clapping
-appear_emotion_standing_clapping
-at_emotion_standing_clapping_4
-appear_emotion_standing_clapping_4
-at_emotion_standing_fist_pump_1
-appear_emotion_standing_fist_pump_1
-at_emotion_standing_yes_fist_pump
-appear_emotion_standing_yes_fist_pump
-at_emotion_standing_up_from_chair_and_appreciative_clapping
-appear_emotion_standing_up_from_chair_and_appreciative_clapping
-at_emotion_standing_up_from_chair_and_clapping
-appear_emotion_standing_up_from_chair_and_clapping
-at_emotion_standing_up_from_chair_and_clapping_high
-appear_emotion_standing_up_from_chair_and_clapping_high
-at_emotion_standing_up_from_chair_and_clapping_with_fast_repeated_claps
-appear_emotion_standing_up_from_chair_and_clapping_with_fast_repeated_claps
-at_emotion_standing_up_from_chair_and_clapping_with_wide_arm_movements
-appear_emotion_standing_up_from_chair_and_clapping_with_wide_arm_movements
-at_emotion_standing_up_from_chair_and_intense_yes_fist_pump
-appear_emotion_standing_up_from_chair_and_intense_yes_fist_pump
-at_emotion_standing_up_from_chair_and_yes_fist_pump
-appear_emotion_standing_up_from_chair_and_yes_fist_pump
-at_emotion_fearful_backward_running
-appear_emotion_fearful_backward_running
-at_emotion_terrified_reaction
-appear_emotion_terrified_reaction
-at_emotion_relieved_sigh
-appear_emotion_relieved_sigh
-at_emotion_bored_idle
-appear_emotion_bored_idle
-at_emotion_cocky_confident_gesture
-appear_emotion_cocky_confident_gesture
-at_emotion_loser_gesture
-appear_emotion_loser_gesture
-at_emotion_sitting_gangster_style
-appear_emotion_sitting_gangster_style
-at_emotion_walking_gentleman
-appear_emotion_walking_gentleman
-at_emotion_walking_with_attitude
-appear_emotion_walking_with_attitude
-at_emotion_bashful_gesture
-appear_emotion_bashful_gesture
-at_emotion_crazy_gesture
-appear_emotion_crazy_gesture
-at_emotion_whatever_gesture
-appear_emotion_whatever_gesture
-at_emotion_blowing_a_kiss
-appear_emotion_blowing_a_kiss
-at_emotion_expressing_gratitude_gesture
-appear_emotion_expressing_gratitude_gesture
-at_emotion_rejection_gesture
-appear_emotion_rejection_gesture
-at_emotion_taunting_self_praise
-appear_emotion_taunting_self_praise
-at_emotion_whispering_a_secret
-appear_emotion_whispering_a_secret
-at_emotion_yawning_gesture
-appear_emotion_yawning_gesture
-at_emotion_wiping_sweat_gesture
-appear_emotion_wiping_sweat_gesture
+
+═══════════════════════════════════════════════════════════════
+STATE: sitting
+═══════════════════════════════════════════════════════════════
+
+── GROUP: anger
+
+  CLIP: Angry_Fist_Banging
+    animation : Angry_Fist_Banging
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__emotion__anger__anger__front__still__angry_fist_banging
+        variant=at | source=at_position | steps=animate(Angry_Fist_Banging, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__emotion__anger__anger__front__still__angry_fist_banging
+        variant=appear | source=appear_random | steps=teleport_random → animate(Angry_Fist_Banging, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Angry_Listening_And_Pointing_At_Viewer
+    animation : Angry_Listening_And_Pointing_At_Viewer
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__emotion__anger__anger__front__still__angry_listening_and_pointing_at_viewer
+        variant=at | source=at_position | steps=animate(Angry_Listening_And_Pointing_At_Viewer, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__emotion__anger__anger__front__still__angry_listening_and_pointing_at_viewer
+        variant=appear | source=appear_random | steps=teleport_random → animate(Angry_Listening_And_Pointing_At_Viewer, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_And_Yelling
+    animation : Sitting_And_Yelling
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__emotion__anger__anger__front__still__sitting_and_yelling
+        variant=at | source=at_position | steps=animate(Sitting_And_Yelling, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__emotion__anger__anger__front__still__sitting_and_yelling
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sitting_And_Yelling, once) → animate(Sitting_Idle_1, loop)
+
+── GROUP: happiness
+
+  CLIP: Sitting_And_Laughing
+    animation : Sitting_And_Laughing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__emotion__happiness__happiness__front__still__sitting_and_laughing
+        variant=at | source=at_position | steps=animate(Sitting_And_Laughing, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__emotion__happiness__happiness__front__still__sitting_and_laughing
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sitting_And_Laughing, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_Cheering_Level_1
+    animation : Sitting_Cheering_Level_1
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__emotion__happiness__happiness__front__still__sitting_cheering_level_1
+        variant=at | source=at_position | steps=animate(Sitting_Cheering_Level_1, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__emotion__happiness__happiness__front__still__sitting_cheering_level_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sitting_Cheering_Level_1, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_Cheering_Level_2
+    animation : Sitting_Cheering_Level_2
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__emotion__happiness__happiness__front__still__sitting_cheering_level_2
+        variant=at | source=at_position | steps=animate(Sitting_Cheering_Level_2, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__emotion__happiness__happiness__front__still__sitting_cheering_level_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sitting_Cheering_Level_2, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_Cheering_Level_3
+    animation : Sitting_Cheering_Level_3
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__emotion__happiness__happiness__front__still__sitting_cheering_level_3
+        variant=at | source=at_position | steps=animate(Sitting_Cheering_Level_3, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__emotion__happiness__happiness__front__still__sitting_cheering_level_3
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sitting_Cheering_Level_3, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_Clapping
+    animation : Sitting_Clapping
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__emotion__happiness__happiness__front__still__sitting_clapping
+        variant=at | source=at_position | steps=animate(Sitting_Clapping, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__emotion__happiness__happiness__front__still__sitting_clapping
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sitting_Clapping, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_Excited_Fist_Pump_Gesture
+    animation : Sitting_Excited_Fist_Pump_Gesture
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__emotion__happiness__happiness__front__still__sitting_excited_fist_pump_gesture
+        variant=at | source=at_position | steps=animate(Sitting_Excited_Fist_Pump_Gesture, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__emotion__happiness__happiness__front__still__sitting_excited_fist_pump_gesture
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sitting_Excited_Fist_Pump_Gesture, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_Fast_Clapping
+    animation : Sitting_Fast_Clapping
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__emotion__happiness__happiness__front__still__sitting_fast_clapping
+        variant=at | source=at_position | steps=animate(Sitting_Fast_Clapping, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__emotion__happiness__happiness__front__still__sitting_fast_clapping
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sitting_Fast_Clapping, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_Fast_Clapping_With_Hands_Raised
+    animation : Sitting_Fast_Clapping_With_Hands_Raised
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__emotion__happiness__happiness__front__still__sitting_fast_clapping_with_hands_raised
+        variant=at | source=at_position | steps=animate(Sitting_Fast_Clapping_With_Hands_Raised, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__emotion__happiness__happiness__front__still__sitting_fast_clapping_with_hands_raised
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sitting_Fast_Clapping_With_Hands_Raised, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_Intense_Yes_Fist_Pump
+    animation : Sitting_Intense_Yes_Fist_Pump
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__emotion__happiness__happiness__front__still__sitting_intense_yes_fist_pump
+        variant=at | source=at_position | steps=animate(Sitting_Intense_Yes_Fist_Pump, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__emotion__happiness__happiness__front__still__sitting_intense_yes_fist_pump
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sitting_Intense_Yes_Fist_Pump, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_Slow_Clapping
+    animation : Sitting_Slow_Clapping
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__emotion__happiness__happiness__front__still__sitting_slow_clapping
+        variant=at | source=at_position | steps=animate(Sitting_Slow_Clapping, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__emotion__happiness__happiness__front__still__sitting_slow_clapping
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sitting_Slow_Clapping, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_Slow_Clapping_With_Hands_Raised
+    animation : Sitting_Slow_Clapping_With_Hands_Raised
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__emotion__happiness__happiness__front__still__sitting_slow_clapping_with_hands_raised
+        variant=at | source=at_position | steps=animate(Sitting_Slow_Clapping_With_Hands_Raised, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__emotion__happiness__happiness__front__still__sitting_slow_clapping_with_hands_raised
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sitting_Slow_Clapping_With_Hands_Raised, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Sitting_Yes_Fist_Pump
+    animation : Sitting_Yes_Fist_Pump
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__emotion__happiness__happiness__front__still__sitting_yes_fist_pump
+        variant=at | source=at_position | steps=animate(Sitting_Yes_Fist_Pump, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__emotion__happiness__happiness__front__still__sitting_yes_fist_pump
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sitting_Yes_Fist_Pump, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Standing_Clapping_4
+    animation : Standing_Clapping_4
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__emotion__happiness__happiness__front__still__standing_clapping_4
+        variant=at | source=at_position | steps=animate(Standing_Clapping_4, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__emotion__happiness__happiness__front__still__standing_clapping_4
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Clapping_4, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Standing_Fist_Pump_1
+    animation : Standing_Fist_Pump_1
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__emotion__happiness__happiness__front__still__standing_fist_pump_1
+        variant=at | source=at_position | steps=animate(Standing_Fist_Pump_1, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__emotion__happiness__happiness__front__still__standing_fist_pump_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Fist_Pump_1, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Standing_Up_From_Chair_And_Appreciative_Clapping
+    animation : Standing_Up_From_Chair_And_Appreciative_Clapping
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__emotion__happiness__happiness__front__still__standing_up_from_chair_and_appreciative_clapping
+        variant=at | source=at_position | steps=animate(Standing_Up_From_Chair_And_Appreciative_Clapping, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__emotion__happiness__happiness__front__still__standing_up_from_chair_and_appreciative_clapping
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Up_From_Chair_And_Appreciative_Clapping, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Standing_Up_From_Chair_And_Clapping
+    animation : Standing_Up_From_Chair_And_Clapping
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__emotion__happiness__happiness__front__still__standing_up_from_chair_and_clapping
+        variant=at | source=at_position | steps=animate(Standing_Up_From_Chair_And_Clapping, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__emotion__happiness__happiness__front__still__standing_up_from_chair_and_clapping
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Up_From_Chair_And_Clapping, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Standing_Up_From_Chair_And_Clapping_High
+    animation : Standing_Up_From_Chair_And_Clapping_High
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__emotion__happiness__happiness__front__still__standing_up_from_chair_and_clapping_high
+        variant=at | source=at_position | steps=animate(Standing_Up_From_Chair_And_Clapping_High, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__emotion__happiness__happiness__front__still__standing_up_from_chair_and_clapping_high
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Up_From_Chair_And_Clapping_High, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Standing_Up_From_Chair_And_Clapping_With_Fast_Repeated_Claps
+    animation : Standing_Up_From_Chair_And_Clapping_With_Fast_Repeated_Claps
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__emotion__happiness__happiness__front__still__standing_up_from_chair_and_clapping_with_fast_repeated_claps
+        variant=at | source=at_position | steps=animate(Standing_Up_From_Chair_And_Clapping_With_Fast_Repeated_Claps, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__emotion__happiness__happiness__front__still__standing_up_from_chair_and_clapping_with_fast_repeated_claps
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Up_From_Chair_And_Clapping_With_Fast_Repeated_Claps, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Standing_Up_From_Chair_And_Clapping_With_Wide_Arm_Movements
+    animation : Standing_Up_From_Chair_And_Clapping_With_Wide_Arm_Movements
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__emotion__happiness__happiness__front__still__standing_up_from_chair_and_clapping_with_wide_arm_movements
+        variant=at | source=at_position | steps=animate(Standing_Up_From_Chair_And_Clapping_With_Wide_Arm_Movements, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__emotion__happiness__happiness__front__still__standing_up_from_chair_and_clapping_with_wide_arm_movements
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Up_From_Chair_And_Clapping_With_Wide_Arm_Movements, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Standing_Up_From_Chair_And_Intense_Yes_Fist_Pump
+    animation : Standing_Up_From_Chair_And_Intense_Yes_Fist_Pump
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__emotion__happiness__happiness__front__still__standing_up_from_chair_and_intense_yes_fist_pump
+        variant=at | source=at_position | steps=animate(Standing_Up_From_Chair_And_Intense_Yes_Fist_Pump, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__emotion__happiness__happiness__front__still__standing_up_from_chair_and_intense_yes_fist_pump
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Up_From_Chair_And_Intense_Yes_Fist_Pump, once) → animate(Sitting_Idle_1, loop)
+
+  CLIP: Standing_Up_From_Chair_And_Yes_Fist_Pump
+    animation : Standing_Up_From_Chair_And_Yes_Fist_Pump
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__emotion__happiness__happiness__front__still__standing_up_from_chair_and_yes_fist_pump
+        variant=at | source=at_position | steps=animate(Standing_Up_From_Chair_And_Yes_Fist_Pump, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__emotion__happiness__happiness__front__still__standing_up_from_chair_and_yes_fist_pump
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Up_From_Chair_And_Yes_Fist_Pump, once) → animate(Sitting_Idle_1, loop)
+
+── GROUP: confidence
+
+  CLIP: Sitting_Gangster_Style
+    animation : Sitting_Gangster_Style
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Sitting_Idle_1
+    variants  :
+      - at__sitting__emotion__confidence__confidence__front__still__sitting_gangster_style
+        variant=at | source=at_position | steps=animate(Sitting_Gangster_Style, once) → animate(Sitting_Idle_1, loop)
+      - appear__sitting__emotion__confidence__confidence__front__still__sitting_gangster_style
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sitting_Gangster_Style, once) → animate(Sitting_Idle_1, loop)
+
+═══════════════════════════════════════════════════════════════
+STATE: standing
+═══════════════════════════════════════════════════════════════
+
+── GROUP: anger
+
+  CLIP: Angry_Fist_Shaking_Inward
+    animation : Angry_Fist_Shaking_Inward
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__anger__anger__front__still__angry_fist_shaking_inward
+        variant=at | source=at_position | steps=animate(Angry_Fist_Shaking_Inward, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__anger__anger__front__still__angry_fist_shaking_inward
+        variant=appear | source=appear_random | steps=teleport_random → animate(Angry_Fist_Shaking_Inward, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Angry_Fist_Slam
+    animation : Angry_Fist_Slam
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__anger__anger__front__still__angry_fist_slam
+        variant=at | source=at_position | steps=animate(Angry_Fist_Slam, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__anger__anger__front__still__angry_fist_slam
+        variant=appear | source=appear_random | steps=teleport_random → animate(Angry_Fist_Slam, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Angry_Pointing_Finger_At_Viewer
+    animation : Angry_Pointing_Finger_At_Viewer
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__anger__anger__front__still__angry_pointing_finger_at_viewer
+        variant=at | source=at_position | steps=animate(Angry_Pointing_Finger_At_Viewer, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__anger__anger__front__still__angry_pointing_finger_at_viewer
+        variant=appear | source=appear_random | steps=teleport_random → animate(Angry_Pointing_Finger_At_Viewer, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Angry_Stance_Holding_Rod
+    animation : Angry_Stance_Holding_Rod
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__anger__anger__front__still__angry_stance_holding_rod
+        variant=at | source=at_position | steps=animate(Angry_Stance_Holding_Rod, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__anger__anger__front__still__angry_stance_holding_rod
+        variant=appear | source=appear_random | steps=teleport_random → animate(Angry_Stance_Holding_Rod, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Angry_Stance_With_Crossed_Arms
+    animation : Angry_Stance_With_Crossed_Arms
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__anger__anger__front__still__angry_stance_with_crossed_arms
+        variant=at | source=at_position | steps=animate(Angry_Stance_With_Crossed_Arms, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__anger__anger__front__still__angry_stance_with_crossed_arms
+        variant=appear | source=appear_random | steps=teleport_random → animate(Angry_Stance_With_Crossed_Arms, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Annoyed_Head_Nodding
+    animation : Annoyed_Head_Nodding
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__anger__anger__front__still__annoyed_head_nodding
+        variant=at | source=at_position | steps=animate(Annoyed_Head_Nodding, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__anger__anger__front__still__annoyed_head_nodding
+        variant=appear | source=appear_random | steps=teleport_random → animate(Annoyed_Head_Nodding, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Arguing_Aggressively_While_Talking_On_Phone
+    animation : Arguing_Aggressively_While_Talking_On_Phone
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__anger__anger__front__still__arguing_aggressively_while_talking_on_phone
+        variant=at | source=at_position | steps=animate(Arguing_Aggressively_While_Talking_On_Phone, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__anger__anger__front__still__arguing_aggressively_while_talking_on_phone
+        variant=appear | source=appear_random | steps=teleport_random → animate(Arguing_Aggressively_While_Talking_On_Phone, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Extremely_Frustrated_Idle
+    animation : Extremely_Frustrated_Idle
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__anger__anger__front__still__extremely_frustrated_idle
+        variant=at | source=at_position | steps=animate(Extremely_Frustrated_Idle, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__anger__anger__front__still__extremely_frustrated_idle
+        variant=appear | source=appear_random | steps=teleport_random → animate(Extremely_Frustrated_Idle, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Frustrated_Idle
+    animation : Frustrated_Idle
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__anger__anger__front__still__frustrated_idle
+        variant=at | source=at_position | steps=animate(Frustrated_Idle, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__anger__anger__front__still__frustrated_idle
+        variant=appear | source=appear_random | steps=teleport_random → animate(Frustrated_Idle, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Mild_Angry_Fist_Shaking_Inward
+    animation : Mild_Angry_Fist_Shaking_Inward
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__anger__anger__front__still__mild_angry_fist_shaking_inward
+        variant=at | source=at_position | steps=animate(Mild_Angry_Fist_Shaking_Inward, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__anger__anger__front__still__mild_angry_fist_shaking_inward
+        variant=appear | source=appear_random | steps=teleport_random → animate(Mild_Angry_Fist_Shaking_Inward, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: More_Frustrated_Idle
+    animation : More_Frustrated_Idle
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__anger__anger__front__still__more_frustrated_idle
+        variant=at | source=at_position | steps=animate(More_Frustrated_Idle, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__anger__anger__front__still__more_frustrated_idle
+        variant=appear | source=appear_random | steps=teleport_random → animate(More_Frustrated_Idle, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Standing_Aggressive_Chest_Thumping
+    animation : Standing_Aggressive_Chest_Thumping
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__anger__anger__front__still__standing_aggressive_chest_thumping
+        variant=at | source=at_position | steps=animate(Standing_Aggressive_Chest_Thumping, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__anger__anger__front__still__standing_aggressive_chest_thumping
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Aggressive_Chest_Thumping, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Standing_Frustrated_Arguing
+    animation : Standing_Frustrated_Arguing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__anger__anger__front__still__standing_frustrated_arguing
+        variant=at | source=at_position | steps=animate(Standing_Frustrated_Arguing, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__anger__anger__front__still__standing_frustrated_arguing
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Frustrated_Arguing, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Standing_Furious_Roar
+    animation : Standing_Furious_Roar
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__anger__anger__front__still__standing_furious_roar
+        variant=at | source=at_position | steps=animate(Standing_Furious_Roar, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__anger__anger__front__still__standing_furious_roar
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Furious_Roar, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Standing_Loud_Battle_Roar
+    animation : Standing_Loud_Battle_Roar
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__anger__anger__front__still__standing_loud_battle_roar
+        variant=at | source=at_position | steps=animate(Standing_Loud_Battle_Roar, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__anger__anger__front__still__standing_loud_battle_roar
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Loud_Battle_Roar, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Standing_Mild_Arguing
+    animation : Standing_Mild_Arguing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__anger__anger__front__still__standing_mild_arguing
+        variant=at | source=at_position | steps=animate(Standing_Mild_Arguing, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__anger__anger__front__still__standing_mild_arguing
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Mild_Arguing, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Talking_With_Simple_Arguing_Gestures_1
+    animation : Talking_With_Simple_Arguing_Gestures_1
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__anger__anger__front__still__talking_with_simple_arguing_gestures_1
+        variant=at | source=at_position | steps=animate(Talking_With_Simple_Arguing_Gestures_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__anger__anger__front__still__talking_with_simple_arguing_gestures_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Talking_With_Simple_Arguing_Gestures_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Talking_With_Simple_Arguing_Gestures_2
+    animation : Talking_With_Simple_Arguing_Gestures_2
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__anger__anger__front__still__talking_with_simple_arguing_gestures_2
+        variant=at | source=at_position | steps=animate(Talking_With_Simple_Arguing_Gestures_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__anger__anger__front__still__talking_with_simple_arguing_gestures_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Talking_With_Simple_Arguing_Gestures_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Talking_With_Simple_Arguing_Gestures_3
+    animation : Talking_With_Simple_Arguing_Gestures_3
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__anger__anger__front__still__talking_with_simple_arguing_gestures_3
+        variant=at | source=at_position | steps=animate(Talking_With_Simple_Arguing_Gestures_3, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__anger__anger__front__still__talking_with_simple_arguing_gestures_3
+        variant=appear | source=appear_random | steps=teleport_random → animate(Talking_With_Simple_Arguing_Gestures_3, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Threatening_Gesture_Furious
+    animation : Threatening_Gesture_Furious
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__anger__anger__front__still__threatening_gesture_furious
+        variant=at | source=at_position | steps=animate(Threatening_Gesture_Furious, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__anger__anger__front__still__threatening_gesture_furious
+        variant=appear | source=appear_random | steps=teleport_random → animate(Threatening_Gesture_Furious, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Threatening_Gesture_Smooth
+    animation : Threatening_Gesture_Smooth
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__anger__anger__front__still__threatening_gesture_smooth
+        variant=at | source=at_position | steps=animate(Threatening_Gesture_Smooth, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__anger__anger__front__still__threatening_gesture_smooth
+        variant=appear | source=appear_random | steps=teleport_random → animate(Threatening_Gesture_Smooth, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Walking_Furious_And_Angry
+    animation : Walking_Furious_And_Angry
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__anger__anger__front__still__walking_furious_and_angry
+        variant=at | source=at_position | steps=animate(Walking_Furious_And_Angry, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__anger__anger__front__still__walking_furious_and_angry
+        variant=appear | source=appear_random | steps=teleport_random → animate(Walking_Furious_And_Angry, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Yelling_In_Frustration
+    animation : Yelling_In_Frustration
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__anger__anger__front__still__yelling_in_frustration
+        variant=at | source=at_position | steps=animate(Yelling_In_Frustration, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__anger__anger__front__still__yelling_in_frustration
+        variant=appear | source=appear_random | steps=teleport_random → animate(Yelling_In_Frustration, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Yelling_With_Force
+    animation : Yelling_With_Force
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__anger__anger__front__still__yelling_with_force
+        variant=at | source=at_position | steps=animate(Yelling_With_Force, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__anger__anger__front__still__yelling_with_force
+        variant=appear | source=appear_random | steps=teleport_random → animate(Yelling_With_Force, once) → animate(Standing_Idle_Breathing, loop)
+
+── GROUP: sadness
+
+  CLIP: Crying
+    animation : Crying
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__sadness__sadness__front__still__crying
+        variant=at | source=at_position | steps=animate(Crying, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__sadness__sadness__front__still__crying
+        variant=appear | source=appear_random | steps=teleport_random → animate(Crying, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Defeated_1
+    animation : Defeated_1
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__sadness__sadness__front__still__defeated_1
+        variant=at | source=at_position | steps=animate(Defeated_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__sadness__sadness__front__still__defeated_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Defeated_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Defeated_2
+    animation : Defeated_2
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__sadness__sadness__front__still__defeated_2
+        variant=at | source=at_position | steps=animate(Defeated_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__sadness__sadness__front__still__defeated_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Defeated_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Disappointed
+    animation : Disappointed
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__sadness__sadness__front__still__disappointed
+        variant=at | source=at_position | steps=animate(Disappointed, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__sadness__sadness__front__still__disappointed
+        variant=appear | source=appear_random | steps=teleport_random → animate(Disappointed, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Disappointed_Head_Shake
+    animation : Disappointed_Head_Shake
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__sadness__sadness__front__still__disappointed_head_shake
+        variant=at | source=at_position | steps=animate(Disappointed_Head_Shake, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__sadness__sadness__front__still__disappointed_head_shake
+        variant=appear | source=appear_random | steps=teleport_random → animate(Disappointed_Head_Shake, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Mild_Sad_Idle_1
+    animation : Mild_Sad_Idle_1
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__sadness__sadness__front__still__mild_sad_idle_1
+        variant=at | source=at_position | steps=animate(Mild_Sad_Idle_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__sadness__sadness__front__still__mild_sad_idle_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Mild_Sad_Idle_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Mild_Sad_Idle_2
+    animation : Mild_Sad_Idle_2
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__sadness__sadness__front__still__mild_sad_idle_2
+        variant=at | source=at_position | steps=animate(Mild_Sad_Idle_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__sadness__sadness__front__still__mild_sad_idle_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Mild_Sad_Idle_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Very_Sad_Idle
+    animation : Very_Sad_Idle
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__sadness__sadness__front__still__very_sad_idle
+        variant=at | source=at_position | steps=animate(Very_Sad_Idle, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__sadness__sadness__front__still__very_sad_idle
+        variant=appear | source=appear_random | steps=teleport_random → animate(Very_Sad_Idle, once) → animate(Standing_Idle_Breathing, loop)
+
+── GROUP: happiness
+
+  CLIP: Both_Arms_Cheering
+    animation : Both_Arms_Cheering
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__happiness__happiness__front__still__both_arms_cheering
+        variant=at | source=at_position | steps=animate(Both_Arms_Cheering, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__happiness__happiness__front__still__both_arms_cheering
+        variant=appear | source=appear_random | steps=teleport_random → animate(Both_Arms_Cheering, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Double_Index_Finger_Celebration
+    animation : Double_Index_Finger_Celebration
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__happiness__happiness__front__still__double_index_finger_celebration
+        variant=at | source=at_position | steps=animate(Double_Index_Finger_Celebration, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__happiness__happiness__front__still__double_index_finger_celebration
+        variant=appear | source=appear_random | steps=teleport_random → animate(Double_Index_Finger_Celebration, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Excited_Dancing_And_Pointing_With_Both_Index_Fingers
+    animation : Excited_Dancing_And_Pointing_With_Both_Index_Fingers
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__happiness__happiness__front__still__excited_dancing_and_pointing_with_both_index_fingers
+        variant=at | source=at_position | steps=animate(Excited_Dancing_And_Pointing_With_Both_Index_Fingers, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__happiness__happiness__front__still__excited_dancing_and_pointing_with_both_index_fingers
+        variant=appear | source=appear_random | steps=teleport_random → animate(Excited_Dancing_And_Pointing_With_Both_Index_Fingers, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Excited_Small_Jumps
+    animation : Excited_Small_Jumps
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__happiness__happiness__front__still__excited_small_jumps
+        variant=at | source=at_position | steps=animate(Excited_Small_Jumps, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__happiness__happiness__front__still__excited_small_jumps
+        variant=appear | source=appear_random | steps=teleport_random → animate(Excited_Small_Jumps, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Extremely_Excited_Yes_Gesture
+    animation : Extremely_Excited_Yes_Gesture
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__happiness__happiness__front__still__extremely_excited_yes_gesture
+        variant=at | source=at_position | steps=animate(Extremely_Excited_Yes_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__happiness__happiness__front__still__extremely_excited_yes_gesture
+        variant=appear | source=appear_random | steps=teleport_random → animate(Extremely_Excited_Yes_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Happy_Idle_Level_1
+    animation : Happy_Idle_Level_1
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__happiness__happiness__front__still__happy_idle_level_1
+        variant=at | source=at_position | steps=animate(Happy_Idle_Level_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__happiness__happiness__front__still__happy_idle_level_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Happy_Idle_Level_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Happy_Idle_Level_2
+    animation : Happy_Idle_Level_2
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__happiness__happiness__front__still__happy_idle_level_2
+        variant=at | source=at_position | steps=animate(Happy_Idle_Level_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__happiness__happiness__front__still__happy_idle_level_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Happy_Idle_Level_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Happy_Idle_Level_3
+    animation : Happy_Idle_Level_3
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__happiness__happiness__front__still__happy_idle_level_3
+        variant=at | source=at_position | steps=animate(Happy_Idle_Level_3, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__happiness__happiness__front__still__happy_idle_level_3
+        variant=appear | source=appear_random | steps=teleport_random → animate(Happy_Idle_Level_3, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Jumping_Hooray
+    animation : Jumping_Hooray
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__happiness__happiness__front__still__jumping_hooray
+        variant=at | source=at_position | steps=animate(Jumping_Hooray, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__happiness__happiness__front__still__jumping_hooray
+        variant=appear | source=appear_random | steps=teleport_random → animate(Jumping_Hooray, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Jumping_One_Hand_Up
+    animation : Jumping_One_Hand_Up
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__happiness__happiness__front__still__jumping_one_hand_up
+        variant=at | source=at_position | steps=animate(Jumping_One_Hand_Up, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__happiness__happiness__front__still__jumping_one_hand_up
+        variant=appear | source=appear_random | steps=teleport_random → animate(Jumping_One_Hand_Up, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Laughing
+    animation : Laughing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__happiness__happiness__front__still__laughing
+        variant=at | source=at_position | steps=animate(Laughing, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__happiness__happiness__front__still__laughing
+        variant=appear | source=appear_random | steps=teleport_random → animate(Laughing, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Peace_Sign_Celebration
+    animation : Peace_Sign_Celebration
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__happiness__happiness__front__still__peace_sign_celebration
+        variant=at | source=at_position | steps=animate(Peace_Sign_Celebration, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__happiness__happiness__front__still__peace_sign_celebration
+        variant=appear | source=appear_random | steps=teleport_random → animate(Peace_Sign_Celebration, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Standing_Clapping
+    animation : Standing_Clapping
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__happiness__happiness__front__still__standing_clapping
+        variant=at | source=at_position | steps=animate(Standing_Clapping, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__happiness__happiness__front__still__standing_clapping
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Clapping, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Standing_Yes_Fist_Pump
+    animation : Standing_Yes_Fist_Pump
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__happiness__happiness__front__still__standing_yes_fist_pump
+        variant=at | source=at_position | steps=animate(Standing_Yes_Fist_Pump, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__happiness__happiness__front__still__standing_yes_fist_pump
+        variant=appear | source=appear_random | steps=teleport_random → animate(Standing_Yes_Fist_Pump, once) → animate(Standing_Idle_Breathing, loop)
+
+── GROUP: fear
+
+  CLIP: Terrified_Reaction
+    animation : Terrified_Reaction
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__fear__fear__front__still__terrified_reaction
+        variant=at | source=at_position | steps=animate(Terrified_Reaction, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__fear__fear__front__still__terrified_reaction
+        variant=appear | source=appear_random | steps=teleport_random → animate(Terrified_Reaction, once) → animate(Standing_Idle_Breathing, loop)
+
+── GROUP: relief
+
+  CLIP: Relieved_Sigh
+    animation : Relieved_Sigh
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__relief__relief__front__still__relieved_sigh
+        variant=at | source=at_position | steps=animate(Relieved_Sigh, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__relief__relief__front__still__relieved_sigh
+        variant=appear | source=appear_random | steps=teleport_random → animate(Relieved_Sigh, once) → animate(Standing_Idle_Breathing, loop)
+
+── GROUP: boredom
+
+  CLIP: Bored_Idle
+    animation : Bored_Idle
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__boredom__boredom__front__still__bored_idle
+        variant=at | source=at_position | steps=animate(Bored_Idle, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__boredom__boredom__front__still__bored_idle
+        variant=appear | source=appear_random | steps=teleport_random → animate(Bored_Idle, once) → animate(Standing_Idle_Breathing, loop)
+
+── GROUP: confidence
+
+  CLIP: Cocky_Confident_Gesture
+    animation : Cocky_Confident_Gesture
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__confidence__confidence__front__still__cocky_confident_gesture
+        variant=at | source=at_position | steps=animate(Cocky_Confident_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__confidence__confidence__front__still__cocky_confident_gesture
+        variant=appear | source=appear_random | steps=teleport_random → animate(Cocky_Confident_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Loser_Gesture
+    animation : Loser_Gesture
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__confidence__confidence__front__still__loser_gesture
+        variant=at | source=at_position | steps=animate(Loser_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__confidence__confidence__front__still__loser_gesture
+        variant=appear | source=appear_random | steps=teleport_random → animate(Loser_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+
+── GROUP: bashful
+
+  CLIP: Bashful_Gesture
+    animation : Bashful_Gesture
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__bashful__bashful__front__still__bashful_gesture
+        variant=at | source=at_position | steps=animate(Bashful_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__bashful__bashful__front__still__bashful_gesture
+        variant=appear | source=appear_random | steps=teleport_random → animate(Bashful_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+
+── GROUP: playful
+
+  CLIP: Crazy_Gesture
+    animation : Crazy_Gesture
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__playful__playful__front__still__crazy_gesture
+        variant=at | source=at_position | steps=animate(Crazy_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__playful__playful__front__still__crazy_gesture
+        variant=appear | source=appear_random | steps=teleport_random → animate(Crazy_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Whatever_Gesture
+    animation : Whatever_Gesture
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__playful__playful__front__still__whatever_gesture
+        variant=at | source=at_position | steps=animate(Whatever_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__playful__playful__front__still__whatever_gesture
+        variant=appear | source=appear_random | steps=teleport_random → animate(Whatever_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+
+── GROUP: extra
+
+  CLIP: Blowing_A_Kiss
+    animation : Blowing_A_Kiss
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__extra__extra__front__still__blowing_a_kiss
+        variant=at | source=at_position | steps=animate(Blowing_A_Kiss, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__extra__extra__front__still__blowing_a_kiss
+        variant=appear | source=appear_random | steps=teleport_random → animate(Blowing_A_Kiss, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Expressing_Gratitude_Gesture
+    animation : Expressing_Gratitude_Gesture
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__extra__extra__front__still__expressing_gratitude_gesture
+        variant=at | source=at_position | steps=animate(Expressing_Gratitude_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__extra__extra__front__still__expressing_gratitude_gesture
+        variant=appear | source=appear_random | steps=teleport_random → animate(Expressing_Gratitude_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Rejection_Gesture
+    animation : Rejection_Gesture
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__extra__extra__front__still__rejection_gesture
+        variant=at | source=at_position | steps=animate(Rejection_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__extra__extra__front__still__rejection_gesture
+        variant=appear | source=appear_random | steps=teleport_random → animate(Rejection_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Taunting_Self_Praise
+    animation : Taunting_Self_Praise
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__extra__extra__front__still__taunting_self_praise
+        variant=at | source=at_position | steps=animate(Taunting_Self_Praise, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__extra__extra__front__still__taunting_self_praise
+        variant=appear | source=appear_random | steps=teleport_random → animate(Taunting_Self_Praise, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Whispering_A_Secret
+    animation : Whispering_A_Secret
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__extra__extra__front__still__whispering_a_secret
+        variant=at | source=at_position | steps=animate(Whispering_A_Secret, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__extra__extra__front__still__whispering_a_secret
+        variant=appear | source=appear_random | steps=teleport_random → animate(Whispering_A_Secret, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Yawning_Gesture
+    animation : Yawning_Gesture
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__extra__extra__front__still__yawning_gesture
+        variant=at | source=at_position | steps=animate(Yawning_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__extra__extra__front__still__yawning_gesture
+        variant=appear | source=appear_random | steps=teleport_random → animate(Yawning_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Wiping_Sweat_Gesture
+    animation : Wiping_Sweat_Gesture
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__emotion__extra__extra__front__still__wiping_sweat_gesture
+        variant=at | source=at_position | steps=animate(Wiping_Sweat_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__emotion__extra__extra__front__still__wiping_sweat_gesture
+        variant=appear | source=appear_random | steps=teleport_random → animate(Wiping_Sweat_Gesture, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+SUMMARY
+═══════════════════════════════════════════════════════════════
+
+  Total behaviours : 172
+  Total clips      : 86
+
+  By state:
+    sitting    50
+    standing   122
+
+  By group:
+    anger          54
+    sadness        16
+    happiness      70
+    fear           2
+    relief         2
+    boredom        2
+    confidence     6
+    bashful        2
+    playful        4
+    extra          14
+
+  By face:
+    front      172
+
+  By motion:
+    still      172
+
+  Idle settle clips: standing → Standing_Idle_Breathing | sitting → Sitting_Idle_1

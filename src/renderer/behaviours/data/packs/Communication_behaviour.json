@@ -1,0 +1,5477 @@
+{
+  "defaultBehaviour": "at__standing__communication__acknowledgement__communication_acknowledgement__front__still__acknowledging_with_head_nod",
+  "behaviours": [
+    {
+      "id": "at__standing__communication__acknowledgement__communication_acknowledgement__front__still__acknowledging_with_head_nod",
+      "name": "[standing | communication | acknowledgement | communication_acknowledgement | front | still] Acknowledging With Head Nod (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "acknowledgement",
+      "group": "communication_acknowledgement",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Acknowledging_With_Head_Nod",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__acknowledgement__communication_acknowledgement__front__still__acknowledging_with_head_nod",
+      "name": "[standing | communication | acknowledgement | communication_acknowledgement | front | still] Acknowledging With Head Nod (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "acknowledgement",
+      "group": "communication_acknowledgement",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Acknowledging_With_Head_Nod",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__agreement__communication_agreement__front__still__agreeing_casually_with_gesture",
+      "name": "[standing | communication | agreement | communication_agreement | front | still] Agreeing Casually With Gesture (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "agreement",
+      "group": "communication_agreement",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Agreeing_Casually_With_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__agreement__communication_agreement__front__still__agreeing_casually_with_gesture",
+      "name": "[standing | communication | agreement | communication_agreement | front | still] Agreeing Casually With Gesture (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "agreement",
+      "group": "communication_agreement",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Agreeing_Casually_With_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__agreement__communication_agreement__front__still__agreeing_with_head_nod",
+      "name": "[standing | communication | agreement | communication_agreement | front | still] Agreeing With Head Nod (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "agreement",
+      "group": "communication_agreement",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Agreeing_With_Head_Nod",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__agreement__communication_agreement__front__still__agreeing_with_head_nod",
+      "name": "[standing | communication | agreement | communication_agreement | front | still] Agreeing With Head Nod (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "agreement",
+      "group": "communication_agreement",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Agreeing_With_Head_Nod",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__agreement__communication_agreement__front__still__agreeing_with_long_head_nod",
+      "name": "[standing | communication | agreement | communication_agreement | front | still] Agreeing With Long Head Nod (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "agreement",
+      "group": "communication_agreement",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Agreeing_With_Long_Head_Nod",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__agreement__communication_agreement__front__still__agreeing_with_long_head_nod",
+      "name": "[standing | communication | agreement | communication_agreement | front | still] Agreeing With Long Head Nod (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "agreement",
+      "group": "communication_agreement",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Agreeing_With_Long_Head_Nod",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__agreement__communication_agreement__front__still__agreeing_with_strong_head_nod",
+      "name": "[standing | communication | agreement | communication_agreement | front | still] Agreeing With Strong Head Nod (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "agreement",
+      "group": "communication_agreement",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Agreeing_With_Strong_Head_Nod",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__agreement__communication_agreement__front__still__agreeing_with_strong_head_nod",
+      "name": "[standing | communication | agreement | communication_agreement | front | still] Agreeing With Strong Head Nod (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "agreement",
+      "group": "communication_agreement",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Agreeing_With_Strong_Head_Nod",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__disagreement__communication_disagreement__front__still__saying_no_with_index_finger",
+      "name": "[standing | communication | disagreement | communication_disagreement | front | still] Saying No With Index Finger (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "disagreement",
+      "group": "communication_disagreement",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Saying_No_With_Index_Finger",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__disagreement__communication_disagreement__front__still__saying_no_with_index_finger",
+      "name": "[standing | communication | disagreement | communication_disagreement | front | still] Saying No With Index Finger (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "disagreement",
+      "group": "communication_disagreement",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Saying_No_With_Index_Finger",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__disagreement__communication_disagreement__front__still__shaking_head_no",
+      "name": "[standing | communication | disagreement | communication_disagreement | front | still] Shaking Head No (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "disagreement",
+      "group": "communication_disagreement",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Shaking_Head_No",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__disagreement__communication_disagreement__front__still__shaking_head_no",
+      "name": "[standing | communication | disagreement | communication_disagreement | front | still] Shaking Head No (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "disagreement",
+      "group": "communication_disagreement",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Shaking_Head_No",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__sitting__communication__disagreement__communication_disagreement__front__still__sitting_disapproval_gesture_with_index_finger",
+      "name": "[sitting | communication | disagreement | communication_disagreement | front | still] Sitting Disapproval Gesture With Index Finger (at current position)",
+      "state": "sitting",
+      "category": "communication",
+      "subCategory": "disagreement",
+      "group": "communication_disagreement",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Sitting_Disapproval_Gesture_With_Index_Finger",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__sitting__communication__disagreement__communication_disagreement__front__still__sitting_disapproval_gesture_with_index_finger",
+      "name": "[sitting | communication | disagreement | communication_disagreement | front | still] Sitting Disapproval Gesture With Index Finger (appear at random x)",
+      "state": "sitting",
+      "category": "communication",
+      "subCategory": "disagreement",
+      "group": "communication_disagreement",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Disapproval_Gesture_With_Index_Finger",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__sitting__communication__disagreement__communication_disagreement__front__still__sitting_disbelief_gesture_1",
+      "name": "[sitting | communication | disagreement | communication_disagreement | front | still] Sitting Disbelief Gesture 1 (at current position)",
+      "state": "sitting",
+      "category": "communication",
+      "subCategory": "disagreement",
+      "group": "communication_disagreement",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Sitting_Disbelief_Gesture_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__sitting__communication__disagreement__communication_disagreement__front__still__sitting_disbelief_gesture_1",
+      "name": "[sitting | communication | disagreement | communication_disagreement | front | still] Sitting Disbelief Gesture 1 (appear at random x)",
+      "state": "sitting",
+      "category": "communication",
+      "subCategory": "disagreement",
+      "group": "communication_disagreement",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Disbelief_Gesture_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__sitting__communication__disagreement__communication_disagreement__front__still__sitting_disbelief_gesture_2",
+      "name": "[sitting | communication | disagreement | communication_disagreement | front | still] Sitting Disbelief Gesture 2 (at current position)",
+      "state": "sitting",
+      "category": "communication",
+      "subCategory": "disagreement",
+      "group": "communication_disagreement",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Sitting_Disbelief_Gesture_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__sitting__communication__disagreement__communication_disagreement__front__still__sitting_disbelief_gesture_2",
+      "name": "[sitting | communication | disagreement | communication_disagreement | front | still] Sitting Disbelief Gesture 2 (appear at random x)",
+      "state": "sitting",
+      "category": "communication",
+      "subCategory": "disagreement",
+      "group": "communication_disagreement",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Disbelief_Gesture_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__uncertainty__communication_uncertainty__front__still__expressing_uncertainty_with_head_gesture",
+      "name": "[standing | communication | uncertainty | communication_uncertainty | front | still] Expressing Uncertainty With Head Gesture (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "uncertainty",
+      "group": "communication_uncertainty",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Expressing_Uncertainty_With_Head_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__uncertainty__communication_uncertainty__front__still__expressing_uncertainty_with_head_gesture",
+      "name": "[standing | communication | uncertainty | communication_uncertainty | front | still] Expressing Uncertainty With Head Gesture (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "uncertainty",
+      "group": "communication_uncertainty",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Expressing_Uncertainty_With_Head_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__uncertainty__communication_uncertainty__front__still__expressing_uncertainty_with_head_movement",
+      "name": "[standing | communication | uncertainty | communication_uncertainty | front | still] Expressing Uncertainty With Head Movement (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "uncertainty",
+      "group": "communication_uncertainty",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Expressing_Uncertainty_With_Head_Movement",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__uncertainty__communication_uncertainty__front__still__expressing_uncertainty_with_head_movement",
+      "name": "[standing | communication | uncertainty | communication_uncertainty | front | still] Expressing Uncertainty With Head Movement (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "uncertainty",
+      "group": "communication_uncertainty",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Expressing_Uncertainty_With_Head_Movement",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__thoughtful__communication_thoughtful__front__still__thinking_gesture",
+      "name": "[standing | communication | thoughtful | communication_thoughtful | front | still] Thinking Gesture (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "thoughtful",
+      "group": "communication_thoughtful",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Thinking_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__thoughtful__communication_thoughtful__front__still__thinking_gesture",
+      "name": "[standing | communication | thoughtful | communication_thoughtful | front | still] Thinking Gesture (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "thoughtful",
+      "group": "communication_thoughtful",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Thinking_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__thoughtful__communication_thoughtful__front__still__thoughtful_head_nod",
+      "name": "[standing | communication | thoughtful | communication_thoughtful | front | still] Thoughtful Head Nod (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "thoughtful",
+      "group": "communication_thoughtful",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Thoughtful_Head_Nod",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__thoughtful__communication_thoughtful__front__still__thoughtful_head_nod",
+      "name": "[standing | communication | thoughtful | communication_thoughtful | front | still] Thoughtful Head Nod (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "thoughtful",
+      "group": "communication_thoughtful",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Thoughtful_Head_Nod",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__sarcasm__communication_sarcasm__front__still__sarcastic_head_nod",
+      "name": "[standing | communication | sarcasm | communication_sarcasm | front | still] Sarcastic Head Nod (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "sarcasm",
+      "group": "communication_sarcasm",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Sarcastic_Head_Nod",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__sarcasm__communication_sarcasm__front__still__sarcastic_head_nod",
+      "name": "[standing | communication | sarcasm | communication_sarcasm | front | still] Sarcastic Head Nod (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "sarcasm",
+      "group": "communication_sarcasm",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Sarcastic_Head_Nod",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__talking__communication_talking__front__still__talking_with_both_hands_open_gestures",
+      "name": "[standing | communication | talking | communication_talking | front | still] Talking With Both Hands Open Gestures (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "talking",
+      "group": "communication_talking",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Talking_With_Both_Hands_Open_Gestures",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__talking__communication_talking__front__still__talking_with_both_hands_open_gestures",
+      "name": "[standing | communication | talking | communication_talking | front | still] Talking With Both Hands Open Gestures (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "talking",
+      "group": "communication_talking",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Talking_With_Both_Hands_Open_Gestures",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__talking__communication_talking__front__still__talking_with_one_hand_gestures",
+      "name": "[standing | communication | talking | communication_talking | front | still] Talking With One Hand Gestures (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "talking",
+      "group": "communication_talking",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Talking_With_One_Hand_Gestures",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__talking__communication_talking__front__still__talking_with_one_hand_gestures",
+      "name": "[standing | communication | talking | communication_talking | front | still] Talking With One Hand Gestures (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "talking",
+      "group": "communication_talking",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Talking_With_One_Hand_Gestures",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__talking__communication_talking__front__still__talking_with_simple_arguing_gestures_1",
+      "name": "[standing | communication | talking | communication_talking | front | still] Talking With Simple Arguing Gestures 1 (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "talking",
+      "group": "communication_talking",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Talking_With_Simple_Arguing_Gestures_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__talking__communication_talking__front__still__talking_with_simple_arguing_gestures_1",
+      "name": "[standing | communication | talking | communication_talking | front | still] Talking With Simple Arguing Gestures 1 (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "talking",
+      "group": "communication_talking",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Talking_With_Simple_Arguing_Gestures_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__talking__communication_talking__front__still__talking_with_simple_arguing_gestures_2",
+      "name": "[standing | communication | talking | communication_talking | front | still] Talking With Simple Arguing Gestures 2 (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "talking",
+      "group": "communication_talking",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Talking_With_Simple_Arguing_Gestures_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__talking__communication_talking__front__still__talking_with_simple_arguing_gestures_2",
+      "name": "[standing | communication | talking | communication_talking | front | still] Talking With Simple Arguing Gestures 2 (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "talking",
+      "group": "communication_talking",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Talking_With_Simple_Arguing_Gestures_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__talking__communication_talking__front__still__talking_with_simple_arguing_gestures_3",
+      "name": "[standing | communication | talking | communication_talking | front | still] Talking With Simple Arguing Gestures 3 (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "talking",
+      "group": "communication_talking",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Talking_With_Simple_Arguing_Gestures_3",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__talking__communication_talking__front__still__talking_with_simple_arguing_gestures_3",
+      "name": "[standing | communication | talking | communication_talking | front | still] Talking With Simple Arguing Gestures 3 (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "talking",
+      "group": "communication_talking",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Talking_With_Simple_Arguing_Gestures_3",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__dismissal__communication_dismissal__front__still__casually_dismissing_someone_with_gesture",
+      "name": "[standing | communication | dismissal | communication_dismissal | front | still] Casually Dismissing Someone With Gesture (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "dismissal",
+      "group": "communication_dismissal",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Casually_Dismissing_Someone_With_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__dismissal__communication_dismissal__front__still__casually_dismissing_someone_with_gesture",
+      "name": "[standing | communication | dismissal | communication_dismissal | front | still] Casually Dismissing Someone With Gesture (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "dismissal",
+      "group": "communication_dismissal",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Casually_Dismissing_Someone_With_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__dismissal__communication_dismissal__front__still__dismissing_someone_with_gesture",
+      "name": "[standing | communication | dismissal | communication_dismissal | front | still] Dismissing Someone With Gesture (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "dismissal",
+      "group": "communication_dismissal",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Dismissing_Someone_With_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__dismissal__communication_dismissal__front__still__dismissing_someone_with_gesture",
+      "name": "[standing | communication | dismissal | communication_dismissal | front | still] Dismissing Someone With Gesture (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "dismissal",
+      "group": "communication_dismissal",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Dismissing_Someone_With_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__pointing__communication_pointing__front__still__casually_standing_and_pointing_at_viewer",
+      "name": "[standing | communication | pointing | communication_pointing | front | still] Casually Standing And Pointing At Viewer (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "pointing",
+      "group": "communication_pointing",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Casually_Standing_And_Pointing_At_Viewer",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__pointing__communication_pointing__front__still__casually_standing_and_pointing_at_viewer",
+      "name": "[standing | communication | pointing | communication_pointing | front | still] Casually Standing And Pointing At Viewer (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "pointing",
+      "group": "communication_pointing",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Casually_Standing_And_Pointing_At_Viewer",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__pointing__communication_pointing__front__still__standing_and_pointing_at_viewer",
+      "name": "[standing | communication | pointing | communication_pointing | front | still] Standing And Pointing At Viewer (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "pointing",
+      "group": "communication_pointing",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Standing_And_Pointing_At_Viewer",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__pointing__communication_pointing__front__still__standing_and_pointing_at_viewer",
+      "name": "[standing | communication | pointing | communication_pointing | front | still] Standing And Pointing At Viewer (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "pointing",
+      "group": "communication_pointing",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_And_Pointing_At_Viewer",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__sitting__communication__pointing__communication_pointing__front__still__sitting_and_pointing_at_something",
+      "name": "[sitting | communication | pointing | communication_pointing | front | still] Sitting And Pointing At Something (at current position)",
+      "state": "sitting",
+      "category": "communication",
+      "subCategory": "pointing",
+      "group": "communication_pointing",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Sitting_And_Pointing_At_Something",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__sitting__communication__pointing__communication_pointing__front__still__sitting_and_pointing_at_something",
+      "name": "[sitting | communication | pointing | communication_pointing | front | still] Sitting And Pointing At Something (appear at random x)",
+      "state": "sitting",
+      "category": "communication",
+      "subCategory": "pointing",
+      "group": "communication_pointing",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_And_Pointing_At_Something",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__sitting__communication__pointing__communication_pointing__front__still__sitting_and_pointing_at_viewer",
+      "name": "[sitting | communication | pointing | communication_pointing | front | still] Sitting And Pointing At Viewer (at current position)",
+      "state": "sitting",
+      "category": "communication",
+      "subCategory": "pointing",
+      "group": "communication_pointing",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Sitting_And_Pointing_At_Viewer",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__sitting__communication__pointing__communication_pointing__front__still__sitting_and_pointing_at_viewer",
+      "name": "[sitting | communication | pointing | communication_pointing | front | still] Sitting And Pointing At Viewer (appear at random x)",
+      "state": "sitting",
+      "category": "communication",
+      "subCategory": "pointing",
+      "group": "communication_pointing",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_And_Pointing_At_Viewer",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__pointing__communication_pointing__front__still__pointing_backward_with_thumb",
+      "name": "[standing | communication | pointing | communication_pointing | front | still] Pointing Backward With Thumb (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "pointing",
+      "group": "communication_pointing",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Pointing_Backward_With_Thumb",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__pointing__communication_pointing__front__still__pointing_backward_with_thumb",
+      "name": "[standing | communication | pointing | communication_pointing | front | still] Pointing Backward With Thumb (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "pointing",
+      "group": "communication_pointing",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Pointing_Backward_With_Thumb",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__pointing__communication_pointing__front__still__angry_listening_and_pointing_at_viewer",
+      "name": "[standing | communication | pointing | communication_pointing | front | still] Angry Listening And Pointing At Viewer (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "pointing",
+      "group": "communication_pointing",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Angry_Listening_And_Pointing_At_Viewer",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__pointing__communication_pointing__front__still__angry_listening_and_pointing_at_viewer",
+      "name": "[standing | communication | pointing | communication_pointing | front | still] Angry Listening And Pointing At Viewer (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "pointing",
+      "group": "communication_pointing",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Angry_Listening_And_Pointing_At_Viewer",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__pointing__communication_pointing__front__still__angry_pointing_finger_at_viewer",
+      "name": "[standing | communication | pointing | communication_pointing | front | still] Angry Pointing Finger At Viewer (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "pointing",
+      "group": "communication_pointing",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Angry_Pointing_Finger_At_Viewer",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__pointing__communication_pointing__front__still__angry_pointing_finger_at_viewer",
+      "name": "[standing | communication | pointing | communication_pointing | front | still] Angry Pointing Finger At Viewer (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "pointing",
+      "group": "communication_pointing",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Angry_Pointing_Finger_At_Viewer",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__beckoning__communication_beckoning__front__still__beckoning_someone_to_come_here",
+      "name": "[standing | communication | beckoning | communication_beckoning | front | still] Beckoning Someone To Come Here (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "beckoning",
+      "group": "communication_beckoning",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Beckoning_Someone_To_Come_Here",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__beckoning__communication_beckoning__front__still__beckoning_someone_to_come_here",
+      "name": "[standing | communication | beckoning | communication_beckoning | front | still] Beckoning Someone To Come Here (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "beckoning",
+      "group": "communication_beckoning",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Beckoning_Someone_To_Come_Here",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__greeting__communication_greeting__front__still__casual_bow",
+      "name": "[standing | communication | greeting | communication_greeting | front | still] Casual Bow (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "greeting",
+      "group": "communication_greeting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Casual_Bow",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__greeting__communication_greeting__front__still__casual_bow",
+      "name": "[standing | communication | greeting | communication_greeting | front | still] Casual Bow (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "greeting",
+      "group": "communication_greeting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Casual_Bow",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__greeting__communication_greeting__front__still__formal_head_bow",
+      "name": "[standing | communication | greeting | communication_greeting | front | still] Formal Head Bow (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "greeting",
+      "group": "communication_greeting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Formal_Head_Bow",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__greeting__communication_greeting__front__still__formal_head_bow",
+      "name": "[standing | communication | greeting | communication_greeting | front | still] Formal Head Bow (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "greeting",
+      "group": "communication_greeting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Formal_Head_Bow",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__greeting__communication_greeting__front__still__formal_handshake",
+      "name": "[standing | communication | greeting | communication_greeting | front | still] Formal Handshake (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "greeting",
+      "group": "communication_greeting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Formal_Handshake",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__greeting__communication_greeting__front__still__formal_handshake",
+      "name": "[standing | communication | greeting | communication_greeting | front | still] Formal Handshake (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "greeting",
+      "group": "communication_greeting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Formal_Handshake",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__greeting__communication_greeting__front__still__friendly_handshake",
+      "name": "[standing | communication | greeting | communication_greeting | front | still] Friendly Handshake (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "greeting",
+      "group": "communication_greeting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Friendly_Handshake",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__greeting__communication_greeting__front__still__friendly_handshake",
+      "name": "[standing | communication | greeting | communication_greeting | front | still] Friendly Handshake (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "greeting",
+      "group": "communication_greeting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Friendly_Handshake",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__greeting__communication_greeting__front__still__leaning_waving_hello_with_hand_on_hip",
+      "name": "[standing | communication | greeting | communication_greeting | front | still] Leaning Waving Hello With Hand On Hip (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "greeting",
+      "group": "communication_greeting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Leaning_Waving_Hello_With_Hand_On_Hip",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__greeting__communication_greeting__front__still__leaning_waving_hello_with_hand_on_hip",
+      "name": "[standing | communication | greeting | communication_greeting | front | still] Leaning Waving Hello With Hand On Hip (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "greeting",
+      "group": "communication_greeting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Leaning_Waving_Hello_With_Hand_On_Hip",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__greeting__communication_greeting__front__still__salute",
+      "name": "[standing | communication | greeting | communication_greeting | front | still] Salute (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "greeting",
+      "group": "communication_greeting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Salute",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__greeting__communication_greeting__front__still__salute",
+      "name": "[standing | communication | greeting | communication_greeting | front | still] Salute (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "greeting",
+      "group": "communication_greeting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Salute",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__greeting__communication_greeting__front__still__two_handed_waving_hello",
+      "name": "[standing | communication | greeting | communication_greeting | front | still] Two Handed Waving Hello (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "greeting",
+      "group": "communication_greeting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Two_Handed_Waving_Hello",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__greeting__communication_greeting__front__still__two_handed_waving_hello",
+      "name": "[standing | communication | greeting | communication_greeting | front | still] Two Handed Waving Hello (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "greeting",
+      "group": "communication_greeting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Two_Handed_Waving_Hello",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__greeting__communication_greeting__front__still__waving_hello_1",
+      "name": "[standing | communication | greeting | communication_greeting | front | still] Waving Hello 1 (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "greeting",
+      "group": "communication_greeting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Waving_Hello_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__greeting__communication_greeting__front__still__waving_hello_1",
+      "name": "[standing | communication | greeting | communication_greeting | front | still] Waving Hello 1 (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "greeting",
+      "group": "communication_greeting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Waving_Hello_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__taunting__communication_taunting__front__still__taunting_butt_slap_gesture",
+      "name": "[standing | communication | taunting | communication_taunting | front | still] Taunting Butt Slap Gesture (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "taunting",
+      "group": "communication_taunting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Taunting_Butt_Slap_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__taunting__communication_taunting__front__still__taunting_butt_slap_gesture",
+      "name": "[standing | communication | taunting | communication_taunting | front | still] Taunting Butt Slap Gesture (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "taunting",
+      "group": "communication_taunting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Taunting_Butt_Slap_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__taunting__communication_taunting__front__still__taunting_come_on_gesture",
+      "name": "[standing | communication | taunting | communication_taunting | front | still] Taunting Come On Gesture (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "taunting",
+      "group": "communication_taunting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Taunting_Come_On_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__taunting__communication_taunting__front__still__taunting_come_on_gesture",
+      "name": "[standing | communication | taunting | communication_taunting | front | still] Taunting Come On Gesture (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "taunting",
+      "group": "communication_taunting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Taunting_Come_On_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__taunting__communication_taunting__front__still__taunting_pointing_at_watch",
+      "name": "[standing | communication | taunting | communication_taunting | front | still] Taunting Pointing At Watch (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "taunting",
+      "group": "communication_taunting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Taunting_Pointing_At_Watch",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__taunting__communication_taunting__front__still__taunting_pointing_at_watch",
+      "name": "[standing | communication | taunting | communication_taunting | front | still] Taunting Pointing At Watch (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "taunting",
+      "group": "communication_taunting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Taunting_Pointing_At_Watch",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__taunting__communication_taunting__front__still__taunting_self_praise",
+      "name": "[standing | communication | taunting | communication_taunting | front | still] Taunting Self Praise (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "taunting",
+      "group": "communication_taunting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Taunting_Self_Praise",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__taunting__communication_taunting__front__still__taunting_self_praise",
+      "name": "[standing | communication | taunting | communication_taunting | front | still] Taunting Self Praise (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "taunting",
+      "group": "communication_taunting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Taunting_Self_Praise",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__sitting__communication__sitting_gesture__communication_sitting__front__still__sitting_and_talking",
+      "name": "[sitting | communication | sitting_gesture | communication_sitting | front | still] Sitting And Talking (at current position)",
+      "state": "sitting",
+      "category": "communication",
+      "subCategory": "sitting_gesture",
+      "group": "communication_sitting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Sitting_And_Talking",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__sitting__communication__sitting_gesture__communication_sitting__front__still__sitting_and_talking",
+      "name": "[sitting | communication | sitting_gesture | communication_sitting | front | still] Sitting And Talking (appear at random x)",
+      "state": "sitting",
+      "category": "communication",
+      "subCategory": "sitting_gesture",
+      "group": "communication_sitting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_And_Talking",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__sitting__communication__sitting_gesture__communication_sitting__front__still__sitting_cross_legged_and_talking",
+      "name": "[sitting | communication | sitting_gesture | communication_sitting | front | still] Sitting Cross Legged And Talking (at current position)",
+      "state": "sitting",
+      "category": "communication",
+      "subCategory": "sitting_gesture",
+      "group": "communication_sitting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Sitting_Cross_Legged_And_Talking",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__sitting__communication__sitting_gesture__communication_sitting__front__still__sitting_cross_legged_and_talking",
+      "name": "[sitting | communication | sitting_gesture | communication_sitting | front | still] Sitting Cross Legged And Talking (appear at random x)",
+      "state": "sitting",
+      "category": "communication",
+      "subCategory": "sitting_gesture",
+      "group": "communication_sitting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Cross_Legged_And_Talking",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__sitting__communication__sitting_gesture__communication_sitting__front__still__sitting_thumbs_up_gesture",
+      "name": "[sitting | communication | sitting_gesture | communication_sitting | front | still] Sitting Thumbs Up Gesture (at current position)",
+      "state": "sitting",
+      "category": "communication",
+      "subCategory": "sitting_gesture",
+      "group": "communication_sitting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Sitting_Thumbs_Up_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__sitting__communication__sitting_gesture__communication_sitting__front__still__sitting_thumbs_up_gesture",
+      "name": "[sitting | communication | sitting_gesture | communication_sitting | front | still] Sitting Thumbs Up Gesture (appear at random x)",
+      "state": "sitting",
+      "category": "communication",
+      "subCategory": "sitting_gesture",
+      "group": "communication_sitting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Thumbs_Up_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__sitting__communication__sitting_gesture__communication_sitting__front__still__sitting_victory_gesture",
+      "name": "[sitting | communication | sitting_gesture | communication_sitting | front | still] Sitting Victory Gesture (at current position)",
+      "state": "sitting",
+      "category": "communication",
+      "subCategory": "sitting_gesture",
+      "group": "communication_sitting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Sitting_Victory_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__sitting__communication__sitting_gesture__communication_sitting__front__still__sitting_victory_gesture",
+      "name": "[sitting | communication | sitting_gesture | communication_sitting | front | still] Sitting Victory Gesture (appear at random x)",
+      "state": "sitting",
+      "category": "communication",
+      "subCategory": "sitting_gesture",
+      "group": "communication_sitting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Victory_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__sitting__communication__sitting_gesture__communication_sitting__front__still__sitting_excited_fist_pump_gesture",
+      "name": "[sitting | communication | sitting_gesture | communication_sitting | front | still] Sitting Excited Fist Pump Gesture (at current position)",
+      "state": "sitting",
+      "category": "communication",
+      "subCategory": "sitting_gesture",
+      "group": "communication_sitting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Sitting_Excited_Fist_Pump_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__sitting__communication__sitting_gesture__communication_sitting__front__still__sitting_excited_fist_pump_gesture",
+      "name": "[sitting | communication | sitting_gesture | communication_sitting | front | still] Sitting Excited Fist Pump Gesture (appear at random x)",
+      "state": "sitting",
+      "category": "communication",
+      "subCategory": "sitting_gesture",
+      "group": "communication_sitting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Excited_Fist_Pump_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__lying__communication__lying_gesture__communication_lying__front__still__lying_down_hand_gesture",
+      "name": "[lying | communication | lying_gesture | communication_lying | front | still] Lying Down Hand Gesture (at current position)",
+      "state": "lying",
+      "category": "communication",
+      "subCategory": "lying_gesture",
+      "group": "communication_lying",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Lying_Down_Hand_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Lying_On_Back_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__lying__communication__lying_gesture__communication_lying__front__still__lying_down_hand_gesture",
+      "name": "[lying | communication | lying_gesture | communication_lying | front | still] Lying Down Hand Gesture (appear at random x)",
+      "state": "lying",
+      "category": "communication",
+      "subCategory": "lying_gesture",
+      "group": "communication_lying",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Lying_Down_Hand_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Lying_On_Back_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__lying__communication__lying_gesture__communication_lying__front__still__lying_down_head_nodding",
+      "name": "[lying | communication | lying_gesture | communication_lying | front | still] Lying Down Head Nodding (at current position)",
+      "state": "lying",
+      "category": "communication",
+      "subCategory": "lying_gesture",
+      "group": "communication_lying",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Lying_Down_Head_Nodding",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Lying_On_Back_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__lying__communication__lying_gesture__communication_lying__front__still__lying_down_head_nodding",
+      "name": "[lying | communication | lying_gesture | communication_lying | front | still] Lying Down Head Nodding (appear at random x)",
+      "state": "lying",
+      "category": "communication",
+      "subCategory": "lying_gesture",
+      "group": "communication_lying",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Lying_Down_Head_Nodding",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Lying_On_Back_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__lying__communication__lying_gesture__communication_lying__front__still__lying_down_shaking_head",
+      "name": "[lying | communication | lying_gesture | communication_lying | front | still] Lying Down Shaking Head (at current position)",
+      "state": "lying",
+      "category": "communication",
+      "subCategory": "lying_gesture",
+      "group": "communication_lying",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Lying_Down_Shaking_Head",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Lying_On_Back_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__lying__communication__lying_gesture__communication_lying__front__still__lying_down_shaking_head",
+      "name": "[lying | communication | lying_gesture | communication_lying | front | still] Lying Down Shaking Head (appear at random x)",
+      "state": "lying",
+      "category": "communication",
+      "subCategory": "lying_gesture",
+      "group": "communication_lying",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Lying_Down_Shaking_Head",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Lying_On_Back_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__phone_talk__communication_phone__front__still__walking_around_while_talking_on_phone_1",
+      "name": "[standing | communication | phone_talk | communication_phone | front | still] Walking Around While Talking On Phone 1 (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "phone_talk",
+      "group": "communication_phone",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Walking_Around_While_Talking_On_Phone_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__phone_talk__communication_phone__front__still__walking_around_while_talking_on_phone_1",
+      "name": "[standing | communication | phone_talk | communication_phone | front | still] Walking Around While Talking On Phone 1 (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "phone_talk",
+      "group": "communication_phone",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Walking_Around_While_Talking_On_Phone_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__phone_talk__communication_phone__front__still__walking_around_while_talking_on_phone_2",
+      "name": "[standing | communication | phone_talk | communication_phone | front | still] Walking Around While Talking On Phone 2 (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "phone_talk",
+      "group": "communication_phone",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Walking_Around_While_Talking_On_Phone_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__phone_talk__communication_phone__front__still__walking_around_while_talking_on_phone_2",
+      "name": "[standing | communication | phone_talk | communication_phone | front | still] Walking Around While Talking On Phone 2 (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "phone_talk",
+      "group": "communication_phone",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Walking_Around_While_Talking_On_Phone_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__phone_talk__communication_phone__front__still__walking_around_while_talking_on_phone_3",
+      "name": "[standing | communication | phone_talk | communication_phone | front | still] Walking Around While Talking On Phone 3 (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "phone_talk",
+      "group": "communication_phone",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Walking_Around_While_Talking_On_Phone_3",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__phone_talk__communication_phone__front__still__walking_around_while_talking_on_phone_3",
+      "name": "[standing | communication | phone_talk | communication_phone | front | still] Walking Around While Talking On Phone 3 (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "phone_talk",
+      "group": "communication_phone",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Walking_Around_While_Talking_On_Phone_3",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__phone_talk__communication_phone__front__still__walking_around_while_talking_on_phone_4",
+      "name": "[standing | communication | phone_talk | communication_phone | front | still] Walking Around While Talking On Phone 4 (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "phone_talk",
+      "group": "communication_phone",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Walking_Around_While_Talking_On_Phone_4",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__phone_talk__communication_phone__front__still__walking_around_while_talking_on_phone_4",
+      "name": "[standing | communication | phone_talk | communication_phone | front | still] Walking Around While Talking On Phone 4 (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "phone_talk",
+      "group": "communication_phone",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Walking_Around_While_Talking_On_Phone_4",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__emotion_gesture__communication_emotion__front__still__annoyed_head_nodding",
+      "name": "[standing | communication | emotion_gesture | communication_emotion | front | still] Annoyed Head Nodding (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "emotion_gesture",
+      "group": "communication_emotion",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Annoyed_Head_Nodding",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__emotion_gesture__communication_emotion__front__still__annoyed_head_nodding",
+      "name": "[standing | communication | emotion_gesture | communication_emotion | front | still] Annoyed Head Nodding (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "emotion_gesture",
+      "group": "communication_emotion",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Annoyed_Head_Nodding",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__emotion_gesture__communication_emotion__front__still__arguing_aggressively_while_talking_on_phone",
+      "name": "[standing | communication | emotion_gesture | communication_emotion | front | still] Arguing Aggressively While Talking On Phone (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "emotion_gesture",
+      "group": "communication_emotion",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Arguing_Aggressively_While_Talking_On_Phone",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__emotion_gesture__communication_emotion__front__still__arguing_aggressively_while_talking_on_phone",
+      "name": "[standing | communication | emotion_gesture | communication_emotion | front | still] Arguing Aggressively While Talking On Phone (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "emotion_gesture",
+      "group": "communication_emotion",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Arguing_Aggressively_While_Talking_On_Phone",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__emotion_gesture__communication_emotion__front__still__bashful_gesture",
+      "name": "[standing | communication | emotion_gesture | communication_emotion | front | still] Bashful Gesture (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "emotion_gesture",
+      "group": "communication_emotion",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Bashful_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__emotion_gesture__communication_emotion__front__still__bashful_gesture",
+      "name": "[standing | communication | emotion_gesture | communication_emotion | front | still] Bashful Gesture (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "emotion_gesture",
+      "group": "communication_emotion",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Bashful_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__emotion_gesture__communication_emotion__front__still__blowing_a_kiss",
+      "name": "[standing | communication | emotion_gesture | communication_emotion | front | still] Blowing A Kiss (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "emotion_gesture",
+      "group": "communication_emotion",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Blowing_A_Kiss",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__emotion_gesture__communication_emotion__front__still__blowing_a_kiss",
+      "name": "[standing | communication | emotion_gesture | communication_emotion | front | still] Blowing A Kiss (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "emotion_gesture",
+      "group": "communication_emotion",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Blowing_A_Kiss",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__emotion_gesture__communication_emotion__front__still__cocky_confident_gesture",
+      "name": "[standing | communication | emotion_gesture | communication_emotion | front | still] Cocky Confident Gesture (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "emotion_gesture",
+      "group": "communication_emotion",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Cocky_Confident_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__emotion_gesture__communication_emotion__front__still__cocky_confident_gesture",
+      "name": "[standing | communication | emotion_gesture | communication_emotion | front | still] Cocky Confident Gesture (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "emotion_gesture",
+      "group": "communication_emotion",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Cocky_Confident_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__emotion_gesture__communication_emotion__front__still__crazy_gesture",
+      "name": "[standing | communication | emotion_gesture | communication_emotion | front | still] Crazy Gesture (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "emotion_gesture",
+      "group": "communication_emotion",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Crazy_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__emotion_gesture__communication_emotion__front__still__crazy_gesture",
+      "name": "[standing | communication | emotion_gesture | communication_emotion | front | still] Crazy Gesture (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "emotion_gesture",
+      "group": "communication_emotion",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Crazy_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__emotion_gesture__communication_emotion__front__still__excited_dancing_and_pointing_with_both_index_fingers",
+      "name": "[standing | communication | emotion_gesture | communication_emotion | front | still] Excited Dancing And Pointing With Both Index Fingers (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "emotion_gesture",
+      "group": "communication_emotion",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Excited_Dancing_And_Pointing_With_Both_Index_Fingers",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__emotion_gesture__communication_emotion__front__still__excited_dancing_and_pointing_with_both_index_fingers",
+      "name": "[standing | communication | emotion_gesture | communication_emotion | front | still] Excited Dancing And Pointing With Both Index Fingers (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "emotion_gesture",
+      "group": "communication_emotion",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Excited_Dancing_And_Pointing_With_Both_Index_Fingers",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__emotion_gesture__communication_emotion__front__still__expressing_gratitude_gesture",
+      "name": "[standing | communication | emotion_gesture | communication_emotion | front | still] Expressing Gratitude Gesture (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "emotion_gesture",
+      "group": "communication_emotion",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Expressing_Gratitude_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__emotion_gesture__communication_emotion__front__still__expressing_gratitude_gesture",
+      "name": "[standing | communication | emotion_gesture | communication_emotion | front | still] Expressing Gratitude Gesture (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "emotion_gesture",
+      "group": "communication_emotion",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Expressing_Gratitude_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__emotion_gesture__communication_emotion__front__still__extremely_excited_yes_gesture",
+      "name": "[standing | communication | emotion_gesture | communication_emotion | front | still] Extremely Excited Yes Gesture (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "emotion_gesture",
+      "group": "communication_emotion",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Extremely_Excited_Yes_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__emotion_gesture__communication_emotion__front__still__extremely_excited_yes_gesture",
+      "name": "[standing | communication | emotion_gesture | communication_emotion | front | still] Extremely Excited Yes Gesture (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "emotion_gesture",
+      "group": "communication_emotion",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Extremely_Excited_Yes_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__emotion_gesture__communication_emotion__front__still__loser_gesture",
+      "name": "[standing | communication | emotion_gesture | communication_emotion | front | still] Loser Gesture (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "emotion_gesture",
+      "group": "communication_emotion",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Loser_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__emotion_gesture__communication_emotion__front__still__loser_gesture",
+      "name": "[standing | communication | emotion_gesture | communication_emotion | front | still] Loser Gesture (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "emotion_gesture",
+      "group": "communication_emotion",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Loser_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__emotion_gesture__communication_emotion__front__still__rejection_gesture",
+      "name": "[standing | communication | emotion_gesture | communication_emotion | front | still] Rejection Gesture (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "emotion_gesture",
+      "group": "communication_emotion",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Rejection_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__emotion_gesture__communication_emotion__front__still__rejection_gesture",
+      "name": "[standing | communication | emotion_gesture | communication_emotion | front | still] Rejection Gesture (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "emotion_gesture",
+      "group": "communication_emotion",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Rejection_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__emotion_gesture__communication_emotion__front__still__standing_frustrated_arguing",
+      "name": "[standing | communication | emotion_gesture | communication_emotion | front | still] Standing Frustrated Arguing (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "emotion_gesture",
+      "group": "communication_emotion",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Standing_Frustrated_Arguing",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__emotion_gesture__communication_emotion__front__still__standing_frustrated_arguing",
+      "name": "[standing | communication | emotion_gesture | communication_emotion | front | still] Standing Frustrated Arguing (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "emotion_gesture",
+      "group": "communication_emotion",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Frustrated_Arguing",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__emotion_gesture__communication_emotion__front__still__standing_mild_arguing",
+      "name": "[standing | communication | emotion_gesture | communication_emotion | front | still] Standing Mild Arguing (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "emotion_gesture",
+      "group": "communication_emotion",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Standing_Mild_Arguing",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__emotion_gesture__communication_emotion__front__still__standing_mild_arguing",
+      "name": "[standing | communication | emotion_gesture | communication_emotion | front | still] Standing Mild Arguing (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "emotion_gesture",
+      "group": "communication_emotion",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Mild_Arguing",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__emotion_gesture__communication_emotion__front__still__threatening_gesture_furious",
+      "name": "[standing | communication | emotion_gesture | communication_emotion | front | still] Threatening Gesture Furious (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "emotion_gesture",
+      "group": "communication_emotion",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Threatening_Gesture_Furious",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__emotion_gesture__communication_emotion__front__still__threatening_gesture_furious",
+      "name": "[standing | communication | emotion_gesture | communication_emotion | front | still] Threatening Gesture Furious (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "emotion_gesture",
+      "group": "communication_emotion",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Threatening_Gesture_Furious",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__emotion_gesture__communication_emotion__front__still__threatening_gesture_smooth",
+      "name": "[standing | communication | emotion_gesture | communication_emotion | front | still] Threatening Gesture Smooth (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "emotion_gesture",
+      "group": "communication_emotion",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Threatening_Gesture_Smooth",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__emotion_gesture__communication_emotion__front__still__threatening_gesture_smooth",
+      "name": "[standing | communication | emotion_gesture | communication_emotion | front | still] Threatening Gesture Smooth (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "emotion_gesture",
+      "group": "communication_emotion",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Threatening_Gesture_Smooth",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__emotion_gesture__communication_emotion__front__still__whatever_gesture",
+      "name": "[standing | communication | emotion_gesture | communication_emotion | front | still] Whatever Gesture (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "emotion_gesture",
+      "group": "communication_emotion",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Whatever_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__emotion_gesture__communication_emotion__front__still__whatever_gesture",
+      "name": "[standing | communication | emotion_gesture | communication_emotion | front | still] Whatever Gesture (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "emotion_gesture",
+      "group": "communication_emotion",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Whatever_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__emotion_gesture__communication_emotion__front__still__whispering_a_secret",
+      "name": "[standing | communication | emotion_gesture | communication_emotion | front | still] Whispering A Secret (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "emotion_gesture",
+      "group": "communication_emotion",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Whispering_A_Secret",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__emotion_gesture__communication_emotion__front__still__whispering_a_secret",
+      "name": "[standing | communication | emotion_gesture | communication_emotion | front | still] Whispering A Secret (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "emotion_gesture",
+      "group": "communication_emotion",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Whispering_A_Secret",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__emotion_gesture__communication_emotion__front__still__wiping_sweat_gesture",
+      "name": "[standing | communication | emotion_gesture | communication_emotion | front | still] Wiping Sweat Gesture (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "emotion_gesture",
+      "group": "communication_emotion",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Wiping_Sweat_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__emotion_gesture__communication_emotion__front__still__wiping_sweat_gesture",
+      "name": "[standing | communication | emotion_gesture | communication_emotion | front | still] Wiping Sweat Gesture (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "emotion_gesture",
+      "group": "communication_emotion",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Wiping_Sweat_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__emotion_gesture__communication_emotion__front__still__yawning_gesture",
+      "name": "[standing | communication | emotion_gesture | communication_emotion | front | still] Yawning Gesture (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "emotion_gesture",
+      "group": "communication_emotion",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Yawning_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__emotion_gesture__communication_emotion__front__still__yawning_gesture",
+      "name": "[standing | communication | emotion_gesture | communication_emotion | front | still] Yawning Gesture (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "emotion_gesture",
+      "group": "communication_emotion",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Yawning_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__other_gesture__communication_other__front__still__elbow_stretching",
+      "name": "[standing | communication | other_gesture | communication_other | front | still] Elbow Stretching (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "other_gesture",
+      "group": "communication_other",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Elbow_Stretching",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__other_gesture__communication_other__front__still__elbow_stretching",
+      "name": "[standing | communication | other_gesture | communication_other | front | still] Elbow Stretching (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "other_gesture",
+      "group": "communication_other",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Elbow_Stretching",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__other_gesture__communication_other__front__still__looking_away_gesture",
+      "name": "[standing | communication | other_gesture | communication_other | front | still] Looking Away Gesture (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "other_gesture",
+      "group": "communication_other",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Looking_Away_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__other_gesture__communication_other__front__still__looking_away_gesture",
+      "name": "[standing | communication | other_gesture | communication_other | front | still] Looking Away Gesture (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "other_gesture",
+      "group": "communication_other",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Looking_Away_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__communication__other_gesture__communication_other__front__still__standing_weight_shifting_with_gesture",
+      "name": "[standing | communication | other_gesture | communication_other | front | still] Standing Weight Shifting With Gesture (at current position)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "other_gesture",
+      "group": "communication_other",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Standing_Weight_Shifting_With_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__communication__other_gesture__communication_other__front__still__standing_weight_shifting_with_gesture",
+      "name": "[standing | communication | other_gesture | communication_other | front | still] Standing Weight Shifting With Gesture (appear at random x)",
+      "state": "standing",
+      "category": "communication",
+      "subCategory": "other_gesture",
+      "group": "communication_other",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Weight_Shifting_With_Gesture",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    }
+  ]
+}

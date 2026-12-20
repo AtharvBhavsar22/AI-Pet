@@ -1,0 +1,485 @@
+{
+  "defaultBehaviour": "at__standing__object__push__object_push__left__pushing_object_4__right_to_left",
+  "behaviours": [
+    {
+      "id": "at__standing__object__push__object_push__left__pushing_object_4__right_to_left",
+      "name": "[standing | object | push | object_push | left] Pushing Object 4 — move right_to_left",
+      "state": "standing",
+      "category": "object",
+      "subCategory": "push",
+      "group": "object_push",
+      "face": "left",
+      "rotation": -90,
+      "source": "object_move",
+      "direction": "right_to_left",
+      "mode": "forward",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 19,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Pushing_Object_4",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -19,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "walking",
+              "speed": 2
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__object__push__object_push__right__pushing_object_4__left_to_right",
+      "name": "[standing | object | push | object_push | right] Pushing Object 4 — move left_to_right",
+      "state": "standing",
+      "category": "object",
+      "subCategory": "push",
+      "group": "object_push",
+      "face": "right",
+      "rotation": 90,
+      "source": "object_move",
+      "direction": "left_to_right",
+      "mode": "forward",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -19,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Pushing_Object_4",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 19,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "walking",
+              "speed": 2
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__object__push__object_push__left__standing_pushing_object__right_to_left",
+      "name": "[standing | object | push | object_push | left] Standing Pushing Object — move right_to_left",
+      "state": "standing",
+      "category": "object",
+      "subCategory": "push",
+      "group": "object_push",
+      "face": "left",
+      "rotation": -90,
+      "source": "object_move",
+      "direction": "right_to_left",
+      "mode": "forward",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 19,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Standing_Pushing_Object",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -19,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "walking",
+              "speed": 2
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__object__push__object_push__right__standing_pushing_object__left_to_right",
+      "name": "[standing | object | push | object_push | right] Standing Pushing Object — move left_to_right",
+      "state": "standing",
+      "category": "object",
+      "subCategory": "push",
+      "group": "object_push",
+      "face": "right",
+      "rotation": 90,
+      "source": "object_move",
+      "direction": "left_to_right",
+      "mode": "forward",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -19,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Standing_Pushing_Object",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 19,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "walking",
+              "speed": 2
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__object__push__object_push__left__standing_pushing_object_with_intense_effort__right_to_left",
+      "name": "[standing | object | push | object_push | left] Standing Pushing Object With Intense Effort — move right_to_left",
+      "state": "standing",
+      "category": "object",
+      "subCategory": "push",
+      "group": "object_push",
+      "face": "left",
+      "rotation": -90,
+      "source": "object_move",
+      "direction": "right_to_left",
+      "mode": "forward",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 19,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Standing_Pushing_Object_With_Intense_Effort",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -19,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "walking",
+              "speed": 2
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__object__push__object_push__right__standing_pushing_object_with_intense_effort__left_to_right",
+      "name": "[standing | object | push | object_push | right] Standing Pushing Object With Intense Effort — move left_to_right",
+      "state": "standing",
+      "category": "object",
+      "subCategory": "push",
+      "group": "object_push",
+      "face": "right",
+      "rotation": 90,
+      "source": "object_move",
+      "direction": "left_to_right",
+      "mode": "forward",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -19,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Standing_Pushing_Object_With_Intense_Effort",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 19,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "walking",
+              "speed": 2
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__object__pull__object_pull__right__pulling_heavy_object__right_to_left",
+      "name": "[standing | object | pull | object_pull | right] Pulling Heavy Object — move right_to_left — walking backward",
+      "state": "standing",
+      "category": "object",
+      "subCategory": "pull",
+      "group": "object_pull",
+      "face": "right",
+      "rotation": 90,
+      "source": "object_move",
+      "direction": "right_to_left",
+      "mode": "backward",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 19,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Pulling_Heavy_Object",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -19,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "walking",
+              "speed": 2
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        }
+      ]
+    },
+    {
+      "id": "at__standing__object__pull__object_pull__right__pulling_heavy_object__left_to_right",
+      "name": "[standing | object | pull | object_pull | right] Pulling Heavy Object — move left_to_right — walking backward",
+      "state": "standing",
+      "category": "object",
+      "subCategory": "pull",
+      "group": "object_pull",
+      "face": "right",
+      "rotation": 90,
+      "source": "object_move",
+      "direction": "left_to_right",
+      "mode": "backward",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 19,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Pulling_Heavy_Object",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -19,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "walking",
+              "speed": 2
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        }
+      ]
+    }
+  ]
+}

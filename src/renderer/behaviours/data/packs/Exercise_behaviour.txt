@@ -1,30 +1,438 @@
 # Exercise_behaviour.txt
-# 26 exercise behaviours
-# 13 exercises × (1 at_position + 1 appear_random)
+# ---------------------------------------------------------------------------
+# PACK        : Exercise_behaviour
+# GENERATED   : 42 behaviours
+# CLIPS       : 13 singles + 8 routines × 2 variants
+# ID FORMAT   : <variant>__<state>__<category>__<subCategory>__<group>__<face>__<motion>__<clip>
+# FACE VALUES : front (0°)
+# MOTION      : still (in place) | moving (translates across screen)
+# VARIANT     : at (no teleport) | appear (teleport_random xs [-13,-10,-5,0,5,10,13])
+# SOURCE      : at_position | appear_random
+# IDLE SETTLE : Standing_Idle_Breathing
+# ---------------------------------------------------------------------------
 
-at_exercise_barbell_shoulder_squat_exercise
-appear_exercise_barbell_shoulder_squat_exercise
-at_exercise_bicep_curl
-appear_exercise_bicep_curl
-at_exercise_bicycle_crunch
-appear_exercise_bicycle_crunch
-at_exercise_boxing_speed_bag_training
-appear_exercise_boxing_speed_bag_training
-at_exercise_circle_crunch
-appear_exercise_circle_crunch
-at_exercise_clean_and_jerk
-appear_exercise_clean_and_jerk
-at_exercise_dumbbell_front_raises
-appear_exercise_dumbbell_front_raises
-at_exercise_explosive_push_up
-appear_exercise_explosive_push_up
-at_exercise_neck_stretching
-appear_exercise_neck_stretching
-at_exercise_push_up_03_return_to_standing
-appear_exercise_push_up_03_return_to_standing
-at_exercise_squat_bent_arms_2
-appear_exercise_squat_bent_arms_2
-at_exercise_squat_hands_raised_1
-appear_exercise_squat_hands_raised_1
-at_exercise_warming_up
-appear_exercise_warming_up
+
+═══════════════════════════════════════════════════════════════
+GROUP: exercise_barbell_shoulder_squat
+  state=standing | category=exercise | subCategory=strength
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Barbell_Shoulder_Squat_Exercise
+    kind      : single
+    animation : Barbell_Shoulder_Squat_Exercise
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__exercise__strength__exercise_barbell_shoulder_squat__front__still__barbell_shoulder_squat_exercise
+        variant=at | source=at_position | steps=animate(Barbell_Shoulder_Squat_Exercise, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__exercise__strength__exercise_barbell_shoulder_squat__front__still__barbell_shoulder_squat_exercise
+        variant=appear | source=appear_random | steps=teleport_random → animate(Barbell_Shoulder_Squat_Exercise, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: exercise_bicep_curl
+  state=standing | category=exercise | subCategory=strength
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Bicep_Curl
+    kind      : single
+    animation : Bicep_Curl
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__exercise__strength__exercise_bicep_curl__front__still__bicep_curl
+        variant=at | source=at_position | steps=animate(Bicep_Curl, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__exercise__strength__exercise_bicep_curl__front__still__bicep_curl
+        variant=appear | source=appear_random | steps=teleport_random → animate(Bicep_Curl, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: exercise_bicycle_crunch
+  state=standing | category=exercise | subCategory=core
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Bicycle_Crunch
+    kind      : single
+    animation : Bicycle_Crunch
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__exercise__core__exercise_bicycle_crunch__front__still__bicycle_crunch
+        variant=at | source=at_position | steps=animate(Bicycle_Crunch, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__exercise__core__exercise_bicycle_crunch__front__still__bicycle_crunch
+        variant=appear | source=appear_random | steps=teleport_random → animate(Bicycle_Crunch, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: exercise_boxing_speed_bag
+  state=standing | category=exercise | subCategory=boxing
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Boxing_Speed_Bag_Training
+    kind      : single
+    animation : Boxing_Speed_Bag_Training
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__exercise__boxing__exercise_boxing_speed_bag__front__still__boxing_speed_bag_training
+        variant=at | source=at_position | steps=animate(Boxing_Speed_Bag_Training, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__exercise__boxing__exercise_boxing_speed_bag__front__still__boxing_speed_bag_training
+        variant=appear | source=appear_random | steps=teleport_random → animate(Boxing_Speed_Bag_Training, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: exercise_circle_crunch
+  state=standing | category=exercise | subCategory=core
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Circle_Crunch
+    kind      : single
+    animation : Circle_Crunch
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__exercise__core__exercise_circle_crunch__front__still__circle_crunch
+        variant=at | source=at_position | steps=animate(Circle_Crunch, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__exercise__core__exercise_circle_crunch__front__still__circle_crunch
+        variant=appear | source=appear_random | steps=teleport_random → animate(Circle_Crunch, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: exercise_clean_and_jerk
+  state=standing | category=exercise | subCategory=strength
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Clean_And_Jerk
+    kind      : single
+    animation : Clean_And_Jerk
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__exercise__strength__exercise_clean_and_jerk__front__still__clean_and_jerk
+        variant=at | source=at_position | steps=animate(Clean_And_Jerk, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__exercise__strength__exercise_clean_and_jerk__front__still__clean_and_jerk
+        variant=appear | source=appear_random | steps=teleport_random → animate(Clean_And_Jerk, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: exercise_dumbbell_front_raises
+  state=standing | category=exercise | subCategory=strength
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Dumbbell_Front_Raises
+    kind      : single
+    animation : Dumbbell_Front_Raises
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__exercise__strength__exercise_dumbbell_front_raises__front__still__dumbbell_front_raises
+        variant=at | source=at_position | steps=animate(Dumbbell_Front_Raises, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__exercise__strength__exercise_dumbbell_front_raises__front__still__dumbbell_front_raises
+        variant=appear | source=appear_random | steps=teleport_random → animate(Dumbbell_Front_Raises, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: exercise_explosive_push_up
+  state=standing | category=exercise | subCategory=strength
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Explosive_Push_Up
+    kind      : single
+    animation : Explosive_Push_Up
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__exercise__strength__exercise_explosive_push_up__front__still__explosive_push_up
+        variant=at | source=at_position | steps=animate(Explosive_Push_Up, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__exercise__strength__exercise_explosive_push_up__front__still__explosive_push_up
+        variant=appear | source=appear_random | steps=teleport_random → animate(Explosive_Push_Up, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: exercise_neck_stretching
+  state=standing | category=exercise | subCategory=stretch
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Neck_Stretching
+    kind      : single
+    animation : Neck_Stretching
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__exercise__stretch__exercise_neck_stretching__front__still__neck_stretching
+        variant=at | source=at_position | steps=animate(Neck_Stretching, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__exercise__stretch__exercise_neck_stretching__front__still__neck_stretching
+        variant=appear | source=appear_random | steps=teleport_random → animate(Neck_Stretching, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: exercise_push_up_return
+  state=standing | category=exercise | subCategory=strength
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Push_Up_03_Return_To_Standing
+    kind      : single
+    animation : Push_Up_03_Return_To_Standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__exercise__strength__exercise_push_up_return__front__still__push_up_03_return_to_standing
+        variant=at | source=at_position | steps=animate(Push_Up_03_Return_To_Standing, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__exercise__strength__exercise_push_up_return__front__still__push_up_03_return_to_standing
+        variant=appear | source=appear_random | steps=teleport_random → animate(Push_Up_03_Return_To_Standing, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: exercise_squat_bent_arms
+  state=standing | category=exercise | subCategory=strength
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Squat_Bent_Arms_2
+    kind      : single
+    animation : Squat_Bent_Arms_2
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__exercise__strength__exercise_squat_bent_arms__front__still__squat_bent_arms_2
+        variant=at | source=at_position | steps=animate(Squat_Bent_Arms_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__exercise__strength__exercise_squat_bent_arms__front__still__squat_bent_arms_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Squat_Bent_Arms_2, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: exercise_squat_hands_raised
+  state=standing | category=exercise | subCategory=strength
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Squat_Hands_Raised_1
+    kind      : single
+    animation : Squat_Hands_Raised_1
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__exercise__strength__exercise_squat_hands_raised__front__still__squat_hands_raised_1
+        variant=at | source=at_position | steps=animate(Squat_Hands_Raised_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__exercise__strength__exercise_squat_hands_raised__front__still__squat_hands_raised_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Squat_Hands_Raised_1, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: exercise_warming_up
+  state=standing | category=exercise | subCategory=warmup
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Warming_Up
+    kind      : single
+    animation : Warming_Up
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__exercise__warmup__exercise_warming_up__front__still__warming_up
+        variant=at | source=at_position | steps=animate(Warming_Up, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__exercise__warmup__exercise_warming_up__front__still__warming_up
+        variant=appear | source=appear_random | steps=teleport_random → animate(Warming_Up, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: routine_barbell_snatch
+  state=standing | category=exercise | subCategory=strength
+═══════════════════════════════════════════════════════════════
+
+  CLIP: barbell_snatch
+    kind      : routine
+    animation : Barbell_Snatch_01_Start → Barbell_Snatch_02_Middle → Barbell_Snatch_03_End
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__exercise__strength__routine_barbell_snatch__front__still__barbell_snatch
+        variant=at | source=at_position | steps=animate(Barbell_Snatch_01_Start → Barbell_Snatch_02_Middle → Barbell_Snatch_03_End, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__exercise__strength__routine_barbell_snatch__front__still__barbell_snatch
+        variant=appear | source=appear_random | steps=teleport_random → animate(Barbell_Snatch_01_Start → Barbell_Snatch_02_Middle → Barbell_Snatch_03_End, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: routine_burpee
+  state=standing | category=exercise | subCategory=cardio
+═══════════════════════════════════════════════════════════════
+
+  CLIP: burpee
+    kind      : routine
+    animation : Burpee_01_Starting_Position → Burpee_02_Exercise → Burpee_03_Finishing_Position
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__exercise__cardio__routine_burpee__front__still__burpee
+        variant=at | source=at_position | steps=animate(Burpee_01_Starting_Position → Burpee_02_Exercise → Burpee_03_Finishing_Position, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__exercise__cardio__routine_burpee__front__still__burpee
+        variant=appear | source=appear_random | steps=teleport_random → animate(Burpee_01_Starting_Position → Burpee_02_Exercise → Burpee_03_Finishing_Position, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: routine_jumping_jacks
+  state=standing | category=exercise | subCategory=cardio
+═══════════════════════════════════════════════════════════════
+
+  CLIP: jumping_jacks
+    kind      : routine
+    animation : Jumping_Jacks_01_Start → Jumping_Jacks_02_Exercise → Jumping_Jacks_03_Stop
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__exercise__cardio__routine_jumping_jacks__front__still__jumping_jacks
+        variant=at | source=at_position | steps=animate(Jumping_Jacks_01_Start → Jumping_Jacks_02_Exercise → Jumping_Jacks_03_Stop, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__exercise__cardio__routine_jumping_jacks__front__still__jumping_jacks
+        variant=appear | source=appear_random | steps=teleport_random → animate(Jumping_Jacks_01_Start → Jumping_Jacks_02_Exercise → Jumping_Jacks_03_Stop, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: routine_overhead_squat
+  state=standing | category=exercise | subCategory=strength
+═══════════════════════════════════════════════════════════════
+
+  CLIP: overhead_squat
+    kind      : routine
+    animation : Overhead_Squat_01_Start → Overhead_Squat_02_Exercise → Overhead_Squat_03_End
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__exercise__strength__routine_overhead_squat__front__still__overhead_squat
+        variant=at | source=at_position | steps=animate(Overhead_Squat_01_Start → Overhead_Squat_02_Exercise → Overhead_Squat_03_End, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__exercise__strength__routine_overhead_squat__front__still__overhead_squat
+        variant=appear | source=appear_random | steps=teleport_random → animate(Overhead_Squat_01_Start → Overhead_Squat_02_Exercise → Overhead_Squat_03_End, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: routine_plank
+  state=standing | category=exercise | subCategory=core
+═══════════════════════════════════════════════════════════════
+
+  CLIP: plank
+    kind      : routine
+    animation : Plank_01_Start → Plank_02_Hold → Plank_03_End
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__exercise__core__routine_plank__front__still__plank
+        variant=at | source=at_position | steps=animate(Plank_01_Start → Plank_02_Hold → Plank_03_End, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__exercise__core__routine_plank__front__still__plank
+        variant=appear | source=appear_random | steps=teleport_random → animate(Plank_01_Start → Plank_02_Hold → Plank_03_End, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: routine_pushups
+  state=standing | category=exercise | subCategory=strength
+═══════════════════════════════════════════════════════════════
+
+  CLIP: pushups
+    kind      : routine
+    animation : Push_Up_01_Get_Down → Push_Up_02_Exercise → Push_Up_03_Return_To_Standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__exercise__strength__routine_pushups__front__still__pushups
+        variant=at | source=at_position | steps=animate(Push_Up_01_Get_Down → Push_Up_02_Exercise → Push_Up_03_Return_To_Standing, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__exercise__strength__routine_pushups__front__still__pushups
+        variant=appear | source=appear_random | steps=teleport_random → animate(Push_Up_01_Get_Down → Push_Up_02_Exercise → Push_Up_03_Return_To_Standing, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: routine_sit_ups
+  state=standing | category=exercise | subCategory=core
+═══════════════════════════════════════════════════════════════
+
+  CLIP: sit_ups
+    kind      : routine
+    animation : Sit_Up_01_Get_Down → Sit_Up_02_Exercise → Sit_Up_03_Return_To_Standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__exercise__core__routine_sit_ups__front__still__sit_ups
+        variant=at | source=at_position | steps=animate(Sit_Up_01_Get_Down → Sit_Up_02_Exercise → Sit_Up_03_Return_To_Standing, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__exercise__core__routine_sit_ups__front__still__sit_ups
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sit_Up_01_Get_Down → Sit_Up_02_Exercise → Sit_Up_03_Return_To_Standing, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: routine_sumo_high_pull
+  state=standing | category=exercise | subCategory=strength
+═══════════════════════════════════════════════════════════════
+
+  CLIP: sumo_high_pull
+    kind      : routine
+    animation : Sumo_High_Pull_01_Start → Sumo_High_Pull_02_Middle → Sumo_High_Pull_03_End
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__exercise__strength__routine_sumo_high_pull__front__still__sumo_high_pull
+        variant=at | source=at_position | steps=animate(Sumo_High_Pull_01_Start → Sumo_High_Pull_02_Middle → Sumo_High_Pull_03_End, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__exercise__strength__routine_sumo_high_pull__front__still__sumo_high_pull
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sumo_High_Pull_01_Start → Sumo_High_Pull_02_Middle → Sumo_High_Pull_03_End, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+SUMMARY
+═══════════════════════════════════════════════════════════════
+
+  Total behaviours : 42
+  Singles          : 13
+  Routines         : 8
+
+  By group:
+    exercise_barbell_shoulder_squat 2
+    exercise_bicep_curl            2
+    exercise_bicycle_crunch        2
+    exercise_boxing_speed_bag      2
+    exercise_circle_crunch         2
+    exercise_clean_and_jerk        2
+    exercise_dumbbell_front_raises 2
+    exercise_explosive_push_up     2
+    exercise_neck_stretching       2
+    exercise_push_up_return        2
+    exercise_squat_bent_arms       2
+    exercise_squat_hands_raised    2
+    exercise_warming_up            2
+    routine_barbell_snatch         2
+    routine_burpee                 2
+    routine_jumping_jacks          2
+    routine_overhead_squat         2
+    routine_plank                  2
+    routine_pushups                2
+    routine_sit_ups                2
+    routine_sumo_high_pull         2
+
+  By face:
+    front      42
+
+  By motion:
+    still      42
+
+  By subCategory:
+    strength       24
+    core           8
+    boxing         2
+    stretch        2
+    warmup         2
+    cardio         4
+
+  Idle settle clip: Standing_Idle_Breathing

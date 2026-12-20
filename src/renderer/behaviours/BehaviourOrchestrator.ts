@@ -191,7 +191,12 @@ export class BehaviourOrchestrator {
     this.logStep(next);
   }
 
-  private startRun(run: StepRun, preserveMovement: boolean): void {
+  // FIX: accept skipMoveFace flag
+  private startRun(
+    run: StepRun,
+    preserveMovement: boolean,
+    skipMoveFace = false,
+  ): void {
     const step = run.step;
 
     switch (step.type) {
@@ -199,7 +204,7 @@ export class BehaviourOrchestrator {
         this.startAnimate(run, step, preserveMovement);
         break;
       case "move":
-        this.startMove(step);
+        this.startMove(step, skipMoveFace);
         break;
       case "rotate":
         this.startRotate(step);
@@ -220,16 +225,18 @@ export class BehaviourOrchestrator {
         const groupHasMove = step.steps.some(
           (child) => child.type === "move" || child.type === "exit",
         );
+        // Detect if the parallel contains a rotate — if yes, don't auto-face on move
+        const groupHasRotate = step.steps.some((c) => c.type === "rotate");
 
         for (const child of run.children) {
-          this.startRun(child, groupHasMove);
+          this.startRun(child, groupHasMove, groupHasRotate);
         }
         break;
       }
     }
   }
 
-  private startMove(step: MoveStep): void {
+  private startMove(step: MoveStep, skipFace = false): void {
     let destination: THREE.Vector3;
 
     if (step.relative) {
@@ -260,7 +267,11 @@ export class BehaviourOrchestrator {
     const waypoints = (step.waypoints ?? []).map(toVector);
 
     this.deps.movement.moveTo(destination, waypoints);
-    this.face({ x: destination.x, y: 0, z: destination.z });
+
+    // Only auto-face if the parent parallel didn't have a rotate step
+    if (!skipFace) {
+      this.face({ x: destination.x, y: 0, z: destination.z });
+    }
   }
 
   private startExit(step: ExitStep): void {
@@ -316,7 +327,8 @@ export class BehaviourOrchestrator {
       `[BehaviourOrchestrator] Rotate start -> (x=${step.x ?? 0}, y=${step.y ?? 0}, z=${step.z ?? 0}) deg`,
     );
 
-    this.deps.movementState.rotate();
+    // FIX: removed movementState.rotate() — it triggers stopMovement() and kills the move.
+    // Just call rotateTo() directly so the character can slide + rotate simultaneously.
     this.deps.movement.rotateTo(
       new THREE.Euler(
         degreesToRadians(step.x ?? 0),

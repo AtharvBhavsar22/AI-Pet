@@ -1,0 +1,353 @@
+{
+  "defaultBehaviour": "at__standing__farming__dig__farming_digging__front__still__digging",
+  "behaviours": [
+    {
+      "id": "at__standing__farming__dig__farming_digging__front__still__digging",
+      "name": "[standing | farming | dig | farming_digging | front | still] Digging (at current position)",
+      "state": "standing",
+      "category": "farming",
+      "subCategory": "dig",
+      "group": "farming_digging",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Digging",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__farming__plant__farming_planting__front__still__digging_and_planting_seeds",
+      "name": "[standing | farming | plant | farming_planting | front | still] Digging And Planting Seeds (at current position)",
+      "state": "standing",
+      "category": "farming",
+      "subCategory": "plant",
+      "group": "farming_planting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Digging_And_Planting_Seeds",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__farming__plant__farming_planting__front__still__planting_a_plant",
+      "name": "[standing | farming | plant | farming_planting | front | still] Planting A Plant (at current position)",
+      "state": "standing",
+      "category": "farming",
+      "subCategory": "plant",
+      "group": "farming_planting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Planting_A_Plant",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__farming__plant__farming_planting__front__still__planting_a_tree",
+      "name": "[standing | farming | plant | farming_planting | front | still] Planting A Tree (at current position)",
+      "state": "standing",
+      "category": "farming",
+      "subCategory": "plant",
+      "group": "farming_planting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Planting_A_Tree",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__farming__harvest__farming_harvesting__front__still__harvesting_crops",
+      "name": "[standing | farming | harvest | farming_harvesting | front | still] Harvesting Crops (at current position)",
+      "state": "standing",
+      "category": "farming",
+      "subCategory": "harvest",
+      "group": "farming_harvesting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Harvesting_Crops",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__farming__harvest__farming_picking_fruit__front__still__picking_fruit_from_ground",
+      "name": "[standing | farming | harvest | farming_picking_fruit | front | still] Picking Fruit From Ground (at current position)",
+      "state": "standing",
+      "category": "farming",
+      "subCategory": "harvest",
+      "group": "farming_picking_fruit",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Picking_Fruit_From_Ground",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__farming__harvest__farming_picking_fruit__front__still__picking_fruit_from_small_bush",
+      "name": "[standing | farming | harvest | farming_picking_fruit | front | still] Picking Fruit From Small Bush (at current position)",
+      "state": "standing",
+      "category": "farming",
+      "subCategory": "harvest",
+      "group": "farming_picking_fruit",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Picking_Fruit_From_Small_Bush",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__farming__harvest__farming_picking_fruit__front__still__picking_fruit_from_tree",
+      "name": "[standing | farming | harvest | farming_picking_fruit | front | still] Picking Fruit From Tree (at current position)",
+      "state": "standing",
+      "category": "farming",
+      "subCategory": "harvest",
+      "group": "farming_picking_fruit",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Picking_Fruit_From_Tree",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__farming__plant_handling__farming_pulling_plant__front__still__kneeling_pulling_and_throwing_plant",
+      "name": "[standing | farming | plant_handling | farming_pulling_plant | front | still] Kneeling Pulling And Throwing Plant (at current position)",
+      "state": "standing",
+      "category": "farming",
+      "subCategory": "plant_handling",
+      "group": "farming_pulling_plant",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Kneeling_Pulling_And_Throwing_Plant",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__farming__plant_handling__farming_pulling_plant__front__still__standing_pulling_and_throwing_plant",
+      "name": "[standing | farming | plant_handling | farming_pulling_plant | front | still] Standing Pulling And Throwing Plant (at current position)",
+      "state": "standing",
+      "category": "farming",
+      "subCategory": "plant_handling",
+      "group": "farming_pulling_plant",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Standing_Pulling_And_Throwing_Plant",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__farming__animal__farming_milking__front__still__milking_cow",
+      "name": "[standing | farming | animal | farming_milking | front | still] Milking Cow (at current position)",
+      "state": "standing",
+      "category": "farming",
+      "subCategory": "animal",
+      "group": "farming_milking",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Milking_Cow",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__farming__water__farming_watering__front__still__watering_plants",
+      "name": "[standing | farming | water | farming_watering | front | still] Watering Plants (at current position)",
+      "state": "standing",
+      "category": "farming",
+      "subCategory": "water",
+      "group": "farming_watering",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Watering_Plants",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    }
+  ]
+}

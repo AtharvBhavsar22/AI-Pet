@@ -1,0 +1,2225 @@
+{
+  "defaultBehaviour": "at__standing__sitting__transition__sit_stand__transition_sit_stand__front__still__standing_to_sitting__none",
+  "behaviours": [
+    {
+      "id": "at__standing__sitting__transition__sit_stand__transition_sit_stand__front__still__standing_to_sitting__none",
+      "name": "[standing → sitting | transition | sit_stand | transition_sit_stand | front | still] Standing To Sitting (at current position)",
+      "stateStart": "standing",
+      "stateEnd": "sitting",
+      "category": "transition",
+      "subCategory": "sit_stand",
+      "group": "transition_sit_stand",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "position": "none",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Standing_To_Sitting",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__sitting__transition__sit_stand__transition_sit_stand__front__still__standing_to_sitting__none",
+      "name": "[standing → sitting | transition | sit_stand | transition_sit_stand | front | still] Standing To Sitting (appear at random x)",
+      "stateStart": "standing",
+      "stateEnd": "sitting",
+      "category": "transition",
+      "subCategory": "sit_stand",
+      "group": "transition_sit_stand",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "position": "none",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_To_Sitting",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__sitting__transition__sit_stand__transition_sit_stand__front__still__standing_to_sitting_and_drinking__none",
+      "name": "[standing → sitting | transition | sit_stand | transition_sit_stand | front | still] Standing To Sitting And Drinking (at current position)",
+      "stateStart": "standing",
+      "stateEnd": "sitting",
+      "category": "transition",
+      "subCategory": "sit_stand",
+      "group": "transition_sit_stand",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "position": "none",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Standing_To_Sitting_And_Drinking",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__sitting__transition__sit_stand__transition_sit_stand__front__still__standing_to_sitting_and_drinking__none",
+      "name": "[standing → sitting | transition | sit_stand | transition_sit_stand | front | still] Standing To Sitting And Drinking (appear at random x)",
+      "stateStart": "standing",
+      "stateEnd": "sitting",
+      "category": "transition",
+      "subCategory": "sit_stand",
+      "group": "transition_sit_stand",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "position": "none",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_To_Sitting_And_Drinking",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__sitting__standing__transition__sit_stand__transition_sit_stand__front__still__sitting_to_standing__none",
+      "name": "[sitting → standing | transition | sit_stand | transition_sit_stand | front | still] Sitting To Standing (at current position)",
+      "stateStart": "sitting",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "sit_stand",
+      "group": "transition_sit_stand",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "position": "none",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Sitting_To_Standing",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__sitting__standing__transition__sit_stand__transition_sit_stand__front__still__sitting_to_standing__none",
+      "name": "[sitting → standing | transition | sit_stand | transition_sit_stand | front | still] Sitting To Standing (appear at random x)",
+      "stateStart": "sitting",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "sit_stand",
+      "group": "transition_sit_stand",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "position": "none",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_To_Standing",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__sitting__standing__transition__sit_stand__transition_sit_stand__front__still__standing_up_from_chair__none",
+      "name": "[sitting → standing | transition | sit_stand | transition_sit_stand | front | still] Standing Up From Chair (at current position)",
+      "stateStart": "sitting",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "sit_stand",
+      "group": "transition_sit_stand",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "position": "none",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Standing_Up_From_Chair",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__sitting__standing__transition__sit_stand__transition_sit_stand__front__still__standing_up_from_chair__none",
+      "name": "[sitting → standing | transition | sit_stand | transition_sit_stand | front | still] Standing Up From Chair (appear at random x)",
+      "stateStart": "sitting",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "sit_stand",
+      "group": "transition_sit_stand",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "position": "none",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Up_From_Chair",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__lying__transition__lie_stand__transition_lie_down__left__still__lying_down_and_falling_asleep__head_right_legs_left",
+      "name": "[standing → lying | transition | lie_stand | transition_lie_down | left | still] Lying Down And Falling Asleep — head_right_legs_left (at current position)",
+      "stateStart": "standing",
+      "stateEnd": "lying",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_lie_down",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
+      "position": "head_right_legs_left",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "animate",
+          "animation": "Lying_Down_And_Falling_Asleep",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Lying_On_Back_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__lying__transition__lie_stand__transition_lie_down__left__still__lying_down_and_falling_asleep__head_right_legs_left",
+      "name": "[standing → lying | transition | lie_stand | transition_lie_down | left | still] Lying Down And Falling Asleep — head_right_legs_left (appear at random x)",
+      "stateStart": "standing",
+      "stateEnd": "lying",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_lie_down",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
+      "position": "head_right_legs_left",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "animate",
+          "animation": "Lying_Down_And_Falling_Asleep",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Lying_On_Back_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__lying__transition__lie_stand__transition_lie_down__right__still__lying_down_and_falling_asleep__head_left_legs_right",
+      "name": "[standing → lying | transition | lie_stand | transition_lie_down | right | still] Lying Down And Falling Asleep — head_left_legs_right (at current position)",
+      "stateStart": "standing",
+      "stateEnd": "lying",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_lie_down",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
+      "position": "head_left_legs_right",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "animate",
+          "animation": "Lying_Down_And_Falling_Asleep",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Lying_On_Back_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__lying__transition__lie_stand__transition_lie_down__right__still__lying_down_and_falling_asleep__head_left_legs_right",
+      "name": "[standing → lying | transition | lie_stand | transition_lie_down | right | still] Lying Down And Falling Asleep — head_left_legs_right (appear at random x)",
+      "stateStart": "standing",
+      "stateEnd": "lying",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_lie_down",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
+      "position": "head_left_legs_right",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "animate",
+          "animation": "Lying_Down_And_Falling_Asleep",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Lying_On_Back_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__lying__transition__lie_stand__transition_lie_down__back__still__lying_down_and_falling_asleep__legs_toward_head_away",
+      "name": "[standing → lying | transition | lie_stand | transition_lie_down | back | still] Lying Down And Falling Asleep — legs_toward_head_away (at current position)",
+      "stateStart": "standing",
+      "stateEnd": "lying",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_lie_down",
+      "face": "back",
+      "motion": "still",
+      "rotation": 180,
+      "position": "legs_toward_head_away",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": 180
+        },
+        {
+          "type": "animate",
+          "animation": "Lying_Down_And_Falling_Asleep",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Lying_On_Back_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__lying__transition__lie_stand__transition_lie_down__back__still__lying_down_and_falling_asleep__legs_toward_head_away",
+      "name": "[standing → lying | transition | lie_stand | transition_lie_down | back | still] Lying Down And Falling Asleep — legs_toward_head_away (appear at random x)",
+      "stateStart": "standing",
+      "stateEnd": "lying",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_lie_down",
+      "face": "back",
+      "motion": "still",
+      "rotation": 180,
+      "position": "legs_toward_head_away",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": 180
+        },
+        {
+          "type": "animate",
+          "animation": "Lying_Down_And_Falling_Asleep",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Lying_On_Back_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__lying__standing__transition__lie_stand__transition_wake_up__left__still__waking_up_from_unconsciousness__head_right_legs_left",
+      "name": "[lying → standing | transition | lie_stand | transition_wake_up | left | still] Waking Up From Unconsciousness — head_right_legs_left (at current position)",
+      "stateStart": "lying",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_wake_up",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
+      "position": "head_right_legs_left",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "animate",
+          "animation": "Waking_Up_From_Unconsciousness",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__lying__standing__transition__lie_stand__transition_wake_up__left__still__waking_up_from_unconsciousness__head_right_legs_left",
+      "name": "[lying → standing | transition | lie_stand | transition_wake_up | left | still] Waking Up From Unconsciousness — head_right_legs_left (appear at random x)",
+      "stateStart": "lying",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_wake_up",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
+      "position": "head_right_legs_left",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "animate",
+          "animation": "Waking_Up_From_Unconsciousness",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__lying__standing__transition__lie_stand__transition_wake_up__right__still__waking_up_from_unconsciousness__head_left_legs_right",
+      "name": "[lying → standing | transition | lie_stand | transition_wake_up | right | still] Waking Up From Unconsciousness — head_left_legs_right (at current position)",
+      "stateStart": "lying",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_wake_up",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
+      "position": "head_left_legs_right",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "animate",
+          "animation": "Waking_Up_From_Unconsciousness",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__lying__standing__transition__lie_stand__transition_wake_up__right__still__waking_up_from_unconsciousness__head_left_legs_right",
+      "name": "[lying → standing | transition | lie_stand | transition_wake_up | right | still] Waking Up From Unconsciousness — head_left_legs_right (appear at random x)",
+      "stateStart": "lying",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_wake_up",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
+      "position": "head_left_legs_right",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "animate",
+          "animation": "Waking_Up_From_Unconsciousness",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__lying__standing__transition__lie_stand__transition_wake_up__back__still__waking_up_from_unconsciousness__legs_toward_head_away",
+      "name": "[lying → standing | transition | lie_stand | transition_wake_up | back | still] Waking Up From Unconsciousness — legs_toward_head_away (at current position)",
+      "stateStart": "lying",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_wake_up",
+      "face": "back",
+      "motion": "still",
+      "rotation": 180,
+      "position": "legs_toward_head_away",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": 180
+        },
+        {
+          "type": "animate",
+          "animation": "Waking_Up_From_Unconsciousness",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__lying__standing__transition__lie_stand__transition_wake_up__back__still__waking_up_from_unconsciousness__legs_toward_head_away",
+      "name": "[lying → standing | transition | lie_stand | transition_wake_up | back | still] Waking Up From Unconsciousness — legs_toward_head_away (appear at random x)",
+      "stateStart": "lying",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_wake_up",
+      "face": "back",
+      "motion": "still",
+      "rotation": 180,
+      "position": "legs_toward_head_away",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": 180
+        },
+        {
+          "type": "animate",
+          "animation": "Waking_Up_From_Unconsciousness",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__lying__standing__transition__lie_stand__transition_wake_up__left__still__waking_up_from_unconsciousness_2__head_right_legs_left",
+      "name": "[lying → standing | transition | lie_stand | transition_wake_up | left | still] Waking Up From Unconsciousness 2 — head_right_legs_left (at current position)",
+      "stateStart": "lying",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_wake_up",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
+      "position": "head_right_legs_left",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "animate",
+          "animation": "Waking_Up_From_Unconsciousness_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__lying__standing__transition__lie_stand__transition_wake_up__left__still__waking_up_from_unconsciousness_2__head_right_legs_left",
+      "name": "[lying → standing | transition | lie_stand | transition_wake_up | left | still] Waking Up From Unconsciousness 2 — head_right_legs_left (appear at random x)",
+      "stateStart": "lying",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_wake_up",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
+      "position": "head_right_legs_left",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "animate",
+          "animation": "Waking_Up_From_Unconsciousness_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__lying__standing__transition__lie_stand__transition_wake_up__right__still__waking_up_from_unconsciousness_2__head_left_legs_right",
+      "name": "[lying → standing | transition | lie_stand | transition_wake_up | right | still] Waking Up From Unconsciousness 2 — head_left_legs_right (at current position)",
+      "stateStart": "lying",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_wake_up",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
+      "position": "head_left_legs_right",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "animate",
+          "animation": "Waking_Up_From_Unconsciousness_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__lying__standing__transition__lie_stand__transition_wake_up__right__still__waking_up_from_unconsciousness_2__head_left_legs_right",
+      "name": "[lying → standing | transition | lie_stand | transition_wake_up | right | still] Waking Up From Unconsciousness 2 — head_left_legs_right (appear at random x)",
+      "stateStart": "lying",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_wake_up",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
+      "position": "head_left_legs_right",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "animate",
+          "animation": "Waking_Up_From_Unconsciousness_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__lying__standing__transition__lie_stand__transition_wake_up__back__still__waking_up_from_unconsciousness_2__legs_toward_head_away",
+      "name": "[lying → standing | transition | lie_stand | transition_wake_up | back | still] Waking Up From Unconsciousness 2 — legs_toward_head_away (at current position)",
+      "stateStart": "lying",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_wake_up",
+      "face": "back",
+      "motion": "still",
+      "rotation": 180,
+      "position": "legs_toward_head_away",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": 180
+        },
+        {
+          "type": "animate",
+          "animation": "Waking_Up_From_Unconsciousness_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__lying__standing__transition__lie_stand__transition_wake_up__back__still__waking_up_from_unconsciousness_2__legs_toward_head_away",
+      "name": "[lying → standing | transition | lie_stand | transition_wake_up | back | still] Waking Up From Unconsciousness 2 — legs_toward_head_away (appear at random x)",
+      "stateStart": "lying",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_wake_up",
+      "face": "back",
+      "motion": "still",
+      "rotation": 180,
+      "position": "legs_toward_head_away",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": 180
+        },
+        {
+          "type": "animate",
+          "animation": "Waking_Up_From_Unconsciousness_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__lying__standing__transition__lie_stand__transition_get_up__left__still__getting_up_from_prone_position_into_guard__head_right_legs_left",
+      "name": "[lying → standing | transition | lie_stand | transition_get_up | left | still] Getting Up From Prone Position Into Guard — head_right_legs_left (at current position)",
+      "stateStart": "lying",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_get_up",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
+      "position": "head_right_legs_left",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "animate",
+          "animation": "Getting_Up_From_Prone_Position_Into_Guard",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__lying__standing__transition__lie_stand__transition_get_up__left__still__getting_up_from_prone_position_into_guard__head_right_legs_left",
+      "name": "[lying → standing | transition | lie_stand | transition_get_up | left | still] Getting Up From Prone Position Into Guard — head_right_legs_left (appear at random x)",
+      "stateStart": "lying",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_get_up",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
+      "position": "head_right_legs_left",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "animate",
+          "animation": "Getting_Up_From_Prone_Position_Into_Guard",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__lying__standing__transition__lie_stand__transition_get_up__right__still__getting_up_from_prone_position_into_guard__head_left_legs_right",
+      "name": "[lying → standing | transition | lie_stand | transition_get_up | right | still] Getting Up From Prone Position Into Guard — head_left_legs_right (at current position)",
+      "stateStart": "lying",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_get_up",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
+      "position": "head_left_legs_right",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "animate",
+          "animation": "Getting_Up_From_Prone_Position_Into_Guard",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__lying__standing__transition__lie_stand__transition_get_up__right__still__getting_up_from_prone_position_into_guard__head_left_legs_right",
+      "name": "[lying → standing | transition | lie_stand | transition_get_up | right | still] Getting Up From Prone Position Into Guard — head_left_legs_right (appear at random x)",
+      "stateStart": "lying",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_get_up",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
+      "position": "head_left_legs_right",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "animate",
+          "animation": "Getting_Up_From_Prone_Position_Into_Guard",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__lying__standing__transition__lie_stand__transition_get_up__back__still__getting_up_from_prone_position_into_guard__legs_toward_head_away",
+      "name": "[lying → standing | transition | lie_stand | transition_get_up | back | still] Getting Up From Prone Position Into Guard — legs_toward_head_away (at current position)",
+      "stateStart": "lying",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_get_up",
+      "face": "back",
+      "motion": "still",
+      "rotation": 180,
+      "position": "legs_toward_head_away",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": 180
+        },
+        {
+          "type": "animate",
+          "animation": "Getting_Up_From_Prone_Position_Into_Guard",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__lying__standing__transition__lie_stand__transition_get_up__back__still__getting_up_from_prone_position_into_guard__legs_toward_head_away",
+      "name": "[lying → standing | transition | lie_stand | transition_get_up | back | still] Getting Up From Prone Position Into Guard — legs_toward_head_away (appear at random x)",
+      "stateStart": "lying",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_get_up",
+      "face": "back",
+      "motion": "still",
+      "rotation": 180,
+      "position": "legs_toward_head_away",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": 180
+        },
+        {
+          "type": "animate",
+          "animation": "Getting_Up_From_Prone_Position_Into_Guard",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__lying__standing__transition__lie_stand__transition_get_up__left__still__getting_up_from_supine_position_into_guard__head_right_legs_left",
+      "name": "[lying → standing | transition | lie_stand | transition_get_up | left | still] Getting Up From Supine Position Into Guard — head_right_legs_left (at current position)",
+      "stateStart": "lying",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_get_up",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
+      "position": "head_right_legs_left",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "animate",
+          "animation": "Getting_Up_From_Supine_Position_Into_Guard",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__lying__standing__transition__lie_stand__transition_get_up__left__still__getting_up_from_supine_position_into_guard__head_right_legs_left",
+      "name": "[lying → standing | transition | lie_stand | transition_get_up | left | still] Getting Up From Supine Position Into Guard — head_right_legs_left (appear at random x)",
+      "stateStart": "lying",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_get_up",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
+      "position": "head_right_legs_left",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "animate",
+          "animation": "Getting_Up_From_Supine_Position_Into_Guard",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__lying__standing__transition__lie_stand__transition_get_up__right__still__getting_up_from_supine_position_into_guard__head_left_legs_right",
+      "name": "[lying → standing | transition | lie_stand | transition_get_up | right | still] Getting Up From Supine Position Into Guard — head_left_legs_right (at current position)",
+      "stateStart": "lying",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_get_up",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
+      "position": "head_left_legs_right",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "animate",
+          "animation": "Getting_Up_From_Supine_Position_Into_Guard",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__lying__standing__transition__lie_stand__transition_get_up__right__still__getting_up_from_supine_position_into_guard__head_left_legs_right",
+      "name": "[lying → standing | transition | lie_stand | transition_get_up | right | still] Getting Up From Supine Position Into Guard — head_left_legs_right (appear at random x)",
+      "stateStart": "lying",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_get_up",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
+      "position": "head_left_legs_right",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "animate",
+          "animation": "Getting_Up_From_Supine_Position_Into_Guard",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__lying__standing__transition__lie_stand__transition_get_up__back__still__getting_up_from_supine_position_into_guard__legs_toward_head_away",
+      "name": "[lying → standing | transition | lie_stand | transition_get_up | back | still] Getting Up From Supine Position Into Guard — legs_toward_head_away (at current position)",
+      "stateStart": "lying",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_get_up",
+      "face": "back",
+      "motion": "still",
+      "rotation": 180,
+      "position": "legs_toward_head_away",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": 180
+        },
+        {
+          "type": "animate",
+          "animation": "Getting_Up_From_Supine_Position_Into_Guard",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__lying__standing__transition__lie_stand__transition_get_up__back__still__getting_up_from_supine_position_into_guard__legs_toward_head_away",
+      "name": "[lying → standing | transition | lie_stand | transition_get_up | back | still] Getting Up From Supine Position Into Guard — legs_toward_head_away (appear at random x)",
+      "stateStart": "lying",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_get_up",
+      "face": "back",
+      "motion": "still",
+      "rotation": 180,
+      "position": "legs_toward_head_away",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": 180
+        },
+        {
+          "type": "animate",
+          "animation": "Getting_Up_From_Supine_Position_Into_Guard",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__lying__standing__transition__lie_stand__transition_get_up__left__still__kip_up_from_ground__head_right_legs_left",
+      "name": "[lying → standing | transition | lie_stand | transition_get_up | left | still] Kip Up From Ground — head_right_legs_left (at current position)",
+      "stateStart": "lying",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_get_up",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
+      "position": "head_right_legs_left",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "animate",
+          "animation": "Kip_Up_From_Ground",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__lying__standing__transition__lie_stand__transition_get_up__left__still__kip_up_from_ground__head_right_legs_left",
+      "name": "[lying → standing | transition | lie_stand | transition_get_up | left | still] Kip Up From Ground — head_right_legs_left (appear at random x)",
+      "stateStart": "lying",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_get_up",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
+      "position": "head_right_legs_left",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "animate",
+          "animation": "Kip_Up_From_Ground",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__lying__standing__transition__lie_stand__transition_get_up__right__still__kip_up_from_ground__head_left_legs_right",
+      "name": "[lying → standing | transition | lie_stand | transition_get_up | right | still] Kip Up From Ground — head_left_legs_right (at current position)",
+      "stateStart": "lying",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_get_up",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
+      "position": "head_left_legs_right",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "animate",
+          "animation": "Kip_Up_From_Ground",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__lying__standing__transition__lie_stand__transition_get_up__right__still__kip_up_from_ground__head_left_legs_right",
+      "name": "[lying → standing | transition | lie_stand | transition_get_up | right | still] Kip Up From Ground — head_left_legs_right (appear at random x)",
+      "stateStart": "lying",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_get_up",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
+      "position": "head_left_legs_right",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "animate",
+          "animation": "Kip_Up_From_Ground",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__lying__standing__transition__lie_stand__transition_get_up__back__still__kip_up_from_ground__legs_toward_head_away",
+      "name": "[lying → standing | transition | lie_stand | transition_get_up | back | still] Kip Up From Ground — legs_toward_head_away (at current position)",
+      "stateStart": "lying",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_get_up",
+      "face": "back",
+      "motion": "still",
+      "rotation": 180,
+      "position": "legs_toward_head_away",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": 180
+        },
+        {
+          "type": "animate",
+          "animation": "Kip_Up_From_Ground",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__lying__standing__transition__lie_stand__transition_get_up__back__still__kip_up_from_ground__legs_toward_head_away",
+      "name": "[lying → standing | transition | lie_stand | transition_get_up | back | still] Kip Up From Ground — legs_toward_head_away (appear at random x)",
+      "stateStart": "lying",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_get_up",
+      "face": "back",
+      "motion": "still",
+      "rotation": 180,
+      "position": "legs_toward_head_away",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": 180
+        },
+        {
+          "type": "animate",
+          "animation": "Kip_Up_From_Ground",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__lying__standing__transition__lie_stand__transition_get_up__left__still__rising_from_floor_3__head_right_legs_left",
+      "name": "[lying → standing | transition | lie_stand | transition_get_up | left | still] Rising From Floor 3 — head_right_legs_left (at current position)",
+      "stateStart": "lying",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_get_up",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
+      "position": "head_right_legs_left",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "animate",
+          "animation": "Rising_From_Floor_3",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__lying__standing__transition__lie_stand__transition_get_up__left__still__rising_from_floor_3__head_right_legs_left",
+      "name": "[lying → standing | transition | lie_stand | transition_get_up | left | still] Rising From Floor 3 — head_right_legs_left (appear at random x)",
+      "stateStart": "lying",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_get_up",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
+      "position": "head_right_legs_left",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "animate",
+          "animation": "Rising_From_Floor_3",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__lying__standing__transition__lie_stand__transition_get_up__right__still__rising_from_floor_3__head_left_legs_right",
+      "name": "[lying → standing | transition | lie_stand | transition_get_up | right | still] Rising From Floor 3 — head_left_legs_right (at current position)",
+      "stateStart": "lying",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_get_up",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
+      "position": "head_left_legs_right",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "animate",
+          "animation": "Rising_From_Floor_3",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__lying__standing__transition__lie_stand__transition_get_up__right__still__rising_from_floor_3__head_left_legs_right",
+      "name": "[lying → standing | transition | lie_stand | transition_get_up | right | still] Rising From Floor 3 — head_left_legs_right (appear at random x)",
+      "stateStart": "lying",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_get_up",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
+      "position": "head_left_legs_right",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "animate",
+          "animation": "Rising_From_Floor_3",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__lying__standing__transition__lie_stand__transition_get_up__back__still__rising_from_floor_3__legs_toward_head_away",
+      "name": "[lying → standing | transition | lie_stand | transition_get_up | back | still] Rising From Floor 3 — legs_toward_head_away (at current position)",
+      "stateStart": "lying",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_get_up",
+      "face": "back",
+      "motion": "still",
+      "rotation": 180,
+      "position": "legs_toward_head_away",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": 180
+        },
+        {
+          "type": "animate",
+          "animation": "Rising_From_Floor_3",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__lying__standing__transition__lie_stand__transition_get_up__back__still__rising_from_floor_3__legs_toward_head_away",
+      "name": "[lying → standing | transition | lie_stand | transition_get_up | back | still] Rising From Floor 3 — legs_toward_head_away (appear at random x)",
+      "stateStart": "lying",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "lie_stand",
+      "group": "transition_get_up",
+      "face": "back",
+      "motion": "still",
+      "rotation": 180,
+      "position": "legs_toward_head_away",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": 180
+        },
+        {
+          "type": "animate",
+          "animation": "Rising_From_Floor_3",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__standing__transition__turn__transition_turn__front__still__chill_turning_left__none",
+      "name": "[standing → standing | transition | turn | transition_turn | front | still] Chill Turning Left (at current position)",
+      "stateStart": "standing",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "turn",
+      "group": "transition_turn",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "position": "none",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Chill_Turning_Left",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__standing__transition__turn__transition_turn__front__still__chill_turning_left__none",
+      "name": "[standing → standing | transition | turn | transition_turn | front | still] Chill Turning Left (appear at random x)",
+      "stateStart": "standing",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "turn",
+      "group": "transition_turn",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "position": "none",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Chill_Turning_Left",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__standing__transition__turn__transition_turn__front__still__chill_turning_right__none",
+      "name": "[standing → standing | transition | turn | transition_turn | front | still] Chill Turning Right (at current position)",
+      "stateStart": "standing",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "turn",
+      "group": "transition_turn",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "position": "none",
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Chill_Turning_Right",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__standing__transition__turn__transition_turn__front__still__chill_turning_right__none",
+      "name": "[standing → standing | transition | turn | transition_turn | front | still] Chill Turning Right (appear at random x)",
+      "stateStart": "standing",
+      "stateEnd": "standing",
+      "category": "transition",
+      "subCategory": "turn",
+      "group": "transition_turn",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "position": "none",
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Chill_Turning_Right",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    }
+  ]
+}

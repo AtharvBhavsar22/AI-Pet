@@ -1,10 +1,16 @@
 {
-  "defaultBehaviour": "at_sitting_sitting_idle_1",
+  "defaultBehaviour": "at__sitting__sitting__idle__sitting_idle_plain__front__still__sitting_idle_1",
   "behaviours": [
     {
-      "id": "at_sitting_sitting_idle_1",
-      "name": "Sitting Idle 1 (at current position)",
+      "id": "at__sitting__sitting__idle__sitting_idle_plain__front__still__sitting_idle_1",
+      "name": "[sitting | sitting | idle | sitting_idle_plain | front | still] Sitting Idle 1 (at current position)",
+      "state": "sitting",
       "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_plain",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -16,7 +22,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -25,9 +31,15 @@
       ]
     },
     {
-      "id": "appear_sitting_sitting_idle_1",
-      "name": "Sitting Idle 1 (appear at random x)",
+      "id": "appear__sitting__sitting__idle__sitting_idle_plain__front__still__sitting_idle_1",
+      "name": "[sitting | sitting | idle | sitting_idle_plain | front | still] Sitting Idle 1 (appear at random x)",
+      "state": "sitting",
       "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_plain",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -53,7 +65,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -62,9 +74,175 @@
       ]
     },
     {
-      "id": "at_sitting_sitting_idle_2",
-      "name": "Sitting Idle 2 (at current position)",
+      "id": "at__sitting__sitting__idle__sitting_idle_plain__right__still__sitting_idle_1",
+      "name": "[sitting | sitting | idle | sitting_idle_plain | right | still] Sitting Idle 1 (at current position)",
+      "state": "sitting",
       "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_plain",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__sitting__sitting__idle__sitting_idle_plain__right__still__sitting_idle_1",
+      "name": "[sitting | sitting | idle | sitting_idle_plain | right | still] Sitting Idle 1 (appear at random x)",
+      "state": "sitting",
+      "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_plain",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__sitting__sitting__idle__sitting_idle_plain__left__still__sitting_idle_1",
+      "name": "[sitting | sitting | idle | sitting_idle_plain | left | still] Sitting Idle 1 (at current position)",
+      "state": "sitting",
+      "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_plain",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__sitting__sitting__idle__sitting_idle_plain__left__still__sitting_idle_1",
+      "name": "[sitting | sitting | idle | sitting_idle_plain | left | still] Sitting Idle 1 (appear at random x)",
+      "state": "sitting",
+      "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_plain",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__sitting__sitting__idle__sitting_idle_plain__front__still__sitting_idle_2",
+      "name": "[sitting | sitting | idle | sitting_idle_plain | front | still] Sitting Idle 2 (at current position)",
+      "state": "sitting",
+      "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_plain",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -76,7 +254,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -85,9 +263,15 @@
       ]
     },
     {
-      "id": "appear_sitting_sitting_idle_2",
-      "name": "Sitting Idle 2 (appear at random x)",
+      "id": "appear__sitting__sitting__idle__sitting_idle_plain__front__still__sitting_idle_2",
+      "name": "[sitting | sitting | idle | sitting_idle_plain | front | still] Sitting Idle 2 (appear at random x)",
+      "state": "sitting",
       "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_plain",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -113,7 +297,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -122,9 +306,175 @@
       ]
     },
     {
-      "id": "at_sitting_sitting_idle_3",
-      "name": "Sitting Idle 3 (at current position)",
+      "id": "at__sitting__sitting__idle__sitting_idle_plain__right__still__sitting_idle_2",
+      "name": "[sitting | sitting | idle | sitting_idle_plain | right | still] Sitting Idle 2 (at current position)",
+      "state": "sitting",
       "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_plain",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__sitting__sitting__idle__sitting_idle_plain__right__still__sitting_idle_2",
+      "name": "[sitting | sitting | idle | sitting_idle_plain | right | still] Sitting Idle 2 (appear at random x)",
+      "state": "sitting",
+      "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_plain",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__sitting__sitting__idle__sitting_idle_plain__left__still__sitting_idle_2",
+      "name": "[sitting | sitting | idle | sitting_idle_plain | left | still] Sitting Idle 2 (at current position)",
+      "state": "sitting",
+      "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_plain",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__sitting__sitting__idle__sitting_idle_plain__left__still__sitting_idle_2",
+      "name": "[sitting | sitting | idle | sitting_idle_plain | left | still] Sitting Idle 2 (appear at random x)",
+      "state": "sitting",
+      "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_plain",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__sitting__sitting__idle__sitting_idle_plain__front__still__sitting_idle_3",
+      "name": "[sitting | sitting | idle | sitting_idle_plain | front | still] Sitting Idle 3 (at current position)",
+      "state": "sitting",
+      "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_plain",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -136,7 +486,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -145,9 +495,15 @@
       ]
     },
     {
-      "id": "appear_sitting_sitting_idle_3",
-      "name": "Sitting Idle 3 (appear at random x)",
+      "id": "appear__sitting__sitting__idle__sitting_idle_plain__front__still__sitting_idle_3",
+      "name": "[sitting | sitting | idle | sitting_idle_plain | front | still] Sitting Idle 3 (appear at random x)",
+      "state": "sitting",
       "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_plain",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -173,7 +529,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -182,9 +538,175 @@
       ]
     },
     {
-      "id": "at_sitting_sitting_cross_legged",
-      "name": "Sitting Cross Legged (at current position)",
+      "id": "at__sitting__sitting__idle__sitting_idle_plain__right__still__sitting_idle_3",
+      "name": "[sitting | sitting | idle | sitting_idle_plain | right | still] Sitting Idle 3 (at current position)",
+      "state": "sitting",
       "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_plain",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_3",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__sitting__sitting__idle__sitting_idle_plain__right__still__sitting_idle_3",
+      "name": "[sitting | sitting | idle | sitting_idle_plain | right | still] Sitting Idle 3 (appear at random x)",
+      "state": "sitting",
+      "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_plain",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_3",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__sitting__sitting__idle__sitting_idle_plain__left__still__sitting_idle_3",
+      "name": "[sitting | sitting | idle | sitting_idle_plain | left | still] Sitting Idle 3 (at current position)",
+      "state": "sitting",
+      "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_plain",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_3",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__sitting__sitting__idle__sitting_idle_plain__left__still__sitting_idle_3",
+      "name": "[sitting | sitting | idle | sitting_idle_plain | left | still] Sitting Idle 3 (appear at random x)",
+      "state": "sitting",
+      "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_plain",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_3",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__sitting__sitting__idle__sitting_idle_cross_legged__front__still__sitting_cross_legged",
+      "name": "[sitting | sitting | idle | sitting_idle_cross_legged | front | still] Sitting Cross Legged (at current position)",
+      "state": "sitting",
+      "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_cross_legged",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -196,7 +718,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -205,9 +727,15 @@
       ]
     },
     {
-      "id": "appear_sitting_sitting_cross_legged",
-      "name": "Sitting Cross Legged (appear at random x)",
+      "id": "appear__sitting__sitting__idle__sitting_idle_cross_legged__front__still__sitting_cross_legged",
+      "name": "[sitting | sitting | idle | sitting_idle_cross_legged | front | still] Sitting Cross Legged (appear at random x)",
+      "state": "sitting",
       "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_cross_legged",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -233,7 +761,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -242,9 +770,175 @@
       ]
     },
     {
-      "id": "at_sitting_sitting_gangster_style",
-      "name": "Sitting Gangster Style (at current position)",
+      "id": "at__sitting__sitting__idle__sitting_idle_cross_legged__right__still__sitting_cross_legged",
+      "name": "[sitting | sitting | idle | sitting_idle_cross_legged | right | still] Sitting Cross Legged (at current position)",
+      "state": "sitting",
       "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_cross_legged",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Cross_Legged",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__sitting__sitting__idle__sitting_idle_cross_legged__right__still__sitting_cross_legged",
+      "name": "[sitting | sitting | idle | sitting_idle_cross_legged | right | still] Sitting Cross Legged (appear at random x)",
+      "state": "sitting",
+      "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_cross_legged",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Cross_Legged",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__sitting__sitting__idle__sitting_idle_cross_legged__left__still__sitting_cross_legged",
+      "name": "[sitting | sitting | idle | sitting_idle_cross_legged | left | still] Sitting Cross Legged (at current position)",
+      "state": "sitting",
+      "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_cross_legged",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Cross_Legged",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__sitting__sitting__idle__sitting_idle_cross_legged__left__still__sitting_cross_legged",
+      "name": "[sitting | sitting | idle | sitting_idle_cross_legged | left | still] Sitting Cross Legged (appear at random x)",
+      "state": "sitting",
+      "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_cross_legged",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Cross_Legged",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__sitting__sitting__idle__sitting_idle_gangster__front__still__sitting_gangster_style",
+      "name": "[sitting | sitting | idle | sitting_idle_gangster | front | still] Sitting Gangster Style (at current position)",
+      "state": "sitting",
+      "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_gangster",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -256,7 +950,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -265,9 +959,15 @@
       ]
     },
     {
-      "id": "appear_sitting_sitting_gangster_style",
-      "name": "Sitting Gangster Style (appear at random x)",
+      "id": "appear__sitting__sitting__idle__sitting_idle_gangster__front__still__sitting_gangster_style",
+      "name": "[sitting | sitting | idle | sitting_idle_gangster | front | still] Sitting Gangster Style (appear at random x)",
+      "state": "sitting",
       "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_gangster",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -293,7 +993,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -302,9 +1002,175 @@
       ]
     },
     {
-      "id": "at_sitting_sitting_in_masti",
-      "name": "Sitting In Masti (at current position)",
+      "id": "at__sitting__sitting__idle__sitting_idle_gangster__right__still__sitting_gangster_style",
+      "name": "[sitting | sitting | idle | sitting_idle_gangster | right | still] Sitting Gangster Style (at current position)",
+      "state": "sitting",
       "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_gangster",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Gangster_Style",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__sitting__sitting__idle__sitting_idle_gangster__right__still__sitting_gangster_style",
+      "name": "[sitting | sitting | idle | sitting_idle_gangster | right | still] Sitting Gangster Style (appear at random x)",
+      "state": "sitting",
+      "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_gangster",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Gangster_Style",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__sitting__sitting__idle__sitting_idle_gangster__left__still__sitting_gangster_style",
+      "name": "[sitting | sitting | idle | sitting_idle_gangster | left | still] Sitting Gangster Style (at current position)",
+      "state": "sitting",
+      "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_gangster",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Gangster_Style",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__sitting__sitting__idle__sitting_idle_gangster__left__still__sitting_gangster_style",
+      "name": "[sitting | sitting | idle | sitting_idle_gangster | left | still] Sitting Gangster Style (appear at random x)",
+      "state": "sitting",
+      "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_gangster",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Gangster_Style",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__sitting__sitting__idle__sitting_idle_masti__front__still__sitting_in_masti",
+      "name": "[sitting | sitting | idle | sitting_idle_masti | front | still] Sitting In Masti (at current position)",
+      "state": "sitting",
+      "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_masti",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -316,7 +1182,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -325,9 +1191,15 @@
       ]
     },
     {
-      "id": "appear_sitting_sitting_in_masti",
-      "name": "Sitting In Masti (appear at random x)",
+      "id": "appear__sitting__sitting__idle__sitting_idle_masti__front__still__sitting_in_masti",
+      "name": "[sitting | sitting | idle | sitting_idle_masti | front | still] Sitting In Masti (appear at random x)",
+      "state": "sitting",
       "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_masti",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -353,7 +1225,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -362,9 +1234,175 @@
       ]
     },
     {
-      "id": "at_sitting_sitting_on_floor_idle",
-      "name": "Sitting On Floor Idle (at current position)",
+      "id": "at__sitting__sitting__idle__sitting_idle_masti__right__still__sitting_in_masti",
+      "name": "[sitting | sitting | idle | sitting_idle_masti | right | still] Sitting In Masti (at current position)",
+      "state": "sitting",
       "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_masti",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_In_Masti",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__sitting__sitting__idle__sitting_idle_masti__right__still__sitting_in_masti",
+      "name": "[sitting | sitting | idle | sitting_idle_masti | right | still] Sitting In Masti (appear at random x)",
+      "state": "sitting",
+      "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_masti",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_In_Masti",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__sitting__sitting__idle__sitting_idle_masti__left__still__sitting_in_masti",
+      "name": "[sitting | sitting | idle | sitting_idle_masti | left | still] Sitting In Masti (at current position)",
+      "state": "sitting",
+      "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_masti",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_In_Masti",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__sitting__sitting__idle__sitting_idle_masti__left__still__sitting_in_masti",
+      "name": "[sitting | sitting | idle | sitting_idle_masti | left | still] Sitting In Masti (appear at random x)",
+      "state": "sitting",
+      "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_masti",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_In_Masti",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__sitting__sitting__idle__sitting_idle_floor__front__still__sitting_on_floor_idle",
+      "name": "[sitting | sitting | idle | sitting_idle_floor | front | still] Sitting On Floor Idle (at current position)",
+      "state": "sitting",
+      "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_floor",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -376,7 +1414,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -385,9 +1423,15 @@
       ]
     },
     {
-      "id": "appear_sitting_sitting_on_floor_idle",
-      "name": "Sitting On Floor Idle (appear at random x)",
+      "id": "appear__sitting__sitting__idle__sitting_idle_floor__front__still__sitting_on_floor_idle",
+      "name": "[sitting | sitting | idle | sitting_idle_floor | front | still] Sitting On Floor Idle (appear at random x)",
+      "state": "sitting",
       "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_floor",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -413,7 +1457,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -422,9 +1466,175 @@
       ]
     },
     {
-      "id": "at_sitting_sitting_on_ground_dazed",
-      "name": "Sitting On Ground Dazed (at current position)",
+      "id": "at__sitting__sitting__idle__sitting_idle_floor__right__still__sitting_on_floor_idle",
+      "name": "[sitting | sitting | idle | sitting_idle_floor | right | still] Sitting On Floor Idle (at current position)",
+      "state": "sitting",
       "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_floor",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_On_Floor_Idle",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__sitting__sitting__idle__sitting_idle_floor__right__still__sitting_on_floor_idle",
+      "name": "[sitting | sitting | idle | sitting_idle_floor | right | still] Sitting On Floor Idle (appear at random x)",
+      "state": "sitting",
+      "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_floor",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_On_Floor_Idle",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__sitting__sitting__idle__sitting_idle_floor__left__still__sitting_on_floor_idle",
+      "name": "[sitting | sitting | idle | sitting_idle_floor | left | still] Sitting On Floor Idle (at current position)",
+      "state": "sitting",
+      "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_floor",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_On_Floor_Idle",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__sitting__sitting__idle__sitting_idle_floor__left__still__sitting_on_floor_idle",
+      "name": "[sitting | sitting | idle | sitting_idle_floor | left | still] Sitting On Floor Idle (appear at random x)",
+      "state": "sitting",
+      "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_floor",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_On_Floor_Idle",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__sitting__sitting__idle__sitting_idle_dazed__front__still__sitting_on_ground_dazed",
+      "name": "[sitting | sitting | idle | sitting_idle_dazed | front | still] Sitting On Ground Dazed (at current position)",
+      "state": "sitting",
+      "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_dazed",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -436,7 +1646,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -445,9 +1655,15 @@
       ]
     },
     {
-      "id": "appear_sitting_sitting_on_ground_dazed",
-      "name": "Sitting On Ground Dazed (appear at random x)",
+      "id": "appear__sitting__sitting__idle__sitting_idle_dazed__front__still__sitting_on_ground_dazed",
+      "name": "[sitting | sitting | idle | sitting_idle_dazed | front | still] Sitting On Ground Dazed (appear at random x)",
+      "state": "sitting",
       "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_dazed",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -473,7 +1689,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -482,9 +1698,175 @@
       ]
     },
     {
-      "id": "at_sitting_sitting_and_looking_around_1",
-      "name": "Sitting And Looking Around 1 (at current position)",
+      "id": "at__sitting__sitting__idle__sitting_idle_dazed__right__still__sitting_on_ground_dazed",
+      "name": "[sitting | sitting | idle | sitting_idle_dazed | right | still] Sitting On Ground Dazed (at current position)",
+      "state": "sitting",
       "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_dazed",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_On_Ground_Dazed",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__sitting__sitting__idle__sitting_idle_dazed__right__still__sitting_on_ground_dazed",
+      "name": "[sitting | sitting | idle | sitting_idle_dazed | right | still] Sitting On Ground Dazed (appear at random x)",
+      "state": "sitting",
+      "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_dazed",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_On_Ground_Dazed",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__sitting__sitting__idle__sitting_idle_dazed__left__still__sitting_on_ground_dazed",
+      "name": "[sitting | sitting | idle | sitting_idle_dazed | left | still] Sitting On Ground Dazed (at current position)",
+      "state": "sitting",
+      "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_dazed",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_On_Ground_Dazed",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__sitting__sitting__idle__sitting_idle_dazed__left__still__sitting_on_ground_dazed",
+      "name": "[sitting | sitting | idle | sitting_idle_dazed | left | still] Sitting On Ground Dazed (appear at random x)",
+      "state": "sitting",
+      "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_dazed",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_On_Ground_Dazed",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__sitting__sitting__idle__sitting_idle_looking_around__front__still__sitting_and_looking_around_1",
+      "name": "[sitting | sitting | idle | sitting_idle_looking_around | front | still] Sitting And Looking Around 1 (at current position)",
+      "state": "sitting",
+      "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_looking_around",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -496,7 +1878,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -505,9 +1887,15 @@
       ]
     },
     {
-      "id": "appear_sitting_sitting_and_looking_around_1",
-      "name": "Sitting And Looking Around 1 (appear at random x)",
+      "id": "appear__sitting__sitting__idle__sitting_idle_looking_around__front__still__sitting_and_looking_around_1",
+      "name": "[sitting | sitting | idle | sitting_idle_looking_around | front | still] Sitting And Looking Around 1 (appear at random x)",
+      "state": "sitting",
       "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_looking_around",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -533,7 +1921,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -542,9 +1930,175 @@
       ]
     },
     {
-      "id": "at_sitting_sitting_and_looking_around_2",
-      "name": "Sitting And Looking Around 2 (at current position)",
+      "id": "at__sitting__sitting__idle__sitting_idle_looking_around__right__still__sitting_and_looking_around_1",
+      "name": "[sitting | sitting | idle | sitting_idle_looking_around | right | still] Sitting And Looking Around 1 (at current position)",
+      "state": "sitting",
       "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_looking_around",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_And_Looking_Around_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__sitting__sitting__idle__sitting_idle_looking_around__right__still__sitting_and_looking_around_1",
+      "name": "[sitting | sitting | idle | sitting_idle_looking_around | right | still] Sitting And Looking Around 1 (appear at random x)",
+      "state": "sitting",
+      "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_looking_around",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_And_Looking_Around_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__sitting__sitting__idle__sitting_idle_looking_around__left__still__sitting_and_looking_around_1",
+      "name": "[sitting | sitting | idle | sitting_idle_looking_around | left | still] Sitting And Looking Around 1 (at current position)",
+      "state": "sitting",
+      "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_looking_around",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_And_Looking_Around_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__sitting__sitting__idle__sitting_idle_looking_around__left__still__sitting_and_looking_around_1",
+      "name": "[sitting | sitting | idle | sitting_idle_looking_around | left | still] Sitting And Looking Around 1 (appear at random x)",
+      "state": "sitting",
+      "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_looking_around",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_And_Looking_Around_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__sitting__sitting__idle__sitting_idle_looking_around__front__still__sitting_and_looking_around_2",
+      "name": "[sitting | sitting | idle | sitting_idle_looking_around | front | still] Sitting And Looking Around 2 (at current position)",
+      "state": "sitting",
+      "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_looking_around",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "at_position",
       "steps": [
         {
@@ -556,7 +2110,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -565,9 +2119,15 @@
       ]
     },
     {
-      "id": "appear_sitting_sitting_and_looking_around_2",
-      "name": "Sitting And Looking Around 2 (appear at random x)",
+      "id": "appear__sitting__sitting__idle__sitting_idle_looking_around__front__still__sitting_and_looking_around_2",
+      "name": "[sitting | sitting | idle | sitting_idle_looking_around | front | still] Sitting And Looking Around 2 (appear at random x)",
+      "state": "sitting",
       "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_looking_around",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
       "source": "appear_random",
       "steps": [
         {
@@ -593,7 +2153,7 @@
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -602,21 +2162,31 @@
       ]
     },
     {
-      "id": "at_sitting_sitting_and_laughing",
-      "name": "Sitting And Laughing (at current position)",
+      "id": "at__sitting__sitting__idle__sitting_idle_looking_around__right__still__sitting_and_looking_around_2",
+      "name": "[sitting | sitting | idle | sitting_idle_looking_around | right | still] Sitting And Looking Around 2 (at current position)",
+      "state": "sitting",
       "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_looking_around",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
       "source": "at_position",
       "steps": [
         {
+          "type": "rotate",
+          "y": 90
+        },
+        {
           "type": "animate",
-          "animation": "Sitting_And_Laughing",
+          "animation": "Sitting_And_Looking_Around_2",
           "fill": "once",
           "inPlace": true,
           "movement": "stationary"
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -625,9 +2195,15 @@
       ]
     },
     {
-      "id": "appear_sitting_sitting_and_laughing",
-      "name": "Sitting And Laughing (appear at random x)",
+      "id": "appear__sitting__sitting__idle__sitting_idle_looking_around__right__still__sitting_and_looking_around_2",
+      "name": "[sitting | sitting | idle | sitting_idle_looking_around | right | still] Sitting And Looking Around 2 (appear at random x)",
+      "state": "sitting",
       "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_looking_around",
+      "face": "right",
+      "motion": "still",
+      "rotation": 90,
       "source": "appear_random",
       "steps": [
         {
@@ -645,15 +2221,19 @@
           "z": 0
         },
         {
+          "type": "rotate",
+          "y": 90
+        },
+        {
           "type": "animate",
-          "animation": "Sitting_And_Laughing",
+          "animation": "Sitting_And_Looking_Around_2",
           "fill": "once",
           "inPlace": true,
           "movement": "stationary"
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -662,21 +2242,31 @@
       ]
     },
     {
-      "id": "at_sitting_sitting_and_listening_with_hand_to_ear",
-      "name": "Sitting And Listening With Hand To Ear (at current position)",
+      "id": "at__sitting__sitting__idle__sitting_idle_looking_around__left__still__sitting_and_looking_around_2",
+      "name": "[sitting | sitting | idle | sitting_idle_looking_around | left | still] Sitting And Looking Around 2 (at current position)",
+      "state": "sitting",
       "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_looking_around",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
       "source": "at_position",
       "steps": [
         {
+          "type": "rotate",
+          "y": -90
+        },
+        {
           "type": "animate",
-          "animation": "Sitting_And_Listening_With_Hand_To_Ear",
+          "animation": "Sitting_And_Looking_Around_2",
           "fill": "once",
           "inPlace": true,
           "movement": "stationary"
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",
@@ -685,9 +2275,15 @@
       ]
     },
     {
-      "id": "appear_sitting_sitting_and_listening_with_hand_to_ear",
-      "name": "Sitting And Listening With Hand To Ear (appear at random x)",
+      "id": "appear__sitting__sitting__idle__sitting_idle_looking_around__left__still__sitting_and_looking_around_2",
+      "name": "[sitting | sitting | idle | sitting_idle_looking_around | left | still] Sitting And Looking Around 2 (appear at random x)",
+      "state": "sitting",
       "category": "sitting",
+      "subCategory": "idle",
+      "group": "sitting_idle_looking_around",
+      "face": "left",
+      "motion": "still",
+      "rotation": -90,
       "source": "appear_random",
       "steps": [
         {
@@ -705,2175 +2301,19 @@
           "z": 0
         },
         {
-          "type": "animate",
-          "animation": "Sitting_And_Listening_With_Hand_To_Ear",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "at_sitting_sitting_and_pointing_at_something",
-      "name": "Sitting And Pointing At Something (at current position)",
-      "category": "sitting",
-      "source": "at_position",
-      "steps": [
-        {
-          "type": "animate",
-          "animation": "Sitting_And_Pointing_At_Something",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "appear_sitting_sitting_and_pointing_at_something",
-      "name": "Sitting And Pointing At Something (appear at random x)",
-      "category": "sitting",
-      "source": "appear_random",
-      "steps": [
-        {
-          "type": "teleport_random",
-          "xs": [
-            -13,
-            -10,
-            -5,
-            0,
-            5,
-            10,
-            13
-          ],
-          "y": 0,
-          "z": 0
-        },
-        {
-          "type": "animate",
-          "animation": "Sitting_And_Pointing_At_Something",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "at_sitting_sitting_and_pointing_at_viewer",
-      "name": "Sitting And Pointing At Viewer (at current position)",
-      "category": "sitting",
-      "source": "at_position",
-      "steps": [
-        {
-          "type": "animate",
-          "animation": "Sitting_And_Pointing_At_Viewer",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "appear_sitting_sitting_and_pointing_at_viewer",
-      "name": "Sitting And Pointing At Viewer (appear at random x)",
-      "category": "sitting",
-      "source": "appear_random",
-      "steps": [
-        {
-          "type": "teleport_random",
-          "xs": [
-            -13,
-            -10,
-            -5,
-            0,
-            5,
-            10,
-            13
-          ],
-          "y": 0,
-          "z": 0
-        },
-        {
-          "type": "animate",
-          "animation": "Sitting_And_Pointing_At_Viewer",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "at_sitting_sitting_and_pushing_object_then_standing_up",
-      "name": "Sitting And Pushing Object Then Standing Up (at current position)",
-      "category": "sitting",
-      "source": "at_position",
-      "steps": [
-        {
-          "type": "animate",
-          "animation": "Sitting_And_Pushing_Object_Then_Standing_Up",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "appear_sitting_sitting_and_pushing_object_then_standing_up",
-      "name": "Sitting And Pushing Object Then Standing Up (appear at random x)",
-      "category": "sitting",
-      "source": "appear_random",
-      "steps": [
-        {
-          "type": "teleport_random",
-          "xs": [
-            -13,
-            -10,
-            -5,
-            0,
-            5,
-            10,
-            13
-          ],
-          "y": 0,
-          "z": 0
-        },
-        {
-          "type": "animate",
-          "animation": "Sitting_And_Pushing_Object_Then_Standing_Up",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "at_sitting_sitting_and_stopping_typing",
-      "name": "Sitting And Stopping Typing (at current position)",
-      "category": "sitting",
-      "source": "at_position",
-      "steps": [
-        {
-          "type": "animate",
-          "animation": "Sitting_And_Stopping_Typing",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "appear_sitting_sitting_and_stopping_typing",
-      "name": "Sitting And Stopping Typing (appear at random x)",
-      "category": "sitting",
-      "source": "appear_random",
-      "steps": [
-        {
-          "type": "teleport_random",
-          "xs": [
-            -13,
-            -10,
-            -5,
-            0,
-            5,
-            10,
-            13
-          ],
-          "y": 0,
-          "z": 0
-        },
-        {
-          "type": "animate",
-          "animation": "Sitting_And_Stopping_Typing",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "at_sitting_sitting_and_talking",
-      "name": "Sitting And Talking (at current position)",
-      "category": "sitting",
-      "source": "at_position",
-      "steps": [
-        {
-          "type": "animate",
-          "animation": "Sitting_And_Talking",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "appear_sitting_sitting_and_talking",
-      "name": "Sitting And Talking (appear at random x)",
-      "category": "sitting",
-      "source": "appear_random",
-      "steps": [
-        {
-          "type": "teleport_random",
-          "xs": [
-            -13,
-            -10,
-            -5,
-            0,
-            5,
-            10,
-            13
-          ],
-          "y": 0,
-          "z": 0
-        },
-        {
-          "type": "animate",
-          "animation": "Sitting_And_Talking",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "at_sitting_sitting_and_yelling",
-      "name": "Sitting And Yelling (at current position)",
-      "category": "sitting",
-      "source": "at_position",
-      "steps": [
-        {
-          "type": "animate",
-          "animation": "Sitting_And_Yelling",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "appear_sitting_sitting_and_yelling",
-      "name": "Sitting And Yelling (appear at random x)",
-      "category": "sitting",
-      "source": "appear_random",
-      "steps": [
-        {
-          "type": "teleport_random",
-          "xs": [
-            -13,
-            -10,
-            -5,
-            0,
-            5,
-            10,
-            13
-          ],
-          "y": 0,
-          "z": 0
-        },
-        {
-          "type": "animate",
-          "animation": "Sitting_And_Yelling",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "at_sitting_sitting_bicep_flex",
-      "name": "Sitting Bicep Flex (at current position)",
-      "category": "sitting",
-      "source": "at_position",
-      "steps": [
-        {
-          "type": "animate",
-          "animation": "Sitting_Bicep_Flex",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "appear_sitting_sitting_bicep_flex",
-      "name": "Sitting Bicep Flex (appear at random x)",
-      "category": "sitting",
-      "source": "appear_random",
-      "steps": [
-        {
-          "type": "teleport_random",
-          "xs": [
-            -13,
-            -10,
-            -5,
-            0,
-            5,
-            10,
-            13
-          ],
-          "y": 0,
-          "z": 0
-        },
-        {
-          "type": "animate",
-          "animation": "Sitting_Bicep_Flex",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "at_sitting_sitting_cheering_level_1",
-      "name": "Sitting Cheering Level 1 (at current position)",
-      "category": "sitting",
-      "source": "at_position",
-      "steps": [
-        {
-          "type": "animate",
-          "animation": "Sitting_Cheering_Level_1",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "appear_sitting_sitting_cheering_level_1",
-      "name": "Sitting Cheering Level 1 (appear at random x)",
-      "category": "sitting",
-      "source": "appear_random",
-      "steps": [
-        {
-          "type": "teleport_random",
-          "xs": [
-            -13,
-            -10,
-            -5,
-            0,
-            5,
-            10,
-            13
-          ],
-          "y": 0,
-          "z": 0
-        },
-        {
-          "type": "animate",
-          "animation": "Sitting_Cheering_Level_1",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "at_sitting_sitting_cheering_level_2",
-      "name": "Sitting Cheering Level 2 (at current position)",
-      "category": "sitting",
-      "source": "at_position",
-      "steps": [
-        {
-          "type": "animate",
-          "animation": "Sitting_Cheering_Level_2",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "appear_sitting_sitting_cheering_level_2",
-      "name": "Sitting Cheering Level 2 (appear at random x)",
-      "category": "sitting",
-      "source": "appear_random",
-      "steps": [
-        {
-          "type": "teleport_random",
-          "xs": [
-            -13,
-            -10,
-            -5,
-            0,
-            5,
-            10,
-            13
-          ],
-          "y": 0,
-          "z": 0
-        },
-        {
-          "type": "animate",
-          "animation": "Sitting_Cheering_Level_2",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "at_sitting_sitting_cheering_level_3",
-      "name": "Sitting Cheering Level 3 (at current position)",
-      "category": "sitting",
-      "source": "at_position",
-      "steps": [
-        {
-          "type": "animate",
-          "animation": "Sitting_Cheering_Level_3",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "appear_sitting_sitting_cheering_level_3",
-      "name": "Sitting Cheering Level 3 (appear at random x)",
-      "category": "sitting",
-      "source": "appear_random",
-      "steps": [
-        {
-          "type": "teleport_random",
-          "xs": [
-            -13,
-            -10,
-            -5,
-            0,
-            5,
-            10,
-            13
-          ],
-          "y": 0,
-          "z": 0
-        },
-        {
-          "type": "animate",
-          "animation": "Sitting_Cheering_Level_3",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "at_sitting_sitting_clapping",
-      "name": "Sitting Clapping (at current position)",
-      "category": "sitting",
-      "source": "at_position",
-      "steps": [
-        {
-          "type": "animate",
-          "animation": "Sitting_Clapping",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "appear_sitting_sitting_clapping",
-      "name": "Sitting Clapping (appear at random x)",
-      "category": "sitting",
-      "source": "appear_random",
-      "steps": [
-        {
-          "type": "teleport_random",
-          "xs": [
-            -13,
-            -10,
-            -5,
-            0,
-            5,
-            10,
-            13
-          ],
-          "y": 0,
-          "z": 0
-        },
-        {
-          "type": "animate",
-          "animation": "Sitting_Clapping",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "at_sitting_sitting_cross_legged_and_talking",
-      "name": "Sitting Cross Legged And Talking (at current position)",
-      "category": "sitting",
-      "source": "at_position",
-      "steps": [
-        {
-          "type": "animate",
-          "animation": "Sitting_Cross_Legged_And_Talking",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "appear_sitting_sitting_cross_legged_and_talking",
-      "name": "Sitting Cross Legged And Talking (appear at random x)",
-      "category": "sitting",
-      "source": "appear_random",
-      "steps": [
-        {
-          "type": "teleport_random",
-          "xs": [
-            -13,
-            -10,
-            -5,
-            0,
-            5,
-            10,
-            13
-          ],
-          "y": 0,
-          "z": 0
-        },
-        {
-          "type": "animate",
-          "animation": "Sitting_Cross_Legged_And_Talking",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "at_sitting_sitting_disapproval_gesture_with_index_finger",
-      "name": "Sitting Disapproval Gesture With Index Finger (at current position)",
-      "category": "sitting",
-      "source": "at_position",
-      "steps": [
-        {
-          "type": "animate",
-          "animation": "Sitting_Disapproval_Gesture_With_Index_Finger",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "appear_sitting_sitting_disapproval_gesture_with_index_finger",
-      "name": "Sitting Disapproval Gesture With Index Finger (appear at random x)",
-      "category": "sitting",
-      "source": "appear_random",
-      "steps": [
-        {
-          "type": "teleport_random",
-          "xs": [
-            -13,
-            -10,
-            -5,
-            0,
-            5,
-            10,
-            13
-          ],
-          "y": 0,
-          "z": 0
-        },
-        {
-          "type": "animate",
-          "animation": "Sitting_Disapproval_Gesture_With_Index_Finger",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "at_sitting_sitting_disbelief_gesture_1",
-      "name": "Sitting Disbelief Gesture 1 (at current position)",
-      "category": "sitting",
-      "source": "at_position",
-      "steps": [
-        {
-          "type": "animate",
-          "animation": "Sitting_Disbelief_Gesture_1",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "appear_sitting_sitting_disbelief_gesture_1",
-      "name": "Sitting Disbelief Gesture 1 (appear at random x)",
-      "category": "sitting",
-      "source": "appear_random",
-      "steps": [
-        {
-          "type": "teleport_random",
-          "xs": [
-            -13,
-            -10,
-            -5,
-            0,
-            5,
-            10,
-            13
-          ],
-          "y": 0,
-          "z": 0
-        },
-        {
-          "type": "animate",
-          "animation": "Sitting_Disbelief_Gesture_1",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "at_sitting_sitting_disbelief_gesture_2",
-      "name": "Sitting Disbelief Gesture 2 (at current position)",
-      "category": "sitting",
-      "source": "at_position",
-      "steps": [
-        {
-          "type": "animate",
-          "animation": "Sitting_Disbelief_Gesture_2",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "appear_sitting_sitting_disbelief_gesture_2",
-      "name": "Sitting Disbelief Gesture 2 (appear at random x)",
-      "category": "sitting",
-      "source": "appear_random",
-      "steps": [
-        {
-          "type": "teleport_random",
-          "xs": [
-            -13,
-            -10,
-            -5,
-            0,
-            5,
-            10,
-            13
-          ],
-          "y": 0,
-          "z": 0
-        },
-        {
-          "type": "animate",
-          "animation": "Sitting_Disbelief_Gesture_2",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "at_sitting_sitting_down_and_start_typing",
-      "name": "Sitting Down And Start Typing (at current position)",
-      "category": "sitting",
-      "source": "at_position",
-      "steps": [
-        {
-          "type": "animate",
-          "animation": "Sitting_Down_And_Start_Typing",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "appear_sitting_sitting_down_and_start_typing",
-      "name": "Sitting Down And Start Typing (appear at random x)",
-      "category": "sitting",
-      "source": "appear_random",
-      "steps": [
-        {
-          "type": "teleport_random",
-          "xs": [
-            -13,
-            -10,
-            -5,
-            0,
-            5,
-            10,
-            13
-          ],
-          "y": 0,
-          "z": 0
-        },
-        {
-          "type": "animate",
-          "animation": "Sitting_Down_And_Start_Typing",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "at_sitting_sitting_excited_fist_pump_gesture",
-      "name": "Sitting Excited Fist Pump Gesture (at current position)",
-      "category": "sitting",
-      "source": "at_position",
-      "steps": [
-        {
-          "type": "animate",
-          "animation": "Sitting_Excited_Fist_Pump_Gesture",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "appear_sitting_sitting_excited_fist_pump_gesture",
-      "name": "Sitting Excited Fist Pump Gesture (appear at random x)",
-      "category": "sitting",
-      "source": "appear_random",
-      "steps": [
-        {
-          "type": "teleport_random",
-          "xs": [
-            -13,
-            -10,
-            -5,
-            0,
-            5,
-            10,
-            13
-          ],
-          "y": 0,
-          "z": 0
-        },
-        {
-          "type": "animate",
-          "animation": "Sitting_Excited_Fist_Pump_Gesture",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "at_sitting_sitting_fast_clapping",
-      "name": "Sitting Fast Clapping (at current position)",
-      "category": "sitting",
-      "source": "at_position",
-      "steps": [
-        {
-          "type": "animate",
-          "animation": "Sitting_Fast_Clapping",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "appear_sitting_sitting_fast_clapping",
-      "name": "Sitting Fast Clapping (appear at random x)",
-      "category": "sitting",
-      "source": "appear_random",
-      "steps": [
-        {
-          "type": "teleport_random",
-          "xs": [
-            -13,
-            -10,
-            -5,
-            0,
-            5,
-            10,
-            13
-          ],
-          "y": 0,
-          "z": 0
-        },
-        {
-          "type": "animate",
-          "animation": "Sitting_Fast_Clapping",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "at_sitting_sitting_fast_clapping_with_hands_raised",
-      "name": "Sitting Fast Clapping With Hands Raised (at current position)",
-      "category": "sitting",
-      "source": "at_position",
-      "steps": [
-        {
-          "type": "animate",
-          "animation": "Sitting_Fast_Clapping_With_Hands_Raised",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "appear_sitting_sitting_fast_clapping_with_hands_raised",
-      "name": "Sitting Fast Clapping With Hands Raised (appear at random x)",
-      "category": "sitting",
-      "source": "appear_random",
-      "steps": [
-        {
-          "type": "teleport_random",
-          "xs": [
-            -13,
-            -10,
-            -5,
-            0,
-            5,
-            10,
-            13
-          ],
-          "y": 0,
-          "z": 0
-        },
-        {
-          "type": "animate",
-          "animation": "Sitting_Fast_Clapping_With_Hands_Raised",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "at_sitting_sitting_intense_yes_fist_pump",
-      "name": "Sitting Intense Yes Fist Pump (at current position)",
-      "category": "sitting",
-      "source": "at_position",
-      "steps": [
-        {
-          "type": "animate",
-          "animation": "Sitting_Intense_Yes_Fist_Pump",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "appear_sitting_sitting_intense_yes_fist_pump",
-      "name": "Sitting Intense Yes Fist Pump (appear at random x)",
-      "category": "sitting",
-      "source": "appear_random",
-      "steps": [
-        {
-          "type": "teleport_random",
-          "xs": [
-            -13,
-            -10,
-            -5,
-            0,
-            5,
-            10,
-            13
-          ],
-          "y": 0,
-          "z": 0
-        },
-        {
-          "type": "animate",
-          "animation": "Sitting_Intense_Yes_Fist_Pump",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "at_sitting_sitting_slow_clapping",
-      "name": "Sitting Slow Clapping (at current position)",
-      "category": "sitting",
-      "source": "at_position",
-      "steps": [
-        {
-          "type": "animate",
-          "animation": "Sitting_Slow_Clapping",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "appear_sitting_sitting_slow_clapping",
-      "name": "Sitting Slow Clapping (appear at random x)",
-      "category": "sitting",
-      "source": "appear_random",
-      "steps": [
-        {
-          "type": "teleport_random",
-          "xs": [
-            -13,
-            -10,
-            -5,
-            0,
-            5,
-            10,
-            13
-          ],
-          "y": 0,
-          "z": 0
-        },
-        {
-          "type": "animate",
-          "animation": "Sitting_Slow_Clapping",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "at_sitting_sitting_slow_clapping_with_hands_raised",
-      "name": "Sitting Slow Clapping With Hands Raised (at current position)",
-      "category": "sitting",
-      "source": "at_position",
-      "steps": [
-        {
-          "type": "animate",
-          "animation": "Sitting_Slow_Clapping_With_Hands_Raised",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "appear_sitting_sitting_slow_clapping_with_hands_raised",
-      "name": "Sitting Slow Clapping With Hands Raised (appear at random x)",
-      "category": "sitting",
-      "source": "appear_random",
-      "steps": [
-        {
-          "type": "teleport_random",
-          "xs": [
-            -13,
-            -10,
-            -5,
-            0,
-            5,
-            10,
-            13
-          ],
-          "y": 0,
-          "z": 0
-        },
-        {
-          "type": "animate",
-          "animation": "Sitting_Slow_Clapping_With_Hands_Raised",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "at_sitting_sitting_thumbs_up_gesture",
-      "name": "Sitting Thumbs Up Gesture (at current position)",
-      "category": "sitting",
-      "source": "at_position",
-      "steps": [
-        {
-          "type": "animate",
-          "animation": "Sitting_Thumbs_Up_Gesture",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "appear_sitting_sitting_thumbs_up_gesture",
-      "name": "Sitting Thumbs Up Gesture (appear at random x)",
-      "category": "sitting",
-      "source": "appear_random",
-      "steps": [
-        {
-          "type": "teleport_random",
-          "xs": [
-            -13,
-            -10,
-            -5,
-            0,
-            5,
-            10,
-            13
-          ],
-          "y": 0,
-          "z": 0
-        },
-        {
-          "type": "animate",
-          "animation": "Sitting_Thumbs_Up_Gesture",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "at_sitting_sitting_victory_gesture",
-      "name": "Sitting Victory Gesture (at current position)",
-      "category": "sitting",
-      "source": "at_position",
-      "steps": [
-        {
-          "type": "animate",
-          "animation": "Sitting_Victory_Gesture",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "appear_sitting_sitting_victory_gesture",
-      "name": "Sitting Victory Gesture (appear at random x)",
-      "category": "sitting",
-      "source": "appear_random",
-      "steps": [
-        {
-          "type": "teleport_random",
-          "xs": [
-            -13,
-            -10,
-            -5,
-            0,
-            5,
-            10,
-            13
-          ],
-          "y": 0,
-          "z": 0
-        },
-        {
-          "type": "animate",
-          "animation": "Sitting_Victory_Gesture",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "at_sitting_sitting_yes_fist_pump",
-      "name": "Sitting Yes Fist Pump (at current position)",
-      "category": "sitting",
-      "source": "at_position",
-      "steps": [
-        {
-          "type": "animate",
-          "animation": "Sitting_Yes_Fist_Pump",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "appear_sitting_sitting_yes_fist_pump",
-      "name": "Sitting Yes Fist Pump (appear at random x)",
-      "category": "sitting",
-      "source": "appear_random",
-      "steps": [
-        {
-          "type": "teleport_random",
-          "xs": [
-            -13,
-            -10,
-            -5,
-            0,
-            5,
-            10,
-            13
-          ],
-          "y": 0,
-          "z": 0
-        },
-        {
-          "type": "animate",
-          "animation": "Sitting_Yes_Fist_Pump",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "at_sitting_sitting_to_standing",
-      "name": "Sitting To Standing (at current position)",
-      "category": "sitting",
-      "source": "at_position",
-      "steps": [
-        {
-          "type": "animate",
-          "animation": "Sitting_To_Standing",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "appear_sitting_sitting_to_standing",
-      "name": "Sitting To Standing (appear at random x)",
-      "category": "sitting",
-      "source": "appear_random",
-      "steps": [
-        {
-          "type": "teleport_random",
-          "xs": [
-            -13,
-            -10,
-            -5,
-            0,
-            5,
-            10,
-            13
-          ],
-          "y": 0,
-          "z": 0
-        },
-        {
-          "type": "animate",
-          "animation": "Sitting_To_Standing",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "at_sitting_standing_to_sitting",
-      "name": "Standing To Sitting (at current position)",
-      "category": "sitting",
-      "source": "at_position",
-      "steps": [
-        {
-          "type": "animate",
-          "animation": "Standing_To_Sitting",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "appear_sitting_standing_to_sitting",
-      "name": "Standing To Sitting (appear at random x)",
-      "category": "sitting",
-      "source": "appear_random",
-      "steps": [
-        {
-          "type": "teleport_random",
-          "xs": [
-            -13,
-            -10,
-            -5,
-            0,
-            5,
-            10,
-            13
-          ],
-          "y": 0,
-          "z": 0
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_To_Sitting",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "at_sitting_standing_to_sitting_and_drinking",
-      "name": "Standing To Sitting And Drinking (at current position)",
-      "category": "sitting",
-      "source": "at_position",
-      "steps": [
-        {
-          "type": "animate",
-          "animation": "Standing_To_Sitting_And_Drinking",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "appear_sitting_standing_to_sitting_and_drinking",
-      "name": "Standing To Sitting And Drinking (appear at random x)",
-      "category": "sitting",
-      "source": "appear_random",
-      "steps": [
-        {
-          "type": "teleport_random",
-          "xs": [
-            -13,
-            -10,
-            -5,
-            0,
-            5,
-            10,
-            13
-          ],
-          "y": 0,
-          "z": 0
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_To_Sitting_And_Drinking",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "at_sitting_standing_up_from_chair",
-      "name": "Standing Up From Chair (at current position)",
-      "category": "sitting",
-      "source": "at_position",
-      "steps": [
-        {
-          "type": "animate",
-          "animation": "Standing_Up_From_Chair",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "appear_sitting_standing_up_from_chair",
-      "name": "Standing Up From Chair (appear at random x)",
-      "category": "sitting",
-      "source": "appear_random",
-      "steps": [
-        {
-          "type": "teleport_random",
-          "xs": [
-            -13,
-            -10,
-            -5,
-            0,
-            5,
-            10,
-            13
-          ],
-          "y": 0,
-          "z": 0
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Up_From_Chair",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "at_sitting_standing_up_from_chair_and_appreciative_clapping",
-      "name": "Standing Up From Chair And Appreciative Clapping (at current position)",
-      "category": "sitting",
-      "source": "at_position",
-      "steps": [
-        {
-          "type": "animate",
-          "animation": "Standing_Up_From_Chair_And_Appreciative_Clapping",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "appear_sitting_standing_up_from_chair_and_appreciative_clapping",
-      "name": "Standing Up From Chair And Appreciative Clapping (appear at random x)",
-      "category": "sitting",
-      "source": "appear_random",
-      "steps": [
-        {
-          "type": "teleport_random",
-          "xs": [
-            -13,
-            -10,
-            -5,
-            0,
-            5,
-            10,
-            13
-          ],
-          "y": 0,
-          "z": 0
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Up_From_Chair_And_Appreciative_Clapping",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "at_sitting_standing_up_from_chair_and_clapping",
-      "name": "Standing Up From Chair And Clapping (at current position)",
-      "category": "sitting",
-      "source": "at_position",
-      "steps": [
-        {
-          "type": "animate",
-          "animation": "Standing_Up_From_Chair_And_Clapping",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "appear_sitting_standing_up_from_chair_and_clapping",
-      "name": "Standing Up From Chair And Clapping (appear at random x)",
-      "category": "sitting",
-      "source": "appear_random",
-      "steps": [
-        {
-          "type": "teleport_random",
-          "xs": [
-            -13,
-            -10,
-            -5,
-            0,
-            5,
-            10,
-            13
-          ],
-          "y": 0,
-          "z": 0
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Up_From_Chair_And_Clapping",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "at_sitting_standing_up_from_chair_and_clapping_high",
-      "name": "Standing Up From Chair And Clapping High (at current position)",
-      "category": "sitting",
-      "source": "at_position",
-      "steps": [
-        {
-          "type": "animate",
-          "animation": "Standing_Up_From_Chair_And_Clapping_High",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "appear_sitting_standing_up_from_chair_and_clapping_high",
-      "name": "Standing Up From Chair And Clapping High (appear at random x)",
-      "category": "sitting",
-      "source": "appear_random",
-      "steps": [
-        {
-          "type": "teleport_random",
-          "xs": [
-            -13,
-            -10,
-            -5,
-            0,
-            5,
-            10,
-            13
-          ],
-          "y": 0,
-          "z": 0
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Up_From_Chair_And_Clapping_High",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "at_sitting_standing_up_from_chair_and_clapping_with_fast_repeated_claps",
-      "name": "Standing Up From Chair And Clapping With Fast Repeated Claps (at current position)",
-      "category": "sitting",
-      "source": "at_position",
-      "steps": [
-        {
-          "type": "animate",
-          "animation": "Standing_Up_From_Chair_And_Clapping_With_Fast_Repeated_Claps",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "appear_sitting_standing_up_from_chair_and_clapping_with_fast_repeated_claps",
-      "name": "Standing Up From Chair And Clapping With Fast Repeated Claps (appear at random x)",
-      "category": "sitting",
-      "source": "appear_random",
-      "steps": [
-        {
-          "type": "teleport_random",
-          "xs": [
-            -13,
-            -10,
-            -5,
-            0,
-            5,
-            10,
-            13
-          ],
-          "y": 0,
-          "z": 0
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Up_From_Chair_And_Clapping_With_Fast_Repeated_Claps",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "at_sitting_standing_up_from_chair_and_clapping_with_wide_arm_movements",
-      "name": "Standing Up From Chair And Clapping With Wide Arm Movements (at current position)",
-      "category": "sitting",
-      "source": "at_position",
-      "steps": [
-        {
-          "type": "animate",
-          "animation": "Standing_Up_From_Chair_And_Clapping_With_Wide_Arm_Movements",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "appear_sitting_standing_up_from_chair_and_clapping_with_wide_arm_movements",
-      "name": "Standing Up From Chair And Clapping With Wide Arm Movements (appear at random x)",
-      "category": "sitting",
-      "source": "appear_random",
-      "steps": [
-        {
-          "type": "teleport_random",
-          "xs": [
-            -13,
-            -10,
-            -5,
-            0,
-            5,
-            10,
-            13
-          ],
-          "y": 0,
-          "z": 0
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Up_From_Chair_And_Clapping_With_Wide_Arm_Movements",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "at_sitting_standing_up_from_chair_and_intense_yes_fist_pump",
-      "name": "Standing Up From Chair And Intense Yes Fist Pump (at current position)",
-      "category": "sitting",
-      "source": "at_position",
-      "steps": [
-        {
-          "type": "animate",
-          "animation": "Standing_Up_From_Chair_And_Intense_Yes_Fist_Pump",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "appear_sitting_standing_up_from_chair_and_intense_yes_fist_pump",
-      "name": "Standing Up From Chair And Intense Yes Fist Pump (appear at random x)",
-      "category": "sitting",
-      "source": "appear_random",
-      "steps": [
-        {
-          "type": "teleport_random",
-          "xs": [
-            -13,
-            -10,
-            -5,
-            0,
-            5,
-            10,
-            13
-          ],
-          "y": 0,
-          "z": 0
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Up_From_Chair_And_Intense_Yes_Fist_Pump",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "at_sitting_standing_up_from_chair_and_yes_fist_pump",
-      "name": "Standing Up From Chair And Yes Fist Pump (at current position)",
-      "category": "sitting",
-      "source": "at_position",
-      "steps": [
-        {
-          "type": "animate",
-          "animation": "Standing_Up_From_Chair_And_Yes_Fist_Pump",
-          "fill": "once",
-          "inPlace": true,
-          "movement": "stationary"
-        },
-        {
-          "type": "animate",
-          "animation": "Standing_Idle_Breathing",
-          "fill": "loop",
-          "inPlace": true,
-          "movement": "stationary",
-          "fade": 0.15
-        }
-      ]
-    },
-    {
-      "id": "appear_sitting_standing_up_from_chair_and_yes_fist_pump",
-      "name": "Standing Up From Chair And Yes Fist Pump (appear at random x)",
-      "category": "sitting",
-      "source": "appear_random",
-      "steps": [
-        {
-          "type": "teleport_random",
-          "xs": [
-            -13,
-            -10,
-            -5,
-            0,
-            5,
-            10,
-            13
-          ],
-          "y": 0,
-          "z": 0
+          "type": "rotate",
+          "y": -90
         },
         {
           "type": "animate",
-          "animation": "Standing_Up_From_Chair_And_Yes_Fist_Pump",
+          "animation": "Sitting_And_Looking_Around_2",
           "fill": "once",
           "inPlace": true,
           "movement": "stationary"
         },
         {
           "type": "animate",
-          "animation": "Standing_Idle_Breathing",
+          "animation": "Sitting_Idle_1",
           "fill": "loop",
           "inPlace": true,
           "movement": "stationary",

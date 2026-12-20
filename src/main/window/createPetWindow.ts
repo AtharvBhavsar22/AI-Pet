@@ -21,6 +21,7 @@ export function createPetWindow(): BrowserWindow {
     "[PetScene]",
     "[CharacterLifecycle]",
     "[AnimationPlayer]",
+    "[AnimationLoader]", // ← add this line
     "[BehaviourOrchestrator]",
     "[BehaviourRegistry]",
     "[MovementController]",

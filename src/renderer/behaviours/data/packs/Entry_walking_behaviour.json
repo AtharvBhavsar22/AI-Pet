@@ -1,11 +1,19 @@
 {
-  "defaultBehaviour": "walk_walking_chill_left_to_-13",
+  "defaultBehaviour": "at__standing__walking__move_left__walking_entry__right__moving__walking_chill__left_neg13",
   "behaviours": [
     {
-      "id": "walk_walking_chill_left_to_-13",
-      "name": "Walking Chill — left → -13",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_chill__left_neg13",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Chill — enter from left, stop at -13 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -13,
       "steps": [
         {
           "type": "teleport",
@@ -60,10 +68,18 @@
       ]
     },
     {
-      "id": "walk_walking_chill_left_to_-10",
-      "name": "Walking Chill — left → -10",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_chill__left_neg10",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Chill — enter from left, stop at -10 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -10,
       "steps": [
         {
           "type": "teleport",
@@ -118,10 +134,18 @@
       ]
     },
     {
-      "id": "walk_walking_chill_left_to_-5",
-      "name": "Walking Chill — left → -5",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_chill__left_neg5",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Chill — enter from left, stop at -5 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -5,
       "steps": [
         {
           "type": "teleport",
@@ -176,10 +200,18 @@
       ]
     },
     {
-      "id": "walk_walking_chill_left_to_0",
-      "name": "Walking Chill — left → 0",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_chill__left_0",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Chill — enter from left, stop at 0 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": 0,
       "steps": [
         {
           "type": "teleport",
@@ -234,10 +266,18 @@
       ]
     },
     {
-      "id": "walk_walking_chill_right_to_13",
-      "name": "Walking Chill — right → 13",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_chill__right_13",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Chill — enter from right, stop at 13 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 13,
       "steps": [
         {
           "type": "teleport",
@@ -292,10 +332,18 @@
       ]
     },
     {
-      "id": "walk_walking_chill_right_to_10",
-      "name": "Walking Chill — right → 10",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_chill__right_10",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Chill — enter from right, stop at 10 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 10,
       "steps": [
         {
           "type": "teleport",
@@ -350,10 +398,18 @@
       ]
     },
     {
-      "id": "walk_walking_chill_right_to_5",
-      "name": "Walking Chill — right → 5",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_chill__right_5",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Chill — enter from right, stop at 5 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 5,
       "steps": [
         {
           "type": "teleport",
@@ -408,10 +464,18 @@
       ]
     },
     {
-      "id": "walk_walking_chill_right_to_0",
-      "name": "Walking Chill — right → 0",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_chill__right_0",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Chill — enter from right, stop at 0 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 0,
       "steps": [
         {
           "type": "teleport",
@@ -466,10 +530,18 @@
       ]
     },
     {
-      "id": "walk_walking_furious_and_angry_left_to_-13",
-      "name": "Walking Furious And Angry — left → -13",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_furious_and_angry__left_neg13",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Furious And Angry — enter from left, stop at -13 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -13,
       "steps": [
         {
           "type": "teleport",
@@ -524,10 +596,18 @@
       ]
     },
     {
-      "id": "walk_walking_furious_and_angry_left_to_-10",
-      "name": "Walking Furious And Angry — left → -10",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_furious_and_angry__left_neg10",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Furious And Angry — enter from left, stop at -10 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -10,
       "steps": [
         {
           "type": "teleport",
@@ -582,10 +662,18 @@
       ]
     },
     {
-      "id": "walk_walking_furious_and_angry_left_to_-5",
-      "name": "Walking Furious And Angry — left → -5",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_furious_and_angry__left_neg5",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Furious And Angry — enter from left, stop at -5 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -5,
       "steps": [
         {
           "type": "teleport",
@@ -640,10 +728,18 @@
       ]
     },
     {
-      "id": "walk_walking_furious_and_angry_left_to_0",
-      "name": "Walking Furious And Angry — left → 0",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_furious_and_angry__left_0",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Furious And Angry — enter from left, stop at 0 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": 0,
       "steps": [
         {
           "type": "teleport",
@@ -698,10 +794,18 @@
       ]
     },
     {
-      "id": "walk_walking_furious_and_angry_right_to_13",
-      "name": "Walking Furious And Angry — right → 13",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_furious_and_angry__right_13",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Furious And Angry — enter from right, stop at 13 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 13,
       "steps": [
         {
           "type": "teleport",
@@ -756,10 +860,18 @@
       ]
     },
     {
-      "id": "walk_walking_furious_and_angry_right_to_10",
-      "name": "Walking Furious And Angry — right → 10",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_furious_and_angry__right_10",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Furious And Angry — enter from right, stop at 10 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 10,
       "steps": [
         {
           "type": "teleport",
@@ -814,10 +926,18 @@
       ]
     },
     {
-      "id": "walk_walking_furious_and_angry_right_to_5",
-      "name": "Walking Furious And Angry — right → 5",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_furious_and_angry__right_5",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Furious And Angry — enter from right, stop at 5 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 5,
       "steps": [
         {
           "type": "teleport",
@@ -872,10 +992,18 @@
       ]
     },
     {
-      "id": "walk_walking_furious_and_angry_right_to_0",
-      "name": "Walking Furious And Angry — right → 0",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_furious_and_angry__right_0",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Furious And Angry — enter from right, stop at 0 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 0,
       "steps": [
         {
           "type": "teleport",
@@ -930,10 +1058,18 @@
       ]
     },
     {
-      "id": "walk_walking_gentleman_left_to_-13",
-      "name": "Walking Gentleman — left → -13",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_gentleman__left_neg13",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Gentleman — enter from left, stop at -13 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -13,
       "steps": [
         {
           "type": "teleport",
@@ -988,10 +1124,18 @@
       ]
     },
     {
-      "id": "walk_walking_gentleman_left_to_-10",
-      "name": "Walking Gentleman — left → -10",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_gentleman__left_neg10",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Gentleman — enter from left, stop at -10 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -10,
       "steps": [
         {
           "type": "teleport",
@@ -1046,10 +1190,18 @@
       ]
     },
     {
-      "id": "walk_walking_gentleman_left_to_-5",
-      "name": "Walking Gentleman — left → -5",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_gentleman__left_neg5",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Gentleman — enter from left, stop at -5 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -5,
       "steps": [
         {
           "type": "teleport",
@@ -1104,10 +1256,18 @@
       ]
     },
     {
-      "id": "walk_walking_gentleman_left_to_0",
-      "name": "Walking Gentleman — left → 0",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_gentleman__left_0",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Gentleman — enter from left, stop at 0 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": 0,
       "steps": [
         {
           "type": "teleport",
@@ -1162,10 +1322,18 @@
       ]
     },
     {
-      "id": "walk_walking_gentleman_right_to_13",
-      "name": "Walking Gentleman — right → 13",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_gentleman__right_13",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Gentleman — enter from right, stop at 13 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 13,
       "steps": [
         {
           "type": "teleport",
@@ -1220,10 +1388,18 @@
       ]
     },
     {
-      "id": "walk_walking_gentleman_right_to_10",
-      "name": "Walking Gentleman — right → 10",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_gentleman__right_10",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Gentleman — enter from right, stop at 10 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 10,
       "steps": [
         {
           "type": "teleport",
@@ -1278,10 +1454,18 @@
       ]
     },
     {
-      "id": "walk_walking_gentleman_right_to_5",
-      "name": "Walking Gentleman — right → 5",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_gentleman__right_5",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Gentleman — enter from right, stop at 5 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 5,
       "steps": [
         {
           "type": "teleport",
@@ -1336,10 +1520,18 @@
       ]
     },
     {
-      "id": "walk_walking_gentleman_right_to_0",
-      "name": "Walking Gentleman — right → 0",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_gentleman__right_0",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Gentleman — enter from right, stop at 0 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 0,
       "steps": [
         {
           "type": "teleport",
@@ -1394,10 +1586,18 @@
       ]
     },
     {
-      "id": "walk_walking_holding_object_with_both_hands_left_to_-13",
-      "name": "Walking Holding Object With Both Hands — left → -13",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_holding_object_with_both_hands__left_neg13",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Holding Object With Both Hands — enter from left, stop at -13 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -13,
       "steps": [
         {
           "type": "teleport",
@@ -1452,10 +1652,18 @@
       ]
     },
     {
-      "id": "walk_walking_holding_object_with_both_hands_left_to_-10",
-      "name": "Walking Holding Object With Both Hands — left → -10",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_holding_object_with_both_hands__left_neg10",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Holding Object With Both Hands — enter from left, stop at -10 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -10,
       "steps": [
         {
           "type": "teleport",
@@ -1510,10 +1718,18 @@
       ]
     },
     {
-      "id": "walk_walking_holding_object_with_both_hands_left_to_-5",
-      "name": "Walking Holding Object With Both Hands — left → -5",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_holding_object_with_both_hands__left_neg5",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Holding Object With Both Hands — enter from left, stop at -5 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -5,
       "steps": [
         {
           "type": "teleport",
@@ -1568,10 +1784,18 @@
       ]
     },
     {
-      "id": "walk_walking_holding_object_with_both_hands_left_to_0",
-      "name": "Walking Holding Object With Both Hands — left → 0",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_holding_object_with_both_hands__left_0",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Holding Object With Both Hands — enter from left, stop at 0 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": 0,
       "steps": [
         {
           "type": "teleport",
@@ -1626,10 +1850,18 @@
       ]
     },
     {
-      "id": "walk_walking_holding_object_with_both_hands_right_to_13",
-      "name": "Walking Holding Object With Both Hands — right → 13",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_holding_object_with_both_hands__right_13",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Holding Object With Both Hands — enter from right, stop at 13 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 13,
       "steps": [
         {
           "type": "teleport",
@@ -1684,10 +1916,18 @@
       ]
     },
     {
-      "id": "walk_walking_holding_object_with_both_hands_right_to_10",
-      "name": "Walking Holding Object With Both Hands — right → 10",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_holding_object_with_both_hands__right_10",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Holding Object With Both Hands — enter from right, stop at 10 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 10,
       "steps": [
         {
           "type": "teleport",
@@ -1742,10 +1982,18 @@
       ]
     },
     {
-      "id": "walk_walking_holding_object_with_both_hands_right_to_5",
-      "name": "Walking Holding Object With Both Hands — right → 5",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_holding_object_with_both_hands__right_5",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Holding Object With Both Hands — enter from right, stop at 5 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 5,
       "steps": [
         {
           "type": "teleport",
@@ -1800,10 +2048,18 @@
       ]
     },
     {
-      "id": "walk_walking_holding_object_with_both_hands_right_to_0",
-      "name": "Walking Holding Object With Both Hands — right → 0",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_holding_object_with_both_hands__right_0",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Holding Object With Both Hands — enter from right, stop at 0 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 0,
       "steps": [
         {
           "type": "teleport",
@@ -1858,10 +2114,18 @@
       ]
     },
     {
-      "id": "walk_walking_in_boxing_guard_left_to_-13",
-      "name": "Walking In Boxing Guard — left → -13",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_in_boxing_guard__left_neg13",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking In Boxing Guard — enter from left, stop at -13 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -13,
       "steps": [
         {
           "type": "teleport",
@@ -1916,10 +2180,18 @@
       ]
     },
     {
-      "id": "walk_walking_in_boxing_guard_left_to_-10",
-      "name": "Walking In Boxing Guard — left → -10",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_in_boxing_guard__left_neg10",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking In Boxing Guard — enter from left, stop at -10 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -10,
       "steps": [
         {
           "type": "teleport",
@@ -1974,10 +2246,18 @@
       ]
     },
     {
-      "id": "walk_walking_in_boxing_guard_left_to_-5",
-      "name": "Walking In Boxing Guard — left → -5",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_in_boxing_guard__left_neg5",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking In Boxing Guard — enter from left, stop at -5 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -5,
       "steps": [
         {
           "type": "teleport",
@@ -2032,10 +2312,18 @@
       ]
     },
     {
-      "id": "walk_walking_in_boxing_guard_left_to_0",
-      "name": "Walking In Boxing Guard — left → 0",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_in_boxing_guard__left_0",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking In Boxing Guard — enter from left, stop at 0 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": 0,
       "steps": [
         {
           "type": "teleport",
@@ -2090,10 +2378,18 @@
       ]
     },
     {
-      "id": "walk_walking_in_boxing_guard_right_to_13",
-      "name": "Walking In Boxing Guard — right → 13",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_in_boxing_guard__right_13",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking In Boxing Guard — enter from right, stop at 13 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 13,
       "steps": [
         {
           "type": "teleport",
@@ -2148,10 +2444,18 @@
       ]
     },
     {
-      "id": "walk_walking_in_boxing_guard_right_to_10",
-      "name": "Walking In Boxing Guard — right → 10",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_in_boxing_guard__right_10",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking In Boxing Guard — enter from right, stop at 10 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 10,
       "steps": [
         {
           "type": "teleport",
@@ -2206,10 +2510,18 @@
       ]
     },
     {
-      "id": "walk_walking_in_boxing_guard_right_to_5",
-      "name": "Walking In Boxing Guard — right → 5",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_in_boxing_guard__right_5",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking In Boxing Guard — enter from right, stop at 5 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 5,
       "steps": [
         {
           "type": "teleport",
@@ -2264,10 +2576,18 @@
       ]
     },
     {
-      "id": "walk_walking_in_boxing_guard_right_to_0",
-      "name": "Walking In Boxing Guard — right → 0",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_in_boxing_guard__right_0",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking In Boxing Guard — enter from right, stop at 0 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 0,
       "steps": [
         {
           "type": "teleport",
@@ -2322,10 +2642,18 @@
       ]
     },
     {
-      "id": "walk_walking_less_unconscious_left_to_-13",
-      "name": "Walking Less Unconscious — left → -13",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_less_unconscious__left_neg13",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Less Unconscious — enter from left, stop at -13 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -13,
       "steps": [
         {
           "type": "teleport",
@@ -2380,10 +2708,18 @@
       ]
     },
     {
-      "id": "walk_walking_less_unconscious_left_to_-10",
-      "name": "Walking Less Unconscious — left → -10",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_less_unconscious__left_neg10",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Less Unconscious — enter from left, stop at -10 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -10,
       "steps": [
         {
           "type": "teleport",
@@ -2438,10 +2774,18 @@
       ]
     },
     {
-      "id": "walk_walking_less_unconscious_left_to_-5",
-      "name": "Walking Less Unconscious — left → -5",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_less_unconscious__left_neg5",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Less Unconscious — enter from left, stop at -5 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -5,
       "steps": [
         {
           "type": "teleport",
@@ -2496,10 +2840,18 @@
       ]
     },
     {
-      "id": "walk_walking_less_unconscious_left_to_0",
-      "name": "Walking Less Unconscious — left → 0",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_less_unconscious__left_0",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Less Unconscious — enter from left, stop at 0 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": 0,
       "steps": [
         {
           "type": "teleport",
@@ -2554,10 +2906,18 @@
       ]
     },
     {
-      "id": "walk_walking_less_unconscious_right_to_13",
-      "name": "Walking Less Unconscious — right → 13",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_less_unconscious__right_13",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Less Unconscious — enter from right, stop at 13 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 13,
       "steps": [
         {
           "type": "teleport",
@@ -2612,10 +2972,18 @@
       ]
     },
     {
-      "id": "walk_walking_less_unconscious_right_to_10",
-      "name": "Walking Less Unconscious — right → 10",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_less_unconscious__right_10",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Less Unconscious — enter from right, stop at 10 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 10,
       "steps": [
         {
           "type": "teleport",
@@ -2670,10 +3038,18 @@
       ]
     },
     {
-      "id": "walk_walking_less_unconscious_right_to_5",
-      "name": "Walking Less Unconscious — right → 5",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_less_unconscious__right_5",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Less Unconscious — enter from right, stop at 5 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 5,
       "steps": [
         {
           "type": "teleport",
@@ -2728,10 +3104,18 @@
       ]
     },
     {
-      "id": "walk_walking_less_unconscious_right_to_0",
-      "name": "Walking Less Unconscious — right → 0",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_less_unconscious__right_0",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Less Unconscious — enter from right, stop at 0 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 0,
       "steps": [
         {
           "type": "teleport",
@@ -2786,10 +3170,18 @@
       ]
     },
     {
-      "id": "walk_walking_more_unconscious_left_to_-13",
-      "name": "Walking More Unconscious — left → -13",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_more_unconscious__left_neg13",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking More Unconscious — enter from left, stop at -13 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -13,
       "steps": [
         {
           "type": "teleport",
@@ -2844,10 +3236,18 @@
       ]
     },
     {
-      "id": "walk_walking_more_unconscious_left_to_-10",
-      "name": "Walking More Unconscious — left → -10",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_more_unconscious__left_neg10",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking More Unconscious — enter from left, stop at -10 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -10,
       "steps": [
         {
           "type": "teleport",
@@ -2902,10 +3302,18 @@
       ]
     },
     {
-      "id": "walk_walking_more_unconscious_left_to_-5",
-      "name": "Walking More Unconscious — left → -5",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_more_unconscious__left_neg5",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking More Unconscious — enter from left, stop at -5 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -5,
       "steps": [
         {
           "type": "teleport",
@@ -2960,10 +3368,18 @@
       ]
     },
     {
-      "id": "walk_walking_more_unconscious_left_to_0",
-      "name": "Walking More Unconscious — left → 0",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_more_unconscious__left_0",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking More Unconscious — enter from left, stop at 0 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": 0,
       "steps": [
         {
           "type": "teleport",
@@ -3018,10 +3434,18 @@
       ]
     },
     {
-      "id": "walk_walking_more_unconscious_right_to_13",
-      "name": "Walking More Unconscious — right → 13",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_more_unconscious__right_13",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking More Unconscious — enter from right, stop at 13 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 13,
       "steps": [
         {
           "type": "teleport",
@@ -3076,10 +3500,18 @@
       ]
     },
     {
-      "id": "walk_walking_more_unconscious_right_to_10",
-      "name": "Walking More Unconscious — right → 10",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_more_unconscious__right_10",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking More Unconscious — enter from right, stop at 10 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 10,
       "steps": [
         {
           "type": "teleport",
@@ -3134,10 +3566,18 @@
       ]
     },
     {
-      "id": "walk_walking_more_unconscious_right_to_5",
-      "name": "Walking More Unconscious — right → 5",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_more_unconscious__right_5",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking More Unconscious — enter from right, stop at 5 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 5,
       "steps": [
         {
           "type": "teleport",
@@ -3192,10 +3632,18 @@
       ]
     },
     {
-      "id": "walk_walking_more_unconscious_right_to_0",
-      "name": "Walking More Unconscious — right → 0",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_more_unconscious__right_0",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking More Unconscious — enter from right, stop at 0 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 0,
       "steps": [
         {
           "type": "teleport",
@@ -3250,10 +3698,18 @@
       ]
     },
     {
-      "id": "walk_walking_normal_left_to_-13",
-      "name": "Walking Normal — left → -13",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_normal__left_neg13",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Normal — enter from left, stop at -13 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -13,
       "steps": [
         {
           "type": "teleport",
@@ -3308,10 +3764,18 @@
       ]
     },
     {
-      "id": "walk_walking_normal_left_to_-10",
-      "name": "Walking Normal — left → -10",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_normal__left_neg10",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Normal — enter from left, stop at -10 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -10,
       "steps": [
         {
           "type": "teleport",
@@ -3366,10 +3830,18 @@
       ]
     },
     {
-      "id": "walk_walking_normal_left_to_-5",
-      "name": "Walking Normal — left → -5",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_normal__left_neg5",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Normal — enter from left, stop at -5 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -5,
       "steps": [
         {
           "type": "teleport",
@@ -3424,10 +3896,18 @@
       ]
     },
     {
-      "id": "walk_walking_normal_left_to_0",
-      "name": "Walking Normal — left → 0",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_normal__left_0",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Normal — enter from left, stop at 0 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": 0,
       "steps": [
         {
           "type": "teleport",
@@ -3482,10 +3962,18 @@
       ]
     },
     {
-      "id": "walk_walking_normal_right_to_13",
-      "name": "Walking Normal — right → 13",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_normal__right_13",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Normal — enter from right, stop at 13 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 13,
       "steps": [
         {
           "type": "teleport",
@@ -3540,10 +4028,18 @@
       ]
     },
     {
-      "id": "walk_walking_normal_right_to_10",
-      "name": "Walking Normal — right → 10",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_normal__right_10",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Normal — enter from right, stop at 10 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 10,
       "steps": [
         {
           "type": "teleport",
@@ -3598,10 +4094,18 @@
       ]
     },
     {
-      "id": "walk_walking_normal_right_to_5",
-      "name": "Walking Normal — right → 5",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_normal__right_5",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Normal — enter from right, stop at 5 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 5,
       "steps": [
         {
           "type": "teleport",
@@ -3656,10 +4160,18 @@
       ]
     },
     {
-      "id": "walk_walking_normal_right_to_0",
-      "name": "Walking Normal — right → 0",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_normal__right_0",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Normal — enter from right, stop at 0 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 0,
       "steps": [
         {
           "type": "teleport",
@@ -3714,10 +4226,18 @@
       ]
     },
     {
-      "id": "walk_walking_sideways_in_boxing_guard_1_left_to_-13",
-      "name": "Walking Sideways In Boxing Guard 1 — left → -13",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_sideways_in_boxing_guard_1__left_neg13",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Sideways In Boxing Guard 1 — enter from left, stop at -13 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -13,
       "steps": [
         {
           "type": "teleport",
@@ -3772,10 +4292,18 @@
       ]
     },
     {
-      "id": "walk_walking_sideways_in_boxing_guard_1_left_to_-10",
-      "name": "Walking Sideways In Boxing Guard 1 — left → -10",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_sideways_in_boxing_guard_1__left_neg10",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Sideways In Boxing Guard 1 — enter from left, stop at -10 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -10,
       "steps": [
         {
           "type": "teleport",
@@ -3830,10 +4358,18 @@
       ]
     },
     {
-      "id": "walk_walking_sideways_in_boxing_guard_1_left_to_-5",
-      "name": "Walking Sideways In Boxing Guard 1 — left → -5",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_sideways_in_boxing_guard_1__left_neg5",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Sideways In Boxing Guard 1 — enter from left, stop at -5 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -5,
       "steps": [
         {
           "type": "teleport",
@@ -3888,10 +4424,18 @@
       ]
     },
     {
-      "id": "walk_walking_sideways_in_boxing_guard_1_left_to_0",
-      "name": "Walking Sideways In Boxing Guard 1 — left → 0",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_sideways_in_boxing_guard_1__left_0",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Sideways In Boxing Guard 1 — enter from left, stop at 0 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": 0,
       "steps": [
         {
           "type": "teleport",
@@ -3946,10 +4490,18 @@
       ]
     },
     {
-      "id": "walk_walking_sideways_in_boxing_guard_1_right_to_13",
-      "name": "Walking Sideways In Boxing Guard 1 — right → 13",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_sideways_in_boxing_guard_1__right_13",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Sideways In Boxing Guard 1 — enter from right, stop at 13 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 13,
       "steps": [
         {
           "type": "teleport",
@@ -4004,10 +4556,18 @@
       ]
     },
     {
-      "id": "walk_walking_sideways_in_boxing_guard_1_right_to_10",
-      "name": "Walking Sideways In Boxing Guard 1 — right → 10",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_sideways_in_boxing_guard_1__right_10",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Sideways In Boxing Guard 1 — enter from right, stop at 10 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 10,
       "steps": [
         {
           "type": "teleport",
@@ -4062,10 +4622,18 @@
       ]
     },
     {
-      "id": "walk_walking_sideways_in_boxing_guard_1_right_to_5",
-      "name": "Walking Sideways In Boxing Guard 1 — right → 5",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_sideways_in_boxing_guard_1__right_5",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Sideways In Boxing Guard 1 — enter from right, stop at 5 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 5,
       "steps": [
         {
           "type": "teleport",
@@ -4120,10 +4688,18 @@
       ]
     },
     {
-      "id": "walk_walking_sideways_in_boxing_guard_1_right_to_0",
-      "name": "Walking Sideways In Boxing Guard 1 — right → 0",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_sideways_in_boxing_guard_1__right_0",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Sideways In Boxing Guard 1 — enter from right, stop at 0 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 0,
       "steps": [
         {
           "type": "teleport",
@@ -4178,10 +4754,18 @@
       ]
     },
     {
-      "id": "walk_walking_sideways_in_boxing_guard_2_left_to_-13",
-      "name": "Walking Sideways In Boxing Guard 2 — left → -13",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_sideways_in_boxing_guard_2__left_neg13",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Sideways In Boxing Guard 2 — enter from left, stop at -13 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -13,
       "steps": [
         {
           "type": "teleport",
@@ -4236,10 +4820,18 @@
       ]
     },
     {
-      "id": "walk_walking_sideways_in_boxing_guard_2_left_to_-10",
-      "name": "Walking Sideways In Boxing Guard 2 — left → -10",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_sideways_in_boxing_guard_2__left_neg10",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Sideways In Boxing Guard 2 — enter from left, stop at -10 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -10,
       "steps": [
         {
           "type": "teleport",
@@ -4294,10 +4886,18 @@
       ]
     },
     {
-      "id": "walk_walking_sideways_in_boxing_guard_2_left_to_-5",
-      "name": "Walking Sideways In Boxing Guard 2 — left → -5",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_sideways_in_boxing_guard_2__left_neg5",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Sideways In Boxing Guard 2 — enter from left, stop at -5 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -5,
       "steps": [
         {
           "type": "teleport",
@@ -4352,10 +4952,18 @@
       ]
     },
     {
-      "id": "walk_walking_sideways_in_boxing_guard_2_left_to_0",
-      "name": "Walking Sideways In Boxing Guard 2 — left → 0",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_sideways_in_boxing_guard_2__left_0",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Sideways In Boxing Guard 2 — enter from left, stop at 0 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": 0,
       "steps": [
         {
           "type": "teleport",
@@ -4410,10 +5018,18 @@
       ]
     },
     {
-      "id": "walk_walking_sideways_in_boxing_guard_2_right_to_13",
-      "name": "Walking Sideways In Boxing Guard 2 — right → 13",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_sideways_in_boxing_guard_2__right_13",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Sideways In Boxing Guard 2 — enter from right, stop at 13 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 13,
       "steps": [
         {
           "type": "teleport",
@@ -4468,10 +5084,18 @@
       ]
     },
     {
-      "id": "walk_walking_sideways_in_boxing_guard_2_right_to_10",
-      "name": "Walking Sideways In Boxing Guard 2 — right → 10",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_sideways_in_boxing_guard_2__right_10",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Sideways In Boxing Guard 2 — enter from right, stop at 10 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 10,
       "steps": [
         {
           "type": "teleport",
@@ -4526,10 +5150,18 @@
       ]
     },
     {
-      "id": "walk_walking_sideways_in_boxing_guard_2_right_to_5",
-      "name": "Walking Sideways In Boxing Guard 2 — right → 5",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_sideways_in_boxing_guard_2__right_5",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Sideways In Boxing Guard 2 — enter from right, stop at 5 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 5,
       "steps": [
         {
           "type": "teleport",
@@ -4584,10 +5216,18 @@
       ]
     },
     {
-      "id": "walk_walking_sideways_in_boxing_guard_2_right_to_0",
-      "name": "Walking Sideways In Boxing Guard 2 — right → 0",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_sideways_in_boxing_guard_2__right_0",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Sideways In Boxing Guard 2 — enter from right, stop at 0 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 0,
       "steps": [
         {
           "type": "teleport",
@@ -4642,10 +5282,18 @@
       ]
     },
     {
-      "id": "walk_walking_sneaking_left_to_-13",
-      "name": "Walking Sneaking — left → -13",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_sneaking__left_neg13",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Sneaking — enter from left, stop at -13 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -13,
       "steps": [
         {
           "type": "teleport",
@@ -4700,10 +5348,18 @@
       ]
     },
     {
-      "id": "walk_walking_sneaking_left_to_-10",
-      "name": "Walking Sneaking — left → -10",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_sneaking__left_neg10",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Sneaking — enter from left, stop at -10 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -10,
       "steps": [
         {
           "type": "teleport",
@@ -4758,10 +5414,18 @@
       ]
     },
     {
-      "id": "walk_walking_sneaking_left_to_-5",
-      "name": "Walking Sneaking — left → -5",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_sneaking__left_neg5",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Sneaking — enter from left, stop at -5 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -5,
       "steps": [
         {
           "type": "teleport",
@@ -4816,10 +5480,18 @@
       ]
     },
     {
-      "id": "walk_walking_sneaking_left_to_0",
-      "name": "Walking Sneaking — left → 0",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_sneaking__left_0",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Sneaking — enter from left, stop at 0 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": 0,
       "steps": [
         {
           "type": "teleport",
@@ -4874,10 +5546,18 @@
       ]
     },
     {
-      "id": "walk_walking_sneaking_right_to_13",
-      "name": "Walking Sneaking — right → 13",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_sneaking__right_13",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Sneaking — enter from right, stop at 13 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 13,
       "steps": [
         {
           "type": "teleport",
@@ -4932,10 +5612,18 @@
       ]
     },
     {
-      "id": "walk_walking_sneaking_right_to_10",
-      "name": "Walking Sneaking — right → 10",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_sneaking__right_10",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Sneaking — enter from right, stop at 10 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 10,
       "steps": [
         {
           "type": "teleport",
@@ -4990,10 +5678,18 @@
       ]
     },
     {
-      "id": "walk_walking_sneaking_right_to_5",
-      "name": "Walking Sneaking — right → 5",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_sneaking__right_5",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Sneaking — enter from right, stop at 5 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 5,
       "steps": [
         {
           "type": "teleport",
@@ -5048,10 +5744,18 @@
       ]
     },
     {
-      "id": "walk_walking_sneaking_right_to_0",
-      "name": "Walking Sneaking — right → 0",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_sneaking__right_0",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Sneaking — enter from right, stop at 0 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 0,
       "steps": [
         {
           "type": "teleport",
@@ -5106,10 +5810,18 @@
       ]
     },
     {
-      "id": "walk_walking_standard_left_to_-13",
-      "name": "Walking Standard — left → -13",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_standard__left_neg13",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Standard — enter from left, stop at -13 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -13,
       "steps": [
         {
           "type": "teleport",
@@ -5164,10 +5876,18 @@
       ]
     },
     {
-      "id": "walk_walking_standard_left_to_-10",
-      "name": "Walking Standard — left → -10",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_standard__left_neg10",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Standard — enter from left, stop at -10 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -10,
       "steps": [
         {
           "type": "teleport",
@@ -5222,10 +5942,18 @@
       ]
     },
     {
-      "id": "walk_walking_standard_left_to_-5",
-      "name": "Walking Standard — left → -5",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_standard__left_neg5",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Standard — enter from left, stop at -5 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -5,
       "steps": [
         {
           "type": "teleport",
@@ -5280,10 +6008,18 @@
       ]
     },
     {
-      "id": "walk_walking_standard_left_to_0",
-      "name": "Walking Standard — left → 0",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_standard__left_0",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Standard — enter from left, stop at 0 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": 0,
       "steps": [
         {
           "type": "teleport",
@@ -5338,10 +6074,18 @@
       ]
     },
     {
-      "id": "walk_walking_standard_right_to_13",
-      "name": "Walking Standard — right → 13",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_standard__right_13",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Standard — enter from right, stop at 13 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 13,
       "steps": [
         {
           "type": "teleport",
@@ -5396,10 +6140,18 @@
       ]
     },
     {
-      "id": "walk_walking_standard_right_to_10",
-      "name": "Walking Standard — right → 10",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_standard__right_10",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Standard — enter from right, stop at 10 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 10,
       "steps": [
         {
           "type": "teleport",
@@ -5454,10 +6206,18 @@
       ]
     },
     {
-      "id": "walk_walking_standard_right_to_5",
-      "name": "Walking Standard — right → 5",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_standard__right_5",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Standard — enter from right, stop at 5 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 5,
       "steps": [
         {
           "type": "teleport",
@@ -5512,10 +6272,18 @@
       ]
     },
     {
-      "id": "walk_walking_standard_right_to_0",
-      "name": "Walking Standard — right → 0",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_standard__right_0",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Standard — enter from right, stop at 0 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 0,
       "steps": [
         {
           "type": "teleport",
@@ -5570,10 +6338,18 @@
       ]
     },
     {
-      "id": "walk_walking_stealth_1_left_to_-13",
-      "name": "Walking Stealth 1 — left → -13",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_stealth_1__left_neg13",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Stealth 1 — enter from left, stop at -13 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -13,
       "steps": [
         {
           "type": "teleport",
@@ -5628,10 +6404,18 @@
       ]
     },
     {
-      "id": "walk_walking_stealth_1_left_to_-10",
-      "name": "Walking Stealth 1 — left → -10",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_stealth_1__left_neg10",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Stealth 1 — enter from left, stop at -10 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -10,
       "steps": [
         {
           "type": "teleport",
@@ -5686,10 +6470,18 @@
       ]
     },
     {
-      "id": "walk_walking_stealth_1_left_to_-5",
-      "name": "Walking Stealth 1 — left → -5",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_stealth_1__left_neg5",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Stealth 1 — enter from left, stop at -5 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -5,
       "steps": [
         {
           "type": "teleport",
@@ -5744,10 +6536,18 @@
       ]
     },
     {
-      "id": "walk_walking_stealth_1_left_to_0",
-      "name": "Walking Stealth 1 — left → 0",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_stealth_1__left_0",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Stealth 1 — enter from left, stop at 0 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": 0,
       "steps": [
         {
           "type": "teleport",
@@ -5802,10 +6602,18 @@
       ]
     },
     {
-      "id": "walk_walking_stealth_1_right_to_13",
-      "name": "Walking Stealth 1 — right → 13",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_stealth_1__right_13",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Stealth 1 — enter from right, stop at 13 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 13,
       "steps": [
         {
           "type": "teleport",
@@ -5860,10 +6668,18 @@
       ]
     },
     {
-      "id": "walk_walking_stealth_1_right_to_10",
-      "name": "Walking Stealth 1 — right → 10",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_stealth_1__right_10",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Stealth 1 — enter from right, stop at 10 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 10,
       "steps": [
         {
           "type": "teleport",
@@ -5918,10 +6734,18 @@
       ]
     },
     {
-      "id": "walk_walking_stealth_1_right_to_5",
-      "name": "Walking Stealth 1 — right → 5",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_stealth_1__right_5",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Stealth 1 — enter from right, stop at 5 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 5,
       "steps": [
         {
           "type": "teleport",
@@ -5976,10 +6800,18 @@
       ]
     },
     {
-      "id": "walk_walking_stealth_1_right_to_0",
-      "name": "Walking Stealth 1 — right → 0",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_stealth_1__right_0",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Stealth 1 — enter from right, stop at 0 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 0,
       "steps": [
         {
           "type": "teleport",
@@ -6034,10 +6866,18 @@
       ]
     },
     {
-      "id": "walk_walking_stealth_2_left_to_-13",
-      "name": "Walking Stealth 2 — left → -13",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_stealth_2__left_neg13",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Stealth 2 — enter from left, stop at -13 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -13,
       "steps": [
         {
           "type": "teleport",
@@ -6092,10 +6932,18 @@
       ]
     },
     {
-      "id": "walk_walking_stealth_2_left_to_-10",
-      "name": "Walking Stealth 2 — left → -10",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_stealth_2__left_neg10",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Stealth 2 — enter from left, stop at -10 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -10,
       "steps": [
         {
           "type": "teleport",
@@ -6150,10 +6998,18 @@
       ]
     },
     {
-      "id": "walk_walking_stealth_2_left_to_-5",
-      "name": "Walking Stealth 2 — left → -5",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_stealth_2__left_neg5",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Stealth 2 — enter from left, stop at -5 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -5,
       "steps": [
         {
           "type": "teleport",
@@ -6208,10 +7064,18 @@
       ]
     },
     {
-      "id": "walk_walking_stealth_2_left_to_0",
-      "name": "Walking Stealth 2 — left → 0",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_stealth_2__left_0",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Stealth 2 — enter from left, stop at 0 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": 0,
       "steps": [
         {
           "type": "teleport",
@@ -6266,10 +7130,18 @@
       ]
     },
     {
-      "id": "walk_walking_stealth_2_right_to_13",
-      "name": "Walking Stealth 2 — right → 13",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_stealth_2__right_13",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Stealth 2 — enter from right, stop at 13 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 13,
       "steps": [
         {
           "type": "teleport",
@@ -6324,10 +7196,18 @@
       ]
     },
     {
-      "id": "walk_walking_stealth_2_right_to_10",
-      "name": "Walking Stealth 2 — right → 10",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_stealth_2__right_10",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Stealth 2 — enter from right, stop at 10 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 10,
       "steps": [
         {
           "type": "teleport",
@@ -6382,10 +7262,18 @@
       ]
     },
     {
-      "id": "walk_walking_stealth_2_right_to_5",
-      "name": "Walking Stealth 2 — right → 5",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_stealth_2__right_5",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Stealth 2 — enter from right, stop at 5 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 5,
       "steps": [
         {
           "type": "teleport",
@@ -6440,10 +7328,18 @@
       ]
     },
     {
-      "id": "walk_walking_stealth_2_right_to_0",
-      "name": "Walking Stealth 2 — right → 0",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_stealth_2__right_0",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Stealth 2 — enter from right, stop at 0 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 0,
       "steps": [
         {
           "type": "teleport",
@@ -6498,10 +7394,18 @@
       ]
     },
     {
-      "id": "walk_walking_stealth_aiming_gun_left_to_-13",
-      "name": "Walking Stealth Aiming Gun — left → -13",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_stealth_aiming_gun__left_neg13",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Stealth Aiming Gun — enter from left, stop at -13 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -13,
       "steps": [
         {
           "type": "teleport",
@@ -6556,10 +7460,18 @@
       ]
     },
     {
-      "id": "walk_walking_stealth_aiming_gun_left_to_-10",
-      "name": "Walking Stealth Aiming Gun — left → -10",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_stealth_aiming_gun__left_neg10",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Stealth Aiming Gun — enter from left, stop at -10 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -10,
       "steps": [
         {
           "type": "teleport",
@@ -6614,10 +7526,18 @@
       ]
     },
     {
-      "id": "walk_walking_stealth_aiming_gun_left_to_-5",
-      "name": "Walking Stealth Aiming Gun — left → -5",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_stealth_aiming_gun__left_neg5",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Stealth Aiming Gun — enter from left, stop at -5 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -5,
       "steps": [
         {
           "type": "teleport",
@@ -6672,10 +7592,18 @@
       ]
     },
     {
-      "id": "walk_walking_stealth_aiming_gun_left_to_0",
-      "name": "Walking Stealth Aiming Gun — left → 0",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_stealth_aiming_gun__left_0",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Stealth Aiming Gun — enter from left, stop at 0 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": 0,
       "steps": [
         {
           "type": "teleport",
@@ -6730,10 +7658,18 @@
       ]
     },
     {
-      "id": "walk_walking_stealth_aiming_gun_right_to_13",
-      "name": "Walking Stealth Aiming Gun — right → 13",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_stealth_aiming_gun__right_13",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Stealth Aiming Gun — enter from right, stop at 13 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 13,
       "steps": [
         {
           "type": "teleport",
@@ -6788,10 +7724,18 @@
       ]
     },
     {
-      "id": "walk_walking_stealth_aiming_gun_right_to_10",
-      "name": "Walking Stealth Aiming Gun — right → 10",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_stealth_aiming_gun__right_10",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Stealth Aiming Gun — enter from right, stop at 10 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 10,
       "steps": [
         {
           "type": "teleport",
@@ -6846,10 +7790,18 @@
       ]
     },
     {
-      "id": "walk_walking_stealth_aiming_gun_right_to_5",
-      "name": "Walking Stealth Aiming Gun — right → 5",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_stealth_aiming_gun__right_5",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Stealth Aiming Gun — enter from right, stop at 5 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 5,
       "steps": [
         {
           "type": "teleport",
@@ -6904,10 +7856,18 @@
       ]
     },
     {
-      "id": "walk_walking_stealth_aiming_gun_right_to_0",
-      "name": "Walking Stealth Aiming Gun — right → 0",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_stealth_aiming_gun__right_0",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Stealth Aiming Gun — enter from right, stop at 0 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 0,
       "steps": [
         {
           "type": "teleport",
@@ -6962,10 +7922,18 @@
       ]
     },
     {
-      "id": "walk_walking_stealth_aiming_gun_slow_left_to_-13",
-      "name": "Walking Stealth Aiming Gun Slow — left → -13",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_stealth_aiming_gun_slow__left_neg13",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Stealth Aiming Gun Slow — enter from left, stop at -13 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -13,
       "steps": [
         {
           "type": "teleport",
@@ -7020,10 +7988,18 @@
       ]
     },
     {
-      "id": "walk_walking_stealth_aiming_gun_slow_left_to_-10",
-      "name": "Walking Stealth Aiming Gun Slow — left → -10",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_stealth_aiming_gun_slow__left_neg10",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Stealth Aiming Gun Slow — enter from left, stop at -10 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -10,
       "steps": [
         {
           "type": "teleport",
@@ -7078,10 +8054,18 @@
       ]
     },
     {
-      "id": "walk_walking_stealth_aiming_gun_slow_left_to_-5",
-      "name": "Walking Stealth Aiming Gun Slow — left → -5",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_stealth_aiming_gun_slow__left_neg5",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Stealth Aiming Gun Slow — enter from left, stop at -5 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -5,
       "steps": [
         {
           "type": "teleport",
@@ -7136,10 +8120,18 @@
       ]
     },
     {
-      "id": "walk_walking_stealth_aiming_gun_slow_left_to_0",
-      "name": "Walking Stealth Aiming Gun Slow — left → 0",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_stealth_aiming_gun_slow__left_0",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking Stealth Aiming Gun Slow — enter from left, stop at 0 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": 0,
       "steps": [
         {
           "type": "teleport",
@@ -7194,10 +8186,18 @@
       ]
     },
     {
-      "id": "walk_walking_stealth_aiming_gun_slow_right_to_13",
-      "name": "Walking Stealth Aiming Gun Slow — right → 13",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_stealth_aiming_gun_slow__right_13",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Stealth Aiming Gun Slow — enter from right, stop at 13 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 13,
       "steps": [
         {
           "type": "teleport",
@@ -7252,10 +8252,18 @@
       ]
     },
     {
-      "id": "walk_walking_stealth_aiming_gun_slow_right_to_10",
-      "name": "Walking Stealth Aiming Gun Slow — right → 10",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_stealth_aiming_gun_slow__right_10",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Stealth Aiming Gun Slow — enter from right, stop at 10 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 10,
       "steps": [
         {
           "type": "teleport",
@@ -7310,10 +8318,18 @@
       ]
     },
     {
-      "id": "walk_walking_stealth_aiming_gun_slow_right_to_5",
-      "name": "Walking Stealth Aiming Gun Slow — right → 5",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_stealth_aiming_gun_slow__right_5",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Stealth Aiming Gun Slow — enter from right, stop at 5 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 5,
       "steps": [
         {
           "type": "teleport",
@@ -7368,10 +8384,18 @@
       ]
     },
     {
-      "id": "walk_walking_stealth_aiming_gun_slow_right_to_0",
-      "name": "Walking Stealth Aiming Gun Slow — right → 0",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_stealth_aiming_gun_slow__right_0",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking Stealth Aiming Gun Slow — enter from right, stop at 0 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 0,
       "steps": [
         {
           "type": "teleport",
@@ -7426,10 +8450,18 @@
       ]
     },
     {
-      "id": "walk_walking_with_attitude_left_to_-13",
-      "name": "Walking With Attitude — left → -13",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_with_attitude__left_neg13",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking With Attitude — enter from left, stop at -13 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -13,
       "steps": [
         {
           "type": "teleport",
@@ -7484,10 +8516,18 @@
       ]
     },
     {
-      "id": "walk_walking_with_attitude_left_to_-10",
-      "name": "Walking With Attitude — left → -10",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_with_attitude__left_neg10",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking With Attitude — enter from left, stop at -10 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -10,
       "steps": [
         {
           "type": "teleport",
@@ -7542,10 +8582,18 @@
       ]
     },
     {
-      "id": "walk_walking_with_attitude_left_to_-5",
-      "name": "Walking With Attitude — left → -5",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_with_attitude__left_neg5",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking With Attitude — enter from left, stop at -5 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -5,
       "steps": [
         {
           "type": "teleport",
@@ -7600,10 +8648,18 @@
       ]
     },
     {
-      "id": "walk_walking_with_attitude_left_to_0",
-      "name": "Walking With Attitude — left → 0",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_with_attitude__left_0",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking With Attitude — enter from left, stop at 0 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": 0,
       "steps": [
         {
           "type": "teleport",
@@ -7658,10 +8714,18 @@
       ]
     },
     {
-      "id": "walk_walking_with_attitude_right_to_13",
-      "name": "Walking With Attitude — right → 13",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_with_attitude__right_13",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking With Attitude — enter from right, stop at 13 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 13,
       "steps": [
         {
           "type": "teleport",
@@ -7716,10 +8780,18 @@
       ]
     },
     {
-      "id": "walk_walking_with_attitude_right_to_10",
-      "name": "Walking With Attitude — right → 10",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_with_attitude__right_10",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking With Attitude — enter from right, stop at 10 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 10,
       "steps": [
         {
           "type": "teleport",
@@ -7774,10 +8846,18 @@
       ]
     },
     {
-      "id": "walk_walking_with_attitude_right_to_5",
-      "name": "Walking With Attitude — right → 5",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_with_attitude__right_5",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking With Attitude — enter from right, stop at 5 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 5,
       "steps": [
         {
           "type": "teleport",
@@ -7832,10 +8912,18 @@
       ]
     },
     {
-      "id": "walk_walking_with_attitude_right_to_0",
-      "name": "Walking With Attitude — right → 0",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_with_attitude__right_0",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking With Attitude — enter from right, stop at 0 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 0,
       "steps": [
         {
           "type": "teleport",
@@ -7890,10 +8978,18 @@
       ]
     },
     {
-      "id": "walk_walking_with_one_leg_injured_left_to_-13",
-      "name": "Walking With One Leg Injured — left → -13",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_with_one_leg_injured__left_neg13",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking With One Leg Injured — enter from left, stop at -13 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -13,
       "steps": [
         {
           "type": "teleport",
@@ -7948,10 +9044,18 @@
       ]
     },
     {
-      "id": "walk_walking_with_one_leg_injured_left_to_-10",
-      "name": "Walking With One Leg Injured — left → -10",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_with_one_leg_injured__left_neg10",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking With One Leg Injured — enter from left, stop at -10 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -10,
       "steps": [
         {
           "type": "teleport",
@@ -8006,10 +9110,18 @@
       ]
     },
     {
-      "id": "walk_walking_with_one_leg_injured_left_to_-5",
-      "name": "Walking With One Leg Injured — left → -5",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_with_one_leg_injured__left_neg5",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking With One Leg Injured — enter from left, stop at -5 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": -5,
       "steps": [
         {
           "type": "teleport",
@@ -8064,10 +9176,18 @@
       ]
     },
     {
-      "id": "walk_walking_with_one_leg_injured_left_to_0",
-      "name": "Walking With One Leg Injured — left → 0",
+      "id": "at__standing__walking__move_left__walking_entry__right__moving__walking_with_one_leg_injured__left_0",
+      "name": "[standing | walking | move_left | walking_entry | right | moving] Walking With One Leg Injured — enter from left, stop at 0 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_left",
+      "group": "walking_entry",
+      "face": "right",
+      "motion": "moving",
+      "rotation": 90,
       "source": "entry",
+      "direction": "left",
+      "stopX": 0,
       "steps": [
         {
           "type": "teleport",
@@ -8122,10 +9242,18 @@
       ]
     },
     {
-      "id": "walk_walking_with_one_leg_injured_right_to_13",
-      "name": "Walking With One Leg Injured — right → 13",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_with_one_leg_injured__right_13",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking With One Leg Injured — enter from right, stop at 13 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 13,
       "steps": [
         {
           "type": "teleport",
@@ -8180,10 +9308,18 @@
       ]
     },
     {
-      "id": "walk_walking_with_one_leg_injured_right_to_10",
-      "name": "Walking With One Leg Injured — right → 10",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_with_one_leg_injured__right_10",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking With One Leg Injured — enter from right, stop at 10 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 10,
       "steps": [
         {
           "type": "teleport",
@@ -8238,10 +9374,18 @@
       ]
     },
     {
-      "id": "walk_walking_with_one_leg_injured_right_to_5",
-      "name": "Walking With One Leg Injured — right → 5",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_with_one_leg_injured__right_5",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking With One Leg Injured — enter from right, stop at 5 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 5,
       "steps": [
         {
           "type": "teleport",
@@ -8296,10 +9440,18 @@
       ]
     },
     {
-      "id": "walk_walking_with_one_leg_injured_right_to_0",
-      "name": "Walking With One Leg Injured — right → 0",
+      "id": "at__standing__walking__move_right__walking_entry__left__moving__walking_with_one_leg_injured__right_0",
+      "name": "[standing | walking | move_right | walking_entry | left | moving] Walking With One Leg Injured — enter from right, stop at 0 (from current position)",
+      "state": "standing",
       "category": "walking",
+      "subCategory": "move_right",
+      "group": "walking_entry",
+      "face": "left",
+      "motion": "moving",
+      "rotation": -90,
       "source": "entry",
+      "direction": "right",
+      "stopX": 0,
       "steps": [
         {
           "type": "teleport",

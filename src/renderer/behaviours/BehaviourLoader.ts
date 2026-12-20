@@ -45,7 +45,13 @@ export function parseBehaviour(
     parseStep(step, `${label}.steps[${index}]`, false),
   );
 
-  return { id, name, steps };
+  const behaviour: BehaviourDefinition = { id, name, steps };
+
+  if (record.group !== undefined) {
+    behaviour.group = expectString(record.group, `${label}.group`);
+  }
+
+  return behaviour;
 }
 
 function parseStep(

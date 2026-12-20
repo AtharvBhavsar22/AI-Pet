@@ -1,0 +1,403 @@
+{
+  "defaultBehaviour": "at__standing__daily__vehicle__vehicle_drive_across__left__moving__drive_across_right_to_left",
+  "behaviours": [
+    {
+      "id": "at__standing__daily__vehicle__vehicle_drive_across__left__moving__drive_across_right_to_left",
+      "name": "[standing | daily | vehicle | vehicle_drive_across | left | moving] drive across right to left",
+      "state": "standing",
+      "category": "daily",
+      "subCategory": "vehicle",
+      "group": "vehicle_drive_across",
+      "face": "left",
+      "motion": "moving",
+      "source": "vehicle_sequence",
+      "direction": "right_to_left",
+      "pattern": "drive_across",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": 20,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Driving",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -20,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "walking",
+              "speed": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "at__standing__daily__vehicle__vehicle_drive_across__right__moving__drive_across_left_to_right",
+      "name": "[standing | daily | vehicle | vehicle_drive_across | right | moving] drive across left to right",
+      "state": "standing",
+      "category": "daily",
+      "subCategory": "vehicle",
+      "group": "vehicle_drive_across",
+      "face": "right",
+      "motion": "moving",
+      "source": "vehicle_sequence",
+      "direction": "left_to_right",
+      "pattern": "drive_across",
+      "steps": [
+        {
+          "type": "teleport",
+          "to": {
+            "x": -20,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Driving",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 20,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "walking",
+              "speed": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "at__standing__daily__vehicle__vehicle_drive_in_exit__left__moving__drive_in_exit_from_right",
+      "name": "[standing | daily | vehicle | vehicle_drive_in_exit | left | moving] drive in exit from right",
+      "state": "standing",
+      "category": "daily",
+      "subCategory": "vehicle",
+      "group": "vehicle_drive_in_exit",
+      "face": "left",
+      "motion": "moving",
+      "source": "vehicle_sequence",
+      "direction": "from_right",
+      "pattern": "drive_in_exit",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "teleport",
+          "to": {
+            "x": 20,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Driving",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 7,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "walking",
+              "speed": 6
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Exiting_Car",
+          "fill": "hold",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__daily__vehicle__vehicle_drive_in_exit__right__moving__drive_in_exit_from_left",
+      "name": "[standing | daily | vehicle | vehicle_drive_in_exit | right | moving] drive in exit from left",
+      "state": "standing",
+      "category": "daily",
+      "subCategory": "vehicle",
+      "group": "vehicle_drive_in_exit",
+      "face": "right",
+      "motion": "moving",
+      "source": "vehicle_sequence",
+      "direction": "from_left",
+      "pattern": "drive_in_exit",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "teleport",
+          "to": {
+            "x": -20,
+            "y": 0,
+            "z": 0
+          }
+        },
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Driving",
+              "fill": "loop",
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 5,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "walking",
+              "speed": 6
+            }
+          ]
+        },
+        {
+          "type": "animate",
+          "animation": "Exiting_Car",
+          "fill": "hold",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__daily__vehicle__vehicle_enter_drive_off__right__moving__enter_car_drive_off_right",
+      "name": "[standing | daily | vehicle | vehicle_enter_drive_off | right | moving] enter car drive off right",
+      "state": "standing",
+      "category": "daily",
+      "subCategory": "vehicle",
+      "group": "vehicle_enter_drive_off",
+      "face": "right",
+      "motion": "moving",
+      "source": "vehicle_sequence",
+      "direction": "to_right",
+      "pattern": "enter_drive_off",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Entering_Car",
+          "fill": "hold",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": 90
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Driving",
+              "fill": "hold",
+              "startFrame": 119,
+              "endFrame": 120,
+              "fps": 30,
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": 20,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "walking",
+              "speed": 6
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "at__standing__daily__vehicle__vehicle_enter_drive_off__left__moving__enter_car_drive_off_left",
+      "name": "[standing | daily | vehicle | vehicle_enter_drive_off | left | moving] enter car drive off left",
+      "state": "standing",
+      "category": "daily",
+      "subCategory": "vehicle",
+      "group": "vehicle_enter_drive_off",
+      "face": "left",
+      "motion": "moving",
+      "source": "vehicle_sequence",
+      "direction": "to_left",
+      "pattern": "enter_drive_off",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Entering_Car",
+          "fill": "hold",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Natural_Idle",
+          "fill": "loop",
+          "duration": 0.3,
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        },
+        {
+          "type": "rotate",
+          "y": -90
+        },
+        {
+          "type": "parallel",
+          "steps": [
+            {
+              "type": "animate",
+              "animation": "Driving",
+              "fill": "hold",
+              "startFrame": 119,
+              "endFrame": 120,
+              "fps": 30,
+              "inPlace": true
+            },
+            {
+              "type": "move",
+              "to": {
+                "x": -20,
+                "y": 0,
+                "z": 0
+              },
+              "movement": "walking",
+              "speed": 6
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

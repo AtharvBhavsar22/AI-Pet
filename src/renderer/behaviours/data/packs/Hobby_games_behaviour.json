@@ -1,0 +1,365 @@
+{
+  "defaultBehaviour": "at__sitting__hobby_games__cards__hobby_games_cards__front__still__checking_held_playing_cards",
+  "behaviours": [
+    {
+      "id": "at__sitting__hobby_games__cards__hobby_games_cards__front__still__checking_held_playing_cards",
+      "name": "[sitting | hobby_games | cards | hobby_games_cards | front | still] Checking Held Playing Cards (at current position)",
+      "state": "sitting",
+      "category": "hobby_games",
+      "subCategory": "cards",
+      "group": "hobby_games_cards",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Checking_Held_Playing_Cards",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__sitting__hobby_games__cards__hobby_games_cards__front__still__checking_held_playing_cards",
+      "name": "[sitting | hobby_games | cards | hobby_games_cards | front | still] Checking Held Playing Cards (appear at random x)",
+      "state": "sitting",
+      "category": "hobby_games",
+      "subCategory": "cards",
+      "group": "hobby_games_cards",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Checking_Held_Playing_Cards",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__hobby_games__cards__hobby_games_cards__front__still__distributing_playing_cards",
+      "name": "[standing | hobby_games | cards | hobby_games_cards | front | still] Distributing Playing Cards (at current position)",
+      "state": "standing",
+      "category": "hobby_games",
+      "subCategory": "cards",
+      "group": "hobby_games_cards",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Distributing_Playing_Cards",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__hobby_games__cards__hobby_games_cards__front__still__distributing_playing_cards",
+      "name": "[standing | hobby_games | cards | hobby_games_cards | front | still] Distributing Playing Cards (appear at random x)",
+      "state": "standing",
+      "category": "hobby_games",
+      "subCategory": "cards",
+      "group": "hobby_games_cards",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Distributing_Playing_Cards",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__sitting__hobby_games__cards__hobby_games_cards__front__still__revealing_playing_cards",
+      "name": "[sitting | hobby_games | cards | hobby_games_cards | front | still] Revealing Playing Cards (at current position)",
+      "state": "sitting",
+      "category": "hobby_games",
+      "subCategory": "cards",
+      "group": "hobby_games_cards",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Revealing_Playing_Cards",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__sitting__hobby_games__cards__hobby_games_cards__front__still__revealing_playing_cards",
+      "name": "[sitting | hobby_games | cards | hobby_games_cards | front | still] Revealing Playing Cards (appear at random x)",
+      "state": "sitting",
+      "category": "hobby_games",
+      "subCategory": "cards",
+      "group": "hobby_games_cards",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Revealing_Playing_Cards",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__sitting__hobby_games__video_games__hobby_games_video_games__front__still__playing_video_games",
+      "name": "[sitting | hobby_games | video_games | hobby_games_video_games | front | still] Playing Video Games (at current position)",
+      "state": "sitting",
+      "category": "hobby_games",
+      "subCategory": "video_games",
+      "group": "hobby_games_video_games",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Playing_Video_Games",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__sitting__hobby_games__video_games__hobby_games_video_games__front__still__playing_video_games",
+      "name": "[sitting | hobby_games | video_games | hobby_games_video_games | front | still] Playing Video Games (appear at random x)",
+      "state": "sitting",
+      "category": "hobby_games",
+      "subCategory": "video_games",
+      "group": "hobby_games_video_games",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Playing_Video_Games",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Sitting_Idle_1",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__hobby_games__outdoor__hobby_games_frisbee__front__still__throwing_frisbee",
+      "name": "[standing | hobby_games | outdoor | hobby_games_frisbee | front | still] Throwing Frisbee (at current position)",
+      "state": "standing",
+      "category": "hobby_games",
+      "subCategory": "outdoor",
+      "group": "hobby_games_frisbee",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Throwing_Frisbee",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__hobby_games__outdoor__hobby_games_frisbee__front__still__throwing_frisbee",
+      "name": "[standing | hobby_games | outdoor | hobby_games_frisbee | front | still] Throwing Frisbee (appear at random x)",
+      "state": "standing",
+      "category": "hobby_games",
+      "subCategory": "outdoor",
+      "group": "hobby_games_frisbee",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Throwing_Frisbee",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    }
+  ]
+}

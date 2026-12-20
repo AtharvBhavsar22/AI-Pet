@@ -147,10 +147,19 @@ export class AnimationPlayer {
    * Keep the lowest foot/toe bone on y = 0 every frame.
    * Works regardless of hips height in the clip, so he stands
    * properly on the blue floor line.
+   *
+   * FIX: If the root is elevated (e.g., hanging / teleported to y 5–10),
+   * do NOT pull him down to the floor.
    */
   private groundFeet(): void {
     const root = this.mixer.getRoot();
     if (!(root instanceof THREE.Object3D)) return;
+
+    // Skip grounding when the character is deliberately elevated
+    // (hanging behaviours, jumping, teleport to y > 0.5).
+    if (root.position.y > 0.5) {
+      return;
+    }
 
     root.updateMatrixWorld(true);
 

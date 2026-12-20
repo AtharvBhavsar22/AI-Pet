@@ -1,0 +1,103 @@
+# Water_behaviour.txt
+# ---------------------------------------------------------------------------
+# PACK        : Water_behaviour
+# GENERATED   : 6 behaviours
+# ID FORMAT   : <variant>__<state>__<category>__<subCategory>__<group>__<face>__<motion>__<clip>
+# FACE        : facing direction (front | left | right | back | front_right | front_left | back_right | back_left)
+# MOTION      : still (in place) | moving (translates across screen)
+# VARIANT     : at (no teleport_random — teleport uses fixed edge coordinates)
+# SOURCE      : water_move
+# EDGE        : ±21
+# EDGE_STOP   : ±14
+# PADDLE_SPEED: 4
+# SWIM_SPEED  : 5
+# IDLE SETTLE : Standing_Idle_Breathing
+# ---------------------------------------------------------------------------
+
+
+═══════════════════════════════════════════════════════════════
+GROUP: water_paddling
+  state=standing | category=water | subCategory=swim
+═══════════════════════════════════════════════════════════════
+
+  CLIP: paddling_right_to_left
+    variant   : at
+    face      : left
+    motion    : moving
+    direction : right_to_left
+    source    : water_move
+    steps     : 3
+    id        : at__standing__water__swim__water_paddling__left__moving__paddling_right_to_left
+
+  CLIP: paddling_left_to_right
+    variant   : at
+    face      : right
+    motion    : moving
+    direction : left_to_right
+    source    : water_move
+    steps     : 3
+    id        : at__standing__water__swim__water_paddling__right__moving__paddling_left_to_right
+
+═══════════════════════════════════════════════════════════════
+GROUP: water_swimming
+  state=standing | category=water | subCategory=swim
+═══════════════════════════════════════════════════════════════
+
+  CLIP: swimming_right_to_left
+    variant   : at
+    face      : left
+    motion    : moving
+    direction : right_to_left
+    source    : water_move
+    steps     : 3
+    id        : at__standing__water__swim__water_swimming__left__moving__swimming_right_to_left
+
+  CLIP: swimming_left_to_right
+    variant   : at
+    face      : right
+    motion    : moving
+    direction : left_to_right
+    source    : water_move
+    steps     : 3
+    id        : at__standing__water__swim__water_swimming__right__moving__swimming_left_to_right
+
+  CLIP: swimming_to_edge_left
+    variant   : at
+    face      : right
+    motion    : moving
+    direction : left_to_right
+    source    : water_move
+    steps     : 7
+    id        : at__standing__water__swim__water_swimming__right__moving__swimming_to_edge_left
+
+  CLIP: swimming_to_edge_right
+    variant   : at
+    face      : left
+    motion    : moving
+    direction : right_to_left
+    source    : water_move
+    steps     : 7
+    id        : at__standing__water__swim__water_swimming__left__moving__swimming_to_edge_right
+
+═══════════════════════════════════════════════════════════════
+SUMMARY
+═══════════════════════════════════════════════════════════════
+
+  Total behaviours : 6
+
+  By group:
+    water_paddling       2
+    water_swimming       4
+
+  By face:
+    left           3
+    right          3
+
+  By motion:
+    moving         6
+
+  By direction:
+    right_to_left  3
+    left_to_right  3
+
+  Idle settle clip: Standing_Idle_Breathing

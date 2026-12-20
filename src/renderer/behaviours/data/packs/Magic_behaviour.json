@@ -1,0 +1,1517 @@
+{
+  "defaultBehaviour": "at__standing__magic__casting__magic_casting__front__still__casting_spell",
+  "behaviours": [
+    {
+      "id": "at__standing__magic__casting__magic_casting__front__still__casting_spell",
+      "name": "[standing | magic | casting | magic_casting | front | still] Casting Spell (at current position)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "casting",
+      "group": "magic_casting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Casting_Spell",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__magic__casting__magic_casting__front__still__casting_spell",
+      "name": "[standing | magic | casting | magic_casting | front | still] Casting Spell (appear at random x)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "casting",
+      "group": "magic_casting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Casting_Spell",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__magic__casting__magic_casting__front__still__magic_spell_casting",
+      "name": "[standing | magic | casting | magic_casting | front | still] Magic Spell Casting (at current position)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "casting",
+      "group": "magic_casting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Magic_Spell_Casting",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__magic__casting__magic_casting__front__still__magic_spell_casting",
+      "name": "[standing | magic | casting | magic_casting | front | still] Magic Spell Casting (appear at random x)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "casting",
+      "group": "magic_casting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Magic_Spell_Casting",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__magic__casting__magic_casting__front__still__spell_casting_1",
+      "name": "[standing | magic | casting | magic_casting | front | still] Spell Casting 1 (at current position)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "casting",
+      "group": "magic_casting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Spell_Casting_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__magic__casting__magic_casting__front__still__spell_casting_1",
+      "name": "[standing | magic | casting | magic_casting | front | still] Spell Casting 1 (appear at random x)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "casting",
+      "group": "magic_casting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Spell_Casting_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__magic__casting__magic_casting__front__still__spell_casting_2",
+      "name": "[standing | magic | casting | magic_casting | front | still] Spell Casting 2 (at current position)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "casting",
+      "group": "magic_casting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Spell_Casting_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__magic__casting__magic_casting__front__still__spell_casting_2",
+      "name": "[standing | magic | casting | magic_casting | front | still] Spell Casting 2 (appear at random x)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "casting",
+      "group": "magic_casting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Spell_Casting_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__magic__casting__magic_casting__front__still__fireball_casting",
+      "name": "[standing | magic | casting | magic_casting | front | still] Fireball Casting (at current position)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "casting",
+      "group": "magic_casting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Fireball_Casting",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__magic__casting__magic_casting__front__still__fireball_casting",
+      "name": "[standing | magic | casting | magic_casting | front | still] Fireball Casting (appear at random x)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "casting",
+      "group": "magic_casting",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Fireball_Casting",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__magic__one_hand__magic_one_hand__front__still__standing_one_hand_spell_casting",
+      "name": "[standing | magic | one_hand | magic_one_hand | front | still] Standing One Hand Spell Casting (at current position)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "one_hand",
+      "group": "magic_one_hand",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Standing_One_Hand_Spell_Casting",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__magic__one_hand__magic_one_hand__front__still__standing_one_hand_spell_casting",
+      "name": "[standing | magic | one_hand | magic_one_hand | front | still] Standing One Hand Spell Casting (appear at random x)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "one_hand",
+      "group": "magic_one_hand",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_One_Hand_Spell_Casting",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__magic__one_hand__magic_one_hand__front__still__standing_one_hand_magic_attack_1",
+      "name": "[standing | magic | one_hand | magic_one_hand | front | still] Standing One Hand Magic Attack 1 (at current position)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "one_hand",
+      "group": "magic_one_hand",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Standing_One_Hand_Magic_Attack_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__magic__one_hand__magic_one_hand__front__still__standing_one_hand_magic_attack_1",
+      "name": "[standing | magic | one_hand | magic_one_hand | front | still] Standing One Hand Magic Attack 1 (appear at random x)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "one_hand",
+      "group": "magic_one_hand",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_One_Hand_Magic_Attack_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__magic__one_hand__magic_one_hand__front__still__standing_one_hand_magic_attack_2",
+      "name": "[standing | magic | one_hand | magic_one_hand | front | still] Standing One Hand Magic Attack 2 (at current position)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "one_hand",
+      "group": "magic_one_hand",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Standing_One_Hand_Magic_Attack_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__magic__one_hand__magic_one_hand__front__still__standing_one_hand_magic_attack_2",
+      "name": "[standing | magic | one_hand | magic_one_hand | front | still] Standing One Hand Magic Attack 2 (appear at random x)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "one_hand",
+      "group": "magic_one_hand",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_One_Hand_Magic_Attack_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__magic__one_hand__magic_one_hand__front__still__standing_one_hand_magic_attack_3",
+      "name": "[standing | magic | one_hand | magic_one_hand | front | still] Standing One Hand Magic Attack 3 (at current position)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "one_hand",
+      "group": "magic_one_hand",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Standing_One_Hand_Magic_Attack_3",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__magic__one_hand__magic_one_hand__front__still__standing_one_hand_magic_attack_3",
+      "name": "[standing | magic | one_hand | magic_one_hand | front | still] Standing One Hand Magic Attack 3 (appear at random x)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "one_hand",
+      "group": "magic_one_hand",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_One_Hand_Magic_Attack_3",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__magic__two_hand__magic_two_hand__front__still__standing_two_hand_spell_casting",
+      "name": "[standing | magic | two_hand | magic_two_hand | front | still] Standing Two Hand Spell Casting (at current position)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "two_hand",
+      "group": "magic_two_hand",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Standing_Two_Hand_Spell_Casting",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__magic__two_hand__magic_two_hand__front__still__standing_two_hand_spell_casting",
+      "name": "[standing | magic | two_hand | magic_two_hand | front | still] Standing Two Hand Spell Casting (appear at random x)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "two_hand",
+      "group": "magic_two_hand",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Two_Hand_Spell_Casting",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__magic__two_hand__magic_two_hand__front__still__two_hand_spell_casting",
+      "name": "[standing | magic | two_hand | magic_two_hand | front | still] Two Hand Spell Casting (at current position)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "two_hand",
+      "group": "magic_two_hand",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Two_Hand_Spell_Casting",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__magic__two_hand__magic_two_hand__front__still__two_hand_spell_casting",
+      "name": "[standing | magic | two_hand | magic_two_hand | front | still] Two Hand Spell Casting (appear at random x)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "two_hand",
+      "group": "magic_two_hand",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Two_Hand_Spell_Casting",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__magic__two_hand__magic_two_hand__front__still__standing_two_hand_magic_attack_1",
+      "name": "[standing | magic | two_hand | magic_two_hand | front | still] Standing Two Hand Magic Attack 1 (at current position)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "two_hand",
+      "group": "magic_two_hand",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Standing_Two_Hand_Magic_Attack_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__magic__two_hand__magic_two_hand__front__still__standing_two_hand_magic_attack_1",
+      "name": "[standing | magic | two_hand | magic_two_hand | front | still] Standing Two Hand Magic Attack 1 (appear at random x)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "two_hand",
+      "group": "magic_two_hand",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Two_Hand_Magic_Attack_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__magic__two_hand__magic_two_hand__front__still__standing_two_hand_magic_attack_2",
+      "name": "[standing | magic | two_hand | magic_two_hand | front | still] Standing Two Hand Magic Attack 2 (at current position)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "two_hand",
+      "group": "magic_two_hand",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Standing_Two_Hand_Magic_Attack_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__magic__two_hand__magic_two_hand__front__still__standing_two_hand_magic_attack_2",
+      "name": "[standing | magic | two_hand | magic_two_hand | front | still] Standing Two Hand Magic Attack 2 (appear at random x)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "two_hand",
+      "group": "magic_two_hand",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Two_Hand_Magic_Attack_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__magic__two_hand__magic_two_hand__front__still__standing_two_hand_magic_attack_3",
+      "name": "[standing | magic | two_hand | magic_two_hand | front | still] Standing Two Hand Magic Attack 3 (at current position)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "two_hand",
+      "group": "magic_two_hand",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Standing_Two_Hand_Magic_Attack_3",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__magic__two_hand__magic_two_hand__front__still__standing_two_hand_magic_attack_3",
+      "name": "[standing | magic | two_hand | magic_two_hand | front | still] Standing Two Hand Magic Attack 3 (appear at random x)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "two_hand",
+      "group": "magic_two_hand",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Two_Hand_Magic_Attack_3",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__magic__two_hand__magic_two_hand__front__still__standing_two_hand_magic_attack_4",
+      "name": "[standing | magic | two_hand | magic_two_hand | front | still] Standing Two Hand Magic Attack 4 (at current position)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "two_hand",
+      "group": "magic_two_hand",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Standing_Two_Hand_Magic_Attack_4",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__magic__two_hand__magic_two_hand__front__still__standing_two_hand_magic_attack_4",
+      "name": "[standing | magic | two_hand | magic_two_hand | front | still] Standing Two Hand Magic Attack 4 (appear at random x)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "two_hand",
+      "group": "magic_two_hand",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Two_Hand_Magic_Attack_4",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__magic__two_hand__magic_two_hand__front__still__standing_two_hand_magic_attack_5",
+      "name": "[standing | magic | two_hand | magic_two_hand | front | still] Standing Two Hand Magic Attack 5 (at current position)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "two_hand",
+      "group": "magic_two_hand",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Standing_Two_Hand_Magic_Attack_5",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__magic__two_hand__magic_two_hand__front__still__standing_two_hand_magic_attack_5",
+      "name": "[standing | magic | two_hand | magic_two_hand | front | still] Standing Two Hand Magic Attack 5 (appear at random x)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "two_hand",
+      "group": "magic_two_hand",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Two_Hand_Magic_Attack_5",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__magic__area__magic_area__front__still__standing_two_hand_area_magic_attack_1",
+      "name": "[standing | magic | area | magic_area | front | still] Standing Two Hand Area Magic Attack 1 (at current position)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "area",
+      "group": "magic_area",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Standing_Two_Hand_Area_Magic_Attack_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__magic__area__magic_area__front__still__standing_two_hand_area_magic_attack_1",
+      "name": "[standing | magic | area | magic_area | front | still] Standing Two Hand Area Magic Attack 1 (appear at random x)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "area",
+      "group": "magic_area",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Two_Hand_Area_Magic_Attack_1",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__magic__area__magic_area__front__still__standing_two_hand_area_magic_attack_2",
+      "name": "[standing | magic | area | magic_area | front | still] Standing Two Hand Area Magic Attack 2 (at current position)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "area",
+      "group": "magic_area",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Standing_Two_Hand_Area_Magic_Attack_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__magic__area__magic_area__front__still__standing_two_hand_area_magic_attack_2",
+      "name": "[standing | magic | area | magic_area | front | still] Standing Two Hand Area Magic Attack 2 (appear at random x)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "area",
+      "group": "magic_area",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Two_Hand_Area_Magic_Attack_2",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__magic__wide_arm__magic_wide_arm__front__still__wide_arm_spell_casting",
+      "name": "[standing | magic | wide_arm | magic_wide_arm | front | still] Wide Arm Spell Casting (at current position)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "wide_arm",
+      "group": "magic_wide_arm",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Wide_Arm_Spell_Casting",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__magic__wide_arm__magic_wide_arm__front__still__wide_arm_spell_casting",
+      "name": "[standing | magic | wide_arm | magic_wide_arm | front | still] Wide Arm Spell Casting (appear at random x)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "wide_arm",
+      "group": "magic_wide_arm",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Wide_Arm_Spell_Casting",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__magic__healing__magic_healing__front__still__magic_healing",
+      "name": "[standing | magic | healing | magic_healing | front | still] Magic Healing (at current position)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "healing",
+      "group": "magic_healing",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Magic_Healing",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__magic__healing__magic_healing__front__still__magic_healing",
+      "name": "[standing | magic | healing | magic_healing | front | still] Magic Healing (appear at random x)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "healing",
+      "group": "magic_healing",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Magic_Healing",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "at__standing__magic__music__magic_music__front__still__listening_to_music",
+      "name": "[standing | magic | music | magic_music | front | still] Listening To Music (at current position)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "music",
+      "group": "magic_music",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "at_position",
+      "steps": [
+        {
+          "type": "animate",
+          "animation": "Listening_To_Music",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    },
+    {
+      "id": "appear__standing__magic__music__magic_music__front__still__listening_to_music",
+      "name": "[standing | magic | music | magic_music | front | still] Listening To Music (appear at random x)",
+      "state": "standing",
+      "category": "magic",
+      "subCategory": "music",
+      "group": "magic_music",
+      "face": "front",
+      "motion": "still",
+      "rotation": 0,
+      "source": "appear_random",
+      "steps": [
+        {
+          "type": "teleport_random",
+          "xs": [
+            -13,
+            -10,
+            -5,
+            0,
+            5,
+            10,
+            13
+          ],
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "animate",
+          "animation": "Listening_To_Music",
+          "fill": "once",
+          "inPlace": true,
+          "movement": "stationary"
+        },
+        {
+          "type": "animate",
+          "animation": "Standing_Idle_Breathing",
+          "fill": "loop",
+          "inPlace": true,
+          "movement": "stationary",
+          "fade": 0.15
+        }
+      ]
+    }
+  ]
+}

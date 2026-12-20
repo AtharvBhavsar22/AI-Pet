@@ -1,0 +1,2339 @@
+# Combat_behaviour.txt
+# ---------------------------------------------------------------------------
+# PACK        : Combat_behaviour
+# GENERATED   : 334 behaviours
+# CLIPS       : 167 clips × (at_position + appear_random)
+# ID FORMAT   : <variant>__<state>__<category>__<subCategory>__<group>__<face>__<motion>__<clip>
+# FACE VALUES : front (0°)
+# MOTION      : still (in place)
+# ROTATION    : 0°
+# VARIANT     : at (no teleport) | appear (teleport_random xs [-13,-10,-5,0,5,10,13])
+# SOURCE      : at_position | appear_random
+# SETTLE CLIPS: standing → Standing_Idle_Breathing
+# DUPLICATES  : 0 skipped
+# ---------------------------------------------------------------------------
+
+
+═══════════════════════════════════════════════════════════════
+GROUP: combat_weapon_one_hand
+  state=standing | category=combat | subCategory=weapon_one_hand
+═══════════════════════════════════════════════════════════════
+
+  CLIP: One_Hand_Club_Fighting
+    animation : One_Hand_Club_Fighting
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__weapon_one_hand__combat_weapon_one_hand__front__still__one_hand_club_fighting
+        variant=at | source=at_position | steps=animate(One_Hand_Club_Fighting, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__weapon_one_hand__combat_weapon_one_hand__front__still__one_hand_club_fighting
+        variant=appear | source=appear_random | steps=teleport_random → animate(One_Hand_Club_Fighting, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: One_Hand_Sword_Fighting
+    animation : One_Hand_Sword_Fighting
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__weapon_one_hand__combat_weapon_one_hand__front__still__one_hand_sword_fighting
+        variant=at | source=at_position | steps=animate(One_Hand_Sword_Fighting, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__weapon_one_hand__combat_weapon_one_hand__front__still__one_hand_sword_fighting
+        variant=appear | source=appear_random | steps=teleport_random → animate(One_Hand_Sword_Fighting, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Sword_Fighting
+    animation : Sword_Fighting
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__weapon_one_hand__combat_weapon_one_hand__front__still__sword_fighting
+        variant=at | source=at_position | steps=animate(Sword_Fighting, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__weapon_one_hand__combat_weapon_one_hand__front__still__sword_fighting
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sword_Fighting, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: One_Hand_Sword_Death
+    animation : One_Hand_Sword_Death
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__weapon_one_hand__combat_weapon_one_hand__front__still__one_hand_sword_death
+        variant=at | source=at_position | steps=animate(One_Hand_Sword_Death, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__weapon_one_hand__combat_weapon_one_hand__front__still__one_hand_sword_death
+        variant=appear | source=appear_random | steps=teleport_random → animate(One_Hand_Sword_Death, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: combat_weapon_two_hand
+  state=standing | category=combat | subCategory=weapon_two_hand
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Two_Hand_Club_Fighting
+    animation : Two_Hand_Club_Fighting
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__weapon_two_hand__combat_weapon_two_hand__front__still__two_hand_club_fighting
+        variant=at | source=at_position | steps=animate(Two_Hand_Club_Fighting, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__weapon_two_hand__combat_weapon_two_hand__front__still__two_hand_club_fighting
+        variant=appear | source=appear_random | steps=teleport_random → animate(Two_Hand_Club_Fighting, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Two_Hand_Sword_Fighting
+    animation : Two_Hand_Sword_Fighting
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__weapon_two_hand__combat_weapon_two_hand__front__still__two_hand_sword_fighting
+        variant=at | source=at_position | steps=animate(Two_Hand_Sword_Fighting, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__weapon_two_hand__combat_weapon_two_hand__front__still__two_hand_sword_fighting
+        variant=appear | source=appear_random | steps=teleport_random → animate(Two_Hand_Sword_Fighting, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Two_Hand_Sword_Death
+    animation : Two_Hand_Sword_Death
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__weapon_two_hand__combat_weapon_two_hand__front__still__two_hand_sword_death
+        variant=at | source=at_position | steps=animate(Two_Hand_Sword_Death, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__weapon_two_hand__combat_weapon_two_hand__front__still__two_hand_sword_death
+        variant=appear | source=appear_random | steps=teleport_random → animate(Two_Hand_Sword_Death, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: combat_weapon_draw
+  state=standing | category=combat | subCategory=weapon_draw
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Drawing_Sword
+    animation : Drawing_Sword
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__weapon_draw__combat_weapon_draw__front__still__drawing_sword
+        variant=at | source=at_position | steps=animate(Drawing_Sword, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__weapon_draw__combat_weapon_draw__front__still__drawing_sword
+        variant=appear | source=appear_random | steps=teleport_random → animate(Drawing_Sword, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Drawing_Great_Sword_From_Back_Start
+    animation : Drawing_Great_Sword_From_Back_Start
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__weapon_draw__combat_weapon_draw__front__still__drawing_great_sword_from_back_start
+        variant=at | source=at_position | steps=animate(Drawing_Great_Sword_From_Back_Start, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__weapon_draw__combat_weapon_draw__front__still__drawing_great_sword_from_back_start
+        variant=appear | source=appear_random | steps=teleport_random → animate(Drawing_Great_Sword_From_Back_Start, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Drawing_Great_Sword_From_Back_End
+    animation : Drawing_Great_Sword_From_Back_End
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__weapon_draw__combat_weapon_draw__front__still__drawing_great_sword_from_back_end
+        variant=at | source=at_position | steps=animate(Drawing_Great_Sword_From_Back_End, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__weapon_draw__combat_weapon_draw__front__still__drawing_great_sword_from_back_end
+        variant=appear | source=appear_random | steps=teleport_random → animate(Drawing_Great_Sword_From_Back_End, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Sheathing_Sword_Inward
+    animation : Sheathing_Sword_Inward
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__weapon_draw__combat_weapon_draw__front__still__sheathing_sword_inward
+        variant=at | source=at_position | steps=animate(Sheathing_Sword_Inward, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__weapon_draw__combat_weapon_draw__front__still__sheathing_sword_inward
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sheathing_Sword_Inward, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Sheathing_Sword_Outward
+    animation : Sheathing_Sword_Outward
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__weapon_draw__combat_weapon_draw__front__still__sheathing_sword_outward
+        variant=at | source=at_position | steps=animate(Sheathing_Sword_Outward, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__weapon_draw__combat_weapon_draw__front__still__sheathing_sword_outward
+        variant=appear | source=appear_random | steps=teleport_random → animate(Sheathing_Sword_Outward, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: combat_weapon_attack
+  state=standing | category=combat | subCategory=weapon_attack
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Thrust_Slash
+    animation : Thrust_Slash
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__weapon_attack__combat_weapon_attack__front__still__thrust_slash
+        variant=at | source=at_position | steps=animate(Thrust_Slash, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__weapon_attack__combat_weapon_attack__front__still__thrust_slash
+        variant=appear | source=appear_random | steps=teleport_random → animate(Thrust_Slash, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Heavy_Weapon_Swing
+    animation : Heavy_Weapon_Swing
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__weapon_attack__combat_weapon_attack__front__still__heavy_weapon_swing
+        variant=at | source=at_position | steps=animate(Heavy_Weapon_Swing, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__weapon_attack__combat_weapon_attack__front__still__heavy_weapon_swing
+        variant=appear | source=appear_random | steps=teleport_random → animate(Heavy_Weapon_Swing, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Bayonet_Stabbing
+    animation : Bayonet_Stabbing
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__weapon_attack__combat_weapon_attack__front__still__bayonet_stabbing
+        variant=at | source=at_position | steps=animate(Bayonet_Stabbing, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__weapon_attack__combat_weapon_attack__front__still__bayonet_stabbing
+        variant=appear | source=appear_random | steps=teleport_random → animate(Bayonet_Stabbing, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Upward_Thrust_Strike
+    animation : Upward_Thrust_Strike
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__weapon_attack__combat_weapon_attack__front__still__upward_thrust_strike
+        variant=at | source=at_position | steps=animate(Upward_Thrust_Strike, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__weapon_attack__combat_weapon_attack__front__still__upward_thrust_strike
+        variant=appear | source=appear_random | steps=teleport_random → animate(Upward_Thrust_Strike, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Stabbing_1
+    animation : Stabbing_1
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__weapon_attack__combat_weapon_attack__front__still__stabbing_1
+        variant=at | source=at_position | steps=animate(Stabbing_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__weapon_attack__combat_weapon_attack__front__still__stabbing_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Stabbing_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Stabbing_2
+    animation : Stabbing_2
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__weapon_attack__combat_weapon_attack__front__still__stabbing_2
+        variant=at | source=at_position | steps=animate(Stabbing_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__weapon_attack__combat_weapon_attack__front__still__stabbing_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Stabbing_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Stabbing_3
+    animation : Stabbing_3
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__weapon_attack__combat_weapon_attack__front__still__stabbing_3
+        variant=at | source=at_position | steps=animate(Stabbing_3, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__weapon_attack__combat_weapon_attack__front__still__stabbing_3
+        variant=appear | source=appear_random | steps=teleport_random → animate(Stabbing_3, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: combat_weapon_dual
+  state=standing | category=combat | subCategory=weapon_dual
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Double_Dagger_Stabbing
+    animation : Double_Dagger_Stabbing
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__weapon_dual__combat_weapon_dual__front__still__double_dagger_stabbing
+        variant=at | source=at_position | steps=animate(Double_Dagger_Stabbing, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__weapon_dual__combat_weapon_dual__front__still__double_dagger_stabbing
+        variant=appear | source=appear_random | steps=teleport_random → animate(Double_Dagger_Stabbing, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Dual_Weapon_Fighting_Combo
+    animation : Dual_Weapon_Fighting_Combo
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__weapon_dual__combat_weapon_dual__front__still__dual_weapon_fighting_combo
+        variant=at | source=at_position | steps=animate(Dual_Weapon_Fighting_Combo, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__weapon_dual__combat_weapon_dual__front__still__dual_weapon_fighting_combo
+        variant=appear | source=appear_random | steps=teleport_random → animate(Dual_Weapon_Fighting_Combo, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: combat_block
+  state=standing | category=combat | subCategory=block
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Blocking
+    animation : Blocking
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__block__combat_block__front__still__blocking
+        variant=at | source=at_position | steps=animate(Blocking, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__block__combat_block__front__still__blocking
+        variant=appear | source=appear_random | steps=teleport_random → animate(Blocking, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Blocking_1
+    animation : Blocking_1
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__block__combat_block__front__still__blocking_1
+        variant=at | source=at_position | steps=animate(Blocking_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__block__combat_block__front__still__blocking_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Blocking_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Blocking_2
+    animation : Blocking_2
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__block__combat_block__front__still__blocking_2
+        variant=at | source=at_position | steps=animate(Blocking_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__block__combat_block__front__still__blocking_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Blocking_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Blocking_Counterattack
+    animation : Blocking_Counterattack
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__block__combat_block__front__still__blocking_counterattack
+        variant=at | source=at_position | steps=animate(Blocking_Counterattack, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__block__combat_block__front__still__blocking_counterattack
+        variant=appear | source=appear_random | steps=teleport_random → animate(Blocking_Counterattack, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Body_Defense_Block
+    animation : Body_Defense_Block
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__block__combat_block__front__still__body_defense_block
+        variant=at | source=at_position | steps=animate(Body_Defense_Block, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__block__combat_block__front__still__body_defense_block
+        variant=appear | source=appear_random | steps=teleport_random → animate(Body_Defense_Block, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Center_Block_1
+    animation : Center_Block_1
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__block__combat_block__front__still__center_block_1
+        variant=at | source=at_position | steps=animate(Center_Block_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__block__combat_block__front__still__center_block_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Center_Block_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Center_Block_2
+    animation : Center_Block_2
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__block__combat_block__front__still__center_block_2
+        variant=at | source=at_position | steps=animate(Center_Block_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__block__combat_block__front__still__center_block_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Center_Block_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Inward_Block
+    animation : Inward_Block
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__block__combat_block__front__still__inward_block
+        variant=at | source=at_position | steps=animate(Inward_Block, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__block__combat_block__front__still__inward_block
+        variant=appear | source=appear_random | steps=teleport_random → animate(Inward_Block, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Outward_Block
+    animation : Outward_Block
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__block__combat_block__front__still__outward_block
+        variant=at | source=at_position | steps=animate(Outward_Block, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__block__combat_block__front__still__outward_block
+        variant=appear | source=appear_random | steps=teleport_random → animate(Outward_Block, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Left_Block_1
+    animation : Left_Block_1
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__block__combat_block__front__still__left_block_1
+        variant=at | source=at_position | steps=animate(Left_Block_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__block__combat_block__front__still__left_block_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Left_Block_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Left_Block_2
+    animation : Left_Block_2
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__block__combat_block__front__still__left_block_2
+        variant=at | source=at_position | steps=animate(Left_Block_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__block__combat_block__front__still__left_block_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Left_Block_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Right_Block_1
+    animation : Right_Block_1
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__block__combat_block__front__still__right_block_1
+        variant=at | source=at_position | steps=animate(Right_Block_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__block__combat_block__front__still__right_block_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Right_Block_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Right_Block_2
+    animation : Right_Block_2
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__block__combat_block__front__still__right_block_2
+        variant=at | source=at_position | steps=animate(Right_Block_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__block__combat_block__front__still__right_block_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Right_Block_2, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: combat_dodge
+  state=standing | category=combat | subCategory=dodge
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Dodging_1
+    animation : Dodging_1
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__dodge__combat_dodge__front__still__dodging_1
+        variant=at | source=at_position | steps=animate(Dodging_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__dodge__combat_dodge__front__still__dodging_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Dodging_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Dodging_2
+    animation : Dodging_2
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__dodge__combat_dodge__front__still__dodging_2
+        variant=at | source=at_position | steps=animate(Dodging_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__dodge__combat_dodge__front__still__dodging_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Dodging_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Dodging_3
+    animation : Dodging_3
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__dodge__combat_dodge__front__still__dodging_3
+        variant=at | source=at_position | steps=animate(Dodging_3, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__dodge__combat_dodge__front__still__dodging_3
+        variant=appear | source=appear_random | steps=teleport_random → animate(Dodging_3, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Backward_Dodge
+    animation : Backward_Dodge
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__dodge__combat_dodge__front__still__backward_dodge
+        variant=at | source=at_position | steps=animate(Backward_Dodge, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__dodge__combat_dodge__front__still__backward_dodge
+        variant=appear | source=appear_random | steps=teleport_random → animate(Backward_Dodge, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Right_Side_Dodge
+    animation : Right_Side_Dodge
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__dodge__combat_dodge__front__still__right_side_dodge
+        variant=at | source=at_position | steps=animate(Right_Side_Dodge, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__dodge__combat_dodge__front__still__right_side_dodge
+        variant=appear | source=appear_random | steps=teleport_random → animate(Right_Side_Dodge, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Cross_Jump
+    animation : Cross_Jump
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__dodge__combat_dodge__front__still__cross_jump
+        variant=at | source=at_position | steps=animate(Cross_Jump, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__dodge__combat_dodge__front__still__cross_jump
+        variant=appear | source=appear_random | steps=teleport_random → animate(Cross_Jump, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Rotating_Cross_Jump
+    animation : Rotating_Cross_Jump
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__dodge__combat_dodge__front__still__rotating_cross_jump
+        variant=at | source=at_position | steps=animate(Rotating_Cross_Jump, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__dodge__combat_dodge__front__still__rotating_cross_jump
+        variant=appear | source=appear_random | steps=teleport_random → animate(Rotating_Cross_Jump, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: combat_grapple
+  state=standing | category=combat | subCategory=grapple
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Grab_And_Slam
+    animation : Grab_And_Slam
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__grapple__combat_grapple__front__still__grab_and_slam
+        variant=at | source=at_position | steps=animate(Grab_And_Slam, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__grapple__combat_grapple__front__still__grab_and_slam
+        variant=appear | source=appear_random | steps=teleport_random → animate(Grab_And_Slam, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Hell_Slammer_Combo_1
+    animation : Hell_Slammer_Combo_1
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__grapple__combat_grapple__front__still__hell_slammer_combo_1
+        variant=at | source=at_position | steps=animate(Hell_Slammer_Combo_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__grapple__combat_grapple__front__still__hell_slammer_combo_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Hell_Slammer_Combo_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Hell_Slammer_Combo_2
+    animation : Hell_Slammer_Combo_2
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__grapple__combat_grapple__front__still__hell_slammer_combo_2
+        variant=at | source=at_position | steps=animate(Hell_Slammer_Combo_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__grapple__combat_grapple__front__still__hell_slammer_combo_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Hell_Slammer_Combo_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Shoulder_Impact_And_Fall
+    animation : Shoulder_Impact_And_Fall
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__grapple__combat_grapple__front__still__shoulder_impact_and_fall
+        variant=at | source=at_position | steps=animate(Shoulder_Impact_And_Fall, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__grapple__combat_grapple__front__still__shoulder_impact_and_fall
+        variant=appear | source=appear_random | steps=teleport_random → animate(Shoulder_Impact_And_Fall, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Smashing_Attack
+    animation : Smashing_Attack
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__grapple__combat_grapple__front__still__smashing_attack
+        variant=at | source=at_position | steps=animate(Smashing_Attack, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__grapple__combat_grapple__front__still__smashing_attack
+        variant=appear | source=appear_random | steps=teleport_random → animate(Smashing_Attack, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Leg_Sweep_And_Fall
+    animation : Leg_Sweep_And_Fall
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__grapple__combat_grapple__front__still__leg_sweep_and_fall
+        variant=at | source=at_position | steps=animate(Leg_Sweep_And_Fall, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__grapple__combat_grapple__front__still__leg_sweep_and_fall
+        variant=appear | source=appear_random | steps=teleport_random → animate(Leg_Sweep_And_Fall, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Double_Leg_Takedown_Attacker_1
+    animation : Double_Leg_Takedown_Attacker_1
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__grapple__combat_grapple__front__still__double_leg_takedown_attacker_1
+        variant=at | source=at_position | steps=animate(Double_Leg_Takedown_Attacker_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__grapple__combat_grapple__front__still__double_leg_takedown_attacker_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Double_Leg_Takedown_Attacker_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Double_Leg_Takedown_Attacker_2
+    animation : Double_Leg_Takedown_Attacker_2
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__grapple__combat_grapple__front__still__double_leg_takedown_attacker_2
+        variant=at | source=at_position | steps=animate(Double_Leg_Takedown_Attacker_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__grapple__combat_grapple__front__still__double_leg_takedown_attacker_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Double_Leg_Takedown_Attacker_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Double_Leg_Takedown_Victim_1
+    animation : Double_Leg_Takedown_Victim_1
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__grapple__combat_grapple__front__still__double_leg_takedown_victim_1
+        variant=at | source=at_position | steps=animate(Double_Leg_Takedown_Victim_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__grapple__combat_grapple__front__still__double_leg_takedown_victim_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Double_Leg_Takedown_Victim_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Double_Leg_Takedown_Victim_2
+    animation : Double_Leg_Takedown_Victim_2
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__grapple__combat_grapple__front__still__double_leg_takedown_victim_2
+        variant=at | source=at_position | steps=animate(Double_Leg_Takedown_Victim_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__grapple__combat_grapple__front__still__double_leg_takedown_victim_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Double_Leg_Takedown_Victim_2, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: combat_punch
+  state=standing | category=combat | subCategory=punch
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Punch_Combo_1
+    animation : Punch_Combo_1
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__punch__combat_punch__front__still__punch_combo_1
+        variant=at | source=at_position | steps=animate(Punch_Combo_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__punch__combat_punch__front__still__punch_combo_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Punch_Combo_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Punch_Combo_2
+    animation : Punch_Combo_2
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__punch__combat_punch__front__still__punch_combo_2
+        variant=at | source=at_position | steps=animate(Punch_Combo_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__punch__combat_punch__front__still__punch_combo_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Punch_Combo_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Cross_Punch
+    animation : Cross_Punch
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__punch__combat_punch__front__still__cross_punch
+        variant=at | source=at_position | steps=animate(Cross_Punch, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__punch__combat_punch__front__still__cross_punch
+        variant=appear | source=appear_random | steps=teleport_random → animate(Cross_Punch, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Hook_Punch_1
+    animation : Hook_Punch_1
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__punch__combat_punch__front__still__hook_punch_1
+        variant=at | source=at_position | steps=animate(Hook_Punch_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__punch__combat_punch__front__still__hook_punch_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Hook_Punch_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Hook_Punch_2
+    animation : Hook_Punch_2
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__punch__combat_punch__front__still__hook_punch_2
+        variant=at | source=at_position | steps=animate(Hook_Punch_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__punch__combat_punch__front__still__hook_punch_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Hook_Punch_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Hook_Punch_3
+    animation : Hook_Punch_3
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__punch__combat_punch__front__still__hook_punch_3
+        variant=at | source=at_position | steps=animate(Hook_Punch_3, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__punch__combat_punch__front__still__hook_punch_3
+        variant=appear | source=appear_random | steps=teleport_random → animate(Hook_Punch_3, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Hook_Punch_4
+    animation : Hook_Punch_4
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__punch__combat_punch__front__still__hook_punch_4
+        variant=at | source=at_position | steps=animate(Hook_Punch_4, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__punch__combat_punch__front__still__hook_punch_4
+        variant=appear | source=appear_random | steps=teleport_random → animate(Hook_Punch_4, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Hook_Punch_5
+    animation : Hook_Punch_5
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__punch__combat_punch__front__still__hook_punch_5
+        variant=at | source=at_position | steps=animate(Hook_Punch_5, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__punch__combat_punch__front__still__hook_punch_5
+        variant=appear | source=appear_random | steps=teleport_random → animate(Hook_Punch_5, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Hook_Punch_6
+    animation : Hook_Punch_6
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__punch__combat_punch__front__still__hook_punch_6
+        variant=at | source=at_position | steps=animate(Hook_Punch_6, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__punch__combat_punch__front__still__hook_punch_6
+        variant=appear | source=appear_random | steps=teleport_random → animate(Hook_Punch_6, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Hook_Punch_7
+    animation : Hook_Punch_7
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__punch__combat_punch__front__still__hook_punch_7
+        variant=at | source=at_position | steps=animate(Hook_Punch_7, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__punch__combat_punch__front__still__hook_punch_7
+        variant=appear | source=appear_random | steps=teleport_random → animate(Hook_Punch_7, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Right_Hook_Punch
+    animation : Right_Hook_Punch
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__punch__combat_punch__front__still__right_hook_punch
+        variant=at | source=at_position | steps=animate(Right_Hook_Punch, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__punch__combat_punch__front__still__right_hook_punch
+        variant=appear | source=appear_random | steps=teleport_random → animate(Right_Hook_Punch, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Jab_Cross_1
+    animation : Jab_Cross_1
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__punch__combat_punch__front__still__jab_cross_1
+        variant=at | source=at_position | steps=animate(Jab_Cross_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__punch__combat_punch__front__still__jab_cross_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Jab_Cross_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Jab_Cross_2
+    animation : Jab_Cross_2
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__punch__combat_punch__front__still__jab_cross_2
+        variant=at | source=at_position | steps=animate(Jab_Cross_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__punch__combat_punch__front__still__jab_cross_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Jab_Cross_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Jab_Cross_3
+    animation : Jab_Cross_3
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__punch__combat_punch__front__still__jab_cross_3
+        variant=at | source=at_position | steps=animate(Jab_Cross_3, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__punch__combat_punch__front__still__jab_cross_3
+        variant=appear | source=appear_random | steps=teleport_random → animate(Jab_Cross_3, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Lead_Jab_1
+    animation : Lead_Jab_1
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__punch__combat_punch__front__still__lead_jab_1
+        variant=at | source=at_position | steps=animate(Lead_Jab_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__punch__combat_punch__front__still__lead_jab_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Lead_Jab_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Lead_Jab_2
+    animation : Lead_Jab_2
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__punch__combat_punch__front__still__lead_jab_2
+        variant=at | source=at_position | steps=animate(Lead_Jab_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__punch__combat_punch__front__still__lead_jab_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Lead_Jab_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Lead_Jab_3
+    animation : Lead_Jab_3
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__punch__combat_punch__front__still__lead_jab_3
+        variant=at | source=at_position | steps=animate(Lead_Jab_3, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__punch__combat_punch__front__still__lead_jab_3
+        variant=appear | source=appear_random | steps=teleport_random → animate(Lead_Jab_3, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Lead_Jab_4
+    animation : Lead_Jab_4
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__punch__combat_punch__front__still__lead_jab_4
+        variant=at | source=at_position | steps=animate(Lead_Jab_4, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__punch__combat_punch__front__still__lead_jab_4
+        variant=appear | source=appear_random | steps=teleport_random → animate(Lead_Jab_4, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Lead_Jab_5
+    animation : Lead_Jab_5
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__punch__combat_punch__front__still__lead_jab_5
+        variant=at | source=at_position | steps=animate(Lead_Jab_5, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__punch__combat_punch__front__still__lead_jab_5
+        variant=appear | source=appear_random | steps=teleport_random → animate(Lead_Jab_5, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Lead_Jab_6
+    animation : Lead_Jab_6
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__punch__combat_punch__front__still__lead_jab_6
+        variant=at | source=at_position | steps=animate(Lead_Jab_6, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__punch__combat_punch__front__still__lead_jab_6
+        variant=appear | source=appear_random | steps=teleport_random → animate(Lead_Jab_6, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Body_Jab_Cross_1
+    animation : Body_Jab_Cross_1
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__punch__combat_punch__front__still__body_jab_cross_1
+        variant=at | source=at_position | steps=animate(Body_Jab_Cross_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__punch__combat_punch__front__still__body_jab_cross_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Body_Jab_Cross_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Body_Jab_Cross_2
+    animation : Body_Jab_Cross_2
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__punch__combat_punch__front__still__body_jab_cross_2
+        variant=at | source=at_position | steps=animate(Body_Jab_Cross_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__punch__combat_punch__front__still__body_jab_cross_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Body_Jab_Cross_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Body_Jab_Cross_3
+    animation : Body_Jab_Cross_3
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__punch__combat_punch__front__still__body_jab_cross_3
+        variant=at | source=at_position | steps=animate(Body_Jab_Cross_3, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__punch__combat_punch__front__still__body_jab_cross_3
+        variant=appear | source=appear_random | steps=teleport_random → animate(Body_Jab_Cross_3, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Uppercut_Punch
+    animation : Uppercut_Punch
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__punch__combat_punch__front__still__uppercut_punch
+        variant=at | source=at_position | steps=animate(Uppercut_Punch, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__punch__combat_punch__front__still__uppercut_punch
+        variant=appear | source=appear_random | steps=teleport_random → animate(Uppercut_Punch, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Four_Punch_Combo
+    animation : Four_Punch_Combo
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__punch__combat_punch__front__still__four_punch_combo
+        variant=at | source=at_position | steps=animate(Four_Punch_Combo, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__punch__combat_punch__front__still__four_punch_combo
+        variant=appear | source=appear_random | steps=teleport_random → animate(Four_Punch_Combo, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Punching_1
+    animation : Punching_1
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__punch__combat_punch__front__still__punching_1
+        variant=at | source=at_position | steps=animate(Punching_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__punch__combat_punch__front__still__punching_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Punching_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Punching_2
+    animation : Punching_2
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__punch__combat_punch__front__still__punching_2
+        variant=at | source=at_position | steps=animate(Punching_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__punch__combat_punch__front__still__punching_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Punching_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Punching_3
+    animation : Punching_3
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__punch__combat_punch__front__still__punching_3
+        variant=at | source=at_position | steps=animate(Punching_3, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__punch__combat_punch__front__still__punching_3
+        variant=appear | source=appear_random | steps=teleport_random → animate(Punching_3, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Punching_4
+    animation : Punching_4
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__punch__combat_punch__front__still__punching_4
+        variant=at | source=at_position | steps=animate(Punching_4, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__punch__combat_punch__front__still__punching_4
+        variant=appear | source=appear_random | steps=teleport_random → animate(Punching_4, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Punching_Bag_Workout
+    animation : Punching_Bag_Workout
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__punch__combat_punch__front__still__punching_bag_workout
+        variant=at | source=at_position | steps=animate(Punching_Bag_Workout, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__punch__combat_punch__front__still__punching_bag_workout
+        variant=appear | source=appear_random | steps=teleport_random → animate(Punching_Bag_Workout, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Fist_Fighting_Combo_1
+    animation : Fist_Fighting_Combo_1
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__punch__combat_punch__front__still__fist_fighting_combo_1
+        variant=at | source=at_position | steps=animate(Fist_Fighting_Combo_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__punch__combat_punch__front__still__fist_fighting_combo_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Fist_Fighting_Combo_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Fist_Fighting_Combo_2
+    animation : Fist_Fighting_Combo_2
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__punch__combat_punch__front__still__fist_fighting_combo_2
+        variant=at | source=at_position | steps=animate(Fist_Fighting_Combo_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__punch__combat_punch__front__still__fist_fighting_combo_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Fist_Fighting_Combo_2, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: combat_elbow
+  state=standing | category=combat | subCategory=elbow
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Elbow_Strike
+    animation : Elbow_Strike
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__elbow__combat_elbow__front__still__elbow_strike
+        variant=at | source=at_position | steps=animate(Elbow_Strike, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__elbow__combat_elbow__front__still__elbow_strike
+        variant=appear | source=appear_random | steps=teleport_random → animate(Elbow_Strike, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Elbow_Punch_Combo
+    animation : Elbow_Punch_Combo
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__elbow__combat_elbow__front__still__elbow_punch_combo
+        variant=at | source=at_position | steps=animate(Elbow_Punch_Combo, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__elbow__combat_elbow__front__still__elbow_punch_combo
+        variant=appear | source=appear_random | steps=teleport_random → animate(Elbow_Punch_Combo, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Elbow_To_Uppercut_Combo
+    animation : Elbow_To_Uppercut_Combo
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__elbow__combat_elbow__front__still__elbow_to_uppercut_combo
+        variant=at | source=at_position | steps=animate(Elbow_To_Uppercut_Combo, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__elbow__combat_elbow__front__still__elbow_to_uppercut_combo
+        variant=appear | source=appear_random | steps=teleport_random → animate(Elbow_To_Uppercut_Combo, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Jab_To_Elbow_Combo
+    animation : Jab_To_Elbow_Combo
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__elbow__combat_elbow__front__still__jab_to_elbow_combo
+        variant=at | source=at_position | steps=animate(Jab_To_Elbow_Combo, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__elbow__combat_elbow__front__still__jab_to_elbow_combo
+        variant=appear | source=appear_random | steps=teleport_random → animate(Jab_To_Elbow_Combo, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Punch_To_Elbow_Combo
+    animation : Punch_To_Elbow_Combo
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__elbow__combat_elbow__front__still__punch_to_elbow_combo
+        variant=at | source=at_position | steps=animate(Punch_To_Elbow_Combo, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__elbow__combat_elbow__front__still__punch_to_elbow_combo
+        variant=appear | source=appear_random | steps=teleport_random → animate(Punch_To_Elbow_Combo, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Uppercut_To_Jab_Combo
+    animation : Uppercut_To_Jab_Combo
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__elbow__combat_elbow__front__still__uppercut_to_jab_combo
+        variant=at | source=at_position | steps=animate(Uppercut_To_Jab_Combo, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__elbow__combat_elbow__front__still__uppercut_to_jab_combo
+        variant=appear | source=appear_random | steps=teleport_random → animate(Uppercut_To_Jab_Combo, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Knee_Strikes_To_Uppercut_Combo
+    animation : Knee_Strikes_To_Uppercut_Combo
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__elbow__combat_elbow__front__still__knee_strikes_to_uppercut_combo
+        variant=at | source=at_position | steps=animate(Knee_Strikes_To_Uppercut_Combo, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__elbow__combat_elbow__front__still__knee_strikes_to_uppercut_combo
+        variant=appear | source=appear_random | steps=teleport_random → animate(Knee_Strikes_To_Uppercut_Combo, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: combat_knee
+  state=standing | category=combat | subCategory=knee
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Knee_Strike
+    animation : Knee_Strike
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__knee__combat_knee__front__still__knee_strike
+        variant=at | source=at_position | steps=animate(Knee_Strike, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__knee__combat_knee__front__still__knee_strike
+        variant=appear | source=appear_random | steps=teleport_random → animate(Knee_Strike, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Lead_Knee_Kick
+    animation : Lead_Knee_Kick
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__knee__combat_knee__front__still__lead_knee_kick
+        variant=at | source=at_position | steps=animate(Lead_Knee_Kick, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__knee__combat_knee__front__still__lead_knee_kick
+        variant=appear | source=appear_random | steps=teleport_random → animate(Lead_Knee_Kick, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Flying_Knee_To_Punch_Combo
+    animation : Flying_Knee_To_Punch_Combo
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__knee__combat_knee__front__still__flying_knee_to_punch_combo
+        variant=at | source=at_position | steps=animate(Flying_Knee_To_Punch_Combo, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__knee__combat_knee__front__still__flying_knee_to_punch_combo
+        variant=appear | source=appear_random | steps=teleport_random → animate(Flying_Knee_To_Punch_Combo, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: combat_body_strike
+  state=standing | category=combat | subCategory=body_strike
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Headbutt_Strike
+    animation : Headbutt_Strike
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__body_strike__combat_body_strike__front__still__headbutt_strike
+        variant=at | source=at_position | steps=animate(Headbutt_Strike, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__body_strike__combat_body_strike__front__still__headbutt_strike
+        variant=appear | source=appear_random | steps=teleport_random → animate(Headbutt_Strike, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Stomach_Impact
+    animation : Stomach_Impact
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__body_strike__combat_body_strike__front__still__stomach_impact
+        variant=at | source=at_position | steps=animate(Stomach_Impact, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__body_strike__combat_body_strike__front__still__stomach_impact
+        variant=appear | source=appear_random | steps=teleport_random → animate(Stomach_Impact, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: combat_kick
+  state=standing | category=combat | subCategory=kick
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Drop_Kick
+    animation : Drop_Kick
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__kick__combat_kick__front__still__drop_kick
+        variant=at | source=at_position | steps=animate(Drop_Kick, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__kick__combat_kick__front__still__drop_kick
+        variant=appear | source=appear_random | steps=teleport_random → animate(Drop_Kick, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Flip_Kick_1
+    animation : Flip_Kick_1
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__kick__combat_kick__front__still__flip_kick_1
+        variant=at | source=at_position | steps=animate(Flip_Kick_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__kick__combat_kick__front__still__flip_kick_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Flip_Kick_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Flip_Kick_2
+    animation : Flip_Kick_2
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__kick__combat_kick__front__still__flip_kick_2
+        variant=at | source=at_position | steps=animate(Flip_Kick_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__kick__combat_kick__front__still__flip_kick_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Flip_Kick_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Flying_Bicycle_Kick
+    animation : Flying_Bicycle_Kick
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__kick__combat_kick__front__still__flying_bicycle_kick
+        variant=at | source=at_position | steps=animate(Flying_Bicycle_Kick, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__kick__combat_kick__front__still__flying_bicycle_kick
+        variant=appear | source=appear_random | steps=teleport_random → animate(Flying_Bicycle_Kick, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Flying_Kick
+    animation : Flying_Kick
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__kick__combat_kick__front__still__flying_kick
+        variant=at | source=at_position | steps=animate(Flying_Kick, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__kick__combat_kick__front__still__flying_kick
+        variant=appear | source=appear_random | steps=teleport_random → animate(Flying_Kick, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Hurricane_Kick
+    animation : Hurricane_Kick
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__kick__combat_kick__front__still__hurricane_kick
+        variant=at | source=at_position | steps=animate(Hurricane_Kick, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__kick__combat_kick__front__still__hurricane_kick
+        variant=appear | source=appear_random | steps=teleport_random → animate(Hurricane_Kick, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Inside_Crescent_Kick
+    animation : Inside_Crescent_Kick
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__kick__combat_kick__front__still__inside_crescent_kick
+        variant=at | source=at_position | steps=animate(Inside_Crescent_Kick, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__kick__combat_kick__front__still__inside_crescent_kick
+        variant=appear | source=appear_random | steps=teleport_random → animate(Inside_Crescent_Kick, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Roundhouse_Kick_1
+    animation : Roundhouse_Kick_1
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__kick__combat_kick__front__still__roundhouse_kick_1
+        variant=at | source=at_position | steps=animate(Roundhouse_Kick_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__kick__combat_kick__front__still__roundhouse_kick_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Roundhouse_Kick_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Roundhouse_Kick_2
+    animation : Roundhouse_Kick_2
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__kick__combat_kick__front__still__roundhouse_kick_2
+        variant=at | source=at_position | steps=animate(Roundhouse_Kick_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__kick__combat_kick__front__still__roundhouse_kick_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Roundhouse_Kick_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Side_Kick
+    animation : Side_Kick
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__kick__combat_kick__front__still__side_kick
+        variant=at | source=at_position | steps=animate(Side_Kick, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__kick__combat_kick__front__still__side_kick
+        variant=appear | source=appear_random | steps=teleport_random → animate(Side_Kick, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Spinning_Flip_Kick
+    animation : Spinning_Flip_Kick
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__kick__combat_kick__front__still__spinning_flip_kick
+        variant=at | source=at_position | steps=animate(Spinning_Flip_Kick, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__kick__combat_kick__front__still__spinning_flip_kick
+        variant=appear | source=appear_random | steps=teleport_random → animate(Spinning_Flip_Kick, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Kicking_1
+    animation : Kicking_1
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__kick__combat_kick__front__still__kicking_1
+        variant=at | source=at_position | steps=animate(Kicking_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__kick__combat_kick__front__still__kicking_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Kicking_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Kicking_2
+    animation : Kicking_2
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__kick__combat_kick__front__still__kicking_2
+        variant=at | source=at_position | steps=animate(Kicking_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__kick__combat_kick__front__still__kicking_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Kicking_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Kicking_3
+    animation : Kicking_3
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__kick__combat_kick__front__still__kicking_3
+        variant=at | source=at_position | steps=animate(Kicking_3, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__kick__combat_kick__front__still__kicking_3
+        variant=appear | source=appear_random | steps=teleport_random → animate(Kicking_3, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Kicking_4
+    animation : Kicking_4
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__kick__combat_kick__front__still__kicking_4
+        variant=at | source=at_position | steps=animate(Kicking_4, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__kick__combat_kick__front__still__kicking_4
+        variant=appear | source=appear_random | steps=teleport_random → animate(Kicking_4, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Kicking_5
+    animation : Kicking_5
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__kick__combat_kick__front__still__kicking_5
+        variant=at | source=at_position | steps=animate(Kicking_5, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__kick__combat_kick__front__still__kicking_5
+        variant=appear | source=appear_random | steps=teleport_random → animate(Kicking_5, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Kicking_6
+    animation : Kicking_6
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__kick__combat_kick__front__still__kicking_6
+        variant=at | source=at_position | steps=animate(Kicking_6, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__kick__combat_kick__front__still__kicking_6
+        variant=appear | source=appear_random | steps=teleport_random → animate(Kicking_6, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Kicking_7
+    animation : Kicking_7
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__kick__combat_kick__front__still__kicking_7
+        variant=at | source=at_position | steps=animate(Kicking_7, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__kick__combat_kick__front__still__kicking_7
+        variant=appear | source=appear_random | steps=teleport_random → animate(Kicking_7, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Kicking_8
+    animation : Kicking_8
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__kick__combat_kick__front__still__kicking_8
+        variant=at | source=at_position | steps=animate(Kicking_8, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__kick__combat_kick__front__still__kicking_8
+        variant=appear | source=appear_random | steps=teleport_random → animate(Kicking_8, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Kicking_9
+    animation : Kicking_9
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__kick__combat_kick__front__still__kicking_9
+        variant=at | source=at_position | steps=animate(Kicking_9, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__kick__combat_kick__front__still__kicking_9
+        variant=appear | source=appear_random | steps=teleport_random → animate(Kicking_9, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Kicking_10
+    animation : Kicking_10
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__kick__combat_kick__front__still__kicking_10
+        variant=at | source=at_position | steps=animate(Kicking_10, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__kick__combat_kick__front__still__kicking_10
+        variant=appear | source=appear_random | steps=teleport_random → animate(Kicking_10, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Kicking_11
+    animation : Kicking_11
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__kick__combat_kick__front__still__kicking_11
+        variant=at | source=at_position | steps=animate(Kicking_11, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__kick__combat_kick__front__still__kicking_11
+        variant=appear | source=appear_random | steps=teleport_random → animate(Kicking_11, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: combat_kick_groin
+  state=standing | category=combat | subCategory=kick_groin
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Groin_Kick_1
+    animation : Groin_Kick_1
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__kick_groin__combat_kick_groin__front__still__groin_kick_1
+        variant=at | source=at_position | steps=animate(Groin_Kick_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__kick_groin__combat_kick_groin__front__still__groin_kick_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Groin_Kick_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Groin_Kick_2
+    animation : Groin_Kick_2
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__kick_groin__combat_kick_groin__front__still__groin_kick_2
+        variant=at | source=at_position | steps=animate(Groin_Kick_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__kick_groin__combat_kick_groin__front__still__groin_kick_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Groin_Kick_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Groin_Kick_3
+    animation : Groin_Kick_3
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__kick_groin__combat_kick_groin__front__still__groin_kick_3
+        variant=at | source=at_position | steps=animate(Groin_Kick_3, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__kick_groin__combat_kick_groin__front__still__groin_kick_3
+        variant=appear | source=appear_random | steps=teleport_random → animate(Groin_Kick_3, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Groin_Kick_4
+    animation : Groin_Kick_4
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__kick_groin__combat_kick_groin__front__still__groin_kick_4
+        variant=at | source=at_position | steps=animate(Groin_Kick_4, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__kick_groin__combat_kick_groin__front__still__groin_kick_4
+        variant=appear | source=appear_random | steps=teleport_random → animate(Groin_Kick_4, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: combat_sweep
+  state=standing | category=combat | subCategory=sweep
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Leg_Sweep_1
+    animation : Leg_Sweep_1
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__sweep__combat_sweep__front__still__leg_sweep_1
+        variant=at | source=at_position | steps=animate(Leg_Sweep_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__sweep__combat_sweep__front__still__leg_sweep_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Leg_Sweep_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Leg_Sweep_2
+    animation : Leg_Sweep_2
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__sweep__combat_sweep__front__still__leg_sweep_2
+        variant=at | source=at_position | steps=animate(Leg_Sweep_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__sweep__combat_sweep__front__still__leg_sweep_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Leg_Sweep_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Leg_Sweep_3
+    animation : Leg_Sweep_3
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__sweep__combat_sweep__front__still__leg_sweep_3
+        variant=at | source=at_position | steps=animate(Leg_Sweep_3, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__sweep__combat_sweep__front__still__leg_sweep_3
+        variant=appear | source=appear_random | steps=teleport_random → animate(Leg_Sweep_3, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Leg_Sweep_4
+    animation : Leg_Sweep_4
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__sweep__combat_sweep__front__still__leg_sweep_4
+        variant=at | source=at_position | steps=animate(Leg_Sweep_4, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__sweep__combat_sweep__front__still__leg_sweep_4
+        variant=appear | source=appear_random | steps=teleport_random → animate(Leg_Sweep_4, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Leg_Sweep_5
+    animation : Leg_Sweep_5
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__sweep__combat_sweep__front__still__leg_sweep_5
+        variant=at | source=at_position | steps=animate(Leg_Sweep_5, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__sweep__combat_sweep__front__still__leg_sweep_5
+        variant=appear | source=appear_random | steps=teleport_random → animate(Leg_Sweep_5, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: combat_mma
+  state=standing | category=combat | subCategory=mma
+═══════════════════════════════════════════════════════════════
+
+  CLIP: MMA_Combat_Stance
+    animation : MMA_Combat_Stance
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__mma__combat_mma__front__still__mma_combat_stance
+        variant=at | source=at_position | steps=animate(MMA_Combat_Stance, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__mma__combat_mma__front__still__mma_combat_stance
+        variant=appear | source=appear_random | steps=teleport_random → animate(MMA_Combat_Stance, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: MMA_Kick_1
+    animation : MMA_Kick_1
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__mma__combat_mma__front__still__mma_kick_1
+        variant=at | source=at_position | steps=animate(MMA_Kick_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__mma__combat_mma__front__still__mma_kick_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(MMA_Kick_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: MMA_Kick_2
+    animation : MMA_Kick_2
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__mma__combat_mma__front__still__mma_kick_2
+        variant=at | source=at_position | steps=animate(MMA_Kick_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__mma__combat_mma__front__still__mma_kick_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(MMA_Kick_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: MMA_Kick_3
+    animation : MMA_Kick_3
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__mma__combat_mma__front__still__mma_kick_3
+        variant=at | source=at_position | steps=animate(MMA_Kick_3, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__mma__combat_mma__front__still__mma_kick_3
+        variant=appear | source=appear_random | steps=teleport_random → animate(MMA_Kick_3, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: MMA_Kick_4
+    animation : MMA_Kick_4
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__mma__combat_mma__front__still__mma_kick_4
+        variant=at | source=at_position | steps=animate(MMA_Kick_4, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__mma__combat_mma__front__still__mma_kick_4
+        variant=appear | source=appear_random | steps=teleport_random → animate(MMA_Kick_4, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: MMA_Kick_5
+    animation : MMA_Kick_5
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__mma__combat_mma__front__still__mma_kick_5
+        variant=at | source=at_position | steps=animate(MMA_Kick_5, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__mma__combat_mma__front__still__mma_kick_5
+        variant=appear | source=appear_random | steps=teleport_random → animate(MMA_Kick_5, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: MMA_Kick_6
+    animation : MMA_Kick_6
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__mma__combat_mma__front__still__mma_kick_6
+        variant=at | source=at_position | steps=animate(MMA_Kick_6, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__mma__combat_mma__front__still__mma_kick_6
+        variant=appear | source=appear_random | steps=teleport_random → animate(MMA_Kick_6, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: combat_capoeira_combo
+  state=standing | category=combat | subCategory=capoeira_combo
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Capoeira_Fighting_Combo_1
+    animation : Capoeira_Fighting_Combo_1
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__capoeira_combo__combat_capoeira_combo__front__still__capoeira_fighting_combo_1
+        variant=at | source=at_position | steps=animate(Capoeira_Fighting_Combo_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__capoeira_combo__combat_capoeira_combo__front__still__capoeira_fighting_combo_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Capoeira_Fighting_Combo_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Capoeira_Fighting_Combo_2
+    animation : Capoeira_Fighting_Combo_2
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__capoeira_combo__combat_capoeira_combo__front__still__capoeira_fighting_combo_2
+        variant=at | source=at_position | steps=animate(Capoeira_Fighting_Combo_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__capoeira_combo__combat_capoeira_combo__front__still__capoeira_fighting_combo_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Capoeira_Fighting_Combo_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Capoeira_Fighting_Combo_3
+    animation : Capoeira_Fighting_Combo_3
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__capoeira_combo__combat_capoeira_combo__front__still__capoeira_fighting_combo_3
+        variant=at | source=at_position | steps=animate(Capoeira_Fighting_Combo_3, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__capoeira_combo__combat_capoeira_combo__front__still__capoeira_fighting_combo_3
+        variant=appear | source=appear_random | steps=teleport_random → animate(Capoeira_Fighting_Combo_3, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: combat_capoeira_kick
+  state=standing | category=combat | subCategory=capoeira_kick
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Chapa_Front_Kick
+    animation : Chapa_Front_Kick
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__capoeira_kick__combat_capoeira_kick__front__still__chapa_front_kick
+        variant=at | source=at_position | steps=animate(Chapa_Front_Kick, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__capoeira_kick__combat_capoeira_kick__front__still__chapa_front_kick
+        variant=appear | source=appear_random | steps=teleport_random → animate(Chapa_Front_Kick, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Chapa_Rotating_Kick
+    animation : Chapa_Rotating_Kick
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__capoeira_kick__combat_capoeira_kick__front__still__chapa_rotating_kick
+        variant=at | source=at_position | steps=animate(Chapa_Rotating_Kick, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__capoeira_kick__combat_capoeira_kick__front__still__chapa_rotating_kick
+        variant=appear | source=appear_random | steps=teleport_random → animate(Chapa_Rotating_Kick, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Chapeu_De_Couro_Kick
+    animation : Chapeu_De_Couro_Kick
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__capoeira_kick__combat_capoeira_kick__front__still__chapeu_de_couro_kick
+        variant=at | source=at_position | steps=animate(Chapeu_De_Couro_Kick, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__capoeira_kick__combat_capoeira_kick__front__still__chapeu_de_couro_kick
+        variant=appear | source=appear_random | steps=teleport_random → animate(Chapeu_De_Couro_Kick, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Capoeira_Martelo_Kick_1
+    animation : Capoeira_Martelo_Kick_1
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__capoeira_kick__combat_capoeira_kick__front__still__capoeira_martelo_kick_1
+        variant=at | source=at_position | steps=animate(Capoeira_Martelo_Kick_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__capoeira_kick__combat_capoeira_kick__front__still__capoeira_martelo_kick_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Capoeira_Martelo_Kick_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Capoeira_Martelo_Kick_2
+    animation : Capoeira_Martelo_Kick_2
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__capoeira_kick__combat_capoeira_kick__front__still__capoeira_martelo_kick_2
+        variant=at | source=at_position | steps=animate(Capoeira_Martelo_Kick_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__capoeira_kick__combat_capoeira_kick__front__still__capoeira_martelo_kick_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Capoeira_Martelo_Kick_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Capoeira_Martelo_From_Ground
+    animation : Capoeira_Martelo_From_Ground
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__capoeira_kick__combat_capoeira_kick__front__still__capoeira_martelo_from_ground
+        variant=at | source=at_position | steps=animate(Capoeira_Martelo_From_Ground, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__capoeira_kick__combat_capoeira_kick__front__still__capoeira_martelo_from_ground
+        variant=appear | source=appear_random | steps=teleport_random → animate(Capoeira_Martelo_From_Ground, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Capoeira_Martelo_From_Ground_No_Hands
+    animation : Capoeira_Martelo_From_Ground_No_Hands
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__capoeira_kick__combat_capoeira_kick__front__still__capoeira_martelo_from_ground_no_hands
+        variant=at | source=at_position | steps=animate(Capoeira_Martelo_From_Ground_No_Hands, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__capoeira_kick__combat_capoeira_kick__front__still__capoeira_martelo_from_ground_no_hands
+        variant=appear | source=appear_random | steps=teleport_random → animate(Capoeira_Martelo_From_Ground_No_Hands, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Capoeira_Meia_Lua_De_Compasso
+    animation : Capoeira_Meia_Lua_De_Compasso
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__capoeira_kick__combat_capoeira_kick__front__still__capoeira_meia_lua_de_compasso
+        variant=at | source=at_position | steps=animate(Capoeira_Meia_Lua_De_Compasso, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__capoeira_kick__combat_capoeira_kick__front__still__capoeira_meia_lua_de_compasso
+        variant=appear | source=appear_random | steps=teleport_random → animate(Capoeira_Meia_Lua_De_Compasso, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Capoeira_Meia_Lua_De_Compasso_Backward
+    animation : Capoeira_Meia_Lua_De_Compasso_Backward
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__capoeira_kick__combat_capoeira_kick__front__still__capoeira_meia_lua_de_compasso_backward
+        variant=at | source=at_position | steps=animate(Capoeira_Meia_Lua_De_Compasso_Backward, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__capoeira_kick__combat_capoeira_kick__front__still__capoeira_meia_lua_de_compasso_backward
+        variant=appear | source=appear_random | steps=teleport_random → animate(Capoeira_Meia_Lua_De_Compasso_Backward, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Capoeira_Meia_Lua_De_Frente
+    animation : Capoeira_Meia_Lua_De_Frente
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__capoeira_kick__combat_capoeira_kick__front__still__capoeira_meia_lua_de_frente
+        variant=at | source=at_position | steps=animate(Capoeira_Meia_Lua_De_Frente, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__capoeira_kick__combat_capoeira_kick__front__still__capoeira_meia_lua_de_frente
+        variant=appear | source=appear_random | steps=teleport_random → animate(Capoeira_Meia_Lua_De_Frente, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Capoeira_Ponteira_Kick
+    animation : Capoeira_Ponteira_Kick
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__capoeira_kick__combat_capoeira_kick__front__still__capoeira_ponteira_kick
+        variant=at | source=at_position | steps=animate(Capoeira_Ponteira_Kick, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__capoeira_kick__combat_capoeira_kick__front__still__capoeira_ponteira_kick
+        variant=appear | source=appear_random | steps=teleport_random → animate(Capoeira_Ponteira_Kick, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Capoeira_Queixada_Kick_1
+    animation : Capoeira_Queixada_Kick_1
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__capoeira_kick__combat_capoeira_kick__front__still__capoeira_queixada_kick_1
+        variant=at | source=at_position | steps=animate(Capoeira_Queixada_Kick_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__capoeira_kick__combat_capoeira_kick__front__still__capoeira_queixada_kick_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Capoeira_Queixada_Kick_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Capoeira_Queixada_Kick_2
+    animation : Capoeira_Queixada_Kick_2
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__capoeira_kick__combat_capoeira_kick__front__still__capoeira_queixada_kick_2
+        variant=at | source=at_position | steps=animate(Capoeira_Queixada_Kick_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__capoeira_kick__combat_capoeira_kick__front__still__capoeira_queixada_kick_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Capoeira_Queixada_Kick_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Capoeira_Rasteira_Sweep_1
+    animation : Capoeira_Rasteira_Sweep_1
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__capoeira_kick__combat_capoeira_kick__front__still__capoeira_rasteira_sweep_1
+        variant=at | source=at_position | steps=animate(Capoeira_Rasteira_Sweep_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__capoeira_kick__combat_capoeira_kick__front__still__capoeira_rasteira_sweep_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Capoeira_Rasteira_Sweep_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Capoeira_Rasteira_Sweep_2
+    animation : Capoeira_Rasteira_Sweep_2
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__capoeira_kick__combat_capoeira_kick__front__still__capoeira_rasteira_sweep_2
+        variant=at | source=at_position | steps=animate(Capoeira_Rasteira_Sweep_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__capoeira_kick__combat_capoeira_kick__front__still__capoeira_rasteira_sweep_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Capoeira_Rasteira_Sweep_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Armada_Kick
+    animation : Armada_Kick
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__capoeira_kick__combat_capoeira_kick__front__still__armada_kick
+        variant=at | source=at_position | steps=animate(Armada_Kick, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__capoeira_kick__combat_capoeira_kick__front__still__armada_kick
+        variant=appear | source=appear_random | steps=teleport_random → animate(Armada_Kick, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Armada_Kick_To_Esquiva
+    animation : Armada_Kick_To_Esquiva
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__capoeira_kick__combat_capoeira_kick__front__still__armada_kick_to_esquiva
+        variant=at | source=at_position | steps=animate(Armada_Kick_To_Esquiva, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__capoeira_kick__combat_capoeira_kick__front__still__armada_kick_to_esquiva
+        variant=appear | source=appear_random | steps=teleport_random → animate(Armada_Kick_To_Esquiva, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+GROUP: combat_capoeira_move
+  state=standing | category=combat | subCategory=capoeira_move
+═══════════════════════════════════════════════════════════════
+
+  CLIP: Capoeira_Dodge_1
+    animation : Capoeira_Dodge_1
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__capoeira_move__combat_capoeira_move__front__still__capoeira_dodge_1
+        variant=at | source=at_position | steps=animate(Capoeira_Dodge_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__capoeira_move__combat_capoeira_move__front__still__capoeira_dodge_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Capoeira_Dodge_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Capoeira_Dodge_2
+    animation : Capoeira_Dodge_2
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__capoeira_move__combat_capoeira_move__front__still__capoeira_dodge_2
+        variant=at | source=at_position | steps=animate(Capoeira_Dodge_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__capoeira_move__combat_capoeira_move__front__still__capoeira_dodge_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Capoeira_Dodge_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Capoeira_Dodge_3
+    animation : Capoeira_Dodge_3
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__capoeira_move__combat_capoeira_move__front__still__capoeira_dodge_3
+        variant=at | source=at_position | steps=animate(Capoeira_Dodge_3, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__capoeira_move__combat_capoeira_move__front__still__capoeira_dodge_3
+        variant=appear | source=appear_random | steps=teleport_random → animate(Capoeira_Dodge_3, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Capoeira_Dodge_4
+    animation : Capoeira_Dodge_4
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__capoeira_move__combat_capoeira_move__front__still__capoeira_dodge_4
+        variant=at | source=at_position | steps=animate(Capoeira_Dodge_4, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__capoeira_move__combat_capoeira_move__front__still__capoeira_dodge_4
+        variant=appear | source=appear_random | steps=teleport_random → animate(Capoeira_Dodge_4, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Capoeira_Dodge_5
+    animation : Capoeira_Dodge_5
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__capoeira_move__combat_capoeira_move__front__still__capoeira_dodge_5
+        variant=at | source=at_position | steps=animate(Capoeira_Dodge_5, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__capoeira_move__combat_capoeira_move__front__still__capoeira_dodge_5
+        variant=appear | source=appear_random | steps=teleport_random → animate(Capoeira_Dodge_5, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Capoeira_Ginga_Backward
+    animation : Capoeira_Ginga_Backward
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__capoeira_move__combat_capoeira_move__front__still__capoeira_ginga_backward
+        variant=at | source=at_position | steps=animate(Capoeira_Ginga_Backward, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__capoeira_move__combat_capoeira_move__front__still__capoeira_ginga_backward
+        variant=appear | source=appear_random | steps=teleport_random → animate(Capoeira_Ginga_Backward, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Capoeira_Ginga_Forward
+    animation : Capoeira_Ginga_Forward
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__capoeira_move__combat_capoeira_move__front__still__capoeira_ginga_forward
+        variant=at | source=at_position | steps=animate(Capoeira_Ginga_Forward, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__capoeira_move__combat_capoeira_move__front__still__capoeira_ginga_forward
+        variant=appear | source=appear_random | steps=teleport_random → animate(Capoeira_Ginga_Forward, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Capoeira_Ginga_Sideways_1
+    animation : Capoeira_Ginga_Sideways_1
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__capoeira_move__combat_capoeira_move__front__still__capoeira_ginga_sideways_1
+        variant=at | source=at_position | steps=animate(Capoeira_Ginga_Sideways_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__capoeira_move__combat_capoeira_move__front__still__capoeira_ginga_sideways_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Capoeira_Ginga_Sideways_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Capoeira_Ginga_Sideways_2
+    animation : Capoeira_Ginga_Sideways_2
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__capoeira_move__combat_capoeira_move__front__still__capoeira_ginga_sideways_2
+        variant=at | source=at_position | steps=animate(Capoeira_Ginga_Sideways_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__capoeira_move__combat_capoeira_move__front__still__capoeira_ginga_sideways_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Capoeira_Ginga_Sideways_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Capoeira_Ginga_Sideways_To_Au
+    animation : Capoeira_Ginga_Sideways_To_Au
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__capoeira_move__combat_capoeira_move__front__still__capoeira_ginga_sideways_to_au
+        variant=at | source=at_position | steps=animate(Capoeira_Ginga_Sideways_To_Au, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__capoeira_move__combat_capoeira_move__front__still__capoeira_ginga_sideways_to_au
+        variant=appear | source=appear_random | steps=teleport_random → animate(Capoeira_Ginga_Sideways_To_Au, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Capoeira_Ginga_Variation_1
+    animation : Capoeira_Ginga_Variation_1
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__capoeira_move__combat_capoeira_move__front__still__capoeira_ginga_variation_1
+        variant=at | source=at_position | steps=animate(Capoeira_Ginga_Variation_1, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__capoeira_move__combat_capoeira_move__front__still__capoeira_ginga_variation_1
+        variant=appear | source=appear_random | steps=teleport_random → animate(Capoeira_Ginga_Variation_1, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Capoeira_Ginga_Variation_2
+    animation : Capoeira_Ginga_Variation_2
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__capoeira_move__combat_capoeira_move__front__still__capoeira_ginga_variation_2
+        variant=at | source=at_position | steps=animate(Capoeira_Ginga_Variation_2, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__capoeira_move__combat_capoeira_move__front__still__capoeira_ginga_variation_2
+        variant=appear | source=appear_random | steps=teleport_random → animate(Capoeira_Ginga_Variation_2, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Capoeira_Ginga_Variation_3
+    animation : Capoeira_Ginga_Variation_3
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__capoeira_move__combat_capoeira_move__front__still__capoeira_ginga_variation_3
+        variant=at | source=at_position | steps=animate(Capoeira_Ginga_Variation_3, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__capoeira_move__combat_capoeira_move__front__still__capoeira_ginga_variation_3
+        variant=appear | source=appear_random | steps=teleport_random → animate(Capoeira_Ginga_Variation_3, once) → animate(Standing_Idle_Breathing, loop)
+
+  CLIP: Capoeira_Macaco_Side_Flip
+    animation : Capoeira_Macaco_Side_Flip
+    state     : standing
+    face      : front
+    motion    : still
+    rotation  : 0°
+    settle    : Standing_Idle_Breathing
+    variants  :
+      - at__standing__combat__capoeira_move__combat_capoeira_move__front__still__capoeira_macaco_side_flip
+        variant=at | source=at_position | steps=animate(Capoeira_Macaco_Side_Flip, once) → animate(Standing_Idle_Breathing, loop)
+      - appear__standing__combat__capoeira_move__combat_capoeira_move__front__still__capoeira_macaco_side_flip
+        variant=appear | source=appear_random | steps=teleport_random → animate(Capoeira_Macaco_Side_Flip, once) → animate(Standing_Idle_Breathing, loop)
+
+═══════════════════════════════════════════════════════════════
+SUMMARY
+═══════════════════════════════════════════════════════════════
+
+  Total behaviours : 334
+  Total clips      : 167
+
+  By state:
+    standing   334
+
+  By face:
+    front      334
+
+  By motion:
+    still      334
+
+  By subCategory (clips | behaviours):
+    weapon_one_hand        4 clips |    8 behaviours
+    weapon_two_hand        3 clips |    6 behaviours
+    weapon_draw            5 clips |   10 behaviours
+    weapon_attack          7 clips |   14 behaviours
+    weapon_dual            2 clips |    4 behaviours
+    block                 13 clips |   26 behaviours
+    dodge                  7 clips |   14 behaviours
+    grapple               10 clips |   20 behaviours
+    punch                 32 clips |   64 behaviours
+    elbow                  7 clips |   14 behaviours
+    knee                   3 clips |    6 behaviours
+    body_strike            2 clips |    4 behaviours
+    kick                  22 clips |   44 behaviours
+    kick_groin             4 clips |    8 behaviours
+    sweep                  5 clips |   10 behaviours
+    mma                    7 clips |   14 behaviours
+    capoeira_combo         3 clips |    6 behaviours
+    capoeira_kick         17 clips |   34 behaviours
+    capoeira_move         14 clips |   28 behaviours
+
+  By group (behaviours):
+    combat_weapon_one_hand       8
+    combat_weapon_two_hand       6
+    combat_weapon_draw           10
+    combat_weapon_attack         14
+    combat_weapon_dual           4
+    combat_block                 26
+    combat_dodge                 14
+    combat_grapple               20
+    combat_punch                 64
+    combat_elbow                 14
+    combat_knee                  6
+    combat_body_strike           4
+    combat_kick                  44
+    combat_kick_groin            8
+    combat_sweep                 10
+    combat_mma                   14
+    combat_capoeira_combo        6
+    combat_capoeira_kick         34
+    combat_capoeira_move         28
